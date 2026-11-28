@@ -1,6 +1,6 @@
 {
  "ticker": "EMR",
- "v": "2026-11-23.ee90",
+ "v": "2026-11-28.778a",
  "ccy": "GBX",
  "src": "Yahoo EMR.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1294,38 +1294,47 @@
    "s": 2,
    "q": "Accordingly, the Group now expects adjusted profit before tax for the year ending 31 December 2026 to be at least £6.2m (28 July 2026: at least £5.2m), representing an increase of approximately 55% on the prior year.",
    "file": "20260826_EMR_Interim-Results.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "Group adjusted profit before tax for FY 2026 is now expected to be ahead of recently upgraded expectations and at least £7.3m (26 August 2026 Interim Results: at least £6.2m), reflecting the continued focus on financial performance through cost discipline and improved management oversight across the business.",
+   "file": "20261126_EMR_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-08-26",
-  "doc": "H1 R",
-  "file": "20260826_EMR_Interim-Results.md",
-  "vs": "H1 R Aug-25 · back to Aug-24 · H1 TU Jul-26 · YE-TU Jan-26",
+  "rns": "2026-11-26",
+  "doc": "Q3 TU",
+  "file": "20261126_EMR_Trading-Update.md",
+  "vs": "Q3 TU Oct-24 · back to Nov-23 (no autumn TU in 2025) · H1 R Aug-26 · H1 TU Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Regional split: Jan-26 the Board “will revert to reporting by the following market regions in 2026: UK & Europe, APAC, Americas, and Offshore Services” → H1-26 reports three service lines only (IMS, Operational outsourcing, Specialist recruitment); no regional revenue / NFI / profit table as at H1-25",
-    "span": "Regional tables at H1-24, H1-25 → none at H1-26"
+    "type": "Went quiet",
+    "text": "Net debt: Jul-26 “Net debt remained stable at £17.0m (31 December 2025: £17.1m).”; Oct-24 “adjusted net debt was £13.6m” → Nov-26 aims to “reduce the Group’s debt” but gives no net debt figure",
+    "span": "Net debt given in every TU since Oct-24 (Oct-24, Jan-25, Jul-25, Jan-26, Jul-26) → first gap"
    },
    {
-    "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Undrawn facilities ex invoice financing “£3.2m (31 December 2025: £5.4m)” (H1-25: £3.7m) → beside “The Group has delivered a stable financial platform by securing these extended bank facilities.”",
-    "span": "H1-25 £3.7m → FY25 £5.4m → H1-26 £3.2m"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Net fee income: Jul-26 “net fee income for H1 FY 2026 up approximately 5%”; Oct-24 Q3 “net fee income down 4% year-on-year” → Nov-26 gives no net fee income or trading KPI, profit floor only",
+    "span": "NFI given at Oct-24, Jan-26, Jul-26 TUs → none at Nov-26"
    },
    {
     "sev": "grey",
     "type": "New caution",
-    "text": "First mention of “energy market volatility and supply disruptions stemming from the Middle East conflict” hitting APAC (Monroe Consulting)",
+    "text": "First mention of a possible sale of the strongest-growing line: Nov-26 “seeking potential buyers for the Group’s global workforce solutions business, IMS” (Aug-26: “Strongest growth from Global workforce solutions (IMS) and Operational outsourcing (headway) service lines”)",
     "span": "Not in any earlier EMR RNS"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY guide re-quantified: H1-25 “Full year results are expected to be in line with the Board's expectations.” (no number) → H1-26 “at least £6.2m (28 July 2026 trading update: at least £5.2m)”",
-    "span": "Floor raised twice: Jul-26 £5.2m → Aug-26 £6.2m"
+    "text": "Floor raised a third time: Aug-26 “at least £6.2m” → Nov-26 “ahead of recently upgraded expectations and at least £7.3m”",
+    "span": "Jul-26 £5.2m → Aug-26 £6.2m → Nov-26 £7.3m"
    }
   ]
  }

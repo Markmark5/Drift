@@ -1,6 +1,6 @@
 {
  "ticker": "IPX",
- "v": "2026-10-27.371a",
+ "v": "2026-11-28.2819",
  "ccy": "GBX",
  "src": "Yahoo IPX.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-23",
    90.5
+  ],
+  [
+   "2026-10-30",
+   93.0
+  ],
+  [
+   "2026-11-06",
+   91.1
+  ],
+  [
+   "2026-11-13",
+   88.2
+  ],
+  [
+   "2026-11-20",
+   82.2
   ]
  ],
  "marks": [
@@ -1358,32 +1374,47 @@
    "s": 0,
    "q": "Management expectations for this financial year remain unchanged.",
    "file": "20261013_IPX_Q4-AUM-update.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "We take encouragement from the improvement in the relative investment performance across many fundamental equities strategies since January 2026 and believe the Company is well positioned to move through FY 2027 on the front foot.",
+   "file": "20261125_IPX_Results-for-the-year-ended-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "YE-TU",
-  "file": "20261013_IPX_Q4-AUM-update.md",
-  "vs": "YE-TU Oct-25 · Q3 TU Jul-26 · H1 TU Apr-26",
+  "rns": "2026-11-25",
+  "doc": "FY R",
+  "file": "20261125_IPX_Results-for-the-year-ended-30-September-2026.md",
+  "vs": "FY R Dec-25 · back to Nov-22/Nov-23/Nov-24 · YE-TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Apr-26: “we expect that our revenue for the financial year will be in the region of £109m - £113m” → Oct-26: “Management expectations for this financial year remain unchanged.” — range not restated",
-    "span": "Range given Apr-26 (inside information); not repeated in May-26 interim or Jul-26 Q3"
+    "type": "Went quiet",
+    "text": "Share of AUM outperforming benchmarks: Dec-25 “62% of our fixed income strategies' AUM have outperformed their benchmarks over three years” → Nov-26 no percentage, only “overall the fixed income strategies have performed strongly compared to benchmarks and their peers”",
+    "span": "A % of AUM beating benchmarks was given at Nov-22, Nov-23, Nov-24 and Dec-25 → first gap"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Jul-26: “Our net flows picture has also improved” (Q3 net outflows £1,748m incl. IEM) → Oct-26 Q4 net outflows £2,393m, alongside “we expect to see our own flows improve”",
-    "span": "Q3 TU Jul-26 → YE-TU Oct-26"
+    "type": "New caution",
+    "text": "Outlook now says “In the near term, market volatility may make some clients cautious about new allocations, and higher rates continue to weigh on parts of the energy transition” and on flows “Despite the absence of clear signals that this is happening today”",
+    "span": "Not in the Dec-25 outlook"
    },
    {
     "sev": "grey",
     "type": "Went quiet",
-    "text": "Jul-26: “representing an increase of 4.4% over the three-month period” → Oct-26: AUM “totalled £20.0 billion” with no quarterly % change (fall of c.14% from £23.3bn)",
-    "span": "% change given Apr-26 and Jul-26; also absent Oct-25"
+    "text": "Year-end headcount: Dec-25 “at the end of the Period our headcount was 275, down from 315” → Nov-26 only “we removed ca. 30 roles (ca. 11% of our headcount)”, no year-end figure",
+    "span": "Given at Nov-24 and Dec-25"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New split of own-label platforms: “The AUM of our US and European fund platforms now stand at £5.8 billion and £1.7 billion respectively”",
+    "span": "Not given in Dec-25"
    }
   ]
  }

@@ -1,8 +1,8 @@
 {
  "ticker": "CWK",
- "v": "2026-10-21.aa27",
+ "v": "2026-11-28.acdd",
  "ccy": "GBX",
- "src": "Yahoo CWK.L weekly",
+ "src": "Yahoo CWK.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    5160.0
+  ],
+  [
+   "2026-10-23",
+   5210.0
+  ],
+  [
+   "2026-10-30",
+   5290.0
+  ],
+  [
+   "2026-11-06",
+   5530.0
+  ],
+  [
+   "2026-11-13",
+   5530.0
+  ],
+  [
+   "2026-11-20",
+   5560.0
   ]
  ],
  "marks": [
@@ -1252,14 +1272,42 @@
    "s": 0,
    "q": "Whilst we remain mindful of the potential for disruption arising from conflict in the Middle East and the changing domestic political landscape, our outlook for the current financial year ending 27 March 2027, remains in line with current market expectations2.",
    "file": "20260727_CWK_First-Quarter-Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Whilst we remain mindful of the potential for further disruption arising from conflict in the Middle East and the challenging domestic political and economic landscape, our outlook for the current financial year ending 27 March 2027 remains in line with current market expectations*.",
+   "file": "20261124_CWK_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
-  "doc": "OPS",
-  "file": "20261001_CWK_Admission-to-Trading.md",
-  "vs": "Admission to Trading Aug-26 · Q1 TU Jul-26",
-  "lines": []
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_CWK_Interim-Results.md",
+  "vs": "H1 R Nov-25 · back to Nov-24 · Q1 TU Jul-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Pig oversupply flagged for the first time: “Fresh Pork revenue was 1.9% behind the prior year period”, “export revenue was 19.6% lower, with volumes 5.5% behind”, citing “well-publicised global industry oversupply”; “We expect these conditions to moderate in our domestic market during calendar year 2027”",
+    "span": "No oversupply reference in any earlier RNS in the folder; Jul-26 “changing domestic political landscape” → Nov-26 “challenging domestic political and economic landscape”"
+   },
+   {
+    "sev": "amber",
+    "type": "Demoted",
+    "text": "Free cash conversion: Nov-25 highlights “Free cash conversion1 of 89.9%” → Nov-26 dropped from the highlights, body only “Free cash conversion of 73.2% reflects the seasonal working capital build”",
+    "span": "Nov-24 110.9%, Nov-25 89.9% → Nov-26 73.2%"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Interim anchor back to the market: Nov-25 “Outlook for the financial year ending 28 March 2026 remains in line with the Board's expectations” → Nov-26 “Outlook for the financial year ending 27 March 2027 remains in line with current market expectations” with a broker range footnote (£230.0m-£243.0m, average £234.4m)",
+    "span": "Consensus average £234.3m at Jul-26 → £234.4m at Nov-26, unchanged"
+   }
+  ]
  }
 }

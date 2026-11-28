@@ -1,6 +1,6 @@
 {
  "ticker": "ROSE",
- "v": "2026-11-20.d7ae",
+ "v": "2026-11-28.1440",
  "ccy": "GBX",
  "src": "AlphaVantage ROSE.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -488,6 +488,10 @@
   [
    "2026-11-13",
    334.0
+  ],
+  [
+   "2026-11-20",
+   319.0
   ]
  ],
  "marks": [
@@ -553,37 +557,35 @@
    "s": 2,
    "q": "The Group has made a good start to the year and the early progress across our businesses is encouraging. Adjusted operating profit and adjusted earnings per share for 2026 are expected to be ahead of current market expectations, most recently raised in July 2026.",
    "file": "20260903_ROSE_Unaudited-Results-six-months-ended-30-June-2026.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "After a positive trading performance in the Period, adjusted operating profit and EPS for the Group are expected to be ahead of Company compiled analysts’ consensus1 for 2026.",
+   "file": "20261125_ROSE_Trading-Ahead-of-Full-Year-2026-Expectations.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-03",
-  "doc": "H1 R",
-  "file": "20260903_ROSE_Unaudited-Results-six-months-ended-30-June-2026.md",
-  "vs": "H1 TU Jul-26 · H1 R Aug-25 (shell, no trading) · FY R Mar-26",
+  "rns": "2026-11-25",
+  "doc": "Q3 TU",
+  "file": "20261125_ROSE_Trading-Ahead-of-Full-Year-2026-Expectations.md",
+  "vs": "Q3 TU Nov-25 · H1 R Sep-26 · FY R Mar-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Number to words",
-    "text": "ECI revenue: Jul-26 TU “Revenue in the Period was 4% lower than the same period last year” and “Appliance & HVAC (\"A&H\") revenue was 13% lower” → H1 R gives E&I “9% revenue growth” but no ECI total or A&H revenue change, only “Despite the revenue challenges”",
-    "span": "Same period, Jul-26 TU → Sep-26 H1 R"
+    "text": "Net debt / leverage: last year “we expect net debt2 to be below current market expectations of $550 million, and leverage1 at the year-end to be approximately 2.5x adjusted EBITDA” → now only “impressive cash generation in the Period”, no net debt or leverage figure",
+    "span": "Quantified Nov-25 TU, Mar-26 FY R, Sep-26 H1 R ($1,069m, 2.4x) → absent Nov-26"
    },
    {
     "sev": "grey",
-    "type": "Next-year view dropped",
-    "text": "Jul-26 TU: “gives us confidence that the Group will continue to outperform into 2027” → H1 R outlook covers 2026 only; 2027 appears only in the consensus footnote ($468 million)",
-    "span": "One-off in Jul-26 TU"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Guide raised again: Jul-26 “ahead of Company compiled analysts' consensus1 for 2026” (then $294 million) → now “expected to be ahead of current market expectations, most recently raised in July 2026” (consensus $314 million)"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "First dividend: “The Board has declared its first interim dividend of 2.1 cents per ordinary share”, under a stated “progressive dividend policy”",
-    "span": "No dividend at Aug-25 H1 R or Mar-26 FY R"
+    "type": "Wording vs number",
+    "text": "CPM Aftermarket growth: H1 “Aftermarket revenue approximately 7% higher” → now “Aftermarket revenue growing at approximately 6% compared to last year”, beside “the strong growth being seen in the Aftermarket division”",
+    "span": "Sep-26 H1 R → Nov-26 (year to date, so implied Jul-Oct growth below 6%)"
    }
   ]
  }

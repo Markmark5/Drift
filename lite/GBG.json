@@ -1,6 +1,6 @@
 {
  "ticker": "GBG",
- "v": "2026-11-09.bbda",
+ "v": "2026-11-28.64f6",
  "ccy": "GBX",
  "src": "AlphaVantage GBG.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,14 @@
   [
    "2026-11-06",
    158.8
+  ],
+  [
+   "2026-11-13",
+   158.0
+  ],
+  [
+   "2026-11-20",
+   145.6
   ]
  ],
  "marks": [
@@ -1332,38 +1340,47 @@
    "s": 0,
    "q": "The Group's FY27 outlook is in line with recently revised market expectations, with FY27 revenue growth expected to be 1-3%.",
    "file": "20261020_GBG_Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Trading since the first half has been in line with the Board’s expectations. GBG’s FY27 outlook is unchanged, we expect to deliver 1-3% CCY revenue growth and an adjusted operating profit margin of c.21%.",
+   "file": "20261124_GBG_Half-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-20",
-  "doc": "H1 TU",
-  "file": "20261020_GBG_Trading-Statement.md",
-  "vs": "H1 TU Oct-25 · TU Aug-26 · back to Oct-22",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_GBG_Half-Year-Results.md",
+  "vs": "H1 R Nov-25 · H1 TU Oct-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "FY27 margin: Aug-26 “expect an FY27 adjusted operating profit margin of approximately 21%” → Oct-26 no margin figure, only “delivering adjusted operating profit in line with current market expectations”",
-    "span": "Margin guided at Jun-26 (21-22%) and Aug-26 (c.21%)"
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Oct-26 “underpins the Board's confidence in delivering adjusted operating profit in line with current market expectations” with a consensus footnote; Nov-25 “FY26 financial performance is expected to be in line with current market expectations” → now “Trading since the first half has been in line with the Board’s expectations”; no market expectations or consensus figure anywhere in the release",
+    "span": "Market anchor at H1 R Nov-25 and Oct-26 TU → Board's only"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Net debt: Oct-25 “Net debt as at 30 September stood at £65.8 million”; Oct-24 “as at 30 September had reduced to around £72 million” → Oct-26 no net debt figure",
-    "span": "Given in every H1 TU Oct-22 to Oct-25 → first gap in 4 years"
+    "type": "Demoted",
+    "text": "Leverage: Nov-25 headlines “Net debt of £66.6 million represents net debt to EBITDA leverage of 1.0x” → now headlines only “Leverage on track to reduce towards 1x by the year end”; the ratio “net debt to EBITDA leverage of 1.47x” sits in the finance review",
+    "span": "H1 R Nov-25 → H1 R Nov-26"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“Encouragingly, the majority of the Group has performed well.” beside group cc growth of 1.4% and “First half adjusted operating profit is expected to be £27.0m (1H26: £29.5 million)”",
-    "span": "Oct-26"
+    "type": "New caution",
+    "text": "H2 rests on stated assumptions: “the Americas Identity attrition remaining stable at current levels, alongside continuing softness in non-core GFS”, with a £126.4m Americas Identity goodwill impairment",
+    "span": "Nov-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Consensus footnote back: Oct-26 gives a company-compiled consensus range and “median adjusted operating profit of £61m”; Oct-25 gave no consensus figures",
-    "span": "Last consensus footnote in a TU: Apr-24"
+    "text": "FY27 margin re-quantified: Oct-26 gave no margin figure → now “an adjusted operating profit margin of c.21%”",
+    "span": "Margin guided Jun-26, Aug-26, gap Oct-26, back Nov-26"
    }
   ]
  }

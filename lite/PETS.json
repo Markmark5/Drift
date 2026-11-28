@@ -1,8 +1,8 @@
 {
  "ticker": "PETS",
- "v": "2026-10-21.9c7d",
+ "v": "2026-11-28.4656",
  "ccy": "GBX",
- "src": "AlphaVantage PETS.LON weekly",
+ "src": "AlphaVantage PETS.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1060,6 +1060,26 @@
   [
    "2026-10-20",
    237.6
+  ],
+  [
+   "2026-10-23",
+   234.6
+  ],
+  [
+   "2026-10-30",
+   245.4
+  ],
+  [
+   "2026-11-06",
+   260.0
+  ],
+  [
+   "2026-11-13",
+   270.6
+  ],
+  [
+   "2026-11-20",
+   266.4
   ]
  ],
  "marks": [
@@ -1279,32 +1299,47 @@
    "s": 0,
    "q": "\"We have made an encouraging start to FY27, trading in line with expectations and clear further signs that our Retail Turnaround Plan is gaining traction.",
    "file": "20260730_PETS_Q1-FY27-Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Our first half performance underpins confidence in the full year outturn which we now expect to be at the top end of current analyst underlying PBT# expectations2.",
+   "file": "20261125_PETS_Pets-at-Home-Group-plc-FY27-Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-30",
-  "doc": "Q1 TU",
-  "file": "20260730_PETS_Q1-FY27-Trading-Statement.md",
-  "vs": "Q1 TU Jul-25 · FY R May-26 · back to Q1 TU Aug-23/Aug-24",
+  "rns": "2026-11-25",
+  "doc": "H1 R",
+  "file": "20261125_PETS_Pets-at-Home-Group-plc-FY27-Interim-Results.md",
+  "vs": "H1 R Nov-25 · back to Nov-24 · FY R May-26 · Q1 TU Jul-26",
   "lines": [
    {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Q1-25: “remain comfortable with current analyst consensus for Group underlying PBT of £144m”; FY R May-26: “we are comfortable with consensus expectations for Group underlying PBT# (currently £98m)” → Q1-27 only “We make no change to FY27 guidance.”, no PBT figure or consensus",
-    "span": "Q1 PBT figure given Aug-22, Aug-23, Aug-24, Jul-25 → first Q1 without one"
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Medium-term growth ambition lowered: Nov-24 “below our medium term ambition of 7% based on total Petcare market of 4%” and Nov-25 Vets “slower than our medium-term ambition of 'high-single digit' this year” → Nov-26 “Group Consumer revenue growth of +3-5% through the cycle” and “Vets consumer revenue is expected to grow mid-single digits”",
+    "span": "7% Group / high-single-digit Vets ambition stated Nov-24 and Nov-25 → replaced by lower framework"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Statutory revenue and LFL: Q1-26 “Group statutory revenue declined 1.9% to £435m” with Group, Vet and Retail LFLs → Q1-27 reports consumer revenue only, no statutory revenue or LFL",
-    "span": "LFL given in Q1 Aug-23, Aug-24, Jul-25 → first gap in 3 years"
+    "text": "Subscription share and ACV: Nov-25 “14.6% of Group Consumer revenue# now generated via subscriptions”, May-26 “Subscription % of consumer revenues5 grew to 15.2%” → Nov-26 no subscription % or Average Consumer Value, only Care Plan count",
+    "span": "KPI table carried both at Nov-25, May-26 and Jul-26 → first gap"
    },
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Vet Group: Q1-26 “Vet Group consumer revenue# up 7.1%” → Q1-27 “Vet Group consumer revenue up 1.9% to £215m, growth remains ahead of the market, with sales in line with expectations”",
-    "span": "Retail +4.9% also includes “a c1% timing benefit”"
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Like-for-like revenue: Nov-25 “Group like-for-like# (LFL) revenue -1.3%” → Nov-26 “In previous reporting periods, the Group disclosed like-for-like revenue as an APM.” and it is no longer reported",
+    "span": "APM list cut from seven to six"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New medium-term framework with numbers: “Compound >10% EPS growth in the medium term”, Retail PBT margins “to >5% over the medium term” and FCF conversion “expected to average 90%”",
+    "span": "New at Nov-26 strategy update"
    }
   ]
  }

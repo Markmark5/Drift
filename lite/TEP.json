@@ -1,6 +1,6 @@
 {
  "ticker": "TEP",
- "v": "2026-10-30.3bf9",
+ "v": "2026-11-28.e0ae",
  "ccy": "GBX",
  "src": "AlphaVantage TEP.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,22 @@
   [
    "2026-10-23",
    896.0
+  ],
+  [
+   "2026-10-30",
+   898.0
+  ],
+  [
+   "2026-11-06",
+   945.0
+  ],
+  [
+   "2026-11-13",
+   913.0
+  ],
+  [
+   "2026-11-20",
+   871.0
   ]
  ],
  "marks": [
@@ -1280,38 +1296,47 @@
    "s": 0,
    "q": "Given this encouraging progress, we reiterate our full year guidance for adjusted profit before tax of between £80m to £90m for FY27.",
    "file": "20261006_TEP_H1-trading-update-and-notice-of-results.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "We reiterate our full year guidance for adjusted profits before tax of between £80m to £90m for FY27, together with net debt to adjusted EBITDA of around 1.5x.",
+   "file": "20261124_TEP_Half-year-Results-for-6-months-ended-30-Sep-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-06",
-  "doc": "H1 TU",
-  "file": "20261006_TEP_H1-trading-update-and-notice-of-results.md",
-  "vs": "H1 TU Oct-25 · back to Oct-23/Oct-24 · AGM Aug-26",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_TEP_Half-year-Results-for-6-months-ended-30-Sep-2026.md",
+  "vs": "H1 R Nov-25 · H1 TU Oct-26 · AGM Aug-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Total services supplied: Oct-25 “The number of services supplied increased by over 256k to a total of around 3.65m” (Oct-24 “a total of 3.266m”) → Oct-26 gives no total services figure, only cross-sold core services and insurance services",
-    "span": "Given Oct-23, Oct-24, Oct-25 → first gap in 3 years"
-   },
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Oct-25: “on track to increase the size of our high quality base to well over 2 million customers over the medium term” → Oct-26 no 2m-customer target; replaced by “long-term goal of £175 million of adjusted profit before tax by FY31”",
-    "span": "2m target in Oct-24 and Oct-25 H1 TUs → gone after the Jun-26 plan"
+    "type": "Wording vs number",
+    "text": "“Adjusted profit before tax of £14.6m (H1 26: £32.5m) was marginally ahead of our previous guidance” — framed against the company's own 15/85 split, while H1 PBT is down c.55% and “Interim dividend of 13p per share (H1 26: 38p) declared today”",
+    "span": "Split and lower FY27 guide pre-flagged Jun-26 / Oct-26"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Total customers incl. acquired: Oct-25 “Total customer numbers increased by around 223k (c.19%)” to “over 1.386m” → Oct-26 reports organic customers only: “total organic customers increasing at an annualised rate of c.9.7% to c.1.32m”",
-    "span": "Oct-25 → Oct-26"
+    "type": "Demoted",
+    "text": "Nov-25 Financial Highlights led with revenue, gross profit and “Adjusted EPS of 31.5p (H1 FY25: 43.6p)” → Nov-26 Key H1 Highlights show customer and Partner KPIs and adjusted PBT only; “Revenues increased to £762.4m (H1 FY26: £744.5m)” now sits in the financial review",
+    "span": "H1 R Nov-25 → H1 R Nov-26"
+   },
+   {
+    "sev": "grey",
+    "type": "New caution",
+    "text": "Nov-25: “With rational competition now firmly embedded in the retail energy market” → Nov-26 outlook: “despite continued high levels of competition in our core energy and broadband markets”",
+    "span": "Not in H1 TU Oct-26 or AGM Aug-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Aug-26 AGM gave a multiservice growth rate only → Oct-26 adds the count: “Multiservice organic customer numbers increased at an annualised rate of over 11% to c.526k”; insurance services count back with “Insurance services returned to growth in H1, for the first time since H1 FY25”",
-    "span": "Aug-26 → Oct-26"
+    "text": "Nov-25 gave churn only as words (“churn remaining slightly elevated”) → Nov-26 quantifies it: “Churn in H1 improved to an annualised rate of 13.2% (FY26: 14.2%)”",
+    "span": "H1 R Nov-25 → H1 R Nov-26"
    }
   ]
  }

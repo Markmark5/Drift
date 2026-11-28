@@ -1,6 +1,6 @@
 {
  "ticker": "RNWH",
- "v": "2026-10-30.2526",
+ "v": "2026-11-28.8781",
  "ccy": "GBX",
  "src": "Yahoo RNWH.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,22 @@
   [
    "2026-10-23",
    940.0
+  ],
+  [
+   "2026-10-30",
+   1064.0
+  ],
+  [
+   "2026-11-06",
+   1064.0
+  ],
+  [
+   "2026-11-13",
+   1074.0
+  ],
+  [
+   "2026-11-20",
+   1048.0
   ]
  ],
  "marks": [
@@ -1288,20 +1304,41 @@
    "s": 0,
    "q": "The Group expects to report trading for the year in line with market consensus1, achieving record levels of revenue and operating profit.",
    "file": "20261001_RNWH_Year-End-Trading-Update-&-Notice-of-Results.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "With a strong forward order book, an increasingly diversified business model and the clear revenue visibility afforded to us by committed regulatory spending cycles, we remain confident in our future success and ability to deliver against our FY27 expectations.",
+   "file": "20261124_RNWH_Final-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
-  "doc": "YE-TU",
-  "file": "20261001_RNWH_Year-End-Trading-Update-&-Notice-of-Results.md",
-  "vs": "YE-TU Oct-25 · back to Oct-24 · H1 R May-26",
+  "rns": "2026-11-24",
+  "doc": "FY R",
+  "file": "20261124_RNWH_Final-Results.md",
+  "vs": "FY R Nov-25 · YE-TU Oct-26 · H1 R May-26",
   "lines": [
    {
     "sev": "amber",
+    "type": "Restated",
+    "text": "Net cash consensus: Oct-26 YE-TU footnote “pre-IFRS 16 net cash of £6.3m” → Nov-26 footnote “pre-IFRS 16 net cash of £15.2m” for the same year; the one-off that lifted net cash is now only in the notes (“a commercial insurance settlement of £6,917,000 was reached”), not the highlights",
+    "span": "Same FY26 consensus, two different net cash figures six weeks apart"
+   },
+   {
+    "sev": "amber",
     "type": "Wording vs number",
-    "text": "Net cash: Oct-25 “a modest net cash position, ahead of market expectations” → Oct-26 still “ahead of market expectations” but “partly as a consequence of receiving a one-off insurance payment of c.£6.9m”, larger than the £6.3m net cash consensus",
-    "span": "First one-off flagged in the YE net cash line"
+    "text": "Headline “in line with market expectations” beside revenue of £1,177.5m against consensus “adjusted revenue of £1,191.2m”; only profit (£77.9m vs £77.7m) met consensus",
+    "span": "Revenue c.1% below the stated consensus"
+   },
+   {
+    "sev": "grey",
+    "type": "Wording vs number",
+    "text": "Full Circle: May-26 “we remain confident in Full Circle's growth prospects over the medium-term” → Nov-26 “The underperformance of Full Circle has resulted in an impairment of £15.0m”, cutting statutory operating profit to £48.8m (2025: £60.6m)",
+    "span": "Acquired Oct-24; first impairment"
    }
   ]
  }

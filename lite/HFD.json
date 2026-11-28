@@ -1,6 +1,6 @@
 {
  "ticker": "HFD",
- "v": "2026-11-19.91b0",
+ "v": "2026-11-28.389f",
  "ccy": "GBX",
  "src": "AlphaVantage HFD.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    252.0
+  ],
+  [
+   "2026-11-20",
+   252.5
   ]
  ],
  "marks": [
@@ -1257,32 +1261,41 @@
    "s": 0,
    "q": "We continue to expect FY27 underlying profit before tax of between £55m and £65m. The strong H1 performance combined with accelerated investments in marketing and technology in H2 will result in underlying profit before tax being weighted towards H1.",
    "file": "20261021_HFD_Halfords-Group-PLC-Trading-update-for-the-26....md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Notwithstanding planned investment, this momentum gives us the confidence to upgrade our guidance to the upper end of our previously communicated range, and we now expect FY27 underlying PBT to be between £60m and £65m.",
+   "file": "20261126_HFD_Halfords-Group-PLC-Interim-results-for-the-26-week-period-ended-2-October-2026-(.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-21",
-  "doc": "H1 TU",
-  "file": "20261021_HFD_Halfords-Group-PLC-Trading-update-for-the-26....md",
-  "vs": "H1 TU Oct-25 · back to Oct-24 · TU Aug-26",
+  "rns": "2026-11-26",
+  "doc": "H1 R",
+  "file": "20261126_HFD_Halfords-Group-PLC-Interim-results-for-the-26-week-period-ended-2-October-2026-(.md",
+  "vs": "H1 R Nov-25 · H1 TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Gross margin: Oct-24 “Expansion in gross margin from price optimisation and gains from Better Buying as FX headwinds abate.”, Oct-25 “Gross margin expansion year-on-year, building on the strong result delivered in FY25” → Oct-26 no gross margin comment",
-    "span": "Given at Oct-24, Oct-25 → first H1 TU without it"
+    "type": "New caution",
+    "text": "Oct-26 TU: H1 weighting put down to reinvestment only → Nov-26 “We do not anticipate the rates of like-for-like growth or the gross margin achieved in the first half to continue through H2”, citing “cost price inflation in oil-related categories”",
+    "span": "First H2 margin caution in FY27"
    },
    {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Cash / balance sheet: Oct-24 “Lower stock and strong cash generation further improved an already strong balance sheet.”, Oct-25 “Strong cash generation and disciplined stock management further strengthening the balance sheet” → Oct-26 no cash, stock or balance-sheet line",
-    "span": "Given at Oct-24, Oct-25 → first H1 TU without it"
+    "sev": "grey",
+    "type": "Restated",
+    "text": "HY26 underlying PBT: Nov-25 “£21.2m (HY25: £21.0m)” → Nov-26 comparative “(HY26: £23.5m)”, after the non-underlying policy change for acquired-intangible amortisation",
+    "span": "Disclosed in note 19; flatters nothing in HY27 but resets the base"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Oct-25 H1 TU: “we remain comfortable with published consensus.” → Oct-26 the company’s own number: “We continue to expect FY27 underlying profit before tax of between £55m and £65m.”",
-    "span": "Own range first set Aug-26, held"
+    "text": "Oct-26: “We continue to expect FY27 underlying profit before tax of between £55m and £65m.” → Nov-26 floor raised: “we now expect FY27 underlying PBT to be between £60m and £65m”",
+    "span": "Own range set Aug-26, held Oct-26, raised Nov-26"
    }
   ]
  }

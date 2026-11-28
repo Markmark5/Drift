@@ -1,6 +1,6 @@
 {
  "ticker": "TIDE",
- "v": "2026-11-13.77be",
+ "v": "2026-11-28.61ea",
  "ccy": "GBX",
  "src": "Yahoo TIDE.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-06",
    97.5
+  ],
+  [
+   "2026-11-13",
+   100.0
+  ],
+  [
+   "2026-11-20",
+   100.0
   ]
  ],
  "marks": [
@@ -1227,36 +1235,47 @@
    "s": 0,
    "q": "I am pleased to report that the Group has made a good start to the financial year ending 30 April 2027 and trading is in line with market expectations for FY27.",
    "file": "20260922_TIDE_AGM-Statement.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The principal remaining sensitivity is the timing of cash receipts, which will depend on the timing of new customer contracts, onboarding and go-live during H2 FY27. However, the Board currently expects the full-year outcome to be in line with market expectations.",
+   "file": "20261125_TIDE_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-22",
-  "doc": "AGM",
-  "file": "20260922_TIDE_AGM-Statement.md",
-  "vs": "AGM Oct-25 · FY R Aug-26 · YE-TU May-26",
+  "rns": "2026-11-25",
+  "doc": "H1 R",
+  "file": "20261125_TIDE_Interim-Results.md",
+  "vs": "H1 R Nov-25 · AGM Sep-26 · FY R Aug-26 / Oct-25",
   "lines": [
    {
     "sev": "amber",
     "type": "Number to words",
-    "text": "MRR precision dropped: Aug-26 “Contracted MRR as at 31 July 2026 stood at £410k (as at 30 April 2026: £397k)” → now “Contracted monthly recurring revenue stood at £0.4 million”",
-    "span": "Nov-25 had projected “£461k” for 30 April 2026; outturn £397k"
+    "text": "Year-end MRR projection: last interim “monthly recurring revenue (\"MRR\") as at 30 April 2026 is currently projected at £461k” → now “we are positioned to return MRR to growth in the second half”, no 30 April 2027 figure",
+    "span": "Given Oct-25 FY R (£414k) and Nov-25 H1 R (£461k) → absent May-26, Aug-26, Nov-26"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Churn guide not restated: May-26 gave FY27 churn “less than 10%” and Aug-26 “below 10%” → now only “Although forecast churn has moderated the rate of growth”, no figure"
+    "type": "Wording vs number",
+    "text": "“we are beginning to see encouraging evidence of renewed commercial momentum” beside H1 Adjusted EBITDA £299k (H1 FY26: £787k) and a loss before tax of £254k (H1 FY26: profit £322k)",
+    "span": "H1 FY26 → H1 FY27"
    },
    {
     "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Cash “£1.5 million” vs “£2.1 million at 30 April 2026”, put down to “the normal timing of cash receipts and expenditure across the Group”"
+    "type": "New caution",
+    "text": "“The principal remaining sensitivity is the timing of cash receipts” for the full-year outcome; AGM had called cash movements “the normal timing of cash receipts and expenditure”",
+    "span": "First flagged as a full-year sensitivity Nov-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Anchor upgraded: Oct-25 AGM “in line with the Board's expectations of re-establishing the foundations for growth in future years” → now “trading is in line with market expectations for FY27”",
-    "span": "First market-expectations anchor since the Nov-23 trading update"
+    "text": "Pipeline re-quantified: FY Aug-26 only “strengthening pipeline converting into new customer wins” → now “the pipeline comprised 87 opportunities representing approximately £237k of potential MRR”",
+    "span": "Last number Oct-25 FY R (c.£0.2m of MRR)"
    }
   ]
  }

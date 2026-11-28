@@ -1,6 +1,6 @@
 {
  "ticker": "BOOT",
- "v": "2026-11-12.c47d",
+ "v": "2026-11-28.2bdb",
  "ccy": "GBX",
  "src": "Yahoo BOOT.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-06",
    152.0
+  ],
+  [
+   "2026-11-13",
+   150.0
+  ],
+  [
+   "2026-11-20",
+   146.0
   ]
  ],
  "marks": [
@@ -1243,38 +1251,47 @@
    "s": 0,
    "q": "While transaction volumes in our markets are anticipated to remain subdued for the remainder of the year, we anticipate delivering profit before tax in line with consensus expectations* for 2026.",
    "file": "20260922_BOOT_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "The Group expects the full year 2026 performance to be significantly below current market expectations, with an underlying loss before tax in the range of £0m to £10m, excluding exceptional items and revaluation movements on completed investment properties.",
+   "file": "20261125_BOOT_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-22",
-  "doc": "H1 R",
-  "file": "20260922_BOOT_Half-year-Financial-Report.md",
-  "vs": "H1 R Sep-25 · back to Sep-24 · H1 TU Jul-26 · FY R Mar-26",
+  "rns": "2026-11-25",
+  "doc": "Q3 TU",
+  "file": "20261125_BOOT_Trading-Statement.md",
+  "vs": "H1 R Sep-26 · H1 TU Jul-26 · YE-TU Jan-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Target dropped",
-    "text": "Medium-term ROCE target: H1 R Sep-25 “We remain confident of achieving returns within the target range of 10-15% over the medium term”, FY R Mar-26 “continued belief that we will deliver against our medium term growth and return targets” → H1 R Sep-26 “we are not reaffirming our medium-term guidance at this stage”, ROCE (0.9)% (HY25: 2.8%)",
-    "span": "Reaffirmed at Sep-24, Sep-25, Mar-26 → withdrawn pending new CEO review (new targets by early 2027)"
+    "type": "Anchor softened",
+    "text": "Sep-26: “we anticipate delivering profit before tax in line with consensus expectations* for 2026” (consensus £9.7m PBT) → Nov-26 guide moved to an underlying basis: “underlying loss before tax in the range of £0m to £10m, excluding exceptional items and revaluation movements on completed investment properties”, with exceptionals “in the range of £40m to £45m” and a fair value hit “of around £15m” outside it",
+    "span": "Consensus now £9.4m PBT; second 2026 cut after Jul-26"
    },
    {
     "sev": "amber",
     "type": "Target dropped",
-    "text": "Interim dividend: Sep-25 “5% increase in interim dividend to 3.24p” under the progressive policy → Sep-26 “Accordingly, no interim dividend will be paid”; single final dividend to be considered at full year",
-    "span": "Interim raised every year Sep-22 to Sep-25 → first skip"
+    "text": "Sep-26: “The Board will consider the payment of a single final dividend in respect of the 2026 financial year” → Nov-26: “the Board has resolved not to recommend a final dividend for 2026”; dividend policy now under review",
+    "span": "Interim skipped Sep-26 → no 2026 dividend at all"
    },
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Bank covenants: Sep-25 downside case “demonstrates significant headroom over this covenant”, FY R Mar-26 “we operated within the facility covenants” → interest cover covenants amended June 2026 and “discussions are continuing regarding amendments to the full-year covenant requirements”; net debt £132.9m, gearing 33.0% (2025: 25.7%)",
-    "span": "First raised in H1 TU Jul-26, repeated Sep-26"
+    "type": "Pushed out",
+    "text": "Jul/Sep-26: “We continue to expect net debt to reduce during the second half of the year as planned transactions complete” (from £132.9m at June) → Nov-26: “We now expect net debt to be in the region of £125m to £135m at the year-end”, as “This mainly reflects deferred land sales now expected to complete in HY27”",
+    "span": "Little or no H2 reduction vs £132.9m at 30 Jun-26"
    },
    {
     "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Sales cover at the half: Sep-24 “with 81% of budgeted sales for 2024 completed, exchanged or reserved”, Sep-25 “With 80% of budgeted sales achieved” → Sep-26 71% of budgeted 2026 sales, beside a reaffirmed in-line guide on a consensus cut to £9.7m",
-    "span": "81% → 80% → 71%"
+    "type": "New caution",
+    "text": "Stonebridge Homes: Jul-26 “SBH is expected to make an operating loss in 2026” → Nov-26 “material operating loss”, plus land-bank impairments and “we expect to recognise additional provisions across several legacy sites”",
+    "span": "Impairments and legacy-site provisions first flagged Nov-26"
    }
   ]
  }

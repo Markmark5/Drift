@@ -1,6 +1,6 @@
 {
  "ticker": "SUP",
- "v": "2026-11-16.c0c9",
+ "v": "2026-11-28.b5e7",
  "ccy": "GBX",
  "src": "Yahoo SUP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    127.0
+  ],
+  [
+   "2026-11-20",
+   125.0
   ]
  ],
  "marks": [
@@ -1292,32 +1296,41 @@
    "s": 0,
    "q": "Following a solid start to FY27, Supreme expects trading for the year to be in line with market expectations1. This is after investing almost £5 million in its brands during the year to date to support future growth.",
    "file": "20260917_SUP_AGM-Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "Our manufacturing and distribution capabilities continue to support the broadening of our product range, and the Board remains confident of delivering FY27 in line with market expectations, excluding any potential impact from developments at Poundland5.",
+   "file": "20261124_SUP_Half-year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-17",
-  "doc": "AGM",
-  "file": "20260917_SUP_AGM-Trading-Statement.md",
-  "vs": "AGM Sep-25 · back to Sep-24 · FY R Jul-26 · YE-TU Apr-26",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_SUP_Half-year-Results.md",
+  "vs": "H1 R Nov-25 · AGM Sep-26 · FY R Jul-26",
   "lines": [
    {
-    "sev": "amber",
+    "sev": "red",
     "type": "Anchor softened",
-    "text": "FY26 Adjusted EBITDA £40.6m: YE-TU Apr-26 “significantly ahead of market consensus expectations1” → FY R Jul-26 “in line with current analysts' consensus following an upgrade earlier this year” → AGM now “was broadly in line with analyst consensus”",
-    "span": "Same £40.6m, described three ways Apr → Jul → Sep-26"
+    "text": "H1 Nov-25 and AGM Sep-26: plain in line with market expectations → now in line “excluding any potential impact from developments at Poundland” (consensus FY27 Adjusted EBITDA £39.6m)",
+    "span": "First carve-out on the FY guide; Poundland called “a significant customer to Supreme”"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "FY27: “We have begun trading in FY27 with good momentum” and in line with consensus, but the footnoted consensus is “Adjusted EBITDA of £39.6 million”, below the FY26 £40.6m, on revenue of £302.1m",
-    "span": "FY R Jul-26 gave no FY27 figure; first FY27 consensus shown at this AGM"
+    "text": "Headline “Strong financial and operational performance, delivering revenue and Adjusted EBITDA growth” → Adjusted EBITDA £18.8m vs £18.5m (+1%), adjusted PBT £11.1m vs £12.8m (−13%), EPS 6.4p vs 7.7p",
+    "span": "H1 FY27 vs H1 FY26"
    },
    {
     "sev": "grey",
-    "type": "New caution",
-    "text": "In-line statement now carries a qualifier: “This is after investing almost £5 million in its brands during the year to date to support future growth.”",
-    "span": "Not in AGM Sep-25 or Sep-24"
+    "type": "Pushed out",
+    "text": "Vape duty effect on demand not yet sized: “the full effect of the duty on consumer demand will not be clear until after the transitional period ends, and we expect to provide a fuller update at our FY27 results”",
+    "span": "AGM Sep-26 said the Group was fully prepared; view now deferred to FY27 results"
    }
   ]
  }

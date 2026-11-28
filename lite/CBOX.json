@@ -1,8 +1,8 @@
 {
  "ticker": "CBOX",
- "v": "2026-10-21.c80d",
+ "v": "2026-11-28.03e8",
  "ccy": "GBX",
- "src": "Yahoo CBOX.L weekly",
+ "src": "Yahoo CBOX.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    175.0
+  ],
+  [
+   "2026-10-23",
+   178.0
+  ],
+  [
+   "2026-10-30",
+   175.0
+  ],
+  [
+   "2026-11-06",
+   171.0
+  ],
+  [
+   "2026-11-13",
+   167.5
+  ],
+  [
+   "2026-11-20",
+   172.0
   ]
  ],
  "marks": [
@@ -1244,32 +1264,47 @@
    "s": -1,
    "q": "Trading in 2027 has started positively and ahead of 2026, supported by continued momentum in system sales performance",
    "file": "20260630_CBOX_Final-Results.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "While the Board remains cognisant of macroeconomic uncertainty and continued pressure on consumer spending, the Group’s established, resilient business model provides a strong platform for further growth and the expectations for the full year performance remain unchanged.",
+   "file": "20261125_CBOX_Unaudited-Half-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-06-30",
-  "doc": "FY R",
-  "file": "20260630_CBOX_Final-Results.md",
-  "vs": "FY R Jul-25 · back to Jun-24 · YE-TU Apr-26",
+  "rns": "2026-11-25",
+  "doc": "H1 R",
+  "file": "20261125_CBOX_Unaudited-Half-Year-Results.md",
+  "vs": "H1 R Nov-25 · back to Nov-24, Nov-23 · FY R Jun-26",
   "lines": [
    {
     "sev": "red",
     "type": "Anchor softened",
-    "text": "Last year: “Trading in the 2026 financial year has started positively and in line with market expectations” → this year “Trading in 2027 has started positively and ahead of 2026”, measured against last year with no expectations anchor",
-    "span": "Anchor in FY R Jun-24 (management) and Jul-25 (market) → first gap"
+    "text": "Last year: “Trading remains on track to deliver another year of growth in line with market expectations despite the challenging consumer environment” → now “the Board’s expectations for the full year remain unchanged”, no market anchor",
+    "span": "Market anchor at H1 Nov-23, Nov-24, Nov-25 → first interim without it"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Post-period trading (Cake Box sales/LFL): was “Total Cake Box franchise sales were 13.7% ahead in the first month since period end with like-for-like sales up 5.0%” → now “improving LFL sales” and “a record week of sales during Diwali”, no figure",
+    "span": "Quantified at Nov-24 (October +9.9%, LFL +4.0%) and Nov-25 → first gap"
    },
    {
     "sev": "amber",
     "type": "Restated",
-    "text": "FY26 Group revenue: Apr-26 trading update “approximately £61.2m, up 43% on the prior year” → results £59.69m, up 39.5%",
-    "span": "YE-TU Apr-26 → FY R Jun-26"
+    "text": "Free cash flow redefined: Nov-25 “The Group generated positive free cash flow of £0.8m (H1 FY25: £0.9m)” → now “free cash flow (pre capital expenditure) of £4.0m (H1 2026: £2.6m)”, the same H1 FY26 period shown at £2.6m instead of £0.8m",
+    "span": "H1 R Nov-25 → H1 R Nov-26"
    },
    {
-    "sev": "amber",
-    "type": "Restated",
-    "text": "FY25 profit before tax £6.16m and EBITDA £7.81m (Jul-25) → shown as £5.88m and £7.54m “(restated)” after “management has identified and corrected errors in the acquisition accounting for Ambala Foods Limited”",
-    "span": "FY R Jul-25 → FY R Jun-26"
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Multi-site franchisees: “Number of multi-site franchisees increased to 53 (H1 FY25: 47)” → not given now",
+    "span": "In H1 highlights Nov-24 (47) and Nov-25 (53) → missing Nov-26"
    }
   ]
  }

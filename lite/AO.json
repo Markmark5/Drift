@@ -1,6 +1,6 @@
 {
  "ticker": "AO.",
- "v": "2026-11-06.f6db",
+ "v": "2026-11-28.39ba",
  "ccy": "GBX",
  "src": "Yahoo AO.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,18 @@
   [
    "2026-10-30",
    91.7
+  ],
+  [
+   "2026-11-06",
+   93.0
+  ],
+  [
+   "2026-11-13",
+   91.7
+  ],
+  [
+   "2026-11-20",
+   89.0
   ]
  ],
  "marks": [
@@ -1270,38 +1282,47 @@
    "s": 0,
    "q": "Whilst this performance represents a strong first half of the year, our full year profit expectations remain unchanged, reflecting both planned strategic investments, including our ERP programme, and a more challenging comparative environment in the second half.",
    "file": "20260924_AO_Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "Trading conditions are challenging: the consumer is cautious, the market is highly competitive, and we continue to monitor the impact of inflation and interest rate rises.",
+   "file": "20261124_AO._Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "AGM",
-  "file": "20260924_AO_Trading-Statement.md",
-  "vs": "AGM Sep-25 · FY R Jun-26 · YE-TU Apr-26 · back to Jun-24",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_AO._Interim-Results.md",
+  "vs": "H1 R Nov-25 · AGM Sep-26 · FY R Jun-26",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Sep-25: “adjusted PBT1 now expected to be £45m to £50m”; Jun-26: “deliver FY27 PBT in line with current market expectations” → Sep-26: “our full year profit expectations remain unchanged”, no range and no market anchor",
-    "span": "Numeric PBT guide at Jun-24, Nov-24, Jun-25, Sep-25 → none for FY27"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "B2C Retail revenue growth: Sep-25 “B2C Retail revenues expected to increase by 11% YoY” and “We reiterate our FY26 revenue guidance of double-digit B2C growth” → Sep-26 only “YoY Group revenue expected to be up 5.5%”, no B2C figure or revenue guide",
-    "span": "B2C growth given at Mar-25, Sep-25, Jun-26"
-   },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "First flag of “a more challenging comparative environment in the second half”, while H1 PBT is “expected to be up by over 20%” and the full year is only held",
-    "span": "Not in Sep-25 AGM or Jun-26 outlook"
+    "text": "Nov-25: “trading slightly ahead of our previous expectations” → Nov-26: “Trading conditions are challenging: the consumer is cautious, the market is highly competitive” and “we expect softer trading to continue into the second half”",
+    "span": "First explicit H2 softness flag; Sep-26 only noted a harder comparative"
+   },
+   {
+    "sev": "amber",
+    "type": "Demoted",
+    "text": "B2C Retail revenue: Nov-25 highlights opened with “B2C Retail revenue up 12%” → Nov-26 highlights open with “Total revenue up 6% to £617.5m”; B2C growth (3%) only in the table and review",
+    "span": "B2C growth in the highlights at Nov-25, Sep-25, Jun-26"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Cash: Sep-25 “We expect our H1 2026 cash position to be c£70m” → Sep-26 “over £200m of liquidity headroom”, no cash or net funds figure",
-    "span": "Pre-close cash/net funds given Mar-24, Mar-25, Sep-25"
+    "type": "Restated",
+    "text": "Headline net funds redefined: Nov-25 table “Net funds” (ex right-of-use) 65 for HY26 → Nov-26 table “Total net funds” 20.8 vs HY26 15.0; “Total net funds is defined as cash and cash equivalents less borrowings, owned asset lease liabilities and right of use liabilities.”",
+    "span": "Old net funds measure moved to the finance review"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "FY27 re-quantified: Sep-26 “our full year profit expectations remain unchanged”, no number → Nov-26 “PBT to be between £48m and £54m” and “FCF to be between £50m and £60m”",
+    "span": "Midpoint £51m vs FY26 record £50.5m, after H1 PBT +20%"
    }
   ]
  }

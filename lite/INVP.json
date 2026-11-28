@@ -1,6 +1,6 @@
 {
  "ticker": "INVP",
- "v": "2026-11-19.b781",
+ "v": "2026-11-28.0007",
  "ccy": "GBX",
  "src": "Yahoo INVP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    643.5
+  ],
+  [
+   "2026-11-20",
+   549.5
   ]
  ],
  "marks": [
@@ -1256,26 +1260,41 @@
    "s": 0,
    "q": "Group ROE is expected to be between 13.0% and 14.0% within the 13.0% to 17.0% target range, and ROTE to be between 14.8% and 15.8% within the target range of 14.0% to 18.0%.",
    "file": "20261119_INVP_FY27-Interim-Results-30SEP26.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "We continue to expect to report a credit loss ratio around the upper end of the previously guided through-the-cycle range of 35-55bps for the full year to 31 March 2027, given the current market conditions.",
+   "file": "20261127_INVP_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-19",
+  "rns": "2026-11-27",
   "doc": "H1 R",
-  "file": "20261119_INVP_FY27-Interim-Results-30SEP26.md",
-  "vs": "H1 R Nov-25 · H1 TU Sep-26 · FY R May-26 · back to Nov-24",
+  "file": "20261127_INVP_Half-year-Financial-Report.md",
+  "vs": "Investec plc H1 report Nov-25 · Group H1 R Nov-19 · Shoprite deal Nov-23 (no trading content)",
   "lines": [
    {
-    "sev": "red",
-    "type": "Wording vs number",
-    "text": "UK & Other: May-26 “UK & Other is expected to report ROTE between 12.5% and 13.5%, near the lower end of the target range of 13.0% to 17.0%” → Nov-26 “UK & Other is expected to report ROTE between 12.0% and 13.0%, near the lower end of the target range of 13.0% to 17.0%” — same words, range cut 50bps",
-    "span": "Group ROE range held at 13.0%–14.0%"
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Stage 3: Nov-25 “demonstrating ongoing resilience of the overall portfolio in the current conditions” and “with no evident trends” → Nov-27 “Stage 3 exposures have increased by £27 million since 31 March 2026 and stand at £609 million or 3.5%”, “exits and sales have also been slower”",
+    "span": "3.4% → 3.5% of gross core loans; “no evident trends” dropped"
    },
    {
-    "sev": "amber",
-    "type": "Split withheld",
-    "text": "Credit loss guide by segment: Nov-25 “Southern Africa is expected to be around the lower end of the TTC range of 15bps to 35bps” and “The UK & Other credit loss ratio is expected to be around the upper end of the 50bps to 60bps previously guided range” → Nov-26 Group range only",
-    "span": "Segment guide in May-24, Nov-24, May-25, Nov-25 → dropped May-26 and Nov-26"
+    "sev": "grey",
+    "type": "Restated",
+    "text": "UK credit loss guide range redefined: Nov-25 “around the upper end of the previously guided range of 50bps to 60bps” → Nov-27 “around the upper end of the previously guided through-the-cycle range of 35-55bps”, now qualified “given the current market conditions”",
+    "span": "Same ‘upper end’ wording on a wider, lower range; CLR 56bps → 51bps"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "UK credit loss guide back: Nov-19 Group interim gave only “The credit loss ratio is expected to remain within the through-the-cycle (TTC) range of 25bps to 45bps.” → Nov-27 the UK full-year guide is restated",
+    "span": "Segment guide missing from May-26 and Nov-19 Group documents"
    }
   ]
  }

@@ -1,8 +1,8 @@
 {
  "ticker": "LTHM",
- "v": "2026-10-21.843e",
+ "v": "2026-11-28.eb9c",
  "ccy": "GBX",
- "src": "Yahoo LTHM.L weekly",
+ "src": "Yahoo LTHM.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    1040.0
+  ],
+  [
+   "2026-10-23",
+   1040.0
+  ],
+  [
+   "2026-10-30",
+   1035.0
+  ],
+  [
+   "2026-11-06",
+   1055.0
+  ],
+  [
+   "2026-11-13",
+   1040.0
+  ],
+  [
+   "2026-11-20",
+   1050.0
   ]
  ],
  "marks": [
@@ -1237,20 +1257,46 @@
    "s": 0,
    "q": "Margins remain consistent with the second half of the prior financial year. Overheads remain well controlled and net profit is in line with market expectations.",
    "file": "20260819_LTHM_AGM-Statement.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "We are seeing some pressure on margins, especially on our commodity products, but our improving product mix should help offset this challenge.",
+   "file": "20261126_LTHM_HALF-YEARLY-RESULTS-FOR-THE-PERIOD-ENDED-30-SEP-26.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-08-19",
-  "doc": "AGM",
-  "file": "20260819_LTHM_AGM-Statement.md",
-  "vs": "AGM Aug-25 · back to Aug-23 · FY R Jul-26",
+  "rns": "2026-11-26",
+  "doc": "H1 R",
+  "file": "20261126_LTHM_HALF-YEARLY-RESULTS-FOR-THE-PERIOD-ENDED-30-SEP-26.md",
+  "vs": "H1 R Nov-25 · AGM Aug-26 · back to Nov-23, Nov-24",
   "lines": [
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Customer confidence: Aug-25 “Our customers are more confident than at the same period last year with slightly improved order books” → Aug-26 “Our customers are slightly less confident in the economy compared to this time last year”, order books no longer mentioned",
-    "span": "“More confident” at Aug-24 and Aug-25 AGMs → first reversal"
+    "text": "H2 margins: Nov-25 H2 started “with similar margins” → Nov-26 “We are seeing some pressure on margins, especially on our commodity products”",
+    "span": "First margin pressure flagged at an interim since Nov-24"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Cost prices: Aug-26 “These price increases have now levelled out and we are not expecting any further rises.” → Nov-26 “We are seeing further price increases in some of our products which are driven by the higher energy costs rather than increased demand.”",
+    "span": "Reverses the AGM view within three months"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Order books: Nov-25 “Our customers still have reasonable order books” → Nov-26 “Our customers have mixed order books and there are challenges in the economy, especially in the construction sector.”"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Aug-26 AGM: “net profit is in line with market expectations” → Nov-26 interim carries no expectations line",
+    "span": "Interims carried the anchor only at Nov-23; absent Nov-24, Nov-25"
    }
   ]
  }

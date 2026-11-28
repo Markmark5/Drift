@@ -1,6 +1,6 @@
 {
  "ticker": "MAB",
- "v": "2026-11-10.1eab",
+ "v": "2026-11-28.5d93",
  "ccy": "GBX",
  "src": "AlphaVantage MAB.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,14 @@
   [
    "2026-11-06",
    324.0
+  ],
+  [
+   "2026-11-13",
+   317.0
+  ],
+  [
+   "2026-11-20",
+   311.0
   ]
  ],
  "marks": [
@@ -1288,31 +1296,46 @@
    "q": "Supported by ongoing Ignite initiatives and the benefits of our capital investment programme, we remain well positioned to mitigate these pressures and deliver further operating profit growth.",
    "file": "20260924_MAB_Pre-Close-Trading-Update.md",
    "gnote": "early signal: first step up in tone"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Supported by ongoing Ignite initiatives and the benefits of our capital investment programme, we remain well positioned to mitigate these pressures and deliver further operating profit growth.",
+   "file": "20261126_MAB_Full-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "YE-TU",
-  "file": "20260924_MAB_Pre-Close-Trading-Update.md",
-  "vs": "Pre-close Sep-25 · Q3 TU Jul-26 · back to Jan-26, May-26 (30 Sep-26 Admission to Trading carries no trading content)",
+  "rns": "2026-11-26",
+  "doc": "FY R",
+  "file": "20261126_MAB_Full-Year-Results.md",
+  "vs": "FY R Nov-25 · YE-TU Sep-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Like-for-like sales: Sep-25 YTD 4.2% → Sep-26 YTD 2.1% (Q3 0.0%, Q4 1.4%), described as “Like-for-like sales growth of 2.1% in the year to date represents a robust performance in a challenging external environment”",
-    "span": "LFL growth halved year on year"
+    "type": "Demoted",
+    "text": "Current trading: Nov-25 highlight “Solid start to FY 2026, like-for-like salesa of 3.8% in the first eight weeks” → Nov-26 not in highlights; body only: “Over the most recent eight weeks, like-for-like salesa have grown by 1.1%, despite a strong comparative”",
+    "span": "Start-of-year LFL 3.8% → 1.1%"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Segment outperformance: Sep-25 ahead of the market “across all market segments”, Jan-26 “continued market outperformance in every segment” → Sep-26 only Q4 “with trading performance ahead of the market”, no segment claim",
-    "span": "Given Sep-25, Nov-25, Jan-26 → May-26 'overall' only, Sep-26 Q4 only"
+    "text": "Segment outperformance: Nov-25 ahead of the market “across all segments” → Nov-26 “continued to outperform the market”, no segment claim",
+    "span": "Segment claim given Nov-25, Jan-26 → gone since May-26"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Next-year view: Sep-25 FY26 cost inflation £130m, “we face this challenge with confidence”, no profit view → Sep-26 FY27 cost headwinds to £95m and “deliver further operating profit growth”"
+    "sev": "grey",
+    "type": "Number to words",
+    "text": "Capex guide: Nov-25 “we expect capital expenditure to increase further in FY 2026, to c.£210m” → Nov-26 “we expect to maintain this level of capital expenditure on the investment programme in FY 2027”, no figure",
+    "span": "FY26 actual £220m"
+   },
+   {
+    "sev": "grey",
+    "type": "Demoted",
+    "text": "Profit view: Sep-26 outlook “deliver further operating profit growth” → Nov-26 outlook “well positioned to outperform the sector and mitigate these cost increases in the year ahead”; the profit-growth line now sits only in the business review"
    }
   ]
  }

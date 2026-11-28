@@ -1,6 +1,6 @@
 {
  "ticker": "ECEL",
- "v": "2026-11-20.6733",
+ "v": "2026-11-28.1232",
  "ccy": "GBX",
  "src": "AlphaVantage ECEL.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    141.5
+  ],
+  [
+   "2026-11-20",
+   135.0
   ]
  ],
  "marks": [
@@ -1265,38 +1269,35 @@
    "s": -1,
    "q": "The momentum in Q2 sales has continued into the second half and we expect to make further progress this year.",
    "file": "20260903_ECEL_HALF-YEAR-REPORT-FOR-SIX-MONTHS-ENDED-30-JUNE-2026.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The Group remains confident in meeting market expectations for FY262 with further opportunities to improve operational and financial performance in FY27",
+   "file": "20261124_ECEL_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-03",
-  "doc": "H1 R",
-  "file": "20260903_ECEL_HALF-YEAR-REPORT-FOR-SIX-MONTHS-ENDED-30-JUNE-2026.md",
-  "vs": "H1 R Sep-25 · back to Sep-22 · FY R Mar-26, AGM TU May-26",
+  "rns": "2026-11-24",
+  "doc": "Q3 TU",
+  "file": "20261124_ECEL_Trading-Update.md",
+  "vs": "H1 R Sep-26 · AGM TU May-26 · no November update in 2025 (last Nov-21)",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Full-year expectations anchor dropped from the interim: Sep-24 “our expectations for the full year remain unchanged”, Sep-25 “Full year outlook below previous expectations” → Sep-26 only “we expect to make further progress this year”, no reference to expectations",
-    "span": "Expectations referenced at every interim Sep-22 to Sep-25 → first interim without one (May-26 AGM TU also gave no in-line statement)"
-   },
-   {
-    "sev": "amber",
-    "type": "Restated",
-    "text": "New spending accounts: Sep-25 reported “7,302 new spending accounts added in H1 2025” and Mar-26 “11,596 new spending accounts added in 2025” → Sep-26 comparatives “(H1 2025: 4,390, FY 2025: 9,404)”; H1 2026's 5,395 is below the originally reported H1 2025 figure",
-    "span": "H1 2025 cut by c.40%, FY 2025 by c.19%, no explanation given"
-   },
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "ERP replacement: Sep-25 “we estimate the transition will take place around mid-2026” at “£10 million over the 2024-2026 period” → Sep-26 “transition to the new systems at the end of 2026” at “c.£14 million over the 2024-2027 period”",
-    "span": "Cost £10m (Sep-25) → £13m (Mar-26) → £14m (Sep-26)"
+    "text": "ERP / trade counter systems: Sep-26 “transition to new systems on track for the end of 2026” → Nov-26 “New branch trade counter and ERP systems remain on track for implementation in January 2027”",
+    "span": "Mid-2026 (Sep-25) → end of 2026 (Sep-26) → January 2027 (Nov-26)"
    },
    {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Branch openings: Sep-25 “plan to add c.30 new sites over the next three to four years” → Sep-26 “the programme has been temporarily paused until there is better visibility over the general economic outlook”",
-    "span": "Mar-26 still planned “at least 5 in 2026”; paused from May-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Expectations anchor restored: Sep-26 only “The momentum in Q2 sales has continued into the second half and we expect to make further progress this year”, no expectations reference → Nov-26 “The Group remains confident in meeting market expectations for FY262” with footnote “Market expectations defined as consensus adjusted profit before tax of £21.0m for FY26”",
+    "span": "May-26 “Company compiled range of analysts' forecast adjusted profit before tax for the year of £21 million to £23 million” → £21.0m now sits at the bottom of that range"
    }
   ]
  }

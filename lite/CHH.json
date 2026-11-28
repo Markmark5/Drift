@@ -1,6 +1,6 @@
 {
  "ticker": "CHH",
- "v": "2026-11-20.8f72",
+ "v": "2026-11-28.b7b0",
  "ccy": "GBX",
  "src": "AlphaVantage CHH.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    358.5
+  ],
+  [
+   "2026-11-20",
+   356.0
   ]
  ],
  "marks": [
@@ -1293,31 +1297,41 @@
    "s": -1,
    "q": "While we continue to expect full year profitability to be in line with expectations, the achievement of those expectations is dependent upon revenue performance in the final quarter, which is traditionally our most significant trading period.",
    "file": "20260907_CHH_Interim-Results.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "Consequently, the Board now expects profit before tax and exceptionals for the year to be approximately £4.8m, which is below previous market expectations*.",
+   "file": "20261127_CHH_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-07",
-  "doc": "H1 R",
-  "file": "20260907_CHH_Interim-Results.md",
-  "vs": "H1 R Sep-25 · TU Jul-26 · back to H1 R Sep-24",
+  "rns": "2026-11-27",
+  "doc": "Q3 TU",
+  "file": "20261127_CHH_Trading-Update.md",
+  "vs": "Q3 TU Nov-24 (none Nov-25) · H1 R Sep-26 · TU Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Gross margin: Sep-24 “Gross margin continues to improve with a 2.3% increase in the period”, Sep-25 “Gross margin has reduced slightly by 1.2% year on year” → now only “Contribution margin in H1 has improved by 0.2%”, no gross margin figure",
-    "span": "Given at Sep-24 and Sep-25 → first interim without it"
+    "type": "New caution",
+    "text": "Europe: Sep-26 “Our European market has stabilised after the sales reductions seen in 2025.” → Nov-27 “Trading conditions in Europe are expected to remain challenging in the short term.”",
+    "span": "Reversal within three months"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "“Performance has been broadly in line with expectations with profitability improving in Q2” beside H1 profit before tax and exceptional items down 19.4% to £2.5m (H1 2025: £3.1m)"
+    "text": "“Operationally, the business continues to perform well.” beside PBT and exceptionals of “approximately £4.8m” vs consensus “PBT of £6.05m for 2026”",
+    "span": "c.21% below consensus"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Full-year profit anchor back: Sep-25 “Whilst the performance in the period has been below that initially expected” with no full-year view → now “we continue to expect full year profitability to be in line with expectations”",
-    "span": "Absent at Sep-25 interim → restored Sep-26 (conditional on Q4)"
+    "sev": "grey",
+    "type": "Next-year view dropped",
+    "text": "Nov-24 Q3 TU gave a next-year profit view: “the expected profit in the year will be reduced from current market expectations” → Nov-27 only “gives the Board confidence of improving margins in 2027”, no 2027 profit view",
+    "span": "Next-year view given once (Nov-24)"
    }
   ]
  }

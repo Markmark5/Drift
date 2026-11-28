@@ -1,6 +1,6 @@
 {
  "ticker": "KGF",
- "v": "2026-11-12.b56d",
+ "v": "2026-11-28.7731",
  "ccy": "GBX",
  "src": "Yahoo KGF.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-06",
    379.3
+  ],
+  [
+   "2026-11-13",
+   375.2
+  ],
+  [
+   "2026-11-20",
+   379.6
   ]
  ],
  "marks": [
@@ -1234,37 +1242,41 @@
    "s": 1,
    "q": "Adjusted PBT of £595m-£635m (previously £565m-£625m) and free cash flow of £480m-£520m (previously £450m-£510m)",
    "file": "20260922_KGF_Half-Year-Results.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "Q3 TU",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Adjusted PBT of c.£610m-£640m (previously £595m–£635m) and free cash flow of c.£490m-£520m (previously £480m–£520m)",
+   "file": "20261124_KGF_Q3-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-22",
-  "doc": "H1 R",
-  "file": "20260922_KGF_Half-Year-Results.md",
-  "vs": "H1 R Sep-25 · back to Sep-24 · Q1 TU May-26, FY R Mar-26",
+  "rns": "2026-11-24",
+  "doc": "Q3 TU",
+  "file": "20261124_KGF_Q3-Trading-Update.md",
+  "vs": "Q3 TU Nov-25 · H1 R Sep-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Screwfix store goal: Sep-25 “We are targeting up to 35 new store openings in the UK & Ireland in FY 25/26 and remain on track to reach the medium-term goal of over 1,000 stores.” → now only “We are on track to open a total of 16 stores this year”; the 1,000-store goal is not mentioned",
-    "span": "Goal restated Sep-25 and Mar-26 (“remain on track to reach the medium-term goal of over 1,000 Screwfix stores”) → first omission"
-   },
-   {
-    "sev": "amber",
     "type": "Went quiet",
-    "text": "Cost headwind sizing: Sep-24 “c.£120m of additional cost reductions”, Sep-25 “fully on track to offset the c.£145m of additional costs” → now no cost headwind or savings figure, only “structural cost reductions”",
-    "span": "Quantified at Sep-24 and Sep-25 → no figure at Mar-26 or Sep-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “Kingfisher delivers solid profit growth and upgrades guidance”, but H1 PBT includes “a £14m one-off business rates refund” (“Excluding the one-off £14m UK business rates refund, adjusted PBT increased +6.1%”); underlying LFL +0.3% vs +1.9% in H1 25/26"
+    "text": "Big-ticket order book: Nov-25 “at the end of Q3 was flat as we annualise last year's range reviews” → Nov-26 no order book figure or comment",
+    "span": "Given May-25, Sep-25, Nov-25 → absent since Mar-26"
    },
    {
     "sev": "grey",
     "type": "Went quiet",
-    "text": "Market outlook scenarios: Sep-24 and Sep-25 set out “Our expectation of total addressable home improvement market % change” for the year → no market scenarios in H1 26/27",
-    "span": "Given at every print Mar-24 to Nov-25 → absent since Mar-26"
+    "text": "Market scenarios: Nov-25 appendix “we assess various scenarios for the growth of the total addressable home improvement markets” → Nov-26 market described only as “decreased low single digit in Q3 and year to date”, no scenario table",
+    "span": "Every print to Nov-25 → absent since Mar-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Wording vs number",
+    "text": "“Kingfisher delivers solid quarter and upgrades guidance” beside Q3 B&Q LFL (1.0)%, France (2.8)%, Brico Dépôt (5.3)%; Group underlying LFL +0.8% vs +0.9% in Q3 25/26",
+    "span": "Q3 TU Nov-25 → Q3 TU Nov-26"
    }
   ]
  }

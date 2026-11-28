@@ -1,8 +1,8 @@
 {
  "ticker": "SFR",
- "v": "2026-10-21.d579",
+ "v": "2026-11-28.4af6",
  "ccy": "GBX",
- "src": "Yahoo SFR.L weekly",
+ "src": "Yahoo SFR.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    37.7846
+  ],
+  [
+   "2026-10-23",
+   38.1
+  ],
+  [
+   "2026-10-30",
+   39.2
+  ],
+  [
+   "2026-11-06",
+   38.5
+  ],
+  [
+   "2026-11-13",
+   40.0
+  ],
+  [
+   "2026-11-20",
+   38.75
   ]
  ],
  "marks": [
@@ -1253,38 +1273,47 @@
    "q": "Severfield has made a positive start to FY27, with trading since the beginning of the financial year in line with the Board's expectations. The Board's guidance for FY27 is unchanged, including underlying profit before tax of £12m-£15m.",
    "file": "20260729_SFR_AGM-Trading-Update.md",
    "gnote": "early signal: first step up in tone"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Reflecting the strong H1 performance and progress in delivering the refreshed strategy, the Board has increased confidence in the FY27 outturn with FY27 underlying PBT now expected to be towards the upper end of the £12m–£15m range.",
+   "file": "20261124_SFR_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-29",
-  "doc": "AGM",
-  "file": "20260729_SFR_AGM-Trading-Update.md",
-  "vs": "AGM Sep-25 · FY R Jun-26 · back to AGM Sep-23/Jul-24",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_SFR_Interim-Results.md",
+  "vs": "H1 R Dec-25 · AGM Jul-26 · FY R Jun-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Restated",
-    "text": "JSSL order book: FY R Jun-26 “record order book of £344m” → AGM gives the 1 June comparative as “£267m”, as “The comparative 1 June 2026 order book has been restated to £267 million using the reported exchange rate”, replacing the constant ₹10.0 crore translation",
-    "span": "Constant-rate basis used at every prior print; changed in Jul-26"
+    "type": "Pushed out",
+    "text": "Bridge remedials: Jun-26 “The programme is now entering its final phases and is expected to be substantially complete in FY27.” → Nov-26 “the finalisation of some programmes extending into H1 FY28 as planned”, with “Additional costs of £2m have been prudently recognised”",
+    "span": "First time FY28 named for the bridge programme"
    },
    {
     "sev": "amber",
-    "type": "Pushed out",
-    "text": "Profit timing: Jun-26 “larger and higher-quality projects are expected to commence later in FY27” → now profit from a number of these contracts is “expected to be recognised predominantly in FY28”",
-    "span": "First time FY28 named for that profit"
+    "type": "Wording vs number",
+    "text": "“Strong start to FY27” beside net debt of £44.8m (FY26: £28.2m) and “leverage of 1.7x which is marginally above our target range of 1.0-1.5x”; “underlying cash conversion was 46 per cent in the period” against the Jun-26 target “Cash conversion in excess of 90%”",
+    "span": "Leverage 1.2x at FY26; H1 FY26 net debt had fallen to £21.7m"
+   },
+   {
+    "sev": "grey",
+    "type": "Split withheld",
+    "text": "N&I order book sector mix: Dec-25 “46 per cent (1 July: 48 per cent) represents transport infrastructure” and Jun-26 “59% represents transport infrastructure” → Nov-26 only a UK / Europe split, no sector percentages",
+    "span": "Given at H1 Dec-25 and FY R Jun-26; new geographic reporting structure"
    },
    {
     "sev": "grey",
     "type": "Went quiet",
-    "text": "JSSL margin mix: Sep-25 “higher margin commercial work of 85 per cent” (Jul-24: “72 per cent”) → no percentage in Jul-26",
-    "span": "Given at AGM Jul-24 and Sep-25"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Balance sheet: Sep-23 and Jul-24 “cash and balance sheet position remains strong”, Sep-25 “the Group's financial position remains good” → no cash, net debt or balance-sheet comment in Jul-26",
-    "span": "Every AGM update 2023-2025 → first gap"
+    "text": "JSSL margin mix: Dec-25 “higher-margin commercial work at 80 per cent” (Sep-25: 85%) → no percentage in Jul-26 or Nov-26",
+    "span": "Given at AGM Jul-24, AGM Sep-25, H1 Dec-25 → second gap"
    }
   ]
  }

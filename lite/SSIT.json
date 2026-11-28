@@ -1,6 +1,6 @@
 {
  "ticker": "SSIT",
- "v": "2026-11-17.04c1",
+ "v": "2026-11-28.15d3",
  "ccy": "GBX",
  "src": "AlphaVantage SSIT.LON weekly",
  "adj": [],
@@ -1274,34 +1274,16 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-15",
-  "doc": "FY R",
-  "file": "20261015_SSIT_Full-Year-Results.md",
-  "vs": "FY R Oct-25 · back to Oct-24 · H1 R Mar-26, Q3 R Jun-26",
+  "rns": "2026-11-25",
+  "doc": "Q1 R",
+  "file": "20261125_SSIT_First-Quarter-Results.md",
+  "vs": "Q1 R Nov-25 · FY R Oct-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "EBITDA-profitability share: Mar-26 interim “Companies representing more than 85% of fair value, including seven of the Company's top 10 holdings, are projecting they will be EBITDA profitable in 2026.” → FY Oct-26 “Management teams representing a majority of portfolio fair value are expected to reach EBITDA profitability by the end of 2026”, no % and no top-10 count",
-    "span": "85% given at Mar-26 interim and the Apr/May-26 equity-raise documents; FY reports used “majority” wording at Oct-24 and Oct-25"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "ALL.SPACE proceeds: Jun-26 Q3 “SSIT does not currently expect the final value of the consideration to be materially different from the 31 March 2026 valuation” → FY Oct-26 York Space share fall “reducing the value of the Company's holding in York Space from £21.3m at completion to £6.1m at 13 October 2026”",
-    "span": "First flagged in the FY Oct-26 post period events"
-   },
-   {
     "sev": "grey",
-    "type": "New caution",
-    "text": "Outlook now carries “While ongoing volatility in listed space stocks remains a cautionary indicator” – Oct-25 FY outlook had “The prospects for the portfolio as a whole look promising for the year ahead.” with no listed-stock caution",
-    "span": "First listed-space-stock caution in an FY outlook"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Top-10 revenue growth quantified in the FY: Oct-25 FY only “a number have seen substantial revenue growth” → Oct-26 “The private companies in the top 10 holdings grew revenue 237% year-on-year on a fair value weighted average basis.”",
-    "span": "Figure first given at Mar-26 interim (79%); first time in an FY report"
+    "type": "Wording vs number",
+    "text": "Portfolio funding: FY “Of this, just under 90% were fully funded.” → Q1 still “robust cash runway” but “with 71% fully funded and a further 25% funded for 12 months or more from 30 September 2026”",
+    "span": "30 Jun-26 → 30 Sep-26 (Q1 Nov-25: 58% fully funded)"
    }
   ]
  }

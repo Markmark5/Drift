@@ -1,6 +1,6 @@
 {
  "ticker": "AOM",
- "v": "2026-10-28.5b15",
+ "v": "2026-11-28.04a1",
  "ccy": "GBX",
  "src": "Yahoo AOM.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-23",
    100.0
+  ],
+  [
+   "2026-10-30",
+   95.0
+  ],
+  [
+   "2026-11-06",
+   89.0
+  ],
+  [
+   "2026-11-13",
+   88.0
+  ],
+  [
+   "2026-11-20",
+   84.0
   ]
  ],
  "marks": [
@@ -1464,38 +1480,47 @@
    "s": -3,
    "q": "As a result, the Board expects FY28 revenue and adjusted EBITDA to be significantly below market expectations1 reflecting both the potential customer loss and lower new business activity in H1 FY27.",
    "file": "20261012_AOM_H1-FY27-Trading-Update-and-Notice-of-Results.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY28",
+   "g": "flat",
+   "s": 0,
+   "q": "Trading has been consistent with the October trading update, and the Board continues to expect FY27 results to be in line with market expectations* and remains confident in its ability to meet the previously reset FY28 market expectations",
+   "file": "20261124_AOM_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-12",
-  "doc": "H1 TU",
-  "file": "20261012_AOM_H1-FY27-Trading-Update-and-Notice-of-Results.md",
-  "vs": "H1 TU Oct-25 · FY R Jul-26 · FY TU Apr-26",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_AOM_Interim-Results.md",
+  "vs": "H1 R Nov-25 · H1 TU Oct-26 · FY R Jul-26",
   "lines": [
-   {
-    "sev": "red",
-    "type": "New caution",
-    "text": "Jul-26: “the Group is well placed to build on its momentum and deliver consistent, disciplined growth” → Oct-26: “The Company has been notified by a major customer that it does not intend to renew its contract with ActiveOps when it falls due in March 2027.”",
-    "span": "£3.8m ARR (c.9% of Group ARR £42.2m) removed in full from FY28; FY28 now significantly below market expectations"
-   },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Oct-25: “a notable uplift in the rate of organic revenue growth of approximately 34% CC” → Oct-26: “With this solid revenue performance” beside organic revenue that “increased by 8%, or 5% at a constant currency basis”; headline 21% includes a £1.5m one-off termination receipt",
-    "span": "H1 TU Oct-25 → H1 TU Oct-26"
+    "text": "Headline “Organic SaaS revenue growth of 19% and improved profitability provide a robust financial foundation” beside Organic Total Revenue +7%, Organic T&I revenue -44% and adjusted EBITDA that “benefitted from a one-off termination payment of £1.5m”",
+    "span": "Nov-25: organic total revenue growth 31%"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Product KPIs: Nov-25 “14% of customers now using this most advanced version of our platform” and “total CaseWorkiQ ARR growth of 76% in the period”; Jul-26 “total CaseWorkiQ ARR growth of 38%” → Nov-26 no adoption or CaseWorkiQ figures, products “reorganised into a single platform”",
+    "span": "Given at Nov-25 and Jul-26 → first gap"
    },
    {
     "sev": "grey",
-    "type": "Target dropped",
-    "text": "Jul-26: “the achievement of our medium term £100m ARR goal” and “Post-synergy EPS accretion of the acquisition remains on track.” → Oct-26 mentions neither; FY27 is the accretion year (Jun-25: “anticipated EPS accretion of no less than 15%”)",
-    "span": "£100m ARR in Nov-25 and Jul-26; accretion in Jun-25, Jul-25, Jul-26"
+    "type": "Went quiet",
+    "text": "Cash conversion and constant-currency growth: Nov-25 cash conversion “is expected to revert to over 100% for FY26 as a whole” and ARR growth “58% on a constant currency basis” → Nov-26 neither figure given",
+    "span": "Cash conversion also at Jul-26 (295%)"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Jul-26: “Trading in the first few months of FY27 has been in line with the Board's expectations”, no figures → Oct-26: “the Board continues to expect FY27 results to be in line with current market expectations1”, with FY27 and FY28 consensus ranges footnoted",
-    "span": "Market anchor and consensus footnote as at Oct-25, Apr-26"
+    "text": "Oct-26 omitted the medium-term goal → Nov-26: “We remain confident in our medium-term ambition of £100m ARR at a 25% EBITDA margin.”; FY28 consensus range now footnoted beside FY27",
+    "span": "£100m ARR at Nov-25, Jul-26; margin target added"
    }
   ]
  }

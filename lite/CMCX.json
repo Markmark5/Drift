@@ -1,8 +1,8 @@
 {
  "ticker": "CMCX",
- "v": "2026-10-21.c8ad",
+ "v": "2026-11-28.8438",
  "ccy": "GBX",
- "src": "Yahoo CMCX.L weekly",
+ "src": "Yahoo CMCX.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    714.0
+  ],
+  [
+   "2026-10-23",
+   721.0
+  ],
+  [
+   "2026-10-30",
+   706.0
+  ],
+  [
+   "2026-11-06",
+   695.0
+  ],
+  [
+   "2026-11-13",
+   710.0
+  ],
+  [
+   "2026-11-20",
+   671.0
   ]
  ],
  "marks": [
@@ -1281,20 +1301,47 @@
    "s": 3,
    "q": "As a result, CMC now expects net operating income for FY2027 to be at least £550 million, materially ahead of previous guidance of £460 million to £480 million, with EBITDA guidance of £250 million.",
    "file": "20260701_CMCX_Trading-Update.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Against this backdrop, the Group remains on track to deliver the guidance issued in July of FY2027 net operating income of at least £550 million and EBITDA of £250 million.",
+   "file": "20261126_CMCX_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-01",
-  "doc": "Q1 TU",
-  "file": "20260701_CMCX_Trading-Update.md",
-  "vs": "Q1 TU Jul-24 (no Jul-25 Q1 TU) · FY R Jun-26",
+  "rns": "2026-11-26",
+  "doc": "H1 R",
+  "file": "20261126_CMCX_Interim-Results.md",
+  "vs": "H1 R Nov-25 · Q1 TU Jul-26 · FY R Jun-26",
   "lines": [
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Jun-26 guide “between £460 million and £480 million” NOI with costs only → Jul-26 “at least £550 million, materially ahead of previous guidance” plus a first profit-line guide, “EBITDA guidance of £250 million”",
-    "span": "First EBITDA guidance in the 5-year record; cost guide “approximately £280 million remains unchanged”"
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Westpac launch: Nov-25 “Launch will be in approximately 12 months”; Jun-26 “on track for launch within next 12 months” → Nov-26 “migration and integration work progressing with launch expected in H1 FY2028”",
+    "span": "Nov-25 (c.Nov-26) → Jun-26 (by Jun-27) → Nov-26 (Apr–Sep 2027)"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "FY cost guide: Jul-26 “guidance for operating expenses excluding variable remuneration of approximately £280 million remains unchanged” → Nov-26 no FY2027 cost guide, while H1 “Operating expenses excluding variable remuneration were £152.5 million”",
+    "span": "Cost guide given at FY R Jun-26, Q1 TU Jul-26; FY26 cost view vs consensus at H1 R Nov-25"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Australian stockbroking AuA: Nov-25 “supported by a 14% increase in AuA to approximately A$91 billion”, Jun-26 “moving up from approximately $90 billion” → Nov-26 no AuA figure",
+    "span": "H1 R Nov-25, FY R Jun-26 → none at H1 R Nov-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Wording vs number",
+    "text": "“Australian stockbroking achieved another record first half, with net operating income increasing 5% to A$69.2 million” — growth was 34% a year earlier (HY2026 “a 34% increase year-on-year”)",
+    "span": "H1 Nov-25 +34% → H1 Nov-26 +5%"
    }
   ]
  }

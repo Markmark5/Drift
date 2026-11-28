@@ -1,6 +1,6 @@
 {
  "ticker": "NXQ",
- "v": "2026-11-10.582a",
+ "v": "2026-11-28.e97a",
  "ccy": "GBX",
  "src": "Yahoo NXQ.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1064,6 +1064,14 @@
   [
    "2026-11-06",
    42.0
+  ],
+  [
+   "2026-11-13",
+   41.0
+  ],
+  [
+   "2026-11-20",
+   40.5
   ]
  ],
  "marks": [
@@ -1337,32 +1345,46 @@
    "s": -1,
    "q": "Trading conditions remain consistent with previous guidance.  In line with the traditional trading pattern of Quixant, the last two months of the year have a significant impact on full year trading, and the full focus of the business is delivering a successful 2026 outturn.",
    "file": "20261110_NXQ_Taiwan-property-sale-and-trading-update.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "Given these delays, the Board now expects FY26 revenue to be a minimum of $60m, with adjusted loss before tax of no more than $4m1.",
+   "file": "20261126_NXQ_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-10",
-  "doc": "Q3 TU",
-  "file": "20261110_NXQ_Taiwan-property-sale-and-trading-update.md",
-  "vs": "Q3 TU Oct-24 (none Oct/Nov-25) · YE-TU Dec-25 · H1 R Sep-26",
+  "rns": "2026-11-26",
+  "doc": "YE-TU",
+  "file": "20261126_NXQ_Trading-Update.md",
+  "vs": "TU Nov-10 · H1 R Sep-26 · YE-TU Dec-25",
   "lines": [
    {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Oct-24 “FY24 Group revenue is expected to be 10-12% below previous market expectations” and Sep-26 footnote “The current consensus forecasts for the year ended 31 December 2026 are $73.0m revenue, $2.8m adjusted EBITDA and $0.0m adjusted profit before tax.” → now “Trading conditions remain consistent with previous guidance.”, no expectations anchor or consensus footnote",
-    "span": "Consensus footnote at Oct-22, Oct-24, Dec-25, Sep-26 → first gap"
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Sep-26: “Two significant orders are required in the Gaming business to secure the year end position.” → Nov-26 one order “extending the timetable for delivery to Q3 FY27”, the other “now expected in early 2027”, and two new Densitron customers’ initial orders “have been pushed into Q1 2027”",
+    "span": "Nov-10 said “Trading conditions remain consistent with previous guidance.”"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Gaming headwinds now run into next year: “These pressures are extending lead times for order delivery, with the impact now expected to persist further into FY27.”",
+    "span": "Sep-26 and Nov-10 confined the issue to the FY26 outturn"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Sep-26: “Order coverage of 83% at end August” and “Two significant orders are required in the Gaming business to secure the year end position.” → no order coverage figure and no word on the two orders; now “the last two months of the year have a significant impact on full year trading”",
-    "span": "H1 R Sep-26 → TU Nov-26"
+    "text": "Order coverage: Sep-26 “Order coverage of 83% at end August” → no order coverage figure at Nov-10 or Nov-26; only “Densitron’s order book heading into FY27 is higher than its opening position at the start of FY26”",
+    "span": "Sep-25 interim: “order coverage has been secured to deliver 2025 full year revenue”; Sep-26 gave 83%"
    },
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Sep-26: “The Taiwan property sale is expected to increase cash by over $3m and net cash by over $15m.” → now “a positive impact on both the cash and net cash position”, no net cash figure (cash inflow $3.7m given)",
-    "span": "H1 R Sep-26 → TU Nov-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Net cash: Nov-10 “a positive impact on both the cash and net cash position”, no figure → Nov-26 “the net cash position at FY26 year-end is expected to be $10m”"
    }
   ]
  }

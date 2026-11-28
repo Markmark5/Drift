@@ -1,8 +1,8 @@
 {
  "ticker": "COA",
- "v": "2026-10-21.7996",
+ "v": "2026-11-28.64ab",
  "ccy": "GBX",
- "src": "Yahoo COA.L weekly",
+ "src": "Yahoo COA.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    82.8825
+  ],
+  [
+   "2026-10-23",
+   82.0
+  ],
+  [
+   "2026-10-30",
+   84.15
+  ],
+  [
+   "2026-11-06",
+   84.35
+  ],
+  [
+   "2026-11-13",
+   76.9
+  ],
+  [
+   "2026-11-20",
+   73.9
   ]
  ],
  "marks": [
@@ -1243,38 +1263,47 @@
    "s": 0,
    "q": "Our expectations for the full year are unchanged. This is based on the assumption of modest decline in apparel and footwear markets in the second half, despite low levels of inventory in supply chains.",
    "file": "20260728_COA_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "As a Group we now expect to deliver around flat organic revenue for the full year with EBIT margins at or above 20%, below current market expectations.",
+   "file": "20261124_COA_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-28",
-  "doc": "H1 R",
-  "file": "20260728_COA_Half-year-Financial-Report.md",
-  "vs": "H1 R Jul-25 · AGM TU May-26 · FY R Mar-26 · Oct/Nov-25",
+  "rns": "2026-11-24",
+  "doc": "Q3 TU",
+  "file": "20261124_COA_Trading-Statement.md",
+  "vs": "Q3 TU Nov-25 · H1 R Jul-26 · AGM May-26 · FY R Mar-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "OrthoLite: Oct-25 “trading through the third quarter at both Coats and OrthoLite has continued to be in line with expectations”, Mar-26 “OrthoLite delivered full year profit in line with our expectations” → now “Trading for the period was below our initial expectation”, in the OrthoLite review, not the highlights",
-    "span": "First OrthoLite shortfall vs expectations since the Oct-25 completion"
+    "type": "Target dropped",
+    "text": "Leverage: Nov-25 “leverage to fall below 2x by the end of 2026”, Mar-26 “We continue to expect leverage to reduce to below 2x by end of 2026”, Jul-26 “on track to 2.0x or below at end of 2026” → Nov-26 “will lead to leverage of c2.0x at year end”",
+    "span": "“below 2x” given Nov-25, Mar-26 → softened Jul-26 → c2.0x now"
    },
    {
     "sev": "amber",
     "type": "Target dropped",
-    "text": "Leverage target: Mar-26 “We continue to expect leverage to reduce to below 2x by end of 2026” → now “on track to 2.0x or below at end of 2026”, with H1 leverage at 2.3x vs 2.2x at FY25",
-    "span": "“below 2x” given Jul-25, Nov-25, Mar-26 → softened to “2.0x or below”"
+    "text": "Medium-term margin: Mar-26 “we are stepping up our margin target range to 21-23% (previously 19-21%)”, Jul-26 “The margin expansion pathway to reach our target range of 21-23%” → Nov-26 only “EBIT margins at or above 20%”, no medium-term margin target",
+    "span": "Margin target in Nov-25 (19-21%), Mar-26, Jul-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Market assumption: Mar-26 “with comparatives becoming easier as the year progresses” → now “the assumption of modest decline in apparel and footwear markets in the second half”; and “current market uncertainty will limit our ability to achieve 5% revenue growth this year”",
-    "span": "FY R Mar-26 → H1 R Jul-26"
+    "text": "Nov-25 Footwear “stabilising at similar run rates to Q2” → Nov-26 “In recent weeks we have seen more pronounced destocking in footwear markets driven by certain brand specific challenges” and “we expect the second half Footwear performance to be modestly below the first half”",
+    "span": "First brand-specific destocking flag"
    },
    {
     "sev": "grey",
-    "type": "Restated",
-    "text": "H1-25 free cash flow: Jul-25 “free cash flow before shareholder dividends of $54 million” → now shown as “(H1 2025: $38m)”, metric redefined to exclude M&A cash flows; H1-26 “at $30m”",
-    "span": "H1 R Jul-25 vs H1 R Jul-26 comparative"
+    "type": "Went quiet",
+    "text": "Divisional margins: Nov-25 Apparel “maintained operating margins at c.20% during the period” and Footwear “operating profit was in line with the same period last year” → Nov-26 only “Group EBIT margins were ahead of last year and H1 2026”, no divisional margin or profit",
+    "span": "Q3 TU Nov-25 → Q3 TU Nov-26"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "CLX",
- "v": "2026-11-20.600b",
+ "v": "2026-11-28.69d9",
  "ccy": "GBX",
  "src": "AlphaVantage CLX.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    55.0
+  ],
+  [
+   "2026-11-20",
+   51.0
   ]
  ],
  "marks": [
@@ -1265,14 +1269,43 @@
    "s": 0,
    "q": "The Company's trading performance in FY27 remains in line with market expectations, and no update on trading will be provided during the meeting.",
    "file": "20260909_CLX_Capital-Markets-Day.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 1,
+   "q": "This, together with a significant order from a hyperscaler in early H2 HY27 and the Group’s typical second half revenue weighting, supports confidence in delivering FY27 results in line with market expectations.",
+   "file": "20261124_CLX_Interim-Results.md",
+   "gnote": "early signal: first step up in tone"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-09",
-  "doc": "OPS",
-  "file": "20260909_CLX_Capital-Markets-Day.md",
-  "vs": "AGM Sep-26 (previous RNS) · no earlier Capital Markets Day RNS",
-  "lines": []
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_CLX_Interim-Results.md",
+  "vs": "H1 R Nov-25 · OPS Sep-26 · AGM Sep-26 · FY R May-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Headline “Building order momentum in H1 FY27 provides confident outlook” and “a positive first half performance” beside Loss before tax (1,136) vs (938), -21%, and closing cash 7,930 vs 10,303, -15%; Nov-25 reported a “Reduced loss before tax of £0.9m”",
+    "span": "H1 R Nov-25 → H1 R Nov-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Pushed out",
+    "text": "1.6Tb/s product: Nov-25 “deliver a 1.6Tb/s synchronisation solution in calendar year 2027” → May-26 “for delivery in FY28” → Nov-26 “Neo-S 1.6Tb/s on track for launch in H2 FY28”",
+    "span": "Nov-25 → May-26 → Sep-26 → Nov-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New order figure: Nov-26 “Underlying order intake increased materially by more than 20% compared to H1 FY26” and “Order backlog on entering the second half of FY27 is substantially higher than at the start of the year”",
+    "span": "No H1 order growth figure in Nov-25"
+   }
+  ]
  }
 }

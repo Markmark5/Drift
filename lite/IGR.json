@@ -1,6 +1,6 @@
 {
  "ticker": "IGR",
- "v": "2026-10-27.20c3",
+ "v": "2026-11-28.f48d",
  "ccy": "GBX",
  "src": "Yahoo IGR.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-23",
    90.5
+  ],
+  [
+   "2026-10-30",
+   85.5
+  ],
+  [
+   "2026-11-06",
+   92.0
+  ],
+  [
+   "2026-11-13",
+   97.0
+  ],
+  [
+   "2026-11-20",
+   100.0
   ]
  ],
  "marks": [
@@ -1285,38 +1301,47 @@
    "s": 0,
    "q": "The Board is pleased to report that the Group has delivered a strong first-half performance and remains on track to deliver FY2027 results in line with market expectations*.",
    "file": "20261027_IGR_Trading-Update.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 0,
+   "q": "Reflecting the strong first-half performance, the Board has raised its FY2027 revenue growth guidance to 2–5% (previously 0–5%), marking a return to revenue growth for the Group.",
+   "file": "20261124_IGR_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "H1 TU",
-  "file": "20261027_IGR_Trading-Update.md",
-  "vs": "H1 TU Oct-25 · FY R Jun-26",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_IGR_Interim-Results.md",
+  "vs": "H1 R Dec-25 · H1 TU Oct-26 · FY R Jun-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Orderbook cover: Oct-25 “strong orderbook visibility at 91%”, Jun-26 “Orderbook remains robust at 78% of budgeted revenues (75% at this stage last year)” → Oct-26 gives no orderbook figure",
-    "span": "Given Oct-25, Jun-26 → first gap"
-   },
-   {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Jun-26 “The Group guidance remains unchanged as it expects to deliver 0-5% revenue growth, adjusted operating margins of 4-5% and c.£5m annual free cash generation” → Oct-26 “expects to deliver FY2027 results in line with guidance”, ranges and cash guide not restated (Oct-25 H1 TU restated “the previously guided range of $270-280 million”); consensus footnote given instead",
-    "span": "H1 TU Oct-25 → H1 TU Oct-26"
+    "type": "Restated",
+    "text": "Orderbook comparator: Dec-25 “Strong orderbook visibility at 96% entering the second half” → now “orderbook visibility of 97% (HY2026: 93%)”; the same HY2026 figure is 3pts lower",
+    "span": "H1 R Dec-25 → H1 R Nov-26"
    },
    {
     "sev": "grey",
     "type": "New caution",
-    "text": "Medium-term plans under review by the new team: “work is progressing well to refine the Group's strategic priorities and medium-term growth plans. A comprehensive update will be provided within the Interim Results.”",
-    "span": "New CEO and CFO since Jun-26"
+    "text": "Revenue raise rests on one-offs: “This reflects the benefit of the one-off range wins in the first half, which are not expected to recur.” and “The financial performance in the second half of the financial year is expected to be largely in line with prior year.”",
+    "span": "Nov-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Next-year view dropped",
+    "text": "Jun-26 “the Board expects to deliver annual revenue growth in the range of 0-5% per annum” → now guidance framed for FY2027 only; the promised strategy update (Oct-26 “A comprehensive update will be provided within the Interim Results.”) gives no medium-term numbers",
+    "span": "FY R Jun-26 → H1 R Nov-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "H1 revenue: Oct-25 “revenue for the period is expected to be c.13% lower than the prior year” → Oct-26 “c.12% ahead of the prior period at c.£109 million, including c.8% organic growth”; adjusted operating profit “c.£5.7 million from £4.2 million”",
-    "span": "H1 TU Oct-25 → H1 TU Oct-26"
+    "text": "Orderbook back after the Oct-26 gap and revenue floor raised: “FY2027 revenue growth guidance raised to 2–5% (previously 0–5%)”; new DG UK savings “annualised cost savings of c.£3 million from FY2028”",
+    "span": "Oct-26 no orderbook figure → Nov-26 97%"
    }
   ]
  }

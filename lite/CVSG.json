@@ -1,6 +1,6 @@
 {
  "ticker": "CVSG",
- "v": "2026-11-09.c0a5",
+ "v": "2026-11-28.5f23",
  "ccy": "GBX",
  "src": "Yahoo CVSG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,14 @@
   [
    "2026-11-06",
    1380.0
+  ],
+  [
+   "2026-11-13",
+   1409.0
+  ],
+  [
+   "2026-11-20",
+   1392.0
   ]
  ],
  "marks": [
@@ -1320,38 +1328,41 @@
    "s": 0,
    "q": "The Group continues to expect to perform in-line with market expectations10 for FY27.",
    "file": "20260924_CVSG_Final-results-for-the-year-ended-30-June-2026.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board remains confident in the Group's ability to deliver full year 2027 revenue, adjusted EBITDA and adjusted EPS in line with market expectations5.",
+   "file": "20261125_CVSG_AGM-Statement-and-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "FY R",
-  "file": "20260924_CVSG_Final-results-for-the-year-ended-30-June-2026.md",
-  "vs": "FY R Oct-25 · YE-TU Jul-26 · FY R Sep-24",
+  "rns": "2026-11-25",
+  "doc": "AGM",
+  "file": "20261125_CVSG_AGM-Statement-and-Trading-Update.md",
+  "vs": "AGM Nov-25 · back to Nov-24 · FY R Sep-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "FY25: “the Group saw improved revenue and like-for-like growth in the final quarter, with good momentum through the end of the year” and “The new financial year is off to a strong start” → FY26: core “LFL performance across our Veterinary Practice division was +1.0%” with “a weaker Q4 partly impacted by the extreme hot weather”, and “The new financial year is off to a solid start”",
-    "span": "Headline claims improved LFLs; Group LFL +2.1% but core Vet Practice division unchanged at +1.0%"
+    "text": "Healthy Pet Club: Nov-25 “with 520,000 members as at 31 October 2025” with year-on-year growth → now “Overall HPC membership is being sustained with 506,000 members (30 June 2026: 508,000)”, about 2.7% lower year on year and the year-ago comparison dropped",
+    "span": "YoY member growth given Nov-24 and Nov-25 → now down, framed as sustained"
    },
    {
-    "sev": "amber",
-    "type": "Demoted",
-    "text": "Healthy Pet Club members: FY25 highlights “increased membership by 3.2% to 519,000 members” → FY26 dropped from highlights; financial review only: “Membership numbers marginally reduced to 508,000 members as at 30 June 2026 (2025: 519,000)”",
-    "span": "In FY R highlights Sep-22 to Oct-25; first fall in the record"
-   },
-   {
-    "sev": "amber",
+    "sev": "grey",
     "type": "Went quiet",
-    "text": "Vet headcount: FY24 “a 5.8% increase in the average number of vets employed in the year” and FY25 “Increased number of vets employed by 4.5%” → FY26 no vet headcount figure anywhere in the results",
-    "span": "Given Sep-24, Oct-25 → first gap"
+    "text": "Year-to-date practice investment: Nov-25 “the Group has invested £11.5m in the financial year-to-date in practice refurbishment, relocations, clinical equipment and technology” → no figure now",
+    "span": "Given at AGM Nov-24 (£10.6m) and Nov-25 (£11.5m) → first gap"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Consensus footnote: FY25 gave FY26 adjusted EBITDA only → FY26 adds EPS: “adjusted EPS of 89.3p to 99.6p with an average of 94.9p” beside EBITDA “£149.0m to £151.7m with an average of £150.4m”",
-    "span": "FY27 guide anchored to market expectations, as in Oct-25"
+    "text": "Consensus footnote widened: Nov-25 “The Company compiled consensus estimates of FY2026 adjusted EBITDA, with an average of £141.6m.” → now ranges for revenue, EBITDA and EPS, incl. “adjusted EBITDA of £147.3m to £155.3m with an average of £150.7m”",
+    "span": "AGM Nov-25 → AGM Nov-26"
    }
   ]
  }

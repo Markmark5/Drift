@@ -1,8 +1,8 @@
 {
  "ticker": "ATG",
- "v": "2026-10-22.7058",
+ "v": "2026-11-28.5674",
  "ccy": "GBX",
- "src": "AlphaVantage ATG.LON weekly",
+ "src": "AlphaVantage ATG.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1060,6 +1060,26 @@
   [
    "2026-10-20",
    480.8
+  ],
+  [
+   "2026-10-23",
+   483.0
+  ],
+  [
+   "2026-10-30",
+   481.0
+  ],
+  [
+   "2026-11-06",
+   506.5
+  ],
+  [
+   "2026-11-13",
+   481.0
+  ],
+  [
+   "2026-11-20",
+   446.2
   ]
  ],
  "marks": [
@@ -1252,38 +1272,41 @@
    "s": 1,
    "q": "Revenue and adjusted EBITDA performance in FY26 is expected to be slightly ahead of current market expectations[1].",
    "file": "20261022_ATG_Trading-Statement.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Revenue growth will be driven largely by A&A and will be H2 weighted, reflecting the implementation of growth initiatives through H1 and their associated benefits",
+   "file": "20261124_ATG_Full-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-22",
-  "doc": "YE-TU",
-  "file": "20261022_ATG_Trading-Statement.md",
-  "vs": "YE-TU Oct-25 · back to Oct-24 · Q3 TU Jul-26",
+  "rns": "2026-11-24",
+  "doc": "FY R",
+  "file": "20261124_ATG_Full-Year-Results.md",
+  "vs": "FY R Nov-25 · YE-TU Oct-26 · back to Dec-21",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Chairish synergies: Jul-26 “we remain on track to deliver the previously announced $8m of operational synergies run-rate by FY27” → Oct-26 “delivering the expected operational synergies”, no figure",
-    "span": "$8m given at Nov-25, Jan-26, Apr-26, May-26, Jul-26 → first gap"
+    "type": "New caution",
+    "text": "Nov-25 guide: “Revenue growth more weighted to the first half” → Nov-26: “Revenue growth will be driven largely by A&A and will be H2 weighted”; Oct-26 “a year of strong earnings growth” now FY27 “a launchpad year for accelerated topline growth in FY28 and FY29”",
+    "span": "First H2-weighted guide since Dec-22"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Revenue growth rate: Oct-24 “an increase of 5% (up 2% on an organic basis1)”, Oct-25 “Including Chairish, the Group's revenue is expected to be up c.9%”, Jul-26 guide “Revenue growth of 5.5-6.5% on a pro forma constant currency basis” → Oct-26 only “Revenue is expected to be c.$251m”, no growth rate against the guide",
-    "span": "Growth % in pre-close TU Oct-24, Oct-25 → absent Oct-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Split withheld",
-    "text": "Divisional split: Jul-26 “The rate of decline in Industrial & Commercial (\"I&C\") revenue was consistent with that reported for the first half.” → Oct-26 no A&A or I&C revenue commentary, only Chairish, LiveAuctioneers and Proxibid named",
-    "span": "A&A / I&C given at Jan-26, Apr-26, Jul-26 TUs"
+    "text": "Marketplace volumes: Nov-25 “26.8m lots listed, +12%; 99,000+ auctions facilitated, +13%” and “The Group conversion rate was broadly stable at 27%” → Nov-26 no lots, auctions or bids figures",
+    "span": "Lots listed in every results RNS Dec-21 to May-26 → first gap"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Market anchor and consensus footnotes back: Jul-26 “For FY26, the Group now expects:” guidance only → Oct-26 FY26 “slightly ahead of current market expectations[1]” and FY27 “in line with current market expectations[3], a year of strong earnings growth”",
-    "span": "Next-year view with consensus range again, as at Oct-25"
+    "text": "Free cash flow re-quantified: Nov-25 “Strong adjusted free cash flow generation continues” → Nov-26 “Continued strong free cash flow generation of greater than $50m”, plus a new EBIT margin guide “An adjusted EBIT margin of 31.0% - 32.0% for the Group as a whole”",
+    "span": "Also new policy to return up to 50% of free cash flow"
    }
   ]
  }

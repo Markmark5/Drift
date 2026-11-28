@@ -1,6 +1,6 @@
 {
  "ticker": "PWR",
- "v": "2026-11-16.1be1",
+ "v": "2026-11-28.9c01",
  "ccy": "GBX",
  "src": "Yahoo PWR.L weekly + ShareScope snapshots",
  "adj": [],
@@ -204,6 +204,10 @@
   [
    "2026-11-13",
    59.0
+  ],
+  [
+   "2026-11-20",
+   68.5
   ]
  ],
  "marks": [
@@ -251,38 +255,47 @@
    "s": 0,
    "q": "The Group remains on track with the execution of its strategic priorities. Significant products launched towards the end of H1 2026 are expected to contribute materially to revenue in the second half of the year, while providing further opportunities for growth into FY27.",
    "file": "20260914_PWR_2026-Interim-Results.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "Taking into consideration the expected FY26 revenue range noted above, underlying EBITDA for FY26 is expected to be in the range of $7.3-8.4 million.",
+   "file": "20261127_PWR_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-14",
-  "doc": "H1 R",
-  "file": "20260914_PWR_2026-Interim-Results.md",
-  "vs": "H1 TU Jul-26 · AGM Jun-26 · FY R Apr-26 · YE-TU Feb-26 (first interim since Dec-25 IPO)",
+  "rns": "2026-11-27",
+  "doc": "YE-TU",
+  "file": "20261127_PWR_Trading-Update.md",
+  "vs": "H1 R Sep-26 · H1 TU Jul-26 · YE-TU Feb-26 (no year-earlier TU; IPO Dec-25)",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Jul-26 H1 TU: “Trading was in line with expectations” (Jun-26 AGM: “in line with management's expectations”) → interim carries no expectations anchor, only “The Group remains on track with the execution of its strategic priorities.”",
-    "span": "Expectations anchor in Feb, Apr, Jun and Jul-26 → first print without one"
-   },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Headline “Gross margin expansion and strategic progress” and “strong progress against its strategic objectives” beside revenue $17.7m (H1 2025: $21.2m, −16.6%) and adjusted EBITDA $3.8m (H1 2025: $5.5m, −30.6%)",
-    "span": "H1 26 vs H1 25"
+    "text": "Headline “Continued strategic progress” beside FY26 revenue “$34.5-36.0 million (FY25: $39.4 million)” and underlying EBITDA “$7.3-8.4 million” vs FY25 “approximately $39m and $9m respectively”",
+    "span": "Sep-26: H2 new products “expected to contribute materially to revenue”"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "FY R Apr-26 highlight: “Revenue from new products of 34.8% (2024: 15.5%)” → no new-product revenue share in the interim, though new products are the stated growth driver",
-    "span": "FY R Apr-26 → H1 R Sep-26"
+    "type": "New caution",
+    "text": "Customer concentration flagged for the first time: “consolidation among two key US distribution customers announced in H2 has resulted in temporary inventory rationalisation and a short-term reduction in purchasing activity”",
+    "span": "Not in Feb-26, Apr-26, Jun-26, Jul-26 or Sep-26"
    },
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Apr-26: “launching four new products in the year-to-date” → Sep-26: “a number of significant new products now launched”, no count",
-    "span": "FY R Apr-26 → H1 R Sep-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "First numeric next-year guide: Sep-26 “further opportunities for growth into FY27” → Nov-27 “the Board expects Group revenue growth of 10–15% in FY27”",
+    "span": "Revenue only; no FY27 EBITDA view"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New product count back: Sep-26 “a number of significant new products now launched” → Nov-27 “The Group has successfully launched seven new products in FY26”",
+    "span": "Apr-26 gave “four new products in the year-to-date”"
    }
   ]
  }

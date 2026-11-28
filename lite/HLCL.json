@@ -1,8 +1,8 @@
 {
  "ticker": "HLCL",
- "v": "2026-10-23.ff4f",
+ "v": "2026-11-28.7bb1",
  "ccy": "GBX",
- "src": "AlphaVantage HLCL.LON weekly",
+ "src": "AlphaVantage HLCL.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -212,6 +212,26 @@
   [
    "2026-10-22",
    185.5
+  ],
+  [
+   "2026-10-23",
+   185.5
+  ],
+  [
+   "2026-10-30",
+   188.5
+  ],
+  [
+   "2026-11-06",
+   191.5
+  ],
+  [
+   "2026-11-13",
+   198.0
+  ],
+  [
+   "2026-11-20",
+   189.5
   ]
  ],
  "marks": [
@@ -259,38 +279,41 @@
    "s": 0,
    "q": "Across the development pipeline, we remain on track to deliver both Delta Paddington and 10 King William Street on schedule, with the latter due to reach practical completion in December this year.",
    "file": "20261023_HLCL_Trading-Update.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "With significant embedded value in our existing portfolio, a fully funded development programme and a strong balance sheet, our focus remains on completing our developments and leasing the space.",
+   "file": "20261125_HLCL_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-23",
-  "doc": "H1 TU",
-  "file": "20261023_HLCL_Trading-Update.md",
-  "vs": "H1 TU Oct-25 · AGM TU Jul-26 · YE-TU Apr-26",
+  "rns": "2026-11-25",
+  "doc": "H1 R",
+  "file": "20261125_HLCL_Half-year-Financial-Report.md",
+  "vs": "H1 R Nov-25 · TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Southwark PBSA return: Jul-26 “should enable Helical to generate in excess of a 3.0x return on investment” → Oct-26 “expected to generate an attractive return on investment”, no multiple",
-    "span": "3.0x given Jul-26 → words Oct-26"
+    "type": "Pushed out",
+    "text": "10 King William Street: Oct-26 “remains on course for practical completion in December 2026” → now “set for practical completion in January 2027”",
+    "span": "December 2026 target at H1 Nov-25 and TU Oct-26 → slipped one month"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "The Bower occupancy: Jul-26 “increasing occupancy to 96.6%” and WAULT 6.4 years → Oct-26 no occupancy or WAULT figure, while an early surrender of the 1st and 2nd floors of The Warehouse is disclosed",
-    "span": "Occupancy given Mar/Apr/Jun/Jul-26 → first gap"
+    "type": "Pushed out",
+    "text": "Southwark Gateway 2: Oct-26 “Gateway 2 approval is expected in November” → now “Gateway 2 approval is expected in December”, delaying the £15.5m cost reimbursement and first profit payment",
+    "span": "TU Oct-26 → H1 R Nov-26"
    },
    {
     "sev": "grey",
-    "type": "Pushed out",
-    "text": "Brettenham House completion: Oct-25 “completion anticipated in summer 2026” → Jul-26 “in September 2026” → Oct-26 “expected at the end of October”",
-    "span": "Oct-25 → Nov-25 Q3 2026 → Jul-26 → Oct-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Southwark first payment quantified: Oct-26 “our costs of £5.3m will be reimbursed and we will receive our first profit payment of £10.2m”, on Gateway 2 approval “expected in November”",
-    "span": "Jul-26 gave no figure"
+    "type": "Wording vs number",
+    "text": "Vacancy rose: Nov-25 “Vacancy rate on completed assets of 22.4% at 30 September 2025” → now “Vacancy rate on completed assets of 24.4% at 30 September 2026 (31 March 2026: 18.5%)” beside “we are now capturing value through letting activity”",
+    "span": "Mar-26 18.5% → Sep-26 24.4%"
    }
   ]
  }

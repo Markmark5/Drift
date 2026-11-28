@@ -1,8 +1,8 @@
 {
  "ticker": "SRB",
- "v": "2026-10-21.040f",
+ "v": "2026-11-28.cf1e",
  "ccy": "GBX",
- "src": "Yahoo SRB.L weekly",
+ "src": "Yahoo SRB.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    200.0
+  ],
+  [
+   "2026-10-23",
+   184.0
+  ],
+  [
+   "2026-10-30",
+   189.4
+  ],
+  [
+   "2026-11-06",
+   190.0
+  ],
+  [
+   "2026-11-13",
+   180.0
+  ],
+  [
+   "2026-11-20",
+   160.0
   ]
  ],
  "marks": [
@@ -1514,38 +1534,47 @@
    "s": -2,
    "q": "Due to permitting delays affecting planned production ramp up, FY2026 gold production is now expected to be at similar levels to FY2025, compared with previous guidance of over 53,000 ounces.",
    "file": "20261021_SRB_Reports-Q3-2026-Production-&-Operational-High....md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "Q3 R",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -1,
+   "q": "Assuming trucking is suspended in December, the Company is likely to produce between 39,000 - 40,000 ounces in 2026.",
+   "file": "20261127_SRB_Unaudited-interim-results-for-the-three-and-nine-month-periods-ended-30-Septembe.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-21",
-  "doc": "OPS",
-  "file": "20261021_SRB_Reports-Q3-2026-Production-&-Operational-High....md",
-  "vs": "Q3 OPS Oct-25 · Q2 OPS Jul-26 · H1 R Sep-26 · Jan/Mar/Apr/May-26",
+  "rns": "2026-11-27",
+  "doc": "Q3 R",
+  "file": "20261127_SRB_Unaudited-interim-results-for-the-three-and-nine-month-periods-ended-30-Septembe.md",
+  "vs": "Q3 R Nov-25 · Q3 OPS Oct-26 · H1 R Sep-26 · Q2 OPS Jul-26",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Number to words",
-    "text": "FY26 production guide: Jan–May-26 “53,000 – 57,000 ounces gold”, Jul-26 “in excess of a record 53,000 ounces gold” → Oct-26 “at similar levels to FY2025”, no number; “Management will provide a further update to production guidance in the Q3 financials release expected in late November.”",
-    "span": "Numeric guide in Q3 ops Oct-23, Oct-24, Oct-25 (“44,000 – 47,000 ounces gold”) → first Q3 update without a figure"
-   },
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "Coringa permit timing: Jul-26 “Based on the assumption that the LI will be awarded by Q4-2026”, Sep-26 “We still anticipate this happening in Q4-2026.” → Oct-26 LI bypassed, the Company “will therefore be able to apply directly for the LO” once FUNAI and INCRA approve, no date given",
-    "span": "Apr-26 change of land use “expected to be received in the first half of 2026” → still “in the final stage”"
+    "text": "Coringa permit: Jul-26 “Based on the assumption that the LI will be awarded by Q4-2026” → Nov-27 plans assume trucking is suspended in December “with these operations resuming in 2027 on receipt of either an extended GUIA or a permanent Operating License in the first half of the year”",
+    "span": "GUIA “expires on 29 January 2027”; ANM discussions ongoing"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“Serabi’s costs are normalizing in comparison to Q2-2026” beside nine-month AISC “$2,716 per ounce (corresponding nine-month period of 2025: $1,816 per ounce)”",
+    "span": "AISC +50% year on year (Nov-25: +1%)"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "GUIA tonnage cap quantified for the first time: “As at 30 September 2026, 85,602 tonnes had been transported against the current annual allowance” of 100,000t; “additional surface-stockpiled material at Coringa as well as additional ROM cannot be transported to Palito Complex.”",
-    "span": "Sep-26 H1 R flagged only a possible “temporary production interruption at Coringa in Q4-2026”"
+    "text": "Grade: “production was affected by the consolidated head grade being lower than expected, due to lower mined grades from Palito.”",
+    "span": "First mention of a Palito grade shortfall in 2026"
    },
    {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Resource target: Apr-26 “The target of reaching at least 1.5 million ounces of resources by 2026-year end remains on track”, Jul-26 “more than half-way towards our growth target” → Oct-26 only “as we seek to materially grow the Group’s resource base”, no target",
-    "span": "Q3-25 “1.5Moz Au - 2.0Moz Au” goal → not mentioned Oct-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Oct-26 guide “at similar levels to FY2025”, no number → Nov-27 “Revised FY2026 production guidance of 39,000 - 40,000 gold ounces.”",
+    "span": "Below FY25’s 44,169 oz; original guide 53,000 – 57,000 oz"
    }
   ]
  }

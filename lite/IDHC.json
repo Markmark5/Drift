@@ -1,6 +1,6 @@
 {
  "ticker": "IDHC",
- "v": "2026-11-18.04c6",
+ "v": "2026-11-28.ed7e",
  "ccy": "USD",
  "src": "Yahoo IDHC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-13",
    0.496
+  ],
+  [
+   "2026-11-20",
+   0.462
   ]
  ],
  "marks": [
@@ -1258,38 +1262,35 @@
    "s": 0,
    "q": "While we continue to monitor macroeconomic and regional developments closely, the progress achieved during the first half reinforces our confidence in IDH's ability to sustain growth, protect profitability, and deliver long-term value for patients, employees, and shareholders.",
    "file": "20260911_IDHC_Half-year-Report.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "Q3 R",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "With a strong operating foundation and a clear strategic direction, we remain confident in our ability to deliver sustainable growth and create long-term value for our shareholders.",
+   "file": "20261125_IDHC_9M-2026-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-11",
-  "doc": "H1 R",
-  "file": "20260911_IDHC_Half-year-Report.md",
-  "vs": "H1 R Sep-25 · Q1 R May-26 · back to H1 Aug-23/Aug-24",
+  "rns": "2026-11-25",
+  "doc": "Q3 R",
+  "file": "20261125_IDHC_9M-2026-Results.md",
+  "vs": "Q3 R Nov-25 · back to Nov-23/Nov-24 · H1 R Sep-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Number to words",
-    "text": "FY guide: H1-25 “we see full-year revenue growth coming in above 30% in FY 2025” and “full-year EBITDA margin coming in north of 30%” → H1-26 no FY26 revenue or margin figure, only “reinforces our confidence in IDH's ability to sustain growth, protect profitability”",
-    "span": "Numeric FY guide at H1 in 2022, 2023, 2024, 2025; none at Q3-25, FY-25 R, Q1-26 or H1-26"
+    "type": "Went quiet",
+    "text": "Full-year outlook: Nov-25 “We expect the full-year to close on a strong note, with continued revenue growth and robust margins” → Nov-26 no FY 2026 view at all, only “we remain confident in our ability to deliver sustainable growth”",
+    "span": "Q3 prints carried a full-year view in Nov-23 (30% growth), Nov-24 (around 30%) and Nov-25 (qualitative) → first Q3 with none"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Net cash: “IDH's net cash balance stood at EGP 239 million as at 30 June 2026, compared with EGP 472 million as at 31 December 2025, reflecting continued strong operating cash generation” (H1-25: EGP 337 million)",
-    "span": "Net cash halved in six months, described as strong cash generation"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Dividend: H1-25 USD 10m paid as “its robust liquidity position now support this distribution” → H1-26 “the Board considers it prudent to preserve cash and maintain balance sheet flexibility”, citing “continued geopolitical uncertainty across the region”",
-    "span": "H1-25 interim distribution → no additional distribution at H1-26"
-   },
-   {
-    "sev": "grey",
     "type": "Target dropped",
-    "text": "Biolab KSA branch target: Q1-26 “taking the total up to six” → H1-26 mentions only “five operational branches”, no six-branch target",
-    "span": "Six-branch target stated at H1-25, Q3-25, FY-25 R, Q1-26"
+    "text": "Saudi branches: Nov-25 “three additional openings planned before year-end, which will bring its total to six” → Nov-26 five branches and “IDH plans to continue expanding its footprint in the Kingdom in a disciplined and value-accretive manner”, no number",
+    "span": "Six-branch target set Nov-25; five at Jun-26 and Sep-26"
    }
   ]
  }

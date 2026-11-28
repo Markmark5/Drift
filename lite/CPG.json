@@ -1,8 +1,8 @@
 {
  "ticker": "CPG",
- "v": "2026-10-21.ee99",
+ "v": "2026-11-28.c513",
  "ccy": "USD",
- "src": "Yahoo CPG.L weekly",
+ "src": "Yahoo CPG.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    33.19
+  ],
+  [
+   "2026-10-23",
+   33.35
+  ],
+  [
+   "2026-10-30",
+   33.58
+  ],
+  [
+   "2026-11-06",
+   34.11
+  ],
+  [
+   "2026-11-13",
+   33.52
+  ],
+  [
+   "2026-11-20",
+   33.12
   ]
  ],
  "marks": [
@@ -1243,14 +1263,42 @@
    "s": 0,
    "q": "Strong execution and continued growth momentum gives us confidence in delivering underlying operating profit growth of above 11% in constant currency.",
    "file": "20260721_CPG_Q3-Trading-Update.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "For 2027, we expect high single-digit underlying operating profit growth2 driven by organic revenue growth of around 7% and ongoing margin progression",
+   "file": "20261124_CPG_Full-Year-Results-Announcement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-16",
-  "doc": "OPS",
-  "file": "20260916_CPG_Investor-site-tour.md",
-  "vs": "Q3 TU Jul-26 (no site-tour notice a year earlier)",
-  "lines": []
+  "rns": "2026-11-24",
+  "doc": "FY R",
+  "file": "20261124_CPG_Full-Year-Results-Announcement.md",
+  "vs": "FY R Nov-25 · back to Nov-23 · Q3 TU Jul-26, H1 R May-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Net new business target range: Nov-25 “Net new business growth in 4-5% target range for the fourth consecutive year”, Jul-26 “we remain on track to deliver net new growth at this level for the fifth consecutive year” → Nov-26 “net new business growth of 4.3%” with no reference to the 4-5% target range or a fifth year",
+    "span": "Range cited May-25, Jul-25, Nov-25, Jul-26 → not mentioned in FY26 results"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Cash conversion: Nov-25 highlights “Strong cash generation with underlying free cash flow of $2.0bn; 88% conversion rate” → Nov-26 highlights “Strong cash generation provides flexibility for investment and returns to shareholders” with no rate; body shows “underlying operating cash flow conversion of 82.1%” (2025: 87.1%) and FCF conversion 79.7% (2025: 87.8%)",
+    "span": "FCF conversion 82.5% FY23, 85.0% FY24, 87.8% FY25 → 79.7% FY26; free cash flow up only 2.3%"
+   },
+   {
+    "sev": "grey",
+    "type": "Split withheld",
+    "text": "Profit guide bridge: FY26 guide included “around 2% profit growth from M&A (including Vermaat)” → FY27 guide only “driven by organic revenue growth around 7%2 and ongoing margin progression”, no M&A contribution given",
+    "span": "Acquisition spend expected to moderate; leverage guided to top end of 1-1.5x"
+   }
+  ]
  }
 }

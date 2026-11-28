@@ -1,6 +1,6 @@
 {
  "ticker": "TLW",
- "v": "2026-11-05.0561",
+ "v": "2026-11-28.c7c1",
  "ccy": "GBX",
  "src": "Yahoo TLW.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,18 @@
   [
    "2026-10-30",
    10.56
+  ],
+  [
+   "2026-11-06",
+   9.63
+  ],
+  [
+   "2026-11-13",
+   9.26
+  ],
+  [
+   "2026-11-20",
+   9.08
   ]
  ],
  "marks": [
@@ -1353,32 +1365,42 @@
    "s": 0,
    "q": "We have delivered outstanding operational performance in the first half of 2026 and expect production for the year to be at the top end of guidance.",
    "file": "20260928_TLW_Replacement-2026-Half-Year-Results.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -1,
+   "q": "Tullow’s full year 2026 free cash flow guidance is now $160-210 million (previously $170-250 million) at $70-100/bbl for the rest of the year.",
+   "file": "20261126_TLW_November-Trading-Update.md",
+   "gnote": "discounted: Ghana tax settlement ($112m upfront payment)"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-28",
-  "doc": "H1 R",
-  "file": "20260928_TLW_2026-Half-Year-Results.md",
-  "vs": "H1 R Aug-25 · H1 TU Aug-26 · back to H1 R Aug-24 · Q3 TU Nov-25 · FY R Apr-26",
+  "rns": "2026-11-26",
+  "doc": "Q3 TU",
+  "file": "20261126_TLW_November-Trading-Update.md",
+  "vs": "Q3 TU Nov-25 · H1 R Sep-26 · back to Nov-24",
   "lines": [
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Year-end net debt guide: Aug-25 “Year-end net debt guidance is unchanged at c.$1.1 billion with gearing of c.1.3x” → Sep-26 gives only the 30 June figure of $1.4 billion, no year-end guide",
-    "span": "Given at H1 R Aug-24, H1 R Aug-25 and Nov-25 → absent since the refinancing (Apr-26, Sep-26)"
+    "text": "Year-end net debt: Nov-24 “Year-end net debt is expected to be c.$1.4bn.”, Nov-25 “Year-end 2025 net debt guidance is c.$1.2 billion.” → Nov-26 no net debt figure or guide",
+    "span": "Given at Nov-24, Nov-25 November TUs → absent since the refinancing (Apr-26, Sep-26, Nov-26)"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Cost target: Aug-25 “targeted savings of c.$50 million over the next three years compared to 2024” (repeated Apr-26) → Sep-26 not mentioned; replaced by a one-year view: “Full year forecast administrative costs are expected to be lower than prior year at c.$32 million (FY25: $45 million).”",
-    "span": "Stated Aug-25, Nov-25, Feb-26, Apr-26 → first gap"
+    "type": "Next-year view dropped",
+    "text": "Nov-25 gave a “2026 key guidance metrics” table (production 34-42 kboepd, capex c.$200 million, pre-financing cash flow c.$70-100 million) → Nov-26 no 2027 guidance; only “look ahead to 2027 with confidence”",
+    "span": "Next-year table given once (Nov-25)"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Mid-year reserves now quantified: Aug-25 only expected “a material increase in gross 2P reserves” → Sep-26 “2P reserves2 increased to 121.7 mmboe”, reserves replacement over 380%",
-    "span": "No 2P figure in H1 R Aug-25"
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“outstanding production results meaning we now expect to exceed the upper end of our full-year guidance” beside free cash flow guidance cut to “$160-210 million (previously $170-250 million)”",
+    "span": "Cut driven by “the $112 million upfront cash payment under the Ghana tax settlement agreement”"
    }
   ]
  }

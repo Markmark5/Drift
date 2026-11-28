@@ -1,8 +1,8 @@
 {
  "ticker": "PRO",
- "v": "2026-10-21.305b",
+ "v": "2026-11-28.fbcc",
  "ccy": "GBX",
- "src": "Yahoo PRO.L weekly",
+ "src": "Yahoo PRO.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,26 @@
   [
    "2026-10-21",
    4.0
+  ],
+  [
+   "2026-10-23",
+   4.325
+  ],
+  [
+   "2026-10-30",
+   4.24
+  ],
+  [
+   "2026-11-06",
+   4.0
+  ],
+  [
+   "2026-11-13",
+   4.1
+  ],
+  [
+   "2026-11-20",
+   3.85
   ]
  ],
  "marks": [
@@ -1229,38 +1249,41 @@
    "s": -1,
    "q": "Underlying EBITDA performance has been profitable from May 2026, up by approximately 10% year-on-year, with average Underlying EBITDA in June and July annualising to around £9.0m - well on the way to deliver previous management guidance of between £9m and £12m.",
    "file": "20260908_PRO_Pure-play-marketplace-transformation-complete.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -1,
+   "q": "With this anticipated performance we believe it prudent to narrow our guidance range for FY27 underlying EBITDA year to between £9.0 million and £10.5 million.",
+   "file": "20261126_PRO_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-08",
-  "doc": "FY R",
-  "file": "20260908_PRO_Pure-play-marketplace-transformation-complete.md",
-  "vs": "FY R Oct-25 · Completion of Refinancing Jul-26 · back to FY R Apr-23/May-24",
+  "rns": "2026-11-26",
+  "doc": "H1 TU",
+  "file": "20261126_PRO_Trading-Update.md",
+  "vs": "FY R Sep-26 · H1 R Dec-25 (no H1 TU a year earlier) · YE-TU May-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “the Group is performing ahead of management expectations” → but “average Underlying EBITDA in June and July annualising to around £9.0m”, the floor of the £9m–£12m guide; gross profit only “in line with management expectation”",
-    "span": "Ahead-of-expectations claim rests on revenue; profit at bottom of range"
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Sep-26: “the Group is performing ahead of management expectations” → Nov-26: “Trading for H1 27 was in line with management expectations”, and the £9m–£12m range narrowed to “between £9.0 million and £10.5 million”",
+    "span": "Range midpoint £10.5m → £9.75m"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "FY R Oct-25: “Our medium-term target is to have 7,000 customers that have self-served.” and “over 7,000 active account customers” → FY R Sep-26: no self-serve target, customer count, ARPC or churn",
-    "span": "Customer KPIs given in FY R Oct-25 highlights → gone"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Net debt leverage: Oct-25 “IFRS16 leverage as per the Group's covenants at the period end was 2.3x (2023: 1.9x)” → Sep-26 “The Group has ceased reporting Net debt leverage in the current period”",
-    "span": "Reported at FY R May-24 and Oct-25; reason given: no leverage covenant"
+    "type": "New caution",
+    "text": "First H2 weighting: Nov-26 “with the Board expecting a second half weighting to revenue and profits”, beside “While we expect current market conditions to persist”",
+    "span": "Not in Dec-25, May-26 or Sep-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY R Oct-25 gave no numeric guide (removed Sep-24) → FY R Sep-26: “Management reiterate previous guidance with Underlying EBITDA expected to be between £9m and £12m for FY27.”",
-    "span": "Guide re-quantified May-26, held Jun-26 and Jul-26"
+    "text": "Consensus footnote back: Sep-26 FY R gave none → Nov-26 “current market consensus for the year ending 31 March 2027 to be revenue of £298.5m and underlying EBITDA of £9.5m”",
+    "span": "Last FY27 consensus May-26: “revenues of £375.8m and underlying EBITDA of £19.6m”"
    }
   ]
  }

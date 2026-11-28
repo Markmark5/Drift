@@ -1,6 +1,6 @@
 {
  "ticker": "MACF",
- "v": "2026-11-23.bdf9",
+ "v": "2026-11-28.3edd",
  "ccy": "GBX",
  "src": "Yahoo MACF.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1256,32 +1256,41 @@
    "s": 0,
    "q": "Trading is in line with market expectations for the full year to 31 December 2026.",
    "file": "20260827_MACF_Half-year-Report.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board anticipates the Group’s performance for the year ending 31 December 2026 will be in line with full year expectations1.",
+   "file": "20261126_MACF_Trading-update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-08-27",
-  "doc": "H1 R",
-  "file": "20260827_MACF_Half-year-Report.md",
-  "vs": "H1 R Aug-25 · AGM TU May-26 · FY R Feb-26",
+  "rns": "2026-11-26",
+  "doc": "Q3 TU",
+  "file": "20261126_MACF_Trading-update.md",
+  "vs": "TU Nov-25 · H1 R Aug-26 · back to Nov-24",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “Profit recovery programme progressing” beside adjusted profit before tax of £7.2m vs £7.9m in H1 2025 (−9%) and adjusted operating profit down 3% to £9.5m",
-    "span": "H1 Aug-25 → Aug-26"
-   },
-   {
     "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Chair: “restoring the Pitreavie business to profitability in the second quarter” → H1 table: “Pitreavie delivered an adjusted operating loss of £0.1m” (H1 2025: profit £0.5m)",
-    "span": "Aug-26"
+    "type": "Went quiet",
+    "text": "Pitreavie: Aug-26 “restoring the Pitreavie business to profitability in the second quarter” and a target to recover it “to over £2m per annum” → Nov-26 only “the Group continues to make progress with its profit recovery plans in Distribution and Pitreavie”, no Pitreavie result",
+    "span": "Target given once (Aug-26)"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "First numeric Pitreavie target: “The medium-term target is to recover the Pitreavie adjusted operating profit to over £2m per annum”",
-    "span": "Not given in Nov-25, Feb-26 or May-26"
+    "text": "Year-to-date figures: Nov-24 “Revenue year to date is 4% below the same period last year”, Nov-25 none → Nov-26 “Group revenue in the 10 months to 31 October 2026 is 4% ahead of the same period in 2025”, and profit ahead year on year",
+    "span": "November TU: Nov-24 down 4%, Nov-25 no figures, Nov-26 up 4%"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Consensus footnote widened: Nov-25 “Full year Adjusted Operating Profit market consensus £19.1m.” → Nov-26 “Market consensus full year revenue and adjusted operating profit, respectively, of £308.3m and £20.9m.”",
+    "span": "Revenue consensus added; footnote absent at May-26 and Aug-26"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "MARS",
- "v": "2026-10-27.e94a",
+ "v": "2026-11-28.1e67",
  "ccy": "GBX",
  "src": "Yahoo MARS.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-23",
    58.0
+  ],
+  [
+   "2026-10-30",
+   57.3
+  ],
+  [
+   "2026-11-06",
+   58.7
+  ],
+  [
+   "2026-11-13",
+   58.5
+  ],
+  [
+   "2026-11-20",
+   56.3
   ]
  ],
  "marks": [
@@ -1312,38 +1328,47 @@
    "s": 2,
    "q": "Underlying profit before tax expected to be above the top end of market expectations1, delivering a third consecutive year of significant profit growth.",
    "file": "20261013_MARS_Trading-Update-for-52-weeks-to-26-September-2026.md"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Although like-for-like sales are slightly down in the first few weeks of the new year, the business is strongly positioned for the all-important Christmas period, with bookings up 9% compared to the same stage last year.",
+   "file": "20261124_MARS_PRELIMINARY-RESULTS.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "YE-TU",
-  "file": "20261013_MARS_Trading-Update-for-52-weeks-to-26-September-2026.md",
-  "vs": "YE-TU Oct-25 · Q3 TU Jul-26 · H1 R May-26",
+  "rns": "2026-11-24",
+  "doc": "FY R",
+  "file": "20261124_MARS_PRELIMINARY-RESULTS.md",
+  "vs": "FY R Nov-25 · YE-TU Oct-26 · back to FY R Dec-23/Dec-24",
   "lines": [
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Jul-26: “The Board expects pre-IFRS16 leverage to be around 4x by the FY2026 Preliminary Results” → Oct-26 “supported further deleveraging to approximately 4.2x EBITDA”, presented as strong delivery",
-    "span": "“around 4.0x by year end” also guided at May-26"
+    "text": "Recurring free cash flow: Nov-25 “Recurring free cash flow of £53.2 million (2024: £43.6 million), ahead of £50 million Capital Markets Day (CMD) target” → Nov-26 “Recurring free cash flow was strong at £46.0 million (2025: £53.2 million)”, below the £50m CMD target, which is no longer mentioned",
+    "span": "Target beaten Nov-25; figure withheld at Oct-26 YE-TU; first miss now"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Oct-25: “Recurring free cash flow expected to be in excess of the Capital Markets Day target of £50 million” → Oct-26 “Another year of strong delivery of recurring free cash flow”, no figure",
-    "span": "“>£50m recurring free cash flow target” reiterated May-26"
+    "type": "Target dropped",
+    "text": "Leverage trigger for returns: Nov-25 “shareholder returns are expected to commence once leverage reduces below 4.0x” → Nov-26 £15m buyback at 4.2x: “Although leverage remains slightly above our target range, the Board believes a measured commencement of shareholder returns is appropriate.”",
+    "span": "Below-4.0x trigger replaced by a 3.0–4.0x target range"
    },
    {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Oct-25: “Like-for-like sales for the full year grew 1.6%, with growth continuing to outpace the total market.” → Oct-26 “Full-year like-for-like sales were 1.2% lower.”, no comparison with the market",
-    "span": "Outperformance vs market claimed Oct-24, Oct-25, Jan-26, May-26 → none Jul-26 or Oct-26"
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Costs and margin: Nov-25 “Cost pressures remain manageable within the context of our ongoing efficiency programme” → Nov-26 margin progression “with the pace of expansion naturally moderating”, and electricity costs “where the current wholesale markets are pushing up prices significantly”",
+    "span": "First moderation flag on the margin guide"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Oct-25 “ahead of market expectations” → Oct-26 “above the top end of market expectations” (range £76.1m–£83.2m, mean £78.4m)",
-    "span": "Second consecutive year-end beat"
+    "text": "FY R Nov-25 gave no FY26 expectations anchor (“LFL sales for the 8 weeks to 22 November are tracking in line with the prior year”) → Nov-26 FY27 “results expected to be in line with current market expectations”, with a consensus footnote of £86.8m PBT (range £83.4m–£91.8m)",
+    "span": "No market anchor in FY R Dec-23, Dec-24 or Nov-25"
    }
   ]
  }

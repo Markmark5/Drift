@@ -1,6 +1,6 @@
 {
  "ticker": "CRW",
- "v": "2026-11-13.cb0d",
+ "v": "2026-11-28.ec81",
  "ccy": "GBX",
  "src": "Yahoo CRW.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-06",
    1062.0
+  ],
+  [
+   "2026-11-13",
+   1060.0
+  ],
+  [
+   "2026-11-20",
+   1016.0
   ]
  ],
  "marks": [
@@ -1279,38 +1287,35 @@
    "s": -3,
    "q": "While the Board remains confident in the long-term outlook for the Group and the growth opportunities, it is taking a prudent view of its revenue expectations in FY27, resetting them to the equivalent of the Company’s Annual Recurring Revenue of c.$185m.",
    "file": "20260921_CRW_FY26-Final-Results.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board remains confident that the Group will deliver FY27 results in line with market expectations and return to growth in FY28.",
+   "file": "20261127_CRW_AGM-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-21",
-  "doc": "FY R",
-  "file": "20260921_CRW_FY26-Final-Results.md",
-  "vs": "FY R Sep-25 · Jul-26 YE-TU · back to Sep-24",
+  "rns": "2026-11-27",
+  "doc": "AGM",
+  "file": "20261127_CRW_AGM-Statement.md",
+  "vs": "AGM Nov-25 · FY R Sep-26",
   "lines": [
    {
-    "sev": "red",
+    "sev": "amber",
     "type": "Pushed out",
-    "text": "Growth timing: Sep-25 “confidence in continued growth acceleration in FY26” → Sep-26 FY27 revenue reset to ARR of c.$185m (FY26: $206.0m) and “a robust foundation for a return to growth in FY28”",
-    "span": "Jul-26 had deferred contracts “now expected to contribute during FY27”"
+    "text": "EBITDA margin: Sep-26 “an expectation that the Group’s overall EBITDA margin will be maintained in the medium term” → Nov-27 “exit FY27 in line with EBITDA guidance, and return to a 30% EBITDA margin in FY28”",
+    "span": "“Return to” implies FY27 below 30%; FY26 “maintenance of above 30% EBITDA margins”"
    },
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "ARR and NRR: Sep-25 “Annual Recurring Revenue2 grew 7% to $184.0m (FY24: $172.0m), with an increase in associated Net Revenue Retention3 to 107% (FY24: 98%)” → Sep-26 “ARR2 steady at $185m (FY25: $184m), with a NRR3 of 100% (FY25: 107%), providing a solid foundation for the business”",
-    "span": "ARR growth 7% → c.0.5%"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Cyber incident: “the full financial outcomes are yet to be quantified, including the impact of future customer engagement” and “Full remediation is anticipated to be a lengthy process spanning several financial periods.”",
-    "span": "First flagged 20 Jul 2026, post year end"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Sales: Sep-25 “Continued sales momentum, delivering another year of sequential sales increase” → Sep-26 “A robust sales performance, with annual value of sales at similar levels to the prior year.”; expansion sales 98% → 90% of new sales",
-    "span": "Sep-24, Sep-25 sequential increases → flat"
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Microsoft alliance: Nov-25 AGM “the alliance with Microsoft is progressing well, adding significant sales pipeline growth” (also Sep-26) → Nov-27 trading statement silent on the alliance and pipeline",
+    "span": "Only in the boilerplate company description"
    }
   ]
  }
