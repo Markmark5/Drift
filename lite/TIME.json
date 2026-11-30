@@ -1,6 +1,6 @@
 {
  "ticker": "TIME",
- "v": "2026-11-05.e0df",
+ "v": "2026-11-30.d631",
  "ccy": "GBX",
  "src": "Yahoo TIME.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,22 @@
   [
    "2026-10-30",
    58.9
+  ],
+  [
+   "2026-11-06",
+   58.9
+  ],
+  [
+   "2026-11-13",
+   58.9
+  ],
+  [
+   "2026-11-20",
+   58.9
+  ],
+  [
+   "2026-11-28",
+   58.9
   ]
  ],
  "marks": [
@@ -1410,35 +1426,10 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-05",
-  "doc": "FY R",
-  "file": "20261105_TIME_Final-Results.md",
-  "vs": "FY R Sep-25 · Q1 TU Sep-25 · YE-TU Jun-26 · offer Aug-26",
-  "lines": [
-   {
-    "sev": "red",
-    "type": "Next-year view dropped",
-    "text": "Sep-25: “The Board confirms that it continues to expect the Group's trading for the current financial year ending 31 May 2026 to be at least in line with market expectations.” → Nov-26 no view of FY2026/27 and no market anchor, only “we remain confident in the resilience of our business model”",
-    "span": "Given at FY R Sep-22, Sep-23, Sep-24, Sep-25 → first gap; inside the Bentley Park offer period"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Sep-25: “The Asset Finance division also had a successful year” → Nov-26: “The Asset Finance division had a more challenging year” and “Increasing insolvencies provided some challenging recovery situations that continue to be worked through, and we have adjusted our credit policy accordingly”",
-    "span": "Jun-26 TU said only “arrears and write-offs remained well controlled”; first flag"
-   },
-   {
-    "sev": "amber",
-    "type": "Skipped update",
-    "text": "Jun-26: “The Company will also provide an update in respect of trading in Q1 of 2026/27 at that time.” and Aug-26: “Time Finance expects to publish its audited annual results for the year ended 31 May 2026 on 23 September 2026.” → results came 5 Nov with no Q1 update",
-    "span": "Q1 TU issued with results Sep-23, Sep-24, Sep-25 → none in the folder for 2026/27; results six weeks later than guided"
-   },
-   {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "Jun-26 TU: “Gross lending-book up 15% to a record £250.9m at 31 May 2026 (31 May 2025: £217.4m)” and “Own-Book deal Origination up 26% to £122.0m (FY2024/25: £96.5)” → audited: “Lending book of £251.0m at 31 May 2026 (31 May 2025: £216.7m), an increase of 16%” and “Own-Book Deal Origination of £124.1m (FY2024/25: £96.6m), an increase of 29%”",
-    "span": "Comparator lowered, growth rates up one and three points"
-   }
-  ]
+  "rns": "2026-11-30",
+  "doc": "OPS",
+  "file": "20261130_TIME_Update-on-Scheme-Timetable.md",
+  "vs": "Update on Regulatory Conditions Nov-26 · Offer announcement Aug-26",
+  "lines": []
  }
 }

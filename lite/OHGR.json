@@ -1,8 +1,8 @@
 {
  "ticker": "OHGR",
- "v": "2026-10-26.dfaa",
+ "v": "2026-11-30.2592",
  "ccy": "GBX",
- "src": "AlphaVantage OHGR.LON weekly",
+ "src": "AlphaVantage OHGR.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -336,6 +336,26 @@
   [
    "2026-10-23",
    292.5
+  ],
+  [
+   "2026-10-30",
+   309.5
+  ],
+  [
+   "2026-11-06",
+   305.0
+  ],
+  [
+   "2026-11-13",
+   302.5
+  ],
+  [
+   "2026-11-20",
+   302.5
+  ],
+  [
+   "2026-11-28",
+   325.0
   ]
  ],
  "marks": [
@@ -428,37 +448,41 @@
    "s": -1,
    "q": "Although this additional activity is neither contracted nor guaranteed, the Board believes that significant waiting-list pressures continue to support the Board’s confidence in delivering growth in line with market expectations.",
    "file": "20261026_OHGR_Trading-Update.md"
+  },
+  {
+   "d": "2026-11-30",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Based on trading during the first half and a strong start to H2 27, the Group remains on track to deliver expected revenue growth and underlying EBITDA for FY 27, both in line with current market expectations1.",
+   "file": "20261130_OHGR_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-26",
-  "doc": "H1 TU",
-  "file": "20261026_OHGR_Trading-Update.md",
-  "vs": "H1 TU Oct-25 · back to Oct-23 · AGM Sep-26",
+  "rns": "2026-11-30",
+  "doc": "H1 R",
+  "file": "20261130_OHGR_Half-year-Financial-Report.md",
+  "vs": "H1 R Dec-25 · H1 TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Half-year cash: last year “cash at half year of £10.8 million (H1 25: £4.9 million)” → this year no cash figure in the update",
-    "span": "Given at Oct-23, Oct-24, Oct-25 → first gap in 3 years"
-   },
-   {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Surgical hub: Oct-25 “operation of the hub still expected by the end of 2026” → now “is expected to open in Spring 2027”",
-    "span": "Slip first shown Jul-26 / Sep-26; Jun-25 had late summer 2026"
+    "type": "Wording vs number",
+    "text": "Same headline as last year, “H1 27 Revenue and EBITDA significantly ahead of prior year”, but underlying EBITDA growth slowed to +13% (£1.33m vs £1.18m) from +23% at H1 26; gross profit +18% vs +35%; EBITDA margin 7.3% vs 7.6%",
+    "span": "H1 R Dec-25 → H1 R Nov-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Q4 NHS Trust work: Oct-25 “as in previous years, we anticipate an increase in NHS Trust referrals in H2” → now “Although this additional activity is neither contracted nor guaranteed”, plus NHSE abolition “may create some short-term disruption to local commissioning processes”",
-    "span": "Full-year in-line now leans on uncontracted Q4"
+    "text": "NHSE abolition risk now in the interim outlook: “could create some short-term disruption to local commissioning processes” (no impact seen yet); absent from the Dec-25 interim outlook",
+    "span": "First flagged Oct-26 TU; repeated Nov-26"
    },
    {
-    "sev": "grey",
-    "type": "Wording vs number",
-    "text": "H1 EBITDA: Oct-25 “H1 26 underlying EBITDA is expected to be significantly ahead of the prior year” → now “Underlying EBITDA for H1 27 is expected to be ahead of the £1.18 million reported for H1 FY26”, while the headline keeps “significantly ahead”"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New KPI “Annualised revenue per consultant” £446k vs £391k (+17%), not in the Dec-25 interim; consultant count 82 vs 88 at March 2026 after rationalisation",
+    "span": "First in Oct-26 TU; now in interim KPI table"
    }
   ]
  }

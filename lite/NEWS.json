@@ -1,6 +1,6 @@
 {
  "ticker": "NEWS",
- "v": "2026-11-18.e2e5",
+ "v": "2026-11-30.5b40",
  "ccy": "GBX",
  "src": "Yahoo NEWS.L weekly + ShareScope snapshots",
  "adj": [],
@@ -200,6 +200,14 @@
   [
    "2026-11-13",
    28.5
+  ],
+  [
+   "2026-11-20",
+   31.0
+  ],
+  [
+   "2026-11-28",
+   32.0
   ]
  ],
  "marks": [
@@ -275,26 +283,41 @@
    "s": 0,
    "q": "This growth has continued in 2026, and the Pathos board remains confident in the Company meeting the upgraded full year market expectations* and is very optimistic about the future.",
    "file": "20261002_NEWS_Pathos-FT's-Fastest-Growing-UK-Marketing-Company.md"
+  },
+  {
+   "d": "2026-11-30",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "The Board now expects revenue for FY2026 to be at least $16.5 million (10% ahead of current market expectations), adjusted EBITDA to be at least $4.5 million (13% ahead) and adjusted profit before tax to be at least $3.2 million (19% ahead)",
+   "file": "20261130_NEWS_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-16",
-  "doc": "OPS",
-  "file": "20261116_NEWS_Acquisition-of-Entrepreneurs-on-Fire-Podcast.md",
-  "vs": "OPS Oct-26 (FT ranking) · H1 R Sep-26 · OPS May/Aug-26",
+  "rns": "2026-11-30",
+  "doc": "YE-TU",
+  "file": "20261130_NEWS_Trading-Update.md",
+  "vs": "H1 R Sep-26 · H1 TU Jul-26 · YE-TU Feb-26 · Acquisition Nov-26",
   "lines": [
+   {
+    "sev": "amber",
+    "type": "Next-year view dropped",
+    "text": "Sep-26 H1 R: repeats run rate “tracking at over 75% of the current 2027 revenue market expectation” (FY27 revenue US$15.3m footnoted) → now no FY27 view, only technology “ahead of reaching General Availability in H1 2027”",
+    "span": "FY27 expectation was a Sep-26 highlight; FY26 guide of $16.5m now sits above it"
+   },
    {
     "sev": "grey",
     "type": "Went quiet",
-    "text": "Oct-26: “the Pathos board remains confident in the Company meeting the upgraded full year market expectations*” with footnote “Market expectations for FY26: Revenue of US$15.0 million and Adjusted EBITDA of US$4.0 million.” → Nov-26 acquisition RNS: no FY26 expectations statement or consensus footnote",
-    "span": "FY26 anchor carried in May-26, Jul-26, Aug-26, Sep-26, Oct-26 → first price-sensitive RNS without it"
+    "text": "Repeat customers: “Repeat customers represented 36% of H1 2026 revenue (H1 2025: 16%)” → no repeat-customer share in this update",
+    "span": "Given Jul-26 H1 TU and Sep-26 H1 R"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New guide on the deal: “The Acquisition is expected to be both earnings* and free cashflow enhancing in the first full year post Completion, prior to the delivery of any synergies.” plus target figures “revenue of c.US$1.1 million and net profit of c.US$0.8m” (FY25, unaudited)",
-    "span": "First acquisition since IPO (Dec-25)"
+    "text": "New guide lines: Oct-26 footnote “Revenue of US$15.0 million and Adjusted EBITDA of US$4.0 million” → now also “adjusted profit before tax to be at least $3.2 million (19% ahead)” and “year end cash balance to be at least $3.0 million (50% ahead)”",
+    "span": "First PBT and year-end cash guide; all four given as floors"
    }
   ]
  }

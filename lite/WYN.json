@@ -1,8 +1,8 @@
 {
  "ticker": "WYN",
- "v": "2026-10-21.a048",
+ "v": "2026-11-30.487e",
  "ccy": "GBX",
- "src": "Yahoo WYN.L weekly",
+ "src": "Yahoo WYN.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,30 @@
   [
    "2026-10-21",
    340.0
+  ],
+  [
+   "2026-10-23",
+   335.0
+  ],
+  [
+   "2026-10-30",
+   335.0
+  ],
+  [
+   "2026-11-06",
+   345.0
+  ],
+  [
+   "2026-11-13",
+   355.0
+  ],
+  [
+   "2026-11-20",
+   355.0
+  ],
+  [
+   "2026-11-28",
+   350.0
   ]
  ],
  "marks": [
@@ -1271,32 +1295,47 @@
    "s": 0,
    "q": "The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25.",
    "file": "20260629_WYN_Interim-Results.md"
+  },
+  {
+   "d": "2026-11-30",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 1,
+   "q": "The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m), representing an increase of approximately 12% year-on-year.",
+   "file": "20261130_WYN_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-06-29",
-  "doc": "H1 R",
-  "file": "20260629_WYN_Interim-Results.md",
-  "vs": "H1 R Jul-25 · back to Jun-24 · AGM Mar-26",
+  "rns": "2026-11-30",
+  "doc": "YE-TU",
+  "file": "20261130_WYN_Trading-Update.md",
+  "vs": "YE-TU Dec-25 · FY R Feb-26 · H1 R Jun-26 · Investment Aug-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Volumes: H1-25 “Manufactured feed volumes decreased by 6%” and “Grain trading volumes down 13%” (H1-24 “manufactured feed volumes 2.3% lower”) → now “Manufactured feed volumes were lower on a like-for-like basis” and “increased trading volumes”, no percentages",
-    "span": "Feed volume % given Jun-24, Jul-25 → first gap"
-   },
-   {
-    "sev": "amber",
     "type": "Wording vs number",
-    "text": "“Wynnstay has delivered a strong first half performance” beside flat revenue (£304.1m vs £304.9m) and Stores adjusted PBT down to £2.0m from £3.1m, with feed transfer pricing now on “a fully costed model” and the H1-25 segment figures shown unrestated",
-    "span": "H1 R Jul-25 → H1 R Jun-26"
+    "text": "Net cash: Dec-25 “net cash (pre IFRS 16 leases) of £26.4m (2024: £32.8m)” → now “The Group maintained a strong balance sheet, with year-end net cash before IFRS 16 lease liabilities of approximately £15m (2025: £25.7m).”",
+    "span": "Second annual fall; down c.42% year-on-year, put down to capex, working capital and the late-September urea shipment"
    },
    {
     "sev": "grey",
-    "type": "Demoted",
-    "text": "Segment revenue dropped from the highlights: H1-25 bullets gave “revenue lower at £160.5m” (Feed and Grain), “revenue up to £71.4m” (Arable) and “revenue up to £73.0m” (Stores) → H1-26 highlights give segment PBT only",
-    "span": "In highlights Jun-24, Jul-25 → not at Jun-26"
+    "type": "Went quiet",
+    "text": "Feed volumes: Dec-25 “Feed volumes were lower”; Feb-26 “Overall manufactured feed volumes declined by 6.5%” → now Feed & Grain gives no volume, only “a meaningful improvement in profitability”, while fertiliser volumes are quantified",
+    "span": "Given Dec-25 TU, Feb-26 FY R, Jun-26 H1 R"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Stores like-for-like sales: Dec-25 “Like-for-like retail sales were broadly unchanged.” → now no like-for-like figure; Stores described in words (“narrowing the year-on-year shortfall”)",
+    "span": "Given Dec-25 TU and Feb-26 FY R"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Next-year view: Dec-25 “Early trading in the new financial year is in line with the Board's expectations.” → now “expects to deliver further progress in FY27, in line with current market expectations.”",
+    "span": "FY27 anchored to market expectations, not the Board's"
    }
   ]
  }

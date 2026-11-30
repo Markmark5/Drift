@@ -1,6 +1,6 @@
 {
  "ticker": "EAH",
- "v": "2026-11-06.59d1",
+ "v": "2026-11-30.e362",
  "ccy": "GBX",
  "src": "Yahoo EAH.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,22 @@
   [
    "2026-10-30",
    95.5
+  ],
+  [
+   "2026-11-06",
+   95.0
+  ],
+  [
+   "2026-11-13",
+   83.5
+  ],
+  [
+   "2026-11-20",
+   83.0
+  ],
+  [
+   "2026-11-28",
+   74.0
   ]
  ],
  "marks": [
@@ -1269,38 +1285,41 @@
    "s": -2,
    "q": "Gross margins are however expected to continue to increase, which combined with continued cost discipline, is expected to mitigate the impact of lower revenues.  Accordingly, the Board expects that adjusted EBITDA will be broadly in line with market consensus1.",
    "file": "20261106_EAH_Trading-Update-and-Notice-of-Interim-Results.md"
+  },
+  {
+   "d": "2026-11-30",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "As with prior years, we expect performance for the year ending 31 March 2027 to be weighted to the second half, and we continue to expect adjusted EBITDA and earnings per share for the year to be broadly in line with current market expectations",
+   "file": "20261130_EAH_Results-for-the-six-months-ended-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-06",
-  "doc": "H1 TU",
-  "file": "20261106_EAH_Trading-Update-and-Notice-of-Interim-Results.md",
-  "vs": "H1 TU Sep-25 · FY R Jul-26 · back to Oct-24 · H1 R Dec-25 · YE-TU Mar-26",
+  "rns": "2026-11-30",
+  "doc": "H1 R",
+  "file": "20261130_EAH_Results-for-the-six-months-ended-30-September-2026.md",
+  "vs": "H1 R Dec-25 · TU Nov-26 · back to H1 R Nov-23, Nov-24",
   "lines": [
    {
     "sev": "red",
     "type": "Anchor softened",
-    "text": "Jul-26: “in-line with current market expectations for profitability” → now adjusted EBITDA “broadly in line with market consensus” (£8.5m), with “a shortfall in group revenue compared to market consensus” (£89.6m)",
-    "span": "Plain in line at Sep-25, Dec-25 and Jul-26 → first “broadly in line” in the 5-year file record"
-   },
-   {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "China/Japan revenue: Sep-25 “the China/Japan segment (greater than 40% growth)” → now “a significant reduction in revenues from its China and Japan geographical segment”, no H1 figure or percentage",
-    "span": "Dec-25 gave £12.1m; only an implied c.£4m now, from £33m group revenue and 6% growth excluding China"
+    "text": "H1 R Dec-25: FY results “in-line with current market expectations” with footnote “revenue of £83.8 million and adjusted EBITDA of £7.7 million” → H1 R Nov-26: “broadly in line with current market expectations” for EBITDA and EPS only; revenue consensus dropped from the footnote (TU Nov-26 still gave £89.6m)",
+    "span": "Revenue consensus footnoted at Nov-23, Nov-24, Dec-25, Nov-26 TU → first H1 R without it"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "North America: Sep-25 “North America (greater than 25% growth)”, Jul-26 “US revenue outperformance offsetting reduced revenue in China” → now no North America or US trading comment, only “a strong performance in other regions”",
-    "span": "Named in Oct-24, Sep-25, Mar-26, Jul-26 → first gap"
+    "text": "Revenue visibility: Dec-25 “86% (H1 2024: 82%) of the market consensus revenue for the year ending 31 March 2026 is covered by year-to-date revenue, order books and run rate” → Nov-26 no coverage figure",
+    "span": "Given at H1 R Nov-23 (94%), Nov-24 (82%), Dec-25 (86%) → first gap in 3 years"
    },
    {
     "sev": "grey",
-    "type": "Skipped update",
-    "text": "H1 update came 1 Oct in 2024 and on 25 Sep in 2025 “ahead of its Annual General Meeting” → no update in the folder this year until 6 Nov, though Jul-26 said the AGM “is currently anticipated to be held in September”",
-    "span": "Oct-24, Sep-25 → about five weeks later than the usual timing"
+    "type": "Restated",
+    "text": "EPS consensus: TU 6 Nov-26 “Market consensus for earnings per share is understood to be 3.30p” → H1 R 30 Nov-26 “£8.4 million and 4.3p respectively” (EBITDA consensus £8.5m → £8.4m)",
+    "span": "Same year FY27, 24 days apart"
    }
   ]
  }
