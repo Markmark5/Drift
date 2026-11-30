@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "tickers": [
     {
       "ticker": "STAF",
@@ -4787,18 +4787,18 @@
       "ticker": "WYN",
       "company": "Wynnstay Group",
       "kind": "ticker",
-      "direction": "watch",
-      "headline": "Profit up 11.7% on cost cuts, but gross profit barely grew, Stores profit fell by a third and the feed-volume number went unprinted.",
-      "trigger": "1 of 3 — Disclosure fired (Rank 3 feed volume gone qualitative, Jun-26); Numbers & guide and Language amber, not counted",
-      "alert": false,
-      "fired": 1,
+      "direction": "up",
+      "headline": "Raised to \"ahead\": FY26 profit c.£10.3m beats the £10.0m consensus, but feed volumes went unmentioned and net cash fell to £15m.",
+      "trigger": "3 of 3 lit — Numbers & guide green (in line → ahead, Nov-26), Language green (−2 → 0 → +2, Jun-26 · Nov-26), Disclosure red (feed volume qualitative then unmentioned, Jun-26 · Nov-26); 2-of-3 green-shoot alert",
+      "alert": true,
+      "fired": 3,
       "fired_of": 3,
-      "lights": "aar",
-      "rns_type": "H1 R",
-      "rns_date": "2026-06-29",
-      "build_date": "2026-09-24",
-      "spec_version": "5.6",
-      "next_test": "Early Dec 2026 — FY26 YE-TU: adjusted PBT above £9.25m, and the feed-volume and restated Stores figures reprinted",
+      "lights": "ggr",
+      "rns_type": "YE-TU",
+      "rns_date": "2026-11-30",
+      "build_date": "2026-11-30",
+      "spec_version": "5.8",
+      "next_test": "8 Feb 2027 — FY26 audited results: adjusted PBT holds c.£10.3m, and feed volume, Stores profit and the net-cash unwind reappear as figures",
       "url": "WYN.html",
       "grid": {
         "labels": [
@@ -4809,7 +4809,6 @@
           "R5"
         ],
         "periods": [
-          "H1 22",
           "H2 22",
           "H1 23",
           "H2 23",
@@ -4817,17 +4816,44 @@
           "H2 24",
           "H1 25",
           "H2 25",
-          "H1 26"
+          "H1 26",
+          "H2 26"
         ],
         "rows": [
-          "-rrrg--a-",
-          "-----ggrg",
-          "-arrggrra",
-          "-grrgrgrg",
-          "------gag"
+          "rrrg--a-a",
+          "----ggrga",
+          "arrggrra-",
+          "grrgrgrga",
+          "-----gaga"
         ],
-        "note": "Rank-by-rank half-year scores, right-anchored on H1 FY26 R (29 Jun 2026)"
-      }
+        "note": "Rank-by-rank half-year scores, right-anchored on the FY26 YE-TU (30 Nov 2026)"
+      },
+      "prev": {
+        "direction": "watch",
+        "fired": 1,
+        "lights": "aar",
+        "rns_date": "2026-06-29",
+        "rns_type": "H1 R"
+      },
+      "trend": {
+        "mode": "growth",
+        "cells": "--a",
+        "rows": [
+          {
+            "m": "REV",
+            "gap": null
+          },
+          {
+            "m": "EBITDA",
+            "gap": null
+          },
+          {
+            "m": "PBT",
+            "gap": 1.3
+          }
+        ]
+      },
+      "chart": "charts/WYN.json?v=2026-11-30.0283"
     },
     {
       "ticker": "BBY",

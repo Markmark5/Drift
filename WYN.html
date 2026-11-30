@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WYN · Wynnstay Group — Longitudinal Drift Tracker</title>
 <style>
@@ -36,7 +35,7 @@ code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px}
 table.grid{table-layout:fixed; width:100%; min-width:1000px; border-collapse:collapse; font-size:12.5px}
 table.grid th, table.grid td{border:1px solid var(--line); text-align:center; padding:7px 4px; vertical-align:top}
 table.grid col.lab{width:190px}
-table.grid col.per{width:calc((100% - 190px)/9)} /* {N} = period column count */
+table.grid col.per{width:calc((100% - 190px)/10)} /* {N} = period column count */
 .yband{background:#efedE7; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; font-weight:700}
 th.phead{cursor:pointer; user-select:none; font-size:11.5px; background:var(--paper)}
 th.phead:hover{background:#eceae4}
@@ -231,55 +230,92 @@ table.dr td small{display:block;font-size:9.5px;color:var(--mute)}
 .cstrip .cc.bs{outline:2px solid #16150f;outline-offset:1px}
 .cstrip .ph{font-size:8.5px;color:var(--mute);text-align:center}
 pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1px solid var(--line);padding:9px;border-radius:6px;font-size:11px;user-select:all}
+
+/* §3 price overlay panel (display only) */
+.ovl{border:1px solid var(--line);border-radius:10px;max-width:1100px;margin:16px 0 0;background:#fff;overflow:hidden}
+.ovlh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);font-weight:700;font-size:13.5px}
+.ovlh .lg{font-weight:400;font-size:11.5px;color:var(--mute)}
+.ovlc{padding:8px 10px}
+.ovlcap{padding:8px 14px 11px;font-size:11px;color:var(--mute);border-top:1px solid var(--line);background:#fafafa}
 </style></head><body>
-<div class="card watch">
+<div class="card up">
  <div class="rail">
  <div class="badge">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"
-  stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="12" x2="22" y2="12"/></svg>
+  stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
  </div>
- <div class="raillab">Stable — watch</div>
+ <div class="raillab">Turning up</div>
  <div class="railgap"></div>
  <div class="railtkr">WYN</div>
  <div class="railco">Wynnstay Group</div>
  <div class="railgap"></div>
  </div>
  <div class="cbody">
- <h1 class="chead">Profit up 11.7% on cost cuts, but gross profit barely grew, Stores profit fell by a third and the feed-volume number went unprinted.</h1>
+ <h1 class="chead">Raised to "ahead": FY26 profit c.£10.3m beats the £10.0m consensus, but feed volumes went unmentioned and net cash fell to £15m.</h1>
  <div class="pills">
- <span class="pill">Interim Results · 29 Jun 2026</span>
+ <span class="pill">Year-end Trading Update · 30 Nov 2026</span>
  <span class="pill">FY-end 31 Oct</span>
  <span class="dot">·</span>
- <span class="pill">B/S: Net cash £10.9m</span>
+ <span class="pill">B/S: Net cash c.£15m</span>
  </div>
  <div class="lights">
- <div class="lamp amb">
-  <div class="ldate">Feb-26 · Jun-26</div>
-  <div class="bulb b-a"></div>
+ <div class="lamp">
+  <div class="ldate">Nov-26</div>
+  <div class="bulb b-g"></div>
   <div class="lname">Numbers &amp; guide</div>
-  <div class="lreason">Margin up on cost cuts; Stores −36% unscorable after repricing</div>
- </div>
- <div class="lamp amb">
-  <div class="ldate">Mar-26</div>
-  <div class="bulb b-a"></div>
-  <div class="lname">Language</div>
-  <div class="lreason">AGM flagged second-half fertiliser hit; interims back to market anchor</div>
+  <div class="lreason">Interims' "in line" raised to "ahead"; c.£10.3m vs £10.0m</div>
  </div>
  <div class="lamp">
-  <div class="ldate">Jun-26</div>
+  <div class="ldate">Jun-26 · Nov-26</div>
+  <div class="bulb b-g"></div>
+  <div class="lname">Language</div>
+  <div class="lreason">Score rose −2, 0, +2 across three prints</div>
+ </div>
+ <div class="lamp">
+  <div class="ldate">Jun-26 · Nov-26</div>
   <div class="bulb b-r"></div>
   <div class="lname">Disclosure</div>
-  <div class="lreason">Feed volume unquantified after nine straight printed results</div>
+  <div class="lreason">Feed volume unquantified at interims, unmentioned at year-end update</div>
  </div>
- <div class="tally"><b>1/3</b><span>FIRED</span></div>
+ <div class="tally"><b>3/3</b><span>FIRED</span></div>
  <div class="bstrip" style="flex-basis:100%">
  <div class="bsweep">
   <div class="bbulb b-g"></div>
-  <div><div class="t">Clean · net cash</div>
+  <div><div class="t">Clean · net cash c.£15m</div>
   <div class="s">Sweep sits outside the 2-of-3 count</div></div>
  </div>
- <div class="tw"><div class="plab">Trend watch · H1% vs 3yr% · no consensus data</div>
-  <div class="dset"><div class="dtrend" style="text-align:left">Forecast block dated 24 Sep 2026 — 87 days after the RNS, outside the 14-day window.</div></div></div>
+ <div class="tw"><div class="plab">TREND WATCH · FY27 FC (NOV-26) VS H2 (Y-ON-Y) GROWTH</div>
+ <div class="dset">
+ <div class="dcell"><div class="dnm">REVENUE</div>
+ <svg width="50" height="50" viewBox="0 0 42 42">
+ <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
+ <line x1="21" y1="2.5" x2="21" y2="7" stroke="#8d8981" stroke-width="1"/>
+ </svg>
+ <div class="dfig" style="color:#6d6a62">n/a</div>
+ <div class="dtrend">not in update</div><div class="dfc"></div></div>
+ <div class="dcell"><div class="dnm">EBITDA</div>
+ <svg width="50" height="50" viewBox="0 0 42 42">
+ <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
+ <line x1="21" y1="2.5" x2="21" y2="7" stroke="#8d8981" stroke-width="1"/>
+ </svg>
+ <div class="dfig" style="color:#6d6a62">n/a</div>
+ <div class="dtrend">company doesn't print</div><div class="dfc"></div></div>
+ <div class="dcell"><div class="dnm">PBT</div>
+ <svg width="50" height="50" viewBox="0 0 42 42">
+ <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
+ <circle cx="21" cy="21" r="15.915" fill="none" stroke="#d9c62f" stroke-width="5"
+ stroke-dasharray="5 100" transform="rotate(-90 21 21)" stroke-linecap="round"/>
+ <line x1="21" y1="2.5" x2="21" y2="7" stroke="#8d8981" stroke-width="1"/>
+ </svg>
+ <div class="dfig" style="color:#e8d44a">+1.3pp</div>
+ <div class="dtrend">+11.7% → <b>+11.0%</b></div><div class="dfc">fc +9.7%</div></div>
+ </div></div>
+ </div>
+ <div class="mvrow" style="flex-basis:100%">
+ <span class="mvlab">Since last RNS</span>
+ <span class="mvval"><span class="was">Stable — watch · 1/3</span>
+ <span class="mvarw up">→</span> Turning up · 3/3</span>
+ <span class="mvsince">measured from H1 R · 2026-06-29</span>
  </div>
  </div>
  <details class="guide">
@@ -294,16 +330,16 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
  </div>
  </details>
  <div class="boxes">
- <div class="box"><div class="lb">Current state</div><div class="hl2">In line</div>
- <p>FY26 is guided in line with market expectations and above FY25. H2 needs only £3.2m of adjusted PBT against £3.8m last year to deliver it.</p></div>
+ <div class="box"><div class="lb">Current state</div><div class="hl2">Ahead</div>
+ <p>FY26 adjusted PBT c.£10.3m against £10.0m consensus and £9.2m last year. FY27 is guided in line with consensus, which needs about +10%.</p></div>
  <div class="box"><div class="lb">Warning you get</div><div class="hl2">One half</div>
- <p>Stores profit turned down a half before group profit and ten months before the Nov-23 miss. It now reads −36%, but the new internal pricing blocks the score.</p></div>
- <div class="box"><div class="lb">Argues against</div><div class="hl2">Easy bar</div>
- <p>Genesis savings are real: adjusted PBT up 11.7% and net cash up. A 16% H2 fall would still meet the promise.</p></div>
- <div class="box"><div class="lb">Next test</div><div class="hl2">Early Dec 2026</div>
- <p>The FY26 year-end trading update, expected around 1 Dec 2026. Does FY26 adjusted PBT clear £9.25m, and do the feed-volume and restated Stores figures reappear?</p></div>
+ <p>Stores led the FY23 turn by a half. Its H1 FY26 fall was blurred by new internal pricing; H2 "narrowed the shortfall", unquantified.</p></div>
+ <div class="box"><div class="lb">Argues against</div><div class="hl2">Same pace</div>
+ <p>H2 growth of c.+11% matches H1's +11.7%: steady, not accelerating. Net cash fell £10.7m, and feed volumes went unmentioned.</p></div>
+ <div class="box"><div class="lb">Next test</div><div class="hl2">8 Feb 2027</div>
+ <p>FY26 audited results: does adjusted PBT hold c.£10.3m, and do feed volume, Stores profit and the net-cash unwind reappear as figures?</p></div>
  </div>
- <ul class="cbul"><li>At the FY23 turn, the Stores business slipped at H2 FY22 while guidance was still being raised, and group profit followed a half later. This fall is larger, but it is tangled with transfer pricing the company hasn't sized.</li><li>The H1 gain came from cost and a modest March fertiliser windfall, not activity — the bridge shows the mills and mixer adding £1.74m while the shops gave back £1.11m. The AGM warned H2 must rebuild stock at higher prices.</li><li>What flips it: a quantified feed decline plus a restated Stores fall at the next results fires 2-of-3 toward TURNING DOWN. H2 PBT above £3.8m with volumes printed again argues up.</li></ul>
+ <ul class="cbul"><li>At the FY23 turn, Stores moved a half before the group. An H2 Stores figure up year-on-year at FY R would confirm this turn from the lead metric itself.</li><li>FY R has printed feed volume every year. A figure in February clears the red lamp; a third miss makes silence the habit.</li><li>What flips it: "broadly in line" at the FY R or the March AGM, or net cash not recovering by the interims, pulls the call back to watch.</li></ul>
  </div>
 </div>
 <h2 class="sec">§1 · Metric ledger</h2>
@@ -313,7 +349,7 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
 <tr><td>3</td><td>Manufactured feed volume</td><td>Tonnes of animal feed milled, as a stated % change</td><td>Company-stated YoY %, scored on the pp move</td><td>REDUCED-GRAIN H1/FY (operator-confirmed) · ±2.0pp</td><td>LEAD (conflict)</td><td>Negative ahead of the Nov-23 and Oct-24 cuts (about four months each); fell straight through the upturn. Rests on stated, rounded rates</td></tr>
 <tr><td>4</td><td>Adjusted PBT</td><td>The guided line</td><td>APM, £000, same-basis pairs only</td><td>H1/H2† · YoY, Δrate · ±2.0pp · abs 1,240</td><td>CONFIRM</td><td>The guided line itself; carries the parent-vs-sub-period check</td></tr>
 <tr><td>5</td><td>Arable segment profit</td><td>Fertiliser blending and seed — the Glasson swing factor</td><td>Segment adjusted PBT, £000</td><td>H1/H2† · YoY, Δrate · ±5.0pp · abs 190</td><td>CONFIRM</td><td>Coincident at the FY25 turns; carries the named Middle East fertiliser risk</td></tr></table>
-<p><b>Turn inventory.</b> T1 Nov-21 RAISE · T2 May-22 RAISE · T3 Sep-22 RAISE · T4 Nov-22 RAISE · T5 Jul-23 first decline + qualified guide (CUT) · T6 Nov-23 CUT, first miss · T7 Jan-24 CUT (FY24 improvement guide withdrawn) · T8 Oct-24 CUT · T9 Jul-25 first rise · T10 Dec-25 RAISE.</p>
+<p><b>Turn inventory.</b> T1 Nov-21 RAISE · T2 May-22 RAISE · T3 Sep-22 RAISE · T4 Nov-22 RAISE · T5 Jul-23 first decline + qualified guide (CUT) · T6 Nov-23 CUT, first miss · T7 Jan-24 CUT (FY24 improvement guide withdrawn) · T8 Oct-24 CUT · T9 Jul-25 first rise · T10 Dec-25 RAISE · <b>T11 Nov-26 RAISE</b> ("in line" → "ahead", c.£10.3m vs £10.0m).</p>
 <table class="wk"><tr><th>Metric</th><th>T5 Jul-23</th><th>T6 Nov-23</th><th>T8 Oct-24</th><th>T9 Jul-25 ↑</th><th>T10 Dec-25 ↑</th></tr>
 <tr><td>R1 Stores/SAM</td><td>LED (H2 FY22 −1.6%, Δ −27.4pp)</td><td>LED</td><td>COINCIDENT (decline easing)</td><td>COINCIDENT</td><td>COINCIDENT</td></tr>
 <tr><td>R2 Gross profit</td><td>COINCIDENT</td><td>COINCIDENT</td><td>COINCIDENT</td><td>LED (H2 FY24 +3.3%)</td><td>COINCIDENT</td></tr>
@@ -321,45 +357,45 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
 <tr><td>R4 Adjusted PBT</td><td colspan="5">Guided line — H1 prints preceded the Nov-23 and Oct-24 cuts by about four months</td></tr>
 <tr><td>R5 Arable</td><td colspan="3">New segment — no data</td><td>COINCIDENT</td><td>COINCIDENT</td></tr>
 <tr><td><i>Rejected:</i> revenue · Agriculture/F&amp;G · grain volume · net cash · JV share · fertiliser volume</td><td colspan="5">Each misled at one or more turns; all carried as WATCH rows in §4</td></tr></table>
-<p><b>Note.</b> The ledger is calibrated on two down-turns and one up-turn; every lead metric so far has warned about falls better than it has signalled recoveries.</p></div></details>
+<p><b>Note.</b> The ledger is calibrated on two down-turns and one up-turn; every lead metric so far has warned about falls better than it has signalled recoveries.</p><p><b>Ledger review — T11 (Nov-26 RAISE).</b> R1 Stores: H2 qualitative ("narrowing the year-on-year shortfall") — verdict pending FY R. R2 Gross profit: margin improvement stated, no figure. R3 Feed volume: silent. R4 Adjusted PBT: coincident (H2 c.+11.0%◊ against H1 +11.7%). R5 Arable: coincident ("profits increased"). No rank change proposed; the measured lead stays one half (Stores, FY23 turn) until FY R prints the H2 figures.</p></div></details>
 <h2 class="sec">§2 · The five metrics, half by half</h2>
-<div class="gridwrap"><table class="grid" id="grid2"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><tr><th class="lab yband"></th><th class="yband" colspan="2">FY22</th><th class="yband" colspan="2">FY23</th><th class="yband" colspan="2">FY24</th><th class="yband" colspan="2">FY25</th><th class="yband" colspan="1">FY26</th></tr><tr><th class="lab phead" style="cursor:default">Rank / period</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead bs-col" data-p="H1">⭐ H1 R · Jun-26</th></tr>
-<tr class="secbar"><td colspan="10">Rank 1 — Stores segment profit (SAM → Depots → Stores) £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr>
-<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">4,276 (+25.8%)</span><span class="delta">—</span></td><td><span class="val">3,663† <span class="neg">(−1.6%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,444 <span class="neg">(−19.5%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">2,657† <span class="neg">(−27.5%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,307 <span class="neg">(−4.0%)</span></span><span class="delta">🟢↗</span></td><td><span class="val">2,563†ʳ</span><span class="delta">basis break</span></td><td><span class="val">3,075 (+3.9%)</span><span class="delta">—</span></td><td><span class="val">2,631† (+2.7%)</span><span class="delta">🟡→</span></td><td class="bs-col"><span class="val">1,970ʳ</span><span class="delta">basis break (raw −35.9%)</span></td></tr>
-<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">7,939</span><span class="anote">+11.5%</span></td><td colspan="2"><span class="aval">6,101</span><span class="anote">−23.2%</span></td><td colspan="2"><span class="aval">5,524ʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">5,706</span><span class="anote">+3.3%</span></td><td colspan="1"></td></tr>
-<tr class="secbar"><td colspan="10">Rank 2 — Gross profit £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr>
-<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">41,262 (+23.9%)</span><span class="delta">—</span></td><td><span class="val">49,544†ʳ</span><span class="delta">basis break (+43.2% on mixed H1/FY classification)</span></td><td><span class="val">41,728ʳ <span class="neg">(−3.2%)</span></span><span class="delta">—</span></td><td><span class="val">37,320†ʳ</span><span class="delta">basis break</span></td><td><span class="val">39,238ʳ <span class="neg">(−3.7%)</span></span><span class="delta">—</span></td><td><span class="val">39,971†ʳ (+3.3%)</span><span class="delta">🟢↗</span></td><td><span class="val">42,007 (+7.1%)</span><span class="delta">🟢↗</span></td><td><span class="val">38,528† <span class="neg">(−3.6%)</span></span><span class="delta">🔴↘</span></td><td class="bs-col"><span class="val">42,328 (+0.8%)</span><span class="delta">🟢↗</span></td></tr>
-<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">90,806</span><span class="anote">+33.7%</span></td><td colspan="2"><span class="aval">79,869ʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">79,209</span><span class="anote">−0.8%</span></td><td colspan="2"><span class="aval">80,535</span><span class="anote">+1.7%</span></td><td colspan="1"></td></tr>
-<tr class="secbar"><td colspan="10">Rank 3 — Manufactured feed volume ⚠ H1/FY grain (B.2a) % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td></tr>
-<tr class="vrow"><td class="lab">% · change vs same period last year</td><td><span class="val">+3.25%</span><span class="delta">—</span></td><td><span class="val">FY +6%◊ʳ</span><span class="delta">🟡→</span></td><td><span class="val">−7% LFL</span><span class="delta">🔴↘</span></td><td><span class="val">FY −5.3%ʳ</span><span class="delta">🔴↘</span></td><td><span class="val">−2.3%</span><span class="delta">🟢↗</span></td><td><span class="val">FY −2.7%</span><span class="delta">🟢↗</span></td><td><span class="val">−6%</span><span class="delta">🔴↘</span></td><td><span class="val">FY −6.5%</span><span class="delta">🔴↘</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr>
-<tr class="secbar"><td colspan="10">Rank 4 — Adjusted PBT (the guided line) £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr>
-<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">10,213 (+84.8%)</span><span class="delta">—</span></td><td><span class="val">12,399† (+109.7%)</span><span class="delta">🟢↗</span></td><td><span class="val">5,247 <span class="neg">(−48.6%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,989† <span class="neg">(−67.8%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,838ʳ <span class="neg">(−19.9%)</span></span><span class="delta">🟢↗</span></td><td><span class="val">3,778†ʳ <span class="neg">(−32.0%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">5,412 (+41.0%)</span><span class="delta">🟢↗</span></td><td><span class="val">3,834† (+1.5%)</span><span class="delta">🔴↘</span></td><td class="bs-col"><span class="val">6,046 (+11.7%)</span><span class="delta">🟢↗</span></td></tr>
-<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">22,612</span><span class="anote">+97.7%</span></td><td colspan="2"><span class="aval">9,236</span><span class="anote">−59.2%</span></td><td colspan="2"><span class="aval">7,616</span><span class="anote">−25.8%</span></td><td colspan="2"><span class="aval">9,246</span><span class="anote">+21.4%</span></td><td colspan="1"></td></tr>
-<tr class="secbar"><td colspan="10">Rank 5 — Arable segment profit £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr>
-<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">441</span><span class="delta">—</span></td><td><span class="val">969†</span><span class="delta">—</span></td><td><span class="val">1,429‡</span><span class="delta">+988 🟢↗</span></td><td><span class="val">844†‡</span><span class="delta">−125 🟡→</span></td><td class="bs-col"><span class="val">1,904 (+33.2%)</span><span class="delta">🟢↗</span></td></tr>
-<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"></td><td colspan="2"></td><td colspan="2"><span class="aval">1,410</span><span class="anote">+79.4%</span></td><td colspan="2"><span class="aval">2,273</span><span class="anote">+61.2%</span></td><td colspan="1"></td></tr></table></div>
+<div class="gridwrap"><table class="grid" id="grid2"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><tr><th class="lab yband"></th><th class="yband" colspan="2">FY22</th><th class="yband" colspan="2">FY23</th><th class="yband" colspan="2">FY24</th><th class="yband" colspan="2">FY25</th><th class="yband" colspan="2">FY26</th></tr><tr><th class="lab phead" style="cursor:default">Rank / period</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead bs-col" data-p="H2">⭐ YE-TU · Nov-26</th></tr>
+<tr class="secbar"><td colspan="11">Rank 1 — Stores segment profit (SAM → Depots → Stores) £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr>
+<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">4,276 (+25.8%)</span><span class="delta">—</span></td><td><span class="val">3,663† <span class="neg">(−1.6%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,444 <span class="neg">(−19.5%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">2,657† <span class="neg">(−27.5%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,307 <span class="neg">(−4.0%)</span></span><span class="delta">🟢↗</span></td><td><span class="val">2,563†ʳ</span><span class="delta">basis break</span></td><td><span class="val">3,075 (+3.9%)</span><span class="delta">—</span></td><td><span class="val">2,631† (+2.7%)</span><span class="delta">🟡→</span></td><td><span class="val">1,970ʳ</span><span class="delta">basis break (raw −35.9%)</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr>
+<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">7,939</span><span class="anote">+11.5%</span></td><td colspan="2"><span class="aval">6,101</span><span class="anote">−23.2%</span></td><td colspan="2"><span class="aval">5,524ʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">5,706</span><span class="anote">+3.3%</span></td><td colspan="2"></td></tr>
+<tr class="secbar"><td colspan="11">Rank 2 — Gross profit £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr>
+<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">41,262 (+23.9%)</span><span class="delta">—</span></td><td><span class="val">49,544†ʳ</span><span class="delta">basis break (+43.2% on mixed H1/FY classification)</span></td><td><span class="val">41,728ʳ <span class="neg">(−3.2%)</span></span><span class="delta">—</span></td><td><span class="val">37,320†ʳ</span><span class="delta">basis break</span></td><td><span class="val">39,238ʳ <span class="neg">(−3.7%)</span></span><span class="delta">—</span></td><td><span class="val">39,971†ʳ (+3.3%)</span><span class="delta">🟢↗</span></td><td><span class="val">42,007 (+7.1%)</span><span class="delta">🟢↗</span></td><td><span class="val">38,528† <span class="neg">(−3.6%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">42,328 (+0.8%)</span><span class="delta">🟢↗</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr>
+<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">90,806</span><span class="anote">+33.7%</span></td><td colspan="2"><span class="aval">79,869ʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">79,209</span><span class="anote">−0.8%</span></td><td colspan="2"><span class="aval">80,535</span><span class="anote">+1.7%</span></td><td colspan="2"></td></tr>
+<tr class="secbar"><td colspan="11">Rank 3 — Manufactured feed volume ⚠ H1/FY grain (B.2a) % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td></tr>
+<tr class="vrow"><td class="lab">% · change vs same period last year</td><td><span class="val">+3.25%</span><span class="delta">—</span></td><td><span class="val">FY +6%◊ʳ</span><span class="delta">🟡→</span></td><td><span class="val">−7% LFL</span><span class="delta">🔴↘</span></td><td><span class="val">FY −5.3%ʳ</span><span class="delta">🔴↘</span></td><td><span class="val">−2.3%</span><span class="delta">🟢↗</span></td><td><span class="val">FY −2.7%</span><span class="delta">🟢↗</span></td><td><span class="val">−6%</span><span class="delta">🔴↘</span></td><td><span class="val">FY −6.5%</span><span class="delta">🔴↘</span></td><td><span class="val">🟡</span><span class="delta">qualitative</span></td><td class="bs-col"><span class="val">—</span><span class="delta">FY figure due at FY R</span></td></tr>
+<tr class="secbar"><td colspan="11">Rank 4 — Adjusted PBT (the guided line) £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr>
+<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">10,213 (+84.8%)</span><span class="delta">—</span></td><td><span class="val">12,399† (+109.7%)</span><span class="delta">🟢↗</span></td><td><span class="val">5,247 <span class="neg">(−48.6%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,989† <span class="neg">(−67.8%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">3,838ʳ <span class="neg">(−19.9%)</span></span><span class="delta">🟢↗</span></td><td><span class="val">3,778†ʳ <span class="neg">(−32.0%)</span></span><span class="delta">🔴↘</span></td><td><span class="val">5,412 (+41.0%)</span><span class="delta">🟢↗</span></td><td><span class="val">3,834† (+1.5%)</span><span class="delta">🔴↘</span></td><td><span class="val">6,046 (+11.7%)</span><span class="delta">🟢↗</span></td><td class="bs-col"><span class="val">4,254†◊ (+11.0%)</span><span class="delta">🟡→</span></td></tr>
+<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">22,612</span><span class="anote">+97.7%</span></td><td colspan="2"><span class="aval">9,236</span><span class="anote">−59.2%</span></td><td colspan="2"><span class="aval">7,616</span><span class="anote">−25.8%</span></td><td colspan="2"><span class="aval">9,246</span><span class="anote">+21.4%</span></td><td colspan="2"><span class="aval">c.10,300◊</span><span class="anote">+11.4%</span></td></tr>
+<tr class="secbar"><td colspan="11">Rank 5 — Arable segment profit £000 <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr>
+<tr class="vrow"><td class="lab">£000 · vs same period last year</td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">—</span><span class="delta">segment not reported</span></td><td><span class="val">441</span><span class="delta">—</span></td><td><span class="val">969†</span><span class="delta">—</span></td><td><span class="val">1,429‡</span><span class="delta">+988 🟢↗</span></td><td><span class="val">844†‡</span><span class="delta">−125 🟡→</span></td><td><span class="val">1,904 (+33.2%)</span><span class="delta">🟢↗</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr>
+<tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"></td><td colspan="2"></td><td colspan="2"><span class="aval">1,410</span><span class="anote">+79.4%</span></td><td colspan="2"><span class="aval">2,273</span><span class="anote">+61.2%</span></td><td colspan="2"></td></tr></table></div>
 <details class="top"><summary>§2 workings</summary><div class="dbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary><div class="dbody"><div class="cstrip"><span></span><span class="ph">H1 22</span><span class="ph">H2 22</span><span class="ph">H1 23</span><span class="ph">H2 23</span><span class="ph">H1 24</span><span class="ph">H2 24</span><span class="ph">H1 25</span><span class="ph">H2 25</span><span class="ph">H1 26</span><span class="cl">R1</span><span class="cc "></span><span class="cc r"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc "></span><span class="cc "></span><span class="cc a"></span><span class="cc  bs"></span><span class="cl">R2</span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc g"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g bs"></span><span class="cl">R3</span><span class="cc "></span><span class="cc a"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc g"></span><span class="cc r"></span><span class="cc r"></span><span class="cc a bs"></span><span class="cl">R4</span><span class="cc "></span><span class="cc g"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g bs"></span><span class="cl">R5</span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc g"></span><span class="cc a"></span><span class="cc g bs"></span></div><pre class="json">{
+<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary><div class="dbody"><div class="cstrip"><span></span><span class="ph">H2 22</span><span class="ph">H1 23</span><span class="ph">H2 23</span><span class="ph">H1 24</span><span class="ph">H2 24</span><span class="ph">H1 25</span><span class="ph">H2 25</span><span class="ph">H1 26</span><span class="ph">H2 26</span><span class="cl">R1</span><span class="cc r"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc "></span><span class="cc "></span><span class="cc a"></span><span class="cc "></span><span class="cc a bs"></span><span class="cl">R2</span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc g"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g"></span><span class="cc a bs"></span><span class="cl">R3</span><span class="cc a"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc g"></span><span class="cc r"></span><span class="cc r"></span><span class="cc a"></span><span class="cc  bs"></span><span class="cl">R4</span><span class="cc g"></span><span class="cc r"></span><span class="cc r"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g"></span><span class="cc r"></span><span class="cc g"></span><span class="cc a bs"></span><span class="cl">R5</span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc "></span><span class="cc g"></span><span class="cc a"></span><span class="cc g"></span><span class="cc a bs"></span></div><pre class="json">{
  "ticker": "WYN",
  "company": "Wynnstay Group",
  "kind": "ticker",
- "direction": "watch",
- "headline": "Profit up 11.7% on cost cuts, but gross profit barely grew, Stores profit fell by a third and the feed-volume number went unprinted.",
- "trigger": "1 of 3 — Disclosure fired (Rank 3 feed volume gone qualitative, Jun-26); Numbers & guide and Language amber, not counted",
- "alert": false,
- "fired": 1,
+ "direction": "up",
+ "headline": "Raised to \"ahead\": FY26 profit c.£10.3m beats the £10.0m consensus, but feed volumes went unmentioned and net cash fell to £15m.",
+ "trigger": "3 of 3 lit — Numbers &amp; guide green (in line → ahead, Nov-26), Language green (−2 → 0 → +2, Jun-26 · Nov-26), Disclosure red (feed volume qualitative then unmentioned, Jun-26 · Nov-26); 2-of-3 green-shoot alert",
+ "alert": true,
+ "fired": 3,
  "fired_of": 3,
- "lights": "aar",
- "rns_type": "H1 R",
- "rns_date": "2026-06-29",
- "build_date": "2026-09-24",
- "spec_version": "5.6",
- "next_test": "Early Dec 2026 — FY26 YE-TU: adjusted PBT above £9.25m, and the feed-volume and restated Stores figures reprinted",
+ "lights": "ggr",
+ "rns_type": "YE-TU",
+ "rns_date": "2026-11-30",
+ "build_date": "2026-11-30",
+ "spec_version": "5.8",
+ "next_test": "8 Feb 2027 — FY26 audited results: adjusted PBT holds c.£10.3m, and feed volume, Stores profit and the net-cash unwind reappear as figures",
  "url": "WYN.html",
  "grid": {
   "labels": [
@@ -370,7 +406,6 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
    "R5"
   ],
   "periods": [
-   "H1 22",
    "H2 22",
    "H1 23",
    "H2 23",
@@ -378,23 +413,50 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
    "H2 24",
    "H1 25",
    "H2 25",
-   "H1 26"
+   "H1 26",
+   "H2 26"
   ],
   "rows": [
-   "-rrrg--a-",
-   "-----ggrg",
-   "-arrggrra",
-   "-grrgrgrg",
-   "------gag"
+   "rrrg--a-a",
+   "----ggrga",
+   "arrggrra-",
+   "grrgrgrga",
+   "-----gaga"
   ],
-  "note": "Rank-by-rank half-year scores, right-anchored on H1 FY26 R (29 Jun 2026)"
- }
+  "note": "Rank-by-rank half-year scores, right-anchored on the FY26 YE-TU (30 Nov 2026)"
+ },
+ "prev": {
+  "direction": "watch",
+  "fired": 1,
+  "lights": "aar",
+  "rns_date": "2026-06-29",
+  "rns_type": "H1 R"
+ },
+ "trend": {
+  "mode": "growth",
+  "cells": "--a",
+  "rows": [
+   {
+    "m": "REV",
+    "gap": null
+   },
+   {
+    "m": "EBITDA",
+    "gap": null
+   },
+   {
+    "m": "PBT",
+    "gap": 1.3
+   }
+  ]
+ },
+ "chart": "charts/WYN.json?v=2026-11-30.0283"
 }</pre></div></details>
-<details class="sub"><summary>Notes — Ranks 1–5</summary><div class="dbody"><p><b>R1 Stores.</b> £1,970k against £3,075k at H1 FY26 is unscored because internal feed pricing changed without a restated comparative; the FY26 results need a like-for-like Stores figure to separate operations from reallocation.</p>
-<p><b>R2 Gross profit.</b> +0.8% at H1 FY26 after −3.6% in H2 FY25†: profit growth now rests on overheads rather than activity.</p>
-<p><b>R3 Feed volume.</b> H1 FY26 is the first results print without a figure since FY21 R; whether the FY26 update reprints it is the disclosure test.</p>
-<p><b>R4 Adjusted PBT.</b> H2 FY25† +1.5% against FY25 +21.4% made FY25 front-loaded; the FY26 guide needs only H2 above £3,200k.</p>
-<p><b>R5 Arable.</b> £1,904k (+33.2%) includes a modest, unquantified March fertiliser price gain that the AGM said H2 stock rebuilding would give back.</p></div></details>
+<details class="sub"><summary>Notes — Ranks 1–5</summary><div class="dbody"><p><b>R1 Stores.</b> H2 FY26 qualitative only — "narrowing the year-on-year shortfall"; FY R must show whether H2 Stores profit rose and whether H1 is restated for the new feed transfer pricing.</p>
+<p><b>R2 Gross profit.</b> H2 FY26 qualitative — "continued improvements in gross margins"; no gross-profit figure until FY R.</p>
+<p><b>R3 Feed volume.</b> Unmentioned at the Nov-26 update after three year-end updates gave a direction; FY R has printed a figure every year since FY21.</p>
+<p><b>R4 Adjusted PBT.</b> H2 FY26 c.£4,254k◊, +11.0% (9.7–12.3% on rounding) — the same pace as H1's +11.7%.</p>
+<p><b>R5 Arable.</b> "Arable profits increased year-on-year"; fertiliser volumes ~+15% for the year against +12% at H1 imply H2 volumes rose too, unquantified.</p></div></details>
 <details class="sub"><summary>Turn methodology &amp; restatement basis</summary><div class="dbody"><p><b>Comparison basis.</b> Flow ranks (R1, R2, R4, R5) are scored YEAR-ON-YEAR, with the score set by the RATE CHANGE (Δrate): this half's YoY minus the preceding half's YoY, in pp, against the Stage 2d band. R3 is a RATE METRIC on the operator-confirmed reduced grain (B.2a): H1 against prior H1 and FY against prior FY, scored on the pp move. The first period of a series, and the first period after a basis break, carries no score (—).</p>
 <p><b>Display rule.</b> Cells show the YoY figure; the SEQUENTIAL comparison is computed and retained here only. Values displayed are the latest print of each figure; YoY is always computed on a same-basis pair.</p>
 <table class="wk"><tr><th>Rank</th><th>H1 22</th><th>H2 22</th><th>H1 23</th><th>H2 23</th><th>H1 24</th><th>H2 24</th><th>H1 25</th><th>H2 25</th><th>H1 26</th></tr>
@@ -415,63 +477,74 @@ pre.json{white-space:pre-wrap;word-break:break-word;background:#fbfaf7;border:1p
 (4) H1 FY26: internal transfer pricing of manufactured feed moved to a fully costed model; H1 FY25 comparatives unrestated and the effect unquantified — R1 and Feed &amp; Grain H1 FY26 carry ʳ.
 (5) R3 bases: like-for-like used wherever printed (H1 FY22 +3.25, H1 FY23 −7, FY23 −5.3); FY21, FY22 and H1 FY24 onward are total. FY22 total includes seven months of the Humphrey acquisition against an FY21 base without it (ʳ). H1 FY24, FY24 and later are total with no feed acquisition in either period, so they pair cleanly with the like-for-like prior print. H1 FY25 and FY25 totals include the planned Twyford poultry exit; the company described underlying H1 FY25 volume as flat.
 (6) Later audited figures govern trading-update estimates (Dec-25 "approximately £9.0m" → £9,246k; "net cash £26.4m" → £25,718k).
-No qualifying document is missing. The Buy/Sell column is H1 FY26 R, 29 Jun 2026.</p></div></details>
+No qualifying document is missing. The Buy/Sell column is H1 FY26 R, 29 Jun 2026.</p><p><b>H2 FY26 column (added at the 30 Nov 2026 YE-TU).</b> R4 H2 FY26 = c.£10,300k (YE-TU, rounded to £0.1m) less £6,046k (H1 R note 2) = 4,254†◊. Precision-basis break: an exact half subtracted from a rounded year. On the ±£50k rounding the H2 YoY range is +9.7% to +12.3% and Δrate −2.1pp to +0.6pp against H1's +11.7%, straddling the ±2.0pp band — marked ◊ and scored amber. No second route: the update prints no segment figures. The FY R (8 Feb 2027) governs this "c." estimate. R1, R2 and R5 H2 cells are qualitative-only (🟡, encoded <code>a</code>); R3's FY26 figure is due at FY R (—).</p>
+<p><b>Grid width.</b> 10 half columns, H1 FY22 to H2 FY26 — one over the ~9-column guide, full lookback kept. The card strip keeps the newest nine (H2 FY22 to H2 FY26), right-anchored on the YE-TU.</p>
+<p><b>§3 quotes.</b> Re-cut from source to 20–40 words per spec v5.8 (previously under 20); all 23 verified verbatim, splices marked ……. No score changed.</p>
+<p><b>Company-rate reconciliation, Nov-26.</b> Company prints "approximately 12%"; £10.3m against the exact £9,246k is +11.4% — the company's figure uses £9.2m rounded.</p></div></details>
 </div></details>
-<h2 class="sec">§2.0 · Current state — ⭐ H1 FY26 R (29 Jun 2026)</h2>
+<h2 class="sec">§2.0 · Current state — ⭐ FY26 YE-TU (30 Nov 2026)</h2>
 <div class="cs-row"><div class="brg">
- <div class="dkh"><span class="ttl"><span class="em">🍺</span> IDIOT'S GUIDE TO THE ADJUSTED PBT BRIDGE — why profit went up (£5.4m → £6.0m)</span><span class="bsm">⭐ H1 R · 29 Jun 2026</span></div>
- <div class="brow g"><div class="drv">🌾 The grain desk found its feet</div><div class="amt">+£1.26m</div><div class="cls">Money-losing mills shut and every grain trader moved under one roof, so Feed &amp; Grain earned £2.17m against £0.91m. Part of it is paperwork: stores now pay the mills full whack for bagged feed, and nobody's said how much.</div></div>
- <div class="brow g"><div class="drv">🧪 Bristol's new mixer ran flat out</div><div class="amt">+£0.48m</div><div class="cls">Avonmouth blended all spring and fertiliser tonnes rose 12%. When Gulf nerves pushed prices up, Wynnstay was already sitting on cheaper stock. Lucky and prepared look identical on a profit statement.</div></div>
- <div class="brow r"><div class="drv">🏪 The farm-shop till went quiet</div><div class="amt">−£1.11m</div><div class="cls">Fewer 25kg sacks heaved into pickup beds, wages and diesel up, and the stores now pay full price for their own feed. Profit fell from £3.08m to £1.97m.</div></div>
- <div class="bcap"><b>So in one sentence:</b> the mills and the mixer added £1.74m, the shops gave back £1.11m, and the group netted +£0.63m. <b>Profit falls when:</b> H2 fertiliser stock has to be rebought dearer and the March windfall doesn't come back; the shops keep losing bag sales; or the mill "savings" turn out to be mostly shop cost moved next door.</div>
-</div><div class="csbar">
- <div class="dkh"><span class="ttl"><span class="em">🌡️</span> CURRENT STATE — the read right now</span><span class="bsm">⭐ H1 R · 29 Jun 2026</span></div>
- <div class="csin"><p class="lead">🟡 STABLE—WATCH</p><ul>
- <li>Adjusted PBT £6.05m, up 11.7%, after +41% a year ago. Still growing, but slower.</li>
- <li>Guide held: FY26 in line with market and above FY25. H2 needs only £3.2m.</li>
- <li>Gross profit +0.8% on flat revenue: the growth is cost savings, not more business.</li>
- <li>Stores £1.97m vs £3.08m. The new internal feed pricing is unsized, so the cell is unscored.</li>
- <li>Feed volume went unquantified for the first time in nine results, while fertiliser's +12% was quantified.</li>
- <li>H2 FY25 PBT (derived) rose only 1.5%, so FY25 was front-loaded. This is a watch-flag, not corroborated.</li>
- <li>⚠️ The AGM flagged the H2 fertiliser stock rebuild at higher prices. The interims called March a modest benefit.</li>
- <li>⚠️ The HSE fatality investigation is still open. No provision has been made, and the impact can't be estimated.</li>
+ <div class="dkh"><span class="ttl"><span class="em">🍺</span> IDIOT'S GUIDE TO THE ADJUSTED PBT BRIDGE — why profit went up (£9.2m → £10.3m)</span><span class="bsm">⭐ YE-TU · 30 Nov 2026</span></div>
+ <div class="brow g"><div class="drv">🌾 One screen, fewer mills</div><div class="amt">H1 +£1.26m · H2 n/q</div><div class="cls">Loss-making mills gone, every grain trader on one desk, fatter trading margins. "Meaningful", says the company; the figure waits for February.</div></div>
+ <div class="brow g"><div class="drv">🚢 The 25,000-tonne boat came in</div><div class="amt">H1 +£0.48m · H2 n/q</div><div class="cls">Fertiliser tonnes up about 15%, Avonmouth beat its own plan, and a record urea cargo docked in September already half-sold. Pricier fertiliser helped "slightly" — a word doing heavy lifting.</div></div>
+ <div class="brow r"><div class="drv">🏪 The shop counter clawed back</div><div class="amt">H1 −£1.11m · H2 n/q</div><div class="cls">A rough spring at the tills. A cheap 100-line "Everyday Value" shelf and sharper buying narrowed the gap after Easter. Narrowed isn't closed.</div></div>
+ <div class="brow a"><div class="drv">➗ The back half, in one lump</div><div class="amt">+£0.42m†</div><div class="cls">The rest of the year's gain landed in H2, and the update won't say which department earned it.</div></div>
+ <div class="bcap"><b>So in one sentence:</b> profit rose about £1.05m, with the mills and the fertiliser lifting it and the shops giving some back early before steadying. <b>Profit falls when:</b> that September urea has to be sold for less than was paid for it; the shops' second-half recovery stalls; or the mill savings become last year's number rather than this year's gain.</div>
+</div><div class="csbar g">
+ <div class="dkh"><span class="ttl"><span class="em">🌡️</span> CURRENT STATE — the read right now</span><span class="bsm">⭐ YE-TU · 30 Nov 2026</span></div>
+ <div class="csin"><p class="lead">🟢 TURNING UP</p><ul>
+ <li>FY26 adjusted PBT c.£10.3m, about +11%, ahead of the £10.0m FactSet consensus.</li>
+ <li>The interims' "in line" became "ahead": a RAISE, sized at c.£0.3m (+3%).</li>
+ <li>H2 c.£4.25m (derived), +11.0%: the same pace as H1, not faster.</li>
+ <li>Language rose two prints running: −2 (Mar-26), 0 (Jun-26), +2 (Nov-26).</li>
+ <li>Fertiliser volumes ~+15%, the first figure ever given in a year-end update.</li>
+ <li>Feed volumes unmentioned, after three year-end updates that each gave a direction.</li>
+ <li>⚠️ Net cash c.£15m from £25.7m: urea stock and capex, with the unwind promised in Q1 FY27.</li>
+ <li>⚠️ FY27 guided only "in line"; consensus £11.3m needs about +10%.</li>
+ <li>⚠️ The HSE fatality investigation is not mentioned; it was open and unprovisioned at the interims.</li>
  </ul></div></div></div>
 <details class="top"><summary>§2.0 workings</summary><div class="dbody">
-<details class="sub"><summary>The four checks — workings behind the read</summary><div class="dbody"><p><b>1. Sequential.</b> Adjusted PBT £6,046k vs H2 FY25† £3,834k, +57.7% (prior-year same step +43.2%); gross profit +9.9% on the same step (prior year +5.1%). The seasonal step is stronger than last year.</p>
-<p><b>2. Same type, last year (H1 FY26 R vs H1 FY25 R).</b> Adjusted PBT +11.7% (was +41.0%) · gross profit +0.8% (was +7.1%) · revenue −0.3% · Stores −35.9%ʳ (was +3.9%) · Feed &amp; Grain +139%ʳ · Arable +33.2% (was +224%) · feed volume quantified → unquantified · fertiliser +6% → +12%, quantified both times. Outlook wording unchanged in substance (in line with market; improvement on the prior year).</p>
-<p><b>3. Sub-periods.</b> No quarterly figures are printed. The Mar-26 AGM put the first four months ahead of last year with Stores behind; the interims say Stores improved through Q2. H1 includes a "modest" March–April fertiliser price benefit from the Middle East, unquantified — noted at entry so its roll-off can be netted in H2.</p>
-<p><b>4. Guidance vs prior guide — flat.</b> FY26 "in line with current market expectations, representing a further improvement on FY25" (£9,246k). Beating FY25 needs H2 above £3,200k against H2 FY25's £3,834k — a 16.5% H2 decline still delivers. Consensus cannot be sized: the forecast block is 87 days stale, and the in-document consensus footnote seen in Dec-25 was not repeated.</p></div></details>
-<details class="sub"><summary>Notes, §2.0</summary><div class="dbody"><ul><li>The March fertiliser gain entered H1 unquantified; net its roll-off against H2 before reading the FY26 outturn.</li>
-<li>Project Genesis cost savings are now the explanation for a third consecutive period (H1 FY25, H2 FY25, H1 FY26); under the decomposition rule that explanation is exhausted, and the next rise needs volume or activity behind it.</li>
-<li>The FY26 guide is a low bar (H2 above £3.2m); an FY26 print only just above £9.25m would mean H2 fell year-on-year.</li></ul></div></details>
-<details class="sub"><summary>Balance-sheet sweep</summary><div class="dbody"><p><b>Tier 1:</b> none. Net cash (pre-IFRS 16) £10,878k at 30 Apr 2026, the working-capital peak (30 Apr 2025: £10,284k); full IFRS 16 net debt £4.1m (was £6.3m). No net-debt run, no covenant stress; the Group is cash-generative over the year, so no runway test applies.</p>
-<p><b>Tier 2:</b> one condition, so a note only — FY25 working capital rose £5.5m (to £59.7m) while revenue fell 4.8%, explained by Avonmouth stocking and a planned pre-winter build; H1 FY26 cash used in operations improved to £7,057k from £16,101k. Dividend progressive (interim 5.9p); no placing since Aug-22 (EBT buys shares instead); the amortising term loan was repaid in FY25.</p>
-<p><b>Solvency grep:</b> going concern is boilerplate ("substantial headroom" against facilities and covenants). HSE: investigation into the Jan-25 fatality ongoing; the Directors cannot estimate likelihood or quantum and no provision is recognised — a named contingency.</p>
-<p><b>Wedge:</b> closing. FY24 adjusted £7.6m vs statutory £4.1m; FY25 £9.2m vs £3.5m (non-recurring £5.9m, one-off); H1 FY26 statutory £6.2m above adjusted £6.0m (derivative gain £0.6m). No further restructuring guided for FY26.</p></div></details>
-<details class="sub"><summary>Trend Watch workings</summary><div class="dbody"><p><b>Mode:</b> share (H1 results). <b>Forecast block:</b> database.json fetched 24 Sep 2026; <code>_meta.savedAt</code> 2026-09-24 — 87 days after the 29 Jun 2026 RNS, outside the 14-day window. The panel renders "no consensus data" and no gaps; the <code>trend</code> field is omitted.</p>
-<table class="wk"><tr><th>Metric</th><th>Basis</th><th>Period actual</th><th>Prior-year comparator</th><th>Norm (years)</th><th>FY1 fc</th><th>Gap</th><th>Source</th><th>Ranked?</th></tr>
-<tr><td>Revenue</td><td>reported</td><td>£304.1m</td><td>£304.9m</td><td>53.8% (FY23 55.6 · FY24 53.6 · FY25 52.3)</td><td>n/a — stale</td><td>n/a</td><td>H1 R income statements (S)</td><td>N — this row is its only audit trail</td></tr>
-<tr><td>EBITDA</td><td>—</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td><td>The company prints no half-year EBITDA</td><td>N</td></tr>
-<tr><td>PBT</td><td>adjusted</td><td>£6,046k</td><td>£5,412k</td><td>57.4% (FY23 63.2 on B · FY24 50.4 on C · FY25 58.5 on C)</td><td>n/a — stale</td><td>n/a</td><td>H1 R statements (S)</td><td>Y — ties to R4</td></tr></table></div></details>
-<details class="sub"><summary>Trigger detail &amp; audit record</summary><div class="dbody"><p><b>Condition 1 — Numbers &amp; guide: amber (technically met, not counted).</b> Deterioration: the parent-vs-latest-sub-period divergence (FY25 +21.4% with H2 FY25† 🔴 on R4 and R2) is derived-only, so a watch-flag (Feb-26); the Stores fall (−35.9% raw) is a basis break (Jun-26). No latest sequential decline, no 2+ consecutive 🔴, no G cut. Green mirror: adjusted margin expanded, but resting on R4 alone (confirmation-only); R2's single 🟢 is not two in a row. The two sides point opposite ways; neither counts.</p>
-<p><b>Condition 2 — Language: amber.</b> The Mar-26 AGM scored −2 (a named H2 fertiliser stock-rebuild headwind in the division carrying the outperformance; "Board's" anchor); the H1 R rose back to 0 with the market anchor restored. Met in the window, reversed at the Buy/Sell print.</p>
-<p><b>Condition 3 — Disclosure: red (fired).</b> Rank 3 feed volume, quantified in all nine results documents from FY21 R to FY25 R, went qualitative at H1 FY26 R (29 Jun 2026) — "lower on a like-for-like basis" — with no reason given for dropping the figure. Fertiliser volume (+12%) was quantified in the same release.</p>
-<p><b>Count:</b> 1 of 3 fired, no two in the same direction — verdict note, no alert. No latest-RNS G fire. Balance-sheet sweep clean (outside the count). Movement: first build — no prior state.</p>
-<p><b>Audit record.</b> Self-check: 🔍 Self-check complete — 14 rates reconciled, 14 derivations basis-checked, 23 non-S cells availability-tested, 5 units agreed, 41 cells traced. 6 items flagged. Company-rate differences: FY25 adjusted PBT +21.1% printed vs +21.4%; H1 FY25 +42% (review) vs +41.0% (headline, matched); FY25 gross profit +1.6% vs +1.7%; H1 FY26 gross profit +0.7% vs +0.8% — all from company rounding of £m figures. H1 FY26 revenue printed "−0.03%" against −0.28%. Built on GO from the approved Stage 5 content; operator-requested AUDIT (ranks, then Drift, then Stages A, D, E) run after build. Corrections: R2 H2 FY22 reclassified as a basis break (interim/annual classification mismatch) and H1 FY23 left unscored; R3 H1 FY23 re-paired like-for-like (−7% LFL, score unchanged) and H1 FY24 rescored 🟡→🟢; FY23 restated gross profit £79,869k and adjusted PBT £10,267k taken from the income statement (the build had used the financial-review figures); second routes added for R1 and R4 H2 FY23; 10 Drift cells —→🟡 (WATCH rows and one R2 AGM cell). No fired condition, trigger count or direction call changed. Spec v5.6; build 24 Sep 2026.</p></div></details>
+<details class="sub"><summary>The four checks — workings behind the read</summary><div class="dbody"><p><b>1. Sequential.</b> Derived H2 FY26 c.£4,254k is −29.6% on H1's £6,046k; the same seasonal step last year was −29.2% (£3,834k on £5,412k). Shape unchanged.</p>
+<p><b>2. Same type, last year (Dec-25 YE-TU).</b> "Modestly ahead" → "ahead". Beat smaller: +£0.3m on £10.0m (+3%) against +£0.5m on £8.5m (+6%). Net cash £26.4m (gross, audited £25.7m) → c.£15m. Feed volume qualitative → unmentioned. Fertiliser "significantly higher" → ~+15%. Drawer spot-check: Dec-25 YE-TU verified verbatim.</p>
+<p><b>3. Sub-period.</b> H2† c.+11.0% (9.7–12.3% on rounding) against H1 +11.7%; Δrate −0.8pp (−2.1 to +0.6) — ◊ amber. No second route.</p>
+<p><b>4. Guide vs prior guide — 🟢 RAISE.</b> Jun-26 "in line with current market expectations" → Nov-26 "ahead of current market expectations". Sized against FactSet £10.0m: c.£10.3m, +3%. FY27 guided "in line with current market expectations"; block (28 Nov) FY27 £11.3m needs +9.7% on c.£10.3m. Prior guide re-read from the 29 Jun 2026 RNS.</p>
+<p><b>Re-verified from source:</b> FY25 adjusted PBT 9,246 (FY25 R note 2) · H1 FY26 6,046 (H1 R note 2) · FY25 net cash 25,718 (FY25 R) · H1 FY26 net cash 10,878 (H1 R note 8). Text re-read: 6 documents re-opened (Nov-21, Sep-22, Nov-22, Nov-23, Oct-24, Dec-25) for the feed-volume habit.</p></div></details>
+<details class="sub"><summary>Notes, §2.0</summary><div class="dbody"><ul><li>The 25,000t urea cargo sits in year-end stock and must sell through Q1 FY27 above cost — the H1 FY27 Arable figure shows whether it did.</li>
+<li>Genesis savings are now the explanation for a fourth period running; fertiliser +15% is the first volume-led driver, and FY R must show feed volume to complete it.</li>
+<li>FY27 consensus £11.3m needs +9.7%; H2 FY26 ran +11.0%◊, so the bar is within the current pace, not above it.</li></ul></div></details>
+<details class="sub"><summary>Balance-sheet sweep</summary><div class="dbody"><p><b>Tier 1:</b> none — still net cash at c.£15m (pre-IFRS 16) at 31 Oct 2026.</p>
+<p><b>Tier 2:</b> one condition, so a note only — working capital up on a 25,000t urea shipment received late September plus commodity price inflation; the company says it unwinds in Q1 FY27. Year-end net cash has fallen two years running: £32.8m (FY24) → £25.7m (FY25) → c.£15m (FY26), with capex in Avonmouth, Carmarthen, Montrose and IT.</p>
+<p><b>Solvency grep:</b> no going-concern, covenant or post-balance-sheet language in the update ("substantial financial flexibility, with funding facilities in place"). HSE investigation not mentioned; at the interims it was open with no provision.</p>
+<p><b>Wedge:</b> "As anticipated, no material non-recurring costs were incurred during the year" — the FY25 £5.9m charge does not recur. Statutory figures await FY R.</p></div></details>
+<details class="sub"><summary>Trend Watch workings</summary><div class="dbody"><p><b>Mode:</b> growth (year-end trading update). <b>Forecast block:</b> database.json, <code>_meta.savedAt</code> 2026-11-28 — 2 days before the RNS, inside the 14-day window (pre-announcement consensus). FY26 is complete, so FY1 here is FY27: the block's "2y fc" (£11.3m PBT), with "fc" £10.0m confirmed as FY26 by the RNS's FactSet footnote.</p>
+<table class="wk"><tr><th>Metric</th><th>Basis</th><th>Latest sub-period growth</th><th>Prior-half growth</th><th>FY27 required growth</th><th>FY1 fc and date</th><th>Gap</th><th>Source</th><th>Ranked?</th></tr>
+<tr><td>Revenue</td><td>reported</td><td>n/a — not in the update</td><td>—</td><td>—</td><td>£622.6m (2y fc), 28 Nov</td><td>n/a</td><td>YE-TU gives no revenue</td><td>N</td></tr>
+<tr><td>EBITDA</td><td>—</td><td>n/a — company doesn't print EBITDA</td><td>—</td><td>—</td><td>£18.7m (2y fc), 28 Nov</td><td>n/a</td><td>—</td><td>N</td></tr>
+<tr><td>PBT</td><td>adjusted</td><td>H2 FY26 +11.0%◊ (4,254† on 3,834†)</td><td>H1 FY26 +11.7%</td><td>+9.7% (11.3 ÷ c.10.3)</td><td>£11.3m (2y fc), 28 Nov</td><td>+1.3pp 🟡</td><td>YE-TU c.£10.3m; H1 R note 2; FY25 R note 2</td><td>Y — ties to R4 H2 FY26 cell</td></tr></table>
+<p>Arc: growth gap 1.3pp → C.3 row 1pp, LEN 5, ROT −90 (positive, clockwise). Watch-flag: the H2 figure is derived from a rounded year.</p></div></details>
+<details class="sub"><summary>Trigger detail &amp; audit record</summary><div class="dbody"><p><b>Condition 1 — Numbers &amp; guide: green (fired, full weight).</b> G-column RAISE on the latest RNS: "in line with current market expectations" (Jun-26) → "ahead of current market expectations" (Nov-26), c.£10.3m vs FactSet £10.0m. A G event carries full weight regardless of rank role.</p>
+<p><b>Condition 2 — Language: green (fired).</b> Lexicon rising two consecutive prints from below zero: −2 (Mar-26 AGM) → 0 (Jun-26 H1 R) → +2 (Nov-26 YE-TU). The Mar-26 −2 deterioration fire was reversed at Jun-26.</p>
+<p><b>Condition 3 — Disclosure: red (fired, continuing).</b> Rank 3 feed volume quantified in all results documents FY21 R to FY25 R, qualitative at H1 R (Jun-26), unmentioned at the YE-TU (Nov-26) after three year-end updates (Nov-23, Oct-24, Dec-25) each gave a direction. No reason given.</p>
+<p><b>Count:</b> 3 of 3 lit — 2 green, 1 red. Two conditions converge in the green-shoot direction: alert. Direction call TURNING UP, with the red Disclosure lamp carried as the main counter-signal. Balance-sheet sweep clean (outside the count). Movement: Stable—watch 1/3 → Turning up 3/3, from H1 R 2026-06-29; lamp changes Numbers &amp; guide amber → green, Language amber → green, Disclosure red held.</p>
+<p><b>Audit record.</b> Incremental read on the 30 Nov 2026 YE-TU under spec v5.8; operator gave GO without the optional AUDIT. Prior figures re-verified from source; drawer spot-check passed; feed-volume habit re-read across 6 YE-TUs. Price overlay: Alpha Vantage WYN.LON, GBX, 266 weekly closes 2021-11-05 to 2026-11-27, 23 marks, adj none, largest weekly move 1.19×; chart.js master v1.9 pasted. Earlier build record (24 Sep 2026, spec v5.6, post-audit) retained in the previous dashboard.</p></div></details>
 </div></details>
 <h2 class="sec">§3 · Text + G — what they said about the outlook</h2>
-<div class="scrollx"><table class="tg collapsed" id="text3"><tr><th>Date</th><th>Doc</th><th>G</th><th>Verbatim forward-guidance phrase</th><th>Context</th><th>Score</th></tr><tr class="expander" id="exp3"><td colspan="6">▸ Show 15 earlier prints — Nov-21 to Oct-24</td></tr><tr class="old chg" data-rowtype="YETU"><td>Nov-21</td><td class="doc"><span>FY21</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“underlying Group pre-tax profit* for FY 2021 will be significantly ahead of current market forecasts”</td><td class="ctx">Fertiliser one-offs and JVs; outturn £11.44m</td><td class="sc">🟢🟢🟢</td></tr><tr class="old chg" data-rowtype="FYR"><td>Feb-22</td><td class="doc"><span>FY21</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the new financial year has started in line with expectations”</td><td class="ctx">No anchor named</td><td class="sc">⚪</td></tr><tr class="old" data-rowtype="AGM"><td>Mar-22</td><td class="doc"><span>FY22</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“has been in line with management expectations across core activities”</td><td class="ctx">Glasson gains continuing; "management" anchor is the AGM habit</td><td class="sc">⚪</td></tr><tr class="old chg" data-rowtype="H1TU"><td>May-22</td><td class="doc"><span>FY22</span><span class="dt">H1 TU</span></td><td>🟢 RAISE</td><td class="q">“expects the Group's pre-tax profits for the year to October 2022 to exceed current market expectations”</td><td class="ctx">Ukraine-driven fertiliser stock gains</td><td class="sc">🟢🟢</td></tr><tr class="old chg" data-rowtype="H1R"><td>Jun-22</td><td class="doc"><span>FY22</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“Board believes Group is well-placed to achieve growth prospects for the full year”</td><td class="ctx">H1 gains flagged as not repeating in H2</td><td class="sc">⚪</td></tr><tr class="old chg" data-rowtype="YETU"><td>Sep-22</td><td class="doc"><span>FY22</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“trading results for the financial year will be significantly ahead of current market forecasts”</td><td class="ctx">Second raise; FY23 expectations held</td><td class="sc">🟢🟢🟢</td></tr><tr class="old" data-rowtype="YETU"><td>Nov-22</td><td class="doc"><span>FY22</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“results for the financial year will be ahead of market forecasts issued after that announcement”</td><td class="ctx">Third raise; outturn £22.61m</td><td class="sc">🟢🟢🟢</td></tr><tr class="old chg" data-rowtype="FYR"><td>Feb-23</td><td class="doc"><span>FY22</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the first two months of the new financial year was in line with management expectations”</td><td class="ctx">"Management" qualifier added at FY R</td><td class="sc">🔴</td></tr><tr class="old chg" data-rowtype="AGM"><td>Mar-23</td><td class="doc"><span>FY23</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“Trading in the first four months of the new financial year has been broadly in line with management expectations”</td><td class="ctx">"Broadly" is new; stacked with "management"</td><td class="sc">🔴🔴</td></tr><tr class="old" data-rowtype="H1R"><td>Jul-23</td><td class="doc"><span>FY23</span><span class="dt">H1 R</span></td><td>🔴 CUT</td><td class="q">“at this stage we do not expect to make up the full impact of the Glasson shortfall”</td><td class="ctx">Targets now exclude a c.£1.5m hit</td><td class="sc">🔴🔴</td></tr><tr class="old chg" data-rowtype="YETU"><td>Nov-23</td><td class="doc"><span>FY23</span><span class="dt">YE-TU</span></td><td>🔴 CUT</td><td class="q">“the Group's results for the financial year are now expected to be below current market expectations”</td><td class="ctx">First miss; FY24 improvement guided</td><td class="sc">🔴🔴🔴</td></tr><tr class="old" data-rowtype="FYR"><td>Jan-24</td><td class="doc"><span>FY23</span><span class="dt">FY R</span></td><td>🔴 CUT</td><td class="q">“Market conditions expected to remain challenging in the short-term”</td><td class="ctx">FY24 improvement guide dropped; no anchor</td><td class="sc">🔴🔴🔴</td></tr><tr class="old chg" data-rowtype="AGM"><td>Mar-24</td><td class="doc"><span>FY24</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“at this point in time, the Board's expectations for the full year remain unchanged”</td><td class="ctx">Conditions "challenging" as anticipated</td><td class="sc">🔴</td></tr><tr class="old" data-rowtype="H1R"><td>Jun-24</td><td class="doc"><span>FY24</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“positioned to deliver a full year performance in line with current market expectations, with a more second-half weighting”</td><td class="ctx">H2 weighting deepening; the outturn was a cut</td><td class="sc">🔴</td></tr><tr class="old chg" data-rowtype="YETU"><td>Oct-24</td><td class="doc"><span>FY24</span><span class="dt">YE-TU</span></td><td>🔴 CUT</td><td class="q">“will be materially lower than current market expectations and lower than the previous financial year”</td><td class="ctx">Feed and Glasson; FY25 improvement guided</td><td class="sc">🔴🔴🔴</td></tr><tr class="chg" data-rowtype="FYR"><td>Feb-25</td><td class="doc"><span>FY24</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the new financial year is in line with management expectations, and we anticipate an improved performance”</td><td class="ctx">Improvement reiterated</td><td class="sc">⚪</td></tr><tr class="" data-rowtype="AGM"><td>Mar-25</td><td class="doc"><span>FY25</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“in line with the Board's expectations and is slightly ahead of the same period last year”</td><td class="ctx">AGM habit</td><td class="sc">⚪</td></tr><tr class="" data-rowtype="H1R"><td>Jul-25</td><td class="doc"><span>FY25</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“The Group is trading in line with full-year market expectations and should deliver a stronger overall performance for FY25”</td><td class="ctx">Market anchor restored</td><td class="sc">⚪</td></tr><tr class="chg" data-rowtype="YETU"><td>Dec-25</td><td class="doc"><span>FY25</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“The Board expects underlying trading results for the year to be modestly ahead of current market expectations”</td><td class="ctx">c.£9.0m vs £8.5m FactSet consensus; outturn £9.25m</td><td class="sc">🟢</td></tr><tr class="chg" data-rowtype="FYR"><td>Feb-26</td><td class="doc"><span>FY25</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Early trading in FY26 is in line with the Board's expectations”</td><td class="ctx">FY R habit</td><td class="sc">⚪</td></tr><tr class="chg" data-rowtype="AGM"><td>Mar-26</td><td class="doc"><span>FY26</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“the Board does not currently expect a material adverse impact on the Group and maintains its full year expectations”</td><td class="ctx">Names an H2 fertiliser stock-rebuild impact and Middle East duration</td><td class="sc">🔴🔴</td></tr><tr class="chg" data-rowtype="H1R"><td>⭐ Jun-26</td><td class="doc"><span>FY26</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“confident of delivering full year results in line with current market expectations, representing a further improvement on FY25”</td><td class="ctx">Market anchor back; the H2 impact is not repeated</td><td class="sc">⚪</td></tr></table></div>
+<div class="scrollx"><table class="tg collapsed" id="text3"><tr><th>Date</th><th>Doc</th><th>G</th><th>Verbatim forward-guidance phrase</th><th>Context</th><th>Score</th></tr><tr class="expander" id="exp3"><td colspan="6">▸ Show 17 earlier prints — Nov-21 to Mar-25</td></tr><tr class="old chg" data-rowtype="YETU"><td>Nov-21</td><td class="doc"><span>FY21</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“As a result, the Board now expects that underlying Group pre-tax profit* for FY 2021 will be significantly ahead of current market forecasts.”</td><td class="ctx">Fertiliser one-offs and JVs; outturn £11.44m</td><td class="sc">🟢🟢🟢</td></tr><tr class="old chg" data-rowtype="FYR"><td>Feb-22</td><td class="doc"><span>FY21</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the new financial year has started in line with expectations. The agricultural backdrop is currently strong and Wynnstay is well positioned to grow the business, both organically and by acquisition.”</td><td class="ctx">No anchor named; backdrop called strong</td><td class="sc">⚪</td></tr><tr class="old" data-rowtype="AGM"><td>Mar-22</td><td class="doc"><span>FY22</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“trading in the first four months of the new financial year has been in line with management expectations across core activities, while fertiliser operations at Glasson have continued to experience one-off gains”</td><td class="ctx">Glasson gains continuing; "management" anchor is the AGM habit</td><td class="sc">⚪</td></tr><tr class="old chg" data-rowtype="H1TU"><td>May-22</td><td class="doc"><span>FY22</span><span class="dt">H1 TU</span></td><td>🟢 RAISE</td><td class="q">“The Board therefore now expects the Group's pre-tax profits for the year to October 2022 to exceed current market expectations.”</td><td class="ctx">Ukraine-driven fertiliser stock gains</td><td class="sc">🟢🟢</td></tr><tr class="old chg" data-rowtype="H1R"><td>Jun-22</td><td class="doc"><span>FY22</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“Trading conditions remain positive - underpinned by firm farmgate prices……Board believes Group is well-placed to achieve growth prospects for the full year; exceptional gains of H1 not expected to be repeated in H2”</td><td class="ctx">H1 gains flagged as not repeating in H2</td><td class="sc">⚪</td></tr><tr class="old chg" data-rowtype="YETU"><td>Sep-22</td><td class="doc"><span>FY22</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“As a result of these factors, it is now clear that the Group's trading results for the financial year will be significantly ahead of current market forecasts.”</td><td class="ctx">Second raise; FY23 expectations held</td><td class="sc">🟢🟢🟢</td></tr><tr class="old" data-rowtype="YETU"><td>Nov-22</td><td class="doc"><span>FY22</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“Since the trading update provided on 6 September 2022……it is now clear that the Group's results for the financial year will be ahead of market forecasts issued after that announcement.”</td><td class="ctx">Third raise; outturn £22.61m</td><td class="sc">🟢🟢🟢</td></tr><tr class="old chg" data-rowtype="FYR"><td>Feb-23</td><td class="doc"><span>FY22</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the first two months of the new financial year was in line with management expectations, and, looking further ahead, we remain confident of continuing progress against our strategic plans.”</td><td class="ctx">"Management" qualifier added at FY R</td><td class="sc">🔴</td></tr><tr class="old chg" data-rowtype="AGM"><td>Mar-23</td><td class="doc"><span>FY23</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“Trading in the first four months of the new financial year has been broadly in line with management expectations. The Group is now entering the most important period in its first half”</td><td class="ctx">"Broadly" is new; stacked with "management"</td><td class="sc">🔴🔴</td></tr><tr class="old" data-rowtype="H1R"><td>Jul-23</td><td class="doc"><span>FY23</span><span class="dt">H1 R</span></td><td>🔴 CUT</td><td class="q">“However, taking a cautious view, at this stage we do not expect to make up the full impact of the Glasson shortfall. Outside that one-off cost, we remain on track to achieve our targets for the year.”</td><td class="ctx">Targets now exclude a c.£1.5m Glasson hit</td><td class="sc">🔴🔴</td></tr><tr class="old chg" data-rowtype="YETU"><td>Nov-23</td><td class="doc"><span>FY23</span><span class="dt">YE-TU</span></td><td>🔴 CUT</td><td class="q">“In addition, the seasonally critical final quarter has been impacted by abnormally wet weather. As a result, the Group's results for the financial year are now expected to be below current market expectations.”</td><td class="ctx">First miss; FY24 improvement guided</td><td class="sc">🔴🔴🔴</td></tr><tr class="old" data-rowtype="FYR"><td>Jan-24</td><td class="doc"><span>FY23</span><span class="dt">FY R</span></td><td>🔴 CUT</td><td class="q">“Trading conditions are anticipated to remain challenging in the short-term. However, the Group's strong balance sheet and good cash flows leave us well-placed to continue with our growth plans and to consider suitable acquisitions.”</td><td class="ctx">FY24 improvement guide dropped; no anchor</td><td class="sc">🔴🔴🔴</td></tr><tr class="old chg" data-rowtype="AGM"><td>Mar-24</td><td class="doc"><span>FY24</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“The spring months represent our busiest period and, at this point in time, the Board's expectations for the full year remain unchanged.”</td><td class="ctx">Conditions "challenging" as anticipated</td><td class="sc">🔴</td></tr><tr class="old" data-rowtype="H1R"><td>Jun-24</td><td class="doc"><span>FY24</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“In light of recent improvements and a more positive short-term outlook, the Board believes that the Group remains positioned to deliver a full year performance in line with current market expectations, with a more second-half weighting than in FY23.”</td><td class="ctx">H2 weighting deepening; the outturn was a cut</td><td class="sc">🔴</td></tr><tr class="old chg" data-rowtype="YETU"><td>Oct-24</td><td class="doc"><span>FY24</span><span class="dt">YE-TU</span></td><td>🔴 CUT</td><td class="q">“With more challenging conditions being experienced in seasonally important months, it is now clear that results for the financial year will be materially lower than current market expectations and lower than the previous financial year.”</td><td class="ctx">Feed and Glasson; FY25 improvement guided</td><td class="sc">🔴🔴🔴</td></tr><tr class="old chg" data-rowtype="FYR"><td>Feb-25</td><td class="doc"><span>FY24</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Trading in the new financial year is in line with management expectations, and we anticipate an improved performance over last year, helped by the actions we have already taken.”</td><td class="ctx">Improvement reiterated</td><td class="sc">⚪</td></tr><tr class="old" data-rowtype="AGM"><td>Mar-25</td><td class="doc"><span>FY25</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“Group trading over the first four months of the financial year has been in line with the Board's expectations and is slightly ahead of the same period last year.”</td><td class="ctx">AGM habit</td><td class="sc">⚪</td></tr><tr class="" data-rowtype="H1R"><td>Jul-25</td><td class="doc"><span>FY25</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“The Group is trading in line with full-year market expectations and should deliver a stronger overall performance for FY25 compared to FY24, as anticipated.”</td><td class="ctx">Market anchor restored</td><td class="sc">⚪</td></tr><tr class="chg" data-rowtype="YETU"><td>Dec-25</td><td class="doc"><span>FY25</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“The Board expects underlying trading results for the year to be modestly ahead of current market expectations1 with adjusted2 profit before tax of approximately £9.0m.”</td><td class="ctx">c.£9.0m vs £8.5m FactSet consensus; outturn £9.25m</td><td class="sc">🟢</td></tr><tr class="chg" data-rowtype="FYR"><td>Feb-26</td><td class="doc"><span>FY25</span><span class="dt">FY R</span></td><td>flat</td><td class="q">“Early trading in FY26 is in line with the Board's expectations, and the Group remains focused on delivering further margin, cost and efficiency gains.”</td><td class="ctx">FY R habit</td><td class="sc">⚪</td></tr><tr class="chg" data-rowtype="AGM"><td>Mar-26</td><td class="doc"><span>FY26</span><span class="dt">AGM</span></td><td>flat</td><td class="q">“While there remains a risk of cost inflation, including fuel and other inputs, arising from ongoing geopolitical uncertainty, the Board does not currently expect a material adverse impact on the Group and maintains its full year expectations.”</td><td class="ctx">Names an H2 fertiliser stock-rebuild impact and Middle East duration</td><td class="sc">🔴🔴</td></tr><tr class="chg" data-rowtype="H1R"><td>Jun-26</td><td class="doc"><span>FY26</span><span class="dt">H1 R</span></td><td>flat</td><td class="q">“The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25.”</td><td class="ctx">Market anchor back; the H2 impact is not repeated</td><td class="sc">⚪</td></tr><tr class="chg" data-rowtype="YETU"><td>⭐ Nov-26</td><td class="doc"><span>FY26</span><span class="dt">YE-TU</span></td><td>🟢 RAISE</td><td class="q">“The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m)”</td><td class="ctx">FactSet £10.0m; FY27 guided "in line" (block £11.3m, +9.7%); slight benefit from higher fertiliser prices admitted</td><td class="sc">🟢🟢</td></tr></table></div>
 <details class="top"><summary>§3 workings</summary><div class="dbody">
-<details class="sub"><summary>Notes, §3</summary><div class="dbody"><ul><li>The Mar-26 AGM's −2 reversed to 0 at the interims; the December year-end update is the first test of whether the H2 fertiliser warning resurfaces. Shaded rows mark a changed score. Guide record: H1 "in line" guides failed twice (FY23, FY24) and held once (FY25); every raise was delivered.</li></ul></div></details>
+<details class="sub"><summary>Notes, §3</summary><div class="dbody"><ul><li>Language has risen two prints running to +2, and every raise in this record has been delivered; the February FY R is the first test of whether "ahead" holds on audited figures.</li></ul></div></details>
 <details class="sub"><summary>Guidance passages — trailing 12 months</summary><div class="dbody"><p><b>Dec-25 · FY25 YE-TU · headline, Outlook, footnote 1.</b> “The Board expects underlying trading results for the year to be modestly ahead of current market expectations1 with adjusted2 profit before tax of approximately £9.0m.” … “Early trading in the new financial year is in line with the Board's expectations. The Group remains focused on disciplined execution of Project Genesis and delivery of targeted margin, cost and efficiency gains.” … “1 Consensus for adjusted profit before tax of £8.5m (source: Factset)”</p>
 <p><b>Feb-26 · FY25 FY R · Outlook (highlights and CEO).</b> “Early trading in FY26 is in line with the Board's expectations, and the Group remains focused on delivering further margin, cost and efficiency gains.” … “Trading at the start of the new financial year is in line with the Board's expectations, and while agriculture will always face inherent volatility, Wynnstay is now far better positioned to respond and to capture opportunities in the market.” … “Milk prices have eased, particularly since the year end.” <i>Editorial: no numeric FY26 guide and no consensus reference anywhere in the document.</i></p>
 <p><b>Mar-26 · FY26 AGM · Arable and closing paragraphs.</b> “Performance in the second half is also likely to be impacted with, in particular, the challenge of rebuilding stock positions in a rising and uncertain commodity environment. The outturn will depend largely on the duration of the conflict in the Middle East, any disruption to supply routes such as the Strait of Hormuz and broader movements in global commodity pricing.” … “the Board does not currently expect a material adverse impact on the Group and maintains its full year expectations.”</p>
-<p><b>Jun-26 · FY26 H1 R · Outlook.</b> “Trading in the second half has started in line with the Board's expectations. The fertiliser order book is encouraging, Feed &amp; Grain continues to benefit from the operational improvements delivered through Project Genesis and management remains focused on margin, cost and working capital discipline. The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25.” <i>Editorial: no consensus figure anywhere in the document; the AGM's second-half stock-rebuild warning is not repeated.</i></p></div></details>
+<p><b>Jun-26 · FY26 H1 R · Outlook.</b> “Trading in the second half has started in line with the Board's expectations. The fertiliser order book is encouraging, Feed &amp; Grain continues to benefit from the operational improvements delivered through Project Genesis and management remains focused on margin, cost and working capital discipline. The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25.” <i>Editorial: no consensus figure anywhere in the document; the AGM's second-half stock-rebuild warning is not repeated.</i></p>
+<p><b>Nov-26 · FY26 YE-TU · opening and Outlook.</b> “The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m), representing an increase of approximately 12% year-on-year.” … “The Board remains confident in the Group's strategy and expects to deliver further progress in FY27, in line with current market expectations.” … “¹ Analyst consensus for FY2026 immediately prior to this announcement was adjusted PBT of £10.0m (Source:Factset)” <i>Editorial: no feed-volume reference anywhere in the document; HSE investigation not mentioned.</i></p></div></details>
 </div></details>
+<div class="ovl"><div class="ovlh"><span>§3 overlay — share price vs Text + G prints</span><span class="lg" id="ovl-legend"></span></div>
+<div class="ovlc"><div data-drift-chart></div></div>
+<div class="ovlcap">Source: Alpha Vantage WYN.LON weekly closes, in pence · 266 weeks from 2021-11-05 · last close 350p on 2026-11-27 · no share consolidation in the record, no adjustment · Display only: scores nothing, fires nothing.</div></div>
 <h2 class="sec">§4 · Drift — what they've gone quiet about<span class="subn">Which numbers get shared, hedged, or dropped, document by document — going quiet is the signal</span></h2>
-<div class="scrollx"><table class="dr" id="drift"><tr><th style="text-align:left">Metric</th><th class="dh" data-k="YETU"><span class="dd">24 Nov 21</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">02 Feb 22</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">22 Mar 22</span><span class="dk">AGM</span></th><th class="dh" data-k="H1TU"><span class="dd">04 May 22</span><span class="dk">H1TU</span></th><th class="dh" data-k="H1R"><span class="dd">28 Jun 22</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">06 Sep 22</span><span class="dk">YETU</span></th><th class="dh" data-k="YETU"><span class="dd">14 Nov 22</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">01 Feb 23</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">21 Mar 23</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">03 Jul 23</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">30 Nov 23</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">30 Jan 24</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">26 Mar 24</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">25 Jun 24</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">02 Oct 24</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">11 Feb 25</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">27 Mar 25</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">01 Jul 25</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">01 Dec 25</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">09 Feb 26</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">24 Mar 26</span><span class="dk">AGM</span></th><th class="dh bs" data-k="H1R"><span class="dd">⭐ 29 Jun 26</span><span class="dk">H1R</span></th></tr><tr><td class="ml">R1 Stores / SAM profit</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">R2 Gross profit</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">R3 Feed volume</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ +6.5</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅ +3.25</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ +6</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −1.3</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −5.3</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −2.3</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −2.7</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ −6</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −6.5</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">🟡</td></tr><tr><td class="ml">R4 Adjusted PBT</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">✅ £9.0m</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">R5 Arable profit</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">Revenue (WATCH)</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">Grain volume (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅ +50</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +31</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ +27</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +30</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −4</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ −8.8</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ −13</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">🟡</td></tr><tr><td class="ml">Fertiliser volume (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −7</td><td data-k="AGM" class="">🟡</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅ −26</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −4</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +8</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ +6</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +14</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅ +12</td></tr><tr><td class="ml">Net cash (WATCH)</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">✅ £26.4m</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">JV share (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">Dividend</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="bs">✅</td></tr><tr><td class="ml">Consensus figure</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">✅ £8.5m</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="bs">—</td></tr></table></div>
+<div class="scrollx"><table class="dr" id="drift"><tr><th style="text-align:left">Metric</th><th class="dh" data-k="YETU"><span class="dd">24 Nov 21</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">02 Feb 22</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">22 Mar 22</span><span class="dk">AGM</span></th><th class="dh" data-k="H1TU"><span class="dd">04 May 22</span><span class="dk">H1TU</span></th><th class="dh" data-k="H1R"><span class="dd">28 Jun 22</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">06 Sep 22</span><span class="dk">YETU</span></th><th class="dh" data-k="YETU"><span class="dd">14 Nov 22</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">01 Feb 23</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">21 Mar 23</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">03 Jul 23</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">30 Nov 23</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">30 Jan 24</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">26 Mar 24</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">25 Jun 24</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">02 Oct 24</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">11 Feb 25</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">27 Mar 25</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">01 Jul 25</span><span class="dk">H1R</span></th><th class="dh" data-k="YETU"><span class="dd">01 Dec 25</span><span class="dk">YETU</span></th><th class="dh" data-k="FYR"><span class="dd">09 Feb 26</span><span class="dk">FYR</span></th><th class="dh" data-k="AGM"><span class="dd">24 Mar 26</span><span class="dk">AGM</span></th><th class="dh" data-k="H1R"><span class="dd">29 Jun 26</span><span class="dk">H1R</span></th><th class="dh bs" data-k="YETU"><span class="dd">⭐ 30 Nov 26</span><span class="dk">YETU</span></th></tr><tr><td class="ml">R1 Stores / SAM profit</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">🟡</td></tr><tr><td class="ml">R2 Gross profit</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">🟡</td></tr><tr><td class="ml">R3 Feed volume</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ +6.5</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅ +3.25</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ +6</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −1.3</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −5.3</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −2.3</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −2.7</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ −6</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −6.5</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="bs">❌</td></tr><tr><td class="ml">R4 Adjusted PBT</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">✅ £9.0m</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">✅ c.£10.3m</td></tr><tr><td class="ml">R5 Arable profit</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">🟡</td></tr><tr><td class="ml">Revenue (WATCH)</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">—</td></tr><tr><td class="ml">Grain volume (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅ +50</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +31</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ +27</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +30</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅ −4</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅ −8.8</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ −13</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="bs">—</td></tr><tr><td class="ml">Fertiliser volume (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −7</td><td data-k="AGM" class="">🟡</td><td data-k="H1TU" class="">🟡</td><td data-k="H1R" class="">✅ −26</td><td data-k="YETU" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">🟡</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ −4</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">🟡</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +8</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ +6</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅ +14</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅ +12</td><td data-k="YETU" class="bs">✅ +15</td></tr><tr><td class="ml">Net cash (WATCH)</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">✅ £26.4m</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">🟡</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">✅ c.£15m</td></tr><tr><td class="ml">JV share (WATCH)</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">🟡</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">—</td></tr><tr><td class="ml">Dividend</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">✅</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">✅</td><td data-k="YETU" class="bs">—</td></tr><tr><td class="ml">Consensus figure</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1TU" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">—</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="">✅ £8.5m</td><td data-k="FYR" class="">—</td><td data-k="AGM" class="">—</td><td data-k="H1R" class="">—</td><td data-k="YETU" class="bs">✅ £10.0m</td></tr></table></div>
 <details class="top"><summary>§4 workings</summary><div class="dbody">
-<details class="sub"><summary>Notes, §4</summary><div class="dbody"><ul><li><b>Rightmost column:</b> feed volume (Rank 3) is newly qualitative at H1 FY26 against a nine-print habit at results (FY21 R to FY25 R), while fertiliser +12% was quantified in the same release; grain volume is qualitative for a second results print (WATCH). Earlier expansions: JV profit in the halves from H1 FY24; the first quantified trading-update profit, net cash and consensus figure in Dec-25 (the "£26.4m net cash" was gross cash — audited net cash £25.7m). Key: ✅ quantified · 🟡 qualitative only · — outside that document type's cadence.</li></ul></div></details>
+<details class="sub"><summary>Notes, §4</summary><div class="dbody"><ul><li><b>Rightmost column:</b> feed volume (Rank 3) — quantified in every results document FY21 R to FY25 R, qualitative at H1 R, now unmentioned at the year-end update after three in a row gave a direction (❌). Fertiliser volume +15% is its first figure in a year-end update — a green shoot with no history, baseline from today. Key: ✅ quantified · 🟡 qualitative only · ❌ dropped against an established habit · — outside that document type's cadence.</li></ul></div></details>
 </div></details>
 <script>
 (function(){
@@ -491,7 +564,7 @@ No qualifying document is missing. The Buy/Sell column is H1 FY26 R, 29 Jun 2026
  });});
  // §3 expander + doc-type highlight
  var t=document.getElementById('text3'), ex=document.getElementById('exp3'); var n=t.querySelectorAll('tr.old').length;
- function lab(){ ex.firstChild.textContent=(t.classList.contains('collapsed')?'▸ Show ':'▾ Hide ')+n+' earlier prints — Nov-21 to Oct-24'; }
+ function lab(){ ex.firstChild.textContent=(t.classList.contains('collapsed')?'▸ Show ':'▾ Hide ')+n+' earlier prints — Nov-21 to Mar-25'; }
  ex.addEventListener('click',function(){ t.classList.toggle('collapsed'); lab(); });
  var cur=null;
  t.querySelectorAll('td.doc').forEach(function(td){ td.addEventListener('click',function(){
@@ -512,5 +585,494 @@ No qualifying document is missing. The Buy/Sell column is H1 FY26 R, 29 Jun 2026
  });});
 })();
 </script>
-<script type="application/json" id="drift-entry">{"ticker": "WYN", "company": "Wynnstay Group", "kind": "ticker", "direction": "watch", "headline": "Profit up 11.7% on cost cuts, but gross profit barely grew, Stores profit fell by a third and the feed-volume number went unprinted.", "trigger": "1 of 3 — Disclosure fired (Rank 3 feed volume gone qualitative, Jun-26); Numbers & guide and Language amber, not counted", "alert": false, "fired": 1, "fired_of": 3, "lights": "aar", "rns_type": "H1 R", "rns_date": "2026-06-29", "build_date": "2026-09-24", "spec_version": "5.6", "next_test": "Early Dec 2026 — FY26 YE-TU: adjusted PBT above £9.25m, and the feed-volume and restated Stores figures reprinted", "url": "WYN.html", "grid": {"labels": ["R1", "R2", "R3", "R4", "R5"], "periods": ["H1 22", "H2 22", "H1 23", "H2 23", "H1 24", "H2 24", "H1 25", "H2 25", "H1 26"], "rows": ["-rrrg--a-", "-----ggrg", "-arrggrra", "-grrgrgrg", "------gag"], "note": "Rank-by-rank half-year scores, right-anchored on H1 FY26 R (29 Jun 2026)"}}</script>
+<script>
+/* ==== DRIFT PRICE OVERLAY — chart.js — master copy (Drift repo) ====
+   Spec: "Drift price overlay — architecture note", 17 Oct 2026.
+   ONE renderer, two themes. Drift dashboards paste this file in verbatim
+   (light theme, frozen at build); Database and the wall load it live (dark).
+   Display only: it scores nothing and fires nothing.
+
+   API
+     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso})
+     DriftChart.legend(theme)                  -> HTML string
+     DriftChart.validate(data)                 -> [] or list of error strings
+     DriftChart.parseTail(rows4, ticker, ccy, afterIso) -> [[iso,price],…] (dark theme only)
+     DriftChart.mountFromPage()                -> renders the dashboard panel from #drift-chart
+*/
+(function (root) {
+  'use strict';
+
+  var THEMES = {
+    light: { line: '#2f9e5c', fill: '#2f9e5c', fillOp: 0.08, pos: '#2546f0', neg: '#ff2d2d',
+             zeroFill: '#fff', zeroStroke: '#6b6860', outline: '#fff', grid: '#e4e1da',
+             axis: '#6b6860', adj: '#8d8981', tipBg: '#fff', tipFg: '#16150f', tipBorder: '#d8d5cf' },
+    dark:  { line: '#c9c6d8', fill: '#fff', fillOp: 0.04, pos: '#00d97e', neg: '#ff4757',
+             zeroFill: '#0a0a0f', zeroStroke: '#9a9ab5', outline: '#0a0a0f', grid: '#1e1e28',
+             axis: '#5a5a72', adj: '#3a3a50', tail: '#8a8aa0', tipBg: '#1a1a24', tipFg: '#f2f2f8',
+             tipBorder: '#3a3a50' }
+  };
+  /* geometry per size: viewBox W×H, padding, mark radius, arrow width, line width, font size */
+  var SIZES = {
+    page:    { W: 1100, H: 400, pl: 46, pr: 16, pt: 24, pb: 40, r: 8,   aw: 22, lw: 1.4, fs: 11 },
+    modal:   { W: 940,  H: 340, pl: 10, pr: 46, pt: 14, pb: 22, r: 6,   aw: 16, lw: 1.6, fs: 11 },
+    preview: { W: 360,  H: 110, pl: 4,  pr: 34, pt: 8,  pb: 14, r: 2.6, aw: 8,  lw: 1.1, fs: 8 },
+    card:    { W: 340,  H: 92,  pl: 4,  pr: 34, pt: 8,  pb: 14, r: 2.6, aw: 8,  lw: 1.1, fs: 8 }
+  };
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DAY = 86400000;
+
+  function t(iso) { return Date.parse(iso + 'T00:00:00Z'); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmtDate(iso, short) { var p = iso.split('-');
+    return short ? (p[2] + ' ' + MON[+p[1] - 1]) : (p[2] + ' ' + MON[+p[1] - 1] + ' ' + p[0]); }
+  function fmtPx(v, ccy) {
+    if (ccy === 'USD') return '$' + v.toFixed(2);
+    var s = Math.abs(v) >= 100 ? v.toFixed(0) : (Math.round(v * 10) / 10).toString();
+    return s + 'p';
+  }
+  function fmtScore(s) { return s > 0 ? '+' + s : (s < 0 ? '−' + Math.abs(s) : '0'); }
+  function niceStep(max) {
+    var raw = max / 4, mag = Math.pow(10, Math.floor(Math.log10(raw))), steps = [1, 2, 2.5, 5, 10];
+    for (var i = 0; i < steps.length; i++) if (steps[i] * mag >= raw) return steps[i] * mag;
+    return 10 * mag;
+  }
+
+  /* ---------- validation (used by the upload panel) ---------- */
+  function validate(d) {
+    var e = [];
+    if (!d || typeof d !== 'object') return ['drift-chart is not an object'];
+    if (!d.ticker) e.push('ticker missing');
+    if (!d.v) e.push('v missing');
+    if (d.ccy !== 'GBX' && d.ccy !== 'USD') e.push('ccy must be GBX or USD');
+    if (!Array.isArray(d.px) || d.px.length < 2) { e.push('px must be an array of at least 2 weeks'); return e; }
+    for (var i = 0; i < d.px.length; i++) {
+      var p = d.px[i];
+      if (!Array.isArray(p) || !/^\d{4}-\d{2}-\d{2}$/.test(p[0]) || typeof p[1] !== 'number' || !isFinite(p[1])) {
+        e.push('px[' + i + '] is not [YYYY-MM-DD, number]'); return e; }
+      if (i && p[0] <= d.px[i - 1][0]) { e.push('px not in ascending date order at ' + p[0]); return e; }
+    }
+    var first = t(d.px[0][0]), last = t(d.px[d.px.length - 1][0]);
+    if (!Array.isArray(d.marks)) { e.push('marks must be an array'); return e; }
+    d.marks.forEach(function (m, i) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(m.d || '')) { e.push('marks[' + i + '] date invalid'); return; }
+      var md = t(m.d);
+      if (md < first - 7 * DAY || md > last + 7 * DAY)
+        e.push('mark ' + m.d + ' falls outside the price range (allowed up to 7 days after the last close)');
+      if (['RAISE', 'CUT', 'flat'].indexOf(m.g) < 0) e.push('mark ' + m.d + ' g must be RAISE, CUT or flat');
+      if (typeof m.s !== 'number' || m.s < -3 || m.s > 3 || Math.round(m.s) !== m.s) e.push('mark ' + m.d + ' s must be an integer −3..+3');
+    });
+    return e;
+  }
+
+  /* ---------- snapshot tail from Database uploadZone.rows4 (§7) ---------- */
+  function parseTail(rows4, ticker, ccy, afterIso) {
+    if (!Array.isArray(rows4)) return [];
+    var tk = String(ticker).toUpperCase(), out = {};
+    rows4.forEach(function (row) {
+      if (!row || !row.Date || !row.Snapshot) return;
+      var dp = String(row.Date).split('/');
+      if (dp.length !== 3) return;
+      var iso = dp[2] + '-' + ('0' + dp[1]).slice(-2) + '-' + ('0' + dp[0]).slice(-2);
+      if (afterIso && iso <= afterIso) return;
+      var recs = String(row.Snapshot).split(';');
+      for (var i = 0; i < recs.length; i++) {
+        var f = recs[i].split(',');
+        if ((f[0] || '').toUpperCase() !== tk) continue;
+        var raw = (f[6] || '').trim();            /* 7th field — never the last field */
+        if (!raw) break;
+        var v = null, m;
+        if ((m = raw.match(/^([\d.]+)p$/)))        { if (ccy === 'GBX') v = +m[1]; }
+        else if ((m = raw.match(/^([\d.]+)$/)))    { if (ccy === 'GBX') v = Math.round(+m[1] * 10000) / 100; }  /* pounds */
+        else if ((m = raw.match(/^([\d.]+)¢$/))) { if (ccy === 'USD') v = +m[1] / 100; } /* cents */
+        else if ((m = raw.match(/^\$([\d.]+)$/)))  { if (ccy === 'USD') v = +m[1]; }
+        if (v != null && isFinite(v) && v > 0) out[iso] = v;
+        break;
+      }
+    });
+    var tail = Object.keys(out).sort().map(function (k) { return [k, out[k]]; });
+    for (var j = 1; j < tail.length; j++) {
+      var a = tail[j - 1][1], b = tail[j][1];
+      if (b / a > 5 || a / b > 5) return [];       /* cliff check */
+    }
+    return tail;
+  }
+
+  /* ---------- shared tooltip ---------- */
+  var tipEl = null;
+  function tip(theme) {
+    if (!tipEl) {
+      tipEl = document.createElement('div');
+      tipEl.id = 'dc-tip';
+      tipEl.style.cssText = 'position:fixed;pointer-events:none;z-index:10000;display:none;max-width:300px;' +
+        'padding:7px 9px;border-radius:4px;font:11px/1.45 Inter,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)';
+      document.body.appendChild(tipEl);
+    }
+    var T = THEMES[theme];
+    tipEl.style.background = T.tipBg; tipEl.style.color = T.tipFg; tipEl.style.border = '1px solid ' + T.tipBorder;
+    return tipEl;
+  }
+  function showTip(theme, html, ev) {
+    var el = tip(theme); el.innerHTML = html; el.style.display = 'block';
+    var x = ev.clientX + 14, y = ev.clientY + 14, w = el.offsetWidth, h = el.offsetHeight;
+    if (x + w > window.innerWidth - 8) x = ev.clientX - w - 14;
+    if (y + h > window.innerHeight - 8) y = ev.clientY - h - 14;
+    el.style.left = x + 'px'; el.style.top = y + 'px';
+  }
+  function hideTip() { if (tipEl) tipEl.style.display = 'none'; }
+
+  /* ---------- render ---------- */
+  function render(el, d, opt) {
+    opt = opt || {};
+    var theme = opt.theme === 'dark' ? 'dark' : 'light', T = THEMES[theme];
+    var size = SIZES[opt.size] ? opt.size : (theme === 'light' ? 'page' : 'preview'), S = SIZES[size];
+    var errs = validate(d);
+    if (errs.length) { el.innerHTML = '<div style="font:12px sans-serif;color:' + T.axis + ';padding:10px">no price data</div>'; return; }
+    var px = d.px, ccy = d.ccy;
+    var tail = theme === 'dark' && opt.tail && opt.tail.length ? opt.tail : [];
+    var all = px.concat(tail);
+    var x0 = t(px[0][0]), x1 = t(all[all.length - 1][0]);
+    var vals = all.map(function (p) { return p[1]; });
+    var vmin = Math.min.apply(null, vals), vmax = Math.max.apply(null, vals);
+    var lo, hi;
+    if (theme === 'light') { var st = niceStep(vmax); lo = 0; hi = Math.ceil(vmax / st) * st; }
+    else { var pad = (vmax - vmin) * 0.04 || 1; lo = vmin - pad; hi = vmax + pad; }
+    var LANE = (opt.scoreLane === 'top' || opt.scoreLane === 'bottom') && opt.scores && opt.scores.length ? opt.scoreLane : null;
+    var BR = size === 'modal' || size === 'page' ? 9 : 5.5, laneH = LANE ? BR * 2 + 10 : 0, pt0 = S.pt, pb0 = S.pb;
+    if (LANE) { S = Object.assign({}, S); if (LANE === 'top') S.pt += laneH; else S.pb += laneH; }
+    var W = S.W, H = S.H;
+    function X(ms) { return S.pl + (ms - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
+    function Y(v) { return S.pt + (hi - v) / ((hi - lo) || 1) * (H - S.pt - S.pb); }
+    var base = H - S.pb, s = '';
+    s += '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" role="img" ' +
+         'aria-label="Weekly share price with Text and G markers" style="display:block;width:100%;height:auto">';
+
+    /* axes */
+    if (theme === 'light') {
+      for (var g = lo; g <= hi + 1e-9; g += niceStep(vmax)) {
+        s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="' + Y(g).toFixed(1) + '" y2="' + Y(g).toFixed(1) + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (S.pl - 8) + '" y="' + (Y(g) + 4).toFixed(1) + '" text-anchor="end" font-size="' + S.fs + '" fill="' + T.axis + '">' + esc(fmtPx(g, ccy)) + '</text>';
+      }
+    } else {
+      [[vmax], [vmin]].forEach(function (a) {
+        var y = Y(a[0]).toFixed(1);
+        s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="' + y + '" y2="' + y + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (W - S.pr + 4) + '" y="' + (+y + S.fs * 0.35).toFixed(1) + '" font-size="' + S.fs + '" fill="' + T.axis + '">' + esc(fmtPx(a[0], ccy)) + '</text>';
+      });
+    }
+    var y0 = new Date(x0).getUTCFullYear(), y1 = new Date(x1).getUTCFullYear();
+    if (x1 - x0 < 550 * DAY) {                       /* short record (e.g. snapshots only): month labels */
+      var step = size === 'modal' || size === 'page' ? 1 : 2, d0 = new Date(x0), mi = 0;
+      for (var mm = Date.UTC(d0.getUTCFullYear(), d0.getUTCMonth() + 1, 1); mm <= x1; mm = Date.UTC(new Date(mm).getUTCFullYear(), new Date(mm).getUTCMonth() + 1, 1)) {
+        if ((mi++) % step) continue;
+        var md_ = new Date(mm), mo = md_.getUTCMonth();
+        var ml = MON[mo] + (mo === 0 || mi === 1 ? " '" + String(md_.getUTCFullYear()).slice(2) : '');
+        s += '<text x="' + X(mm).toFixed(1) + '" y="' + (H - (theme === 'light' ? 18 : 2)) + '" text-anchor="middle" font-size="' + S.fs + '" fill="' + T.axis + '">' + ml + '</text>';
+      }
+      y1 = y0 - 1;                                   /* skip year labels */
+    }
+    for (var yr = y0; yr <= y1; yr++) {
+      var mid = Date.UTC(yr, 6, 1);                    /* label mid-year, tick at 1 Jan */
+      var jan = Date.UTC(yr, 0, 1);
+      if (jan >= x0 && jan <= x1 && theme === 'light')
+        s += '<line x1="' + X(jan).toFixed(1) + '" x2="' + X(jan).toFixed(1) + '" y1="' + base + '" y2="' + (base + 5) + '" stroke="' + T.adj + '"/>';
+      if (mid < x0 || mid > x1) continue;
+      var lab = theme === 'light' || size === 'modal' ? String(yr) : "'" + String(yr).slice(2);
+      s += '<text x="' + X(mid).toFixed(1) + '" y="' + (H - (theme === 'light' ? 18 : 2)) + '" text-anchor="middle" font-size="' + S.fs + '" fill="' + T.axis + '">' + lab + '</text>';
+    }
+
+    /* consolidation rule(s) */
+    (d.adj || []).forEach(function (a) {
+      var ax = X(t(a.before)).toFixed(1);
+      if (+ax < S.pl || +ax > W - S.pr) return;
+      var why = a.factor + ':1 consolidation — earlier closes ×' + a.factor;
+      s += '<g class="dc-adj" data-tip="' + esc(why) + '">';
+      s += '<line x1="' + ax + '" x2="' + ax + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + T.adj + '" stroke-dasharray="4 4"' + (theme === 'dark' ? ' opacity=".7"' : '') + '/>';
+      s += '<rect x="' + (+ax - 5) + '" y="' + S.pt + '" width="10" height="' + (base - S.pt) + '" fill="transparent"/>';
+      if (theme === 'light') s += '<text x="' + (+ax + 5) + '" y="' + (S.pt + 12) + '" font-size="' + (S.fs - 1) + '" fill="' + T.axis + '">' + a.factor + ':1 consolidation</text>';
+      s += '</g>';
+    });
+
+    /* price area + line */
+    var pts = px.map(function (p) { return X(t(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ');
+    var fx0 = X(t(px[0][0])).toFixed(1), fx1 = X(t(px[px.length - 1][0])).toFixed(1);
+    s += '<polygon points="' + fx0 + ',' + base + ' ' + pts + ' ' + fx1 + ',' + base + '" fill="' + T.fill + '" fill-opacity="' + T.fillOp + '"/>';
+    s += '<polyline points="' + pts + '" fill="none" stroke="' + T.line + '" stroke-width="' + S.lw + '" stroke-linejoin="round"/>';
+
+    /* snapshot tail (dark only) */
+    if (tail.length) {
+      var lp = px[px.length - 1];
+      var tp = [lp].concat(tail).map(function (p) { return X(t(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ');
+      s += '<polyline points="' + tp + '" fill="none" stroke="' + T.tail + '" stroke-opacity=".7" stroke-width="' + S.lw + '" stroke-dasharray="3 3"/>';
+      if (size === 'modal') {
+        var tx = X(t(tail[0][0]));
+        s += '<line x1="' + tx.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (tx - 4).toFixed(1) + '" y="' + (base - 5) + '" text-anchor="end" font-size="' + (S.fs - 1) + '" fill="' + T.axis + '">ShareScope weekly snapshots \u2192</text>';
+      }
+    }
+
+    /* marks: each on the close of the week containing its RNS date */
+    function weekIndex(iso) {
+      var md = t(iso);
+      for (var i = 0; i < px.length; i++) if (t(px[i][0]) >= md) return i;
+      return px.length - 1;                         /* within 7 days after the last close */
+    }
+    var tips = [], hits = [];   /* hits: [x, y, tipIndex, radius] in viewBox units, for nearest-mark hover */
+    var dots = '', arrows = '', r = S.r, aw = S.aw / 2, ah = S.aw * 0.95, starAt = null;
+    /* a mark newer than the last weekly close sits on the live tail (the point on or after its date) rather
+       than back on that close, so it lines up with the RNS Scorecard badge for the same day (1.9) */
+    var lastPxMs = t(px[px.length - 1][0]);
+    function tailPoint(iso) {
+      var md = t(iso);
+      if (!tail.length || md <= lastPxMs) return null;
+      for (var i = 0; i < tail.length; i++) if (t(tail[i][0]) >= md) return tail[i];
+      return tail[tail.length - 1];
+    }
+    (d.marks || []).forEach(function (m, idx) {
+      var wi = weekIndex(m.d), tp = tailPoint(m.d), wk = tp || px[wi], cx = X(t(wk[0])), cy = Y(wk[1]);
+      var gtxt = (m.g === 'flat' ? 'flat' : (m.g === 'RAISE' ? '▲ RAISE' : '▼ CUT')) + (m.gnote ? ' (' + m.gnote + ')' : '');
+      var tipHtml = '<b>' + esc(fmtDate(m.d)) + ' · ' + esc(m.fy || '') + ' ' + esc(m.doc || '') + '</b><br>' +
+        'Text ' + fmtScore(m.s) + ' · G ' + esc(gtxt) + '<br>' +
+        (tp ? 'Latest price ' : 'Week close ') + esc(fmtPx(wk[1], ccy)) + ' (' + esc(fmtDate(wk[0], true)) + ')' +
+        (m.q ? '<div style="margin-top:4px;opacity:.85;font-style:italic">“' + esc(m.q) + '”</div>' : '');
+      var g = '<g class="dc-mk" data-i="' + idx + '" style="cursor:default">';
+      var hit = '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 3).toFixed(1) + '" fill="transparent"/>';
+      var sw = size === 'page' ? 1.8 : 1;
+      if (m.g === 'RAISE' || m.g === 'CUT') {
+        var c = m.g === 'RAISE' ? T.pos : T.neg, up = m.g === 'RAISE';
+        var tip_ = up ? (cy - ah * 0.6) : (cy + ah * 0.6), b = up ? (cy + ah * 0.4) : (cy - ah * 0.4);
+        arrows += g + '<polygon points="' + cx.toFixed(1) + ',' + tip_.toFixed(1) + ' ' + (cx - aw).toFixed(1) + ',' + b.toFixed(1) + ' ' +
+          (cx + aw).toFixed(1) + ',' + b.toFixed(1) + '" fill="' + c + '" stroke="' + T.outline + '" stroke-width="' + sw + '"/>' + hit + '</g>';
+      } else if (m.s === 0) {
+        dots += g + '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.88).toFixed(1) + '" fill="' + T.zeroFill +
+          '" stroke="' + T.zeroStroke + '" stroke-width="' + (size === 'page' ? 2.2 : 1.2) + '"/>' + hit + '</g>';
+      } else {
+        dots += g + '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + r + '" fill="' + (m.s > 0 ? T.pos : T.neg) +
+          '" stroke="' + T.outline + '" stroke-width="' + sw + '"/>' + hit + '</g>';
+      }
+      tips[idx] = tipHtml;
+      hits.push([cx, cy, idx, r]);
+      /* opt.star = ISO date of the latest RNS: a small star above that mark (Database popup) */
+      if (opt.star && m.d === opt.star) starAt = [cx, cy - (m.g === 'RAISE' ? ah * 0.6 : r) - 5];
+    });
+    /* RNS Scorecard badges (opt.scores = [{d, s, t}]): score in a band-coloured circle on the price
+       line at the RNS date, faint full-height guide, same scheme as Database's broker target chart.
+       Lifted clear of a Text/G mark in the same week; one newer than the last close pins to it, dashed. */
+    var badges = '', badgePts = [];
+    if (opt.scores && opt.scores.length) {
+      var markWk = {};
+      (d.marks || []).forEach(function (m) { markWk[weekIndex(m.d)] = 1; });
+      var lastMs = t(all[all.length - 1][0]);
+      var yAt = function (ms) {
+        for (var i = 0; i < all.length; i++) {
+          var ti = t(all[i][0]);
+          if (ti >= ms) {
+            if (!i) return all[0][1];
+            var tp = t(all[i - 1][0]), f = (ms - tp) / (ti - tp);
+            return all[i - 1][1] + (all[i][1] - all[i - 1][1]) * f;
+          }
+        }
+        return all[all.length - 1][1];
+      };
+      var R = BR, bfs = size === 'modal' || size === 'page' ? 8 : 5.5;
+      render._laneX = null;
+      opt.scores.slice().sort(function (a, b) { return a.d < b.d ? -1 : 1; }).forEach(function (b) {
+        if (!/^\d{4}-\d{2}-\d{2}/.test(b.d || '') || typeof b.s !== 'number') return;
+        var ms = t(b.d.slice(0, 10)); if (ms < x0) return;
+        var pinned = ms > lastMs + 3 * DAY, bx = X(Math.min(ms, lastMs)), by = Y(yAt(Math.min(ms, lastMs)));
+        var tx = bx, ty = by;                         /* true point on the price line */
+        if (LANE) {
+          bx = Math.max(bx, (render._laneX || -1e9) + 2 * R + 2); render._laneX = bx;
+          by = LANE === 'top' ? pt0 + R + 3 : base + 7 + R;
+        }
+        var wi = weekIndex(b.d.slice(0, 10));
+        if (!LANE) {
+          if (!tail.length || ms <= t(px[px.length - 1][0])) { if (markWk[wi]) by -= r + R + 3; }
+          by = Math.max(S.pt + R, Math.min(base - R, by));
+        }
+        var sc = Math.max(0, Math.min(100, Math.round(b.s)));
+        var col = sc >= 75 ? '#00c814' : sc >= 50 ? '#ffc400' : '#e02525';
+        var faint = sc >= 75 ? 'rgba(0,200,20,.18)' : sc >= 50 ? 'rgba(245,179,47,.18)' : 'rgba(224,37,37,.18)';
+        var ti_ = tips.length;
+        tips.push('<b>' + esc(fmtDate(b.d.slice(0, 10))) + ' · RNS Scorecard</b><br>Score <b style="color:' + col + '">' + sc +
+          '</b>/100' + (b.t ? ' · ' + esc(b.t) : '') + (pinned ? '<br><i>after the last weekly close</i>' : ''));
+        if (LANE) {
+          var ey = LANE === 'top' ? by + R : by - R;
+          badges += '<line x1="' + tx.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + faint + '"/>';
+          badges += '<polyline points="' + bx.toFixed(1) + ',' + ey.toFixed(1) + ' ' + tx.toFixed(1) + ',' + (LANE === 'top' ? S.pt : base) + '" fill="none" stroke="' + col + '" stroke-opacity=".55" stroke-width="1"/>';
+          badges += '<circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="' + (R * 0.28).toFixed(1) + '" fill="' + col + '"/>';
+        } else
+        badges += '<line x1="' + bx.toFixed(1) + '" x2="' + bx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + faint + '"/>';
+        badgePts.push([bx, by, R]);
+        hits.push([bx, by, ti_, R]);
+        badges += '<g class="dc-mk" data-i="' + ti_ + '"><circle cx="' + bx.toFixed(1) + '" cy="' + by.toFixed(1) + '" r="' + R + '" fill="' + col +
+          '" stroke="rgba(255,255,255,.85)" stroke-width="1"' + (pinned ? ' stroke-dasharray="2 2"' : '') + '/>' +
+          '<text x="' + bx.toFixed(1) + '" y="' + (by + bfs * 0.36).toFixed(1) + '" text-anchor="middle" font-size="' + bfs +
+          '" font-weight="700" fill="#0d0d16" font-family="Inter,system-ui,sans-serif">' + sc + '</text>' +
+          '<circle cx="' + bx.toFixed(1) + '" cy="' + by.toFixed(1) + '" r="' + (R * 2) + '" fill="transparent"/></g>';
+      });
+    }
+    s += badges + dots + arrows;                     /* arrows last: on top of a same-week dot */
+    if (starAt) s += '<text x="' + starAt[0].toFixed(1) + '" y="' + Math.max(S.pt + 4, starAt[1]).toFixed(1) +
+      '" text-anchor="middle" font-size="' + (size === 'modal' || size === 'page' ? 15 : 8) +
+      '" fill="#ffc400" stroke="' + T.outline + '" stroke-width=".6" style="pointer-events:none">★</text>';
+
+    /* no last-close dot: it sat on top of the newest marks and score badges (removed in 1.8) */
+    s += '</svg>';
+    el.innerHTML = s;
+    el._dcTips = tips;
+    el._dcHits = hits;
+
+    if (!el._dcBound) {
+      el._dcBound = true;
+      el.addEventListener('mousemove', function (ev) {
+        /* nearest mark wins: when marks sit close together, the one under the cursor is
+           the one whose centre is closest, not whichever invisible hit area was drawn last */
+        var svg = el.querySelector('svg'), best = null;
+        if (svg && el._dcHits && el._dcHits.length && svg.getScreenCTM()) {
+          var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+          var p = pt.matrixTransform(svg.getScreenCTM().inverse()), bd = Infinity;
+          el._dcHits.forEach(function (h) {
+            var d = Math.sqrt((h[0] - p.x) * (h[0] - p.x) + (h[1] - p.y) * (h[1] - p.y));
+            if (d <= h[3] * 2.5 && d < bd) { bd = d; best = h; }
+          });
+        }
+        var ad = ev.target.closest && ev.target.closest('.dc-adj');
+        if (best) {
+          /* two prints in the same week share one point: show them together, oldest first */
+          var same = el._dcHits.filter(function (h) { return Math.abs(h[0] - best[0]) < 1.5 && Math.abs(h[1] - best[1]) < 1.5; });
+          showTip(el._dcTheme, same.map(function (h) { return el._dcTips[h[2]]; })
+            .join('<hr style="border:0;border-top:1px solid rgba(128,128,128,.35);margin:6px 0">'), ev);
+        }
+        else if (ad) showTip(el._dcTheme, esc(ad.getAttribute('data-tip')), ev);
+        else hideTip();
+      });
+      el.addEventListener('mouseleave', hideTip);
+    }
+    el._dcTheme = theme;
+  }
+
+  function legend(theme) {
+    var T = THEMES[theme === 'dark' ? 'dark' : 'light'];
+    var dot = function (c, ring) { return '<i style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:0;' +
+      (ring ? 'border:1.5px solid ' + T.zeroStroke + ';background:' + T.zeroFill : 'background:' + c) + '"></i>'; };
+    return '<span class="dc-leg" style="display:inline-flex;gap:10px;flex-wrap:wrap;font-size:inherit">' +
+      '<span>' + dot(T.pos) + 'Text +</span><span>' + dot(T.neg) + 'Text −</span><span>' + dot(null, true) + '0</span>' +
+      '<span style="color:' + T.pos + '">▲ G raise</span><span style="color:' + T.neg + '">▼ G cut</span></span>';
+  }
+
+  function mountFromPage() {
+    var src = document.getElementById('drift-chart'), el = document.querySelector('[data-drift-chart]');
+    if (!src || !el) return;
+    try { render(el, JSON.parse(src.textContent), { theme: 'light', size: 'page' }); }
+    catch (e) { el.innerHTML = '<div style="padding:10px;color:#6b6860">no price data</div>'; }
+  }
+
+
+  /* ---------- EPS forecasts from rows4 (fields 2 and 3: FY1, FY2) ---------- */
+  function parseEps(rows4, ticker) {
+    var tk = String(ticker).toUpperCase(), out = {};
+    (rows4 || []).forEach(function (row) {
+      if (!row || !row.Date || !row.Snapshot) return;
+      var dp = String(row.Date).split('/'); if (dp.length !== 3) return;
+      var iso = dp[2] + '-' + ('0' + dp[1]).slice(-2) + '-' + ('0' + dp[0]).slice(-2);
+      var recs = String(row.Snapshot).split(';');
+      for (var i = 0; i < recs.length; i++) {
+        var f = recs[i].split(',');
+        if ((f[0] || '').toUpperCase() !== tk) continue;
+        var a = parseFloat(f[1]), b = parseFloat(f[2]);
+        out[iso] = [iso, isFinite(a) ? a : null, isFinite(b) ? b : null];
+        break;
+      }
+    });
+    return Object.keys(out).sort().map(function (k) { return out[k]; });
+  }
+  /* year-end roll: the new FY1 is within 12% of the old FY2 and has moved >15% from the old FY1 */
+  function epsYears(e, given) {
+    var R = given ? given.slice() : [];
+    for (var i = 1; !given && i < e.length; i++) {
+      var a = e[i - 1], b = e[i];
+      if (a[1] && a[2] && b[1] && Math.abs(b[1] - a[2]) / Math.abs(a[2]) < 0.12 && Math.abs(b[1] - a[1]) / Math.abs(a[1]) > 0.15) R.push(i);
+    }
+    var yrs = {}, ri = 0;
+    e.forEach(function (r, i) {
+      while (ri < R.length && R[ri] <= i) ri++;
+      if (r[1] != null) (yrs[ri] = yrs[ri] || []).push([r[0], r[1]]);
+      if (r[2] != null) (yrs[ri + 1] = yrs[ri + 1] || []).push([r[0], r[2]]);
+    });
+    return { rolls: R, cur: yrs[R.length] || [], nxt: yrs[R.length + 1] || [] };
+  }
+  /* EPS panel under a modal chart. opt.x0/x1 = the price chart's date range (ms) so the axes line up.
+     style 'lines': this year solid amber, next year dashed purple. style 'bars': one bar per week for this
+     year's forecast, coloured by the week's change (green up / red down / grey flat). */
+  function epsPanel(el, e, opt) {
+    opt = opt || {};
+    var S = SIZES[opt.size || 'modal'], W = S.W, H = opt.h || 130, pt = 14, pb = 16, A = '#ffb347', P = '#c07ef7';
+    if (!e || e.length < 2) { el.innerHTML = ''; return; }
+    var Y_ = epsYears(e, opt.rolls), cur = Y_.cur, nxt = opt.style === 'bars' ? [] : Y_.nxt;
+    if (cur.length < 2) { el.innerHTML = ''; return; }
+    var x0 = opt.x0, x1 = opt.x1;
+    function X(iso) { return S.pl + (t(iso) - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
+    var v = cur.concat(nxt).map(function (p) { return p[1]; }), lo = Math.min.apply(null, v), hi = Math.max.apply(null, v);
+    var pad = (hi - lo) * 0.12 || Math.abs(hi) * 0.05 || 1; lo -= pad; hi += pad;
+    function Y(x) { return pt + (hi - x) / (hi - lo) * (H - pt - pb); }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto">';
+    s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="0.5" y2="0.5" stroke="#1e1e28"/>';
+    s += '<text x="' + S.pl + '" y="10" font-size="9" letter-spacing=".08em" fill="#5a5a72">EPS FORECASTS</text>';
+    var labels = '';
+    function pctLab(ser) {
+      for (var i = 1; i < ser.length; i++) {
+        var ch = (ser[i][1] / ser[i - 1][1] - 1) * 100;
+        if (Math.abs(ch) >= 3 && isFinite(ch)) {
+          var x = X(ser[i][0]), y = Y(ser[i][1]);
+          labels += '<text x="' + x.toFixed(1) + '" y="' + (ch > 0 ? Math.max(pt + 8, y - 5) : y + 11).toFixed(1) + '" text-anchor="middle" font-size="9" fill="' +
+            (ch > 0 ? '#00d97e' : '#ff4757') + '">' + (ch > 0 ? '+' : '') + ch.toFixed(1) + '%</text>';
+        }
+      }
+    }
+    if (opt.style === 'bars') {
+      var bw = Math.max(2, Math.min(14, (W - S.pl - S.pr) / ((x1 - x0) / (7 * DAY)) * 0.7)), bot = H - pb;
+      cur.forEach(function (p, i) {
+        var ch = i ? p[1] - cur[i - 1][1] : 0, col = ch > 0 ? '#00d97e' : ch < 0 ? '#ff4757' : '#3a3a50', x = X(p[0]), y = Y(p[1]);
+        s += '<rect x="' + (x - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + Math.max(1, bot - y).toFixed(1) + '" fill="' + col + '" rx="1"/>';
+      });
+    } else if (opt.style === 'area') {
+      /* Earnings Whispers-style forward-estimate step area, drawn in its own strip */
+      var step = function (ser) { var o = [];
+        ser.forEach(function (p, i) { var x = X(p[0]).toFixed(1), y = Y(p[1]).toFixed(1);
+          if (i) o.push(x + ',' + Y(ser[i - 1][1]).toFixed(1)); o.push(x + ',' + y); }); return o; };
+      var bot2 = H - pb, sc_ = step(cur);
+      s += '<polygon points="' + X(cur[0][0]).toFixed(1) + ',' + bot2 + ' ' + sc_.join(' ') + ' ' + X(cur[cur.length - 1][0]).toFixed(1) + ',' + bot2 +
+        '" fill="#d9a066" fill-opacity=".22"/>';
+      s += '<polyline points="' + sc_.join(' ') + '" fill="none" stroke="#d9a066" stroke-width="1.4"/>';
+      if (nxt.length > 1) s += '<polyline points="' + step(nxt).join(' ') + '" fill="none" stroke="' + P + '" stroke-width="1.1" stroke-dasharray="4 3"/>';
+      A = '#d9a066';
+    } else {
+      [[nxt, P, true], [cur, A, false]].forEach(function (z) {
+        if (z[0].length < 2) return;
+        s += '<polyline points="' + z[0].map(function (p) { return X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ') +
+          '" fill="none" stroke="' + z[1] + '" stroke-width="' + (z[2] ? 1.2 : 1.6) + '"' + (z[2] ? ' stroke-dasharray="4 3"' : '') + '/>';
+      });
+    }
+    pctLab(cur);
+    Y_.rolls.forEach(function (i) {
+      var x = X(e[i][0]);
+      s += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + pt + '" y2="' + (H - pb) + '" stroke="#9a9ab5" stroke-dasharray="2 3" opacity=".5"/>' +
+        '<text x="' + (x + 4).toFixed(1) + '" y="' + (H - pb - 3) + '" font-size="9" fill="#9a9ab5">results · year rolled</text>';
+    });
+    var l1 = cur[cur.length - 1][1], l2 = nxt.length ? nxt[nxt.length - 1][1] : null, y1 = Y(l1), y2 = l2 != null ? Y(l2) : null;
+    if (y2 != null && Math.abs(y1 - y2) < 11) { if (y1 > y2) y1 = y2 + 11; else y2 = y1 + 11; }
+    labels += '<text x="' + (W - S.pr + 4) + '" y="' + (y1 + 3).toFixed(1) + '" font-size="10" fill="' + A + '">' + l1 + 'p</text>';
+    if (y2 != null) labels += '<text x="' + (W - S.pr + 4) + '" y="' + (y2 + 3).toFixed(1) + '" font-size="10" fill="' + P + '">' + l2 + 'p</text>';
+    el.innerHTML = s + labels + '</svg>';
+  }
+
+  root.DriftChart = { render: render, legend: legend, validate: validate, parseTail: parseTail,
+                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.9' };
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script>document.addEventListener('DOMContentLoaded',function(){try{var L=document.getElementById('ovl-legend');if(L&&window.DriftChart&&DriftChart.legend)L.innerHTML=DriftChart.legend('light');DriftChart.mountFromPage();}catch(e){}});</script>
+<script type="application/json" id="drift-chart">{"ticker":"WYN","v":"2026-11-30.0283","ccy":"GBX","src":"AlphaVantage WYN.LON weekly","adj":[],"px":[["2021-11-05",490.0],["2021-11-12",487.5],["2021-11-19",510.0],["2021-11-26",550.0],["2021-12-03",550.0],["2021-12-10",548.0],["2021-12-17",548.0],["2021-12-24",580.0],["2021-12-31",580.0],["2022-01-07",552.0],["2022-01-14",570.0],["2022-01-21",568.0],["2022-01-28",570.0],["2022-02-04",581.0],["2022-02-11",566.0],["2022-02-18",550.0],["2022-02-25",510.0],["2022-03-04",510.0],["2022-03-11",566.0],["2022-03-18",582.0],["2022-03-25",624.0],["2022-04-01",587.0],["2022-04-08",601.0],["2022-04-14",624.0],["2022-04-22",620.0],["2022-04-29",610.0],["2022-05-06",588.0],["2022-05-13",582.0],["2022-05-20",583.0],["2022-05-27",600.0],["2022-06-01",610.0],["2022-06-10",635.0],["2022-06-17",632.0],["2022-06-24",639.0],["2022-07-01",619.0],["2022-07-08",610.0],["2022-07-15",620.0],["2022-07-22",630.0],["2022-07-29",620.0],["2022-08-05",610.0],["2022-08-12",620.0],["2022-08-19",590.0],["2022-08-26",590.0],["2022-09-02",579.0],["2022-09-09",610.0],["2022-09-16",619.0],["2022-09-23",620.0],["2022-09-30",613.0],["2022-10-07",613.0],["2022-10-14",611.0],["2022-10-21",611.0],["2022-10-28",611.0],["2022-11-04",630.0],["2022-11-11",630.0],["2022-11-18",600.0],["2022-11-25",600.0],["2022-12-02",630.0],["2022-12-09",630.0],["2022-12-16",610.0],["2022-12-23",605.0],["2022-12-30",599.0],["2023-01-06",550.0],["2023-01-13",555.0],["2023-01-20",570.0],["2023-01-27",560.0],["2023-02-03",550.0],["2023-02-10",555.0],["2023-02-17",520.0],["2023-02-24",530.0],["2023-03-03",526.0],["2023-03-10",513.0],["2023-03-17",482.5],["2023-03-24",450.0],["2023-03-31",440.0],["2023-04-06",445.0],["2023-04-14",457.5],["2023-04-21",445.0],["2023-04-28",437.5],["2023-05-05",442.5],["2023-05-12",430.0],["2023-05-19",440.0],["2023-05-26",427.5],["2023-06-02",430.0],["2023-06-09",475.0],["2023-06-16",490.0],["2023-06-23",477.5],["2023-06-30",472.5],["2023-07-07",445.0],["2023-07-14",447.5],["2023-07-21",472.5],["2023-07-28",470.0],["2023-08-04",465.0],["2023-08-11",471.5],["2023-08-18",397.5],["2023-08-25",415.0],["2023-09-01",415.0],["2023-09-08",412.5],["2023-09-15",400.0],["2023-09-22",402.5],["2023-09-29",400.0],["2023-10-06",387.5],["2023-10-13",360.0],["2023-10-20",360.0],["2023-10-27",382.5],["2023-11-03",392.5],["2023-11-10",392.5],["2023-11-17",420.0],["2023-11-24",432.5],["2023-12-01",372.5],["2023-12-08",338.0],["2023-12-15",350.0],["2023-12-22",352.5],["2023-12-29",345.0],["2024-01-05",340.0],["2024-01-12",330.0],["2024-01-19",335.0],["2024-01-26",332.5],["2024-02-02",375.0],["2024-02-09",390.0],["2024-02-16",407.5],["2024-02-23",385.0],["2024-03-01",387.5],["2024-03-08",387.5],["2024-03-15",377.5],["2024-03-22",372.5],["2024-03-28",355.0],["2024-04-05",360.0],["2024-04-12",360.0],["2024-04-19",350.0],["2024-04-26",350.0],["2024-05-03",355.0],["2024-05-10",385.0],["2024-05-17",382.5],["2024-05-24",382.5],["2024-05-31",382.5],["2024-06-07",382.5],["2024-06-14",390.0],["2024-06-21",390.0],["2024-06-28",382.5],["2024-07-05",370.0],["2024-07-12",355.0],["2024-07-19",350.0],["2024-07-26",370.0],["2024-08-02",360.0],["2024-08-09",337.5],["2024-08-16",350.0],["2024-08-23",347.5],["2024-08-30",342.5],["2024-09-06",342.5],["2024-09-13",335.0],["2024-09-20",332.5],["2024-09-27",320.0],["2024-10-04",310.0],["2024-10-11",330.0],["2024-10-18",310.0],["2024-10-25",317.5],["2024-11-01",315.0],["2024-11-08",317.5],["2024-11-15",310.0],["2024-11-22",310.0],["2024-11-29",310.0],["2024-12-06",310.0],["2024-12-13",307.5],["2024-12-20",305.0],["2024-12-24",302.5],["2024-12-27",312.5],["2025-01-03",320.0],["2025-01-10",300.0],["2025-01-17",285.0],["2025-01-24",285.0],["2025-01-31",295.0],["2025-02-07",285.0],["2025-02-14",327.5],["2025-02-21",325.0],["2025-02-28",322.5],["2025-03-07",312.5],["2025-03-14",307.5],["2025-03-21",305.0],["2025-03-28",300.0],["2025-04-04",292.5],["2025-04-11",300.0],["2025-04-17",297.5],["2025-04-25",305.0],["2025-05-02",325.0],["2025-05-09",340.0],["2025-05-16",327.5],["2025-05-23",335.0],["2025-05-30",340.0],["2025-06-06",350.0],["2025-06-13",340.0],["2025-06-20",350.0],["2025-06-27",362.5],["2025-07-04",375.0],["2025-07-11",362.5],["2025-07-18",368.0],["2025-07-25",365.0],["2025-08-01",370.0],["2025-08-08",360.0],["2025-08-15",365.0],["2025-08-22",365.0],["2025-08-29",367.5],["2025-09-05",370.0],["2025-09-12",370.0],["2025-09-19",370.0],["2025-09-26",370.0],["2025-10-03",355.0],["2025-10-10",360.0],["2025-10-17",340.0],["2025-10-24",345.0],["2025-10-31",352.5],["2025-11-07",342.5],["2025-11-14",333.0],["2025-11-21",330.0],["2025-11-28",323.0],["2025-12-05",342.5],["2025-12-12",330.0],["2025-12-19",328.0],["2025-12-24",327.5],["2026-01-02",365.0],["2026-01-09",360.0],["2026-01-16",370.0],["2026-01-23",390.0],["2026-01-30",400.0],["2026-02-06",402.5],["2026-02-13",377.5],["2026-02-20",390.0],["2026-02-27",390.0],["2026-03-06",390.0],["2026-03-13",380.0],["2026-03-20",365.0],["2026-03-27",352.0],["2026-04-02",345.0],["2026-04-10",357.5],["2026-04-17",355.0],["2026-04-24",345.0],["2026-05-01",345.0],["2026-05-08",352.5],["2026-05-15",365.0],["2026-05-22",370.0],["2026-05-29",360.0],["2026-06-05",345.0],["2026-06-12",350.0],["2026-06-19",350.0],["2026-06-26",350.0],["2026-07-03",370.0],["2026-07-10",375.0],["2026-07-17",367.5],["2026-07-24",365.0],["2026-07-31",365.0],["2026-08-07",375.0],["2026-08-14",372.5],["2026-08-21",375.0],["2026-08-28",361.0],["2026-09-04",365.0],["2026-09-11",362.5],["2026-09-18",360.0],["2026-09-25",364.0],["2026-10-02",360.0],["2026-10-09",352.5],["2026-10-16",345.0],["2026-10-23",335.0],["2026-10-30",335.0],["2026-11-06",335.0],["2026-11-13",355.0],["2026-11-20",355.0],["2026-11-27",350.0]],"marks":[{"d":"2021-11-24","doc":"YE-TU","fy":"FY21","g":"RAISE","s":3,"q":"As a result, the Board now expects that underlying Group pre-tax profit* for FY 2021 will be significantly ahead of current market forecasts."},{"d":"2022-02-02","doc":"FY R","fy":"FY21","g":"flat","s":0,"q":"Trading in the new financial year has started in line with expectations. The agricultural backdrop is currently strong and Wynnstay is well positioned to grow the business, both organically and by acquisition."},{"d":"2022-03-22","doc":"AGM","fy":"FY22","g":"flat","s":0,"q":"trading in the first four months of the new financial year has been in line with management expectations across core activities, while fertiliser operations at Glasson have continued to experience one-off gains"},{"d":"2022-05-04","doc":"H1 TU","fy":"FY22","g":"RAISE","s":2,"q":"The Board therefore now expects the Group's pre-tax profits for the year to October 2022 to exceed current market expectations."},{"d":"2022-06-28","doc":"H1 R","fy":"FY22","g":"flat","s":0,"q":"Trading conditions remain positive - underpinned by firm farmgate prices……Board believes Group is well-placed to achieve growth prospects for the full year; exceptional gains of H1 not expected to be repeated in H2"},{"d":"2022-09-06","doc":"YE-TU","fy":"FY22","g":"RAISE","s":3,"q":"As a result of these factors, it is now clear that the Group's trading results for the financial year will be significantly ahead of current market forecasts."},{"d":"2022-11-14","doc":"YE-TU","fy":"FY22","g":"RAISE","s":3,"q":"Since the trading update provided on 6 September 2022……it is now clear that the Group's results for the financial year will be ahead of market forecasts issued after that announcement."},{"d":"2023-02-01","doc":"FY R","fy":"FY22","g":"flat","s":-1,"q":"Trading in the first two months of the new financial year was in line with management expectations, and, looking further ahead, we remain confident of continuing progress against our strategic plans."},{"d":"2023-03-21","doc":"AGM","fy":"FY23","g":"flat","s":-2,"q":"Trading in the first four months of the new financial year has been broadly in line with management expectations. The Group is now entering the most important period in its first half"},{"d":"2023-07-03","doc":"H1 R","fy":"FY23","g":"CUT","s":-2,"q":"However, taking a cautious view, at this stage we do not expect to make up the full impact of the Glasson shortfall. Outside that one-off cost, we remain on track to achieve our targets for the year."},{"d":"2023-11-30","doc":"YE-TU","fy":"FY23","g":"CUT","s":-3,"q":"In addition, the seasonally critical final quarter has been impacted by abnormally wet weather. As a result, the Group's results for the financial year are now expected to be below current market expectations."},{"d":"2024-01-30","doc":"FY R","fy":"FY23","g":"CUT","s":-3,"q":"Trading conditions are anticipated to remain challenging in the short-term. However, the Group's strong balance sheet and good cash flows leave us well-placed to continue with our growth plans and to consider suitable acquisitions."},{"d":"2024-03-26","doc":"AGM","fy":"FY24","g":"flat","s":-1,"q":"The spring months represent our busiest period and, at this point in time, the Board's expectations for the full year remain unchanged."},{"d":"2024-06-25","doc":"H1 R","fy":"FY24","g":"flat","s":-1,"q":"In light of recent improvements and a more positive short-term outlook, the Board believes that the Group remains positioned to deliver a full year performance in line with current market expectations, with a more second-half weighting than in FY23."},{"d":"2024-10-02","doc":"YE-TU","fy":"FY24","g":"CUT","s":-3,"q":"With more challenging conditions being experienced in seasonally important months, it is now clear that results for the financial year will be materially lower than current market expectations and lower than the previous financial year."},{"d":"2025-02-11","doc":"FY R","fy":"FY24","g":"flat","s":0,"q":"Trading in the new financial year is in line with management expectations, and we anticipate an improved performance over last year, helped by the actions we have already taken."},{"d":"2025-03-27","doc":"AGM","fy":"FY25","g":"flat","s":0,"q":"Group trading over the first four months of the financial year has been in line with the Board's expectations and is slightly ahead of the same period last year."},{"d":"2025-07-01","doc":"H1 R","fy":"FY25","g":"flat","s":0,"q":"The Group is trading in line with full-year market expectations and should deliver a stronger overall performance for FY25 compared to FY24, as anticipated."},{"d":"2025-12-01","doc":"YE-TU","fy":"FY25","g":"RAISE","s":1,"q":"The Board expects underlying trading results for the year to be modestly ahead of current market expectations1 with adjusted2 profit before tax of approximately £9.0m."},{"d":"2026-02-09","doc":"FY R","fy":"FY25","g":"flat","s":0,"q":"Early trading in FY26 is in line with the Board's expectations, and the Group remains focused on delivering further margin, cost and efficiency gains."},{"d":"2026-03-24","doc":"AGM","fy":"FY26","g":"flat","s":-2,"q":"While there remains a risk of cost inflation, including fuel and other inputs, arising from ongoing geopolitical uncertainty, the Board does not currently expect a material adverse impact on the Group and maintains its full year expectations."},{"d":"2026-06-29","doc":"H1 R","fy":"FY26","g":"flat","s":0,"q":"The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25."},{"d":"2026-11-30","doc":"YE-TU","fy":"FY26","g":"RAISE","s":2,"q":"The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m)"}]}</script>
+<script type="application/json" id="drift-entry">{"ticker": "WYN", "company": "Wynnstay Group", "kind": "ticker", "direction": "up", "headline": "Raised to \"ahead\": FY26 profit c.£10.3m beats the £10.0m consensus, but feed volumes went unmentioned and net cash fell to £15m.", "trigger": "3 of 3 lit — Numbers & guide green (in line → ahead, Nov-26), Language green (−2 → 0 → +2, Jun-26 · Nov-26), Disclosure red (feed volume qualitative then unmentioned, Jun-26 · Nov-26); 2-of-3 green-shoot alert", "alert": true, "fired": 3, "fired_of": 3, "lights": "ggr", "rns_type": "YE-TU", "rns_date": "2026-11-30", "build_date": "2026-11-30", "spec_version": "5.8", "next_test": "8 Feb 2027 — FY26 audited results: adjusted PBT holds c.£10.3m, and feed volume, Stores profit and the net-cash unwind reappear as figures", "url": "WYN.html", "grid": {"labels": ["R1", "R2", "R3", "R4", "R5"], "periods": ["H2 22", "H1 23", "H2 23", "H1 24", "H2 24", "H1 25", "H2 25", "H1 26", "H2 26"], "rows": ["rrrg--a-a", "----ggrga", "arrggrra-", "grrgrgrga", "-----gaga"], "note": "Rank-by-rank half-year scores, right-anchored on the FY26 YE-TU (30 Nov 2026)"}, "prev": {"direction": "watch", "fired": 1, "lights": "aar", "rns_date": "2026-06-29", "rns_type": "H1 R"}, "trend": {"mode": "growth", "cells": "--a", "rows": [{"m": "REV", "gap": null}, {"m": "EBITDA", "gap": null}, {"m": "PBT", "gap": 1.3}]}, "chart": "charts/WYN.json?v=2026-11-30.0283"}</script>
 </body></html>
