@@ -1,6 +1,6 @@
 {
  "ticker": "IGP",
- "v": "2026-10-29.656d",
+ "v": "2026-11-30.6249",
  "ccy": "GBX",
  "src": "AlphaVantage IGP.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,26 @@
   [
    "2026-10-23",
    141.0
+  ],
+  [
+   "2026-10-30",
+   140.0
+  ],
+  [
+   "2026-11-06",
+   147.5
+  ],
+  [
+   "2026-11-13",
+   156.5
+  ],
+  [
+   "2026-11-20",
+   147.5
+  ],
+  [
+   "2026-11-28",
+   151.0
   ]
  ],
  "marks": [
@@ -1316,26 +1336,41 @@
    "q": "The Group has made a good start to H2FY27 and the Board continues to expect that full-year financial performance will be in line with current market expectations.¹",
    "file": "20261008_IGP_Trading-Update,-New-Contract-Orders-and-Renewals.md",
    "gnote": "early signal: first step up in tone"
+  },
+  {
+   "d": "2026-11-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Conversion in the second half has commenced well and the Board remains confident of meeting current market expectations for FY27.",
+   "file": "20261124_IGP_Half-year-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-08",
-  "doc": "H1 TU",
-  "file": "20261008_IGP_Trading-Update,-New-Contract-Orders-and-Renewals.md",
-  "vs": "H1 TU Oct-25 · back to Oct-22 · Aug-26 contract wins",
+  "rns": "2026-11-24",
+  "doc": "H1 R",
+  "file": "20261124_IGP_Half-year-Report.md",
+  "vs": "H1 R Nov-25 · TU Oct-26 · FY R Jun-26/Jun-25/Jun-24",
   "lines": [
    {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "NPS: H1 Nov-25 “Achieved an improved Net Promoter Score (NPS) of 58 (2024: 55)” → now “Customer NPS remained strong at +50, compared with +58 in the prior year.”",
+    "span": "Rose 31 (FY23) → 50 (FY24) → 55 (FY25) → 58 (FY26); first fall"
+   },
+   {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Partner-channel share of orders: Oct-25 “Over 95% of these orders were received via our partners” → Oct-26 order list gives no channel share",
-    "span": "Stated Apr-25, Oct-25, Apr-26, Aug-26 → not given Oct-26"
+    "type": "Wording vs number",
+    "text": "Geographic split: Americas 86% of H1 revenue (£9.3m of £10.8m; H1 FY26 £6.6m of £8.2m, 80%), Rest of World £0.71m (H1 FY26 £0.96m), beside “The opportunity set entering the second half is broader geographically, although the timing of large government and enterprise contracts remains difficult to predict.”",
+    "span": "Jun-26 FY R expected the geo-diversified pipeline to convert in FY27"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Revenue split widened: Oct-25 gave licence lines only → Oct-26 adds “Support & Maintenance recurring revenue of approximately £5.64 million (H1FY26: £5.37 million)” plus professional services £2.02m",
-    "span": "Not in H1 TUs Oct-22 to Oct-25"
+    "text": "New customer-count figure: “The Group added 7 new logos in the period.”",
+    "span": "Not given in H1 Nov-25 or earlier RNS"
    }
   ]
  }
