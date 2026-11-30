@@ -1,30 +1,10 @@
 {
  "ticker": "SRP",
- "v": "2026-10-21.2d64",
+ "v": "2026-11-30.dbc0",
  "ccy": "GBX",
- "src": "Yahoo SRP.L weekly",
+ "src": "Yahoo SRP.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   127.9
-  ],
-  [
-   "2021-10-29",
-   126.3
-  ],
-  [
-   "2021-11-05",
-   129.3
-  ],
-  [
-   "2021-11-12",
-   130.8
-  ],
-  [
-   "2021-11-19",
-   135.0
-  ],
   [
    "2021-11-26",
    131.9
@@ -1052,18 +1032,33 @@
   [
    "2026-10-21",
    276.4
+  ],
+  [
+   "2026-10-23",
+   274.8
+  ],
+  [
+   "2026-10-30",
+   290.8
+  ],
+  [
+   "2026-11-06",
+   284.0
+  ],
+  [
+   "2026-11-13",
+   287.4
+  ],
+  [
+   "2026-11-20",
+   262.8
+  ],
+  [
+   "2026-11-28",
+   271.2
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-15",
-   "doc": "Q3 TU",
-   "fy": "FY21",
-   "g": "RAISE",
-   "s": 2,
-   "q": "Trading has been stronger than we expected in recent months, and we now expect revenue to be around £4.4bn, and Underlying Trading Profit to be not less than £225m.",
-   "file": "20211115_SRP_Trading-update.md"
-  },
   {
    "d": "2021-12-02",
    "doc": "OPS",
@@ -1279,38 +1274,47 @@
    "s": 0,
    "q": "Our 2026 guidance for revenue, organic growth, profit and free cash flow is unchanged and we have updated net debt and the expected number of shares for the new share buyback.",
    "file": "20260806_SRP_2026-Half-Year-Results.md"
+  },
+  {
+   "d": "2026-11-12",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The acquisition does not change our 2026 guidance, as set out at our half-year results on 6 August 2026. The next trading update is scheduled for 10 December 2026.",
+   "file": "20261112_SRP_Serco-acquires-QinetiQ's-US-business.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-08-06",
-  "doc": "H1 R",
-  "file": "20260806_SRP_2026-Half-Year-Results.md",
-  "vs": "H1 R Aug-25 · back to Aug-24 · pre-close Jun-26",
+  "rns": "2026-11-12",
+  "doc": "OPS",
+  "file": "20261112_SRP_Serco-acquires-QinetiQ's-US-business.md",
+  "vs": "Acquisition RNS Jan-25 (MT&S) · back to Dec-23 (EHC), Sep-22 (ORS) · H1 R Aug-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Order intake/book-to-bill: Aug-25 “Order intake: very strong at £3.2bn; book-to-bill over 130%” → Aug-26 “Order intake: £2.5bn (2025: £3.2bn) with book-to-bill of 100% (2025: 134%).” under a “Strong first-half performance” headline",
-    "span": "H1 Aug-25 → H1 Aug-26"
+    "type": "Number to words",
+    "text": "EPS accretion: MT&S (Jan-25) “Mid-single digit accretive to underlying EPS in 2026, the first full year of ownership.” → QQUS “Accretive to underlying earnings per share in the first full year of ownership, 2028.”, no size given",
+    "span": "Jan-25 → Nov-26"
    },
    {
     "sev": "amber",
-    "type": "Demoted",
-    "text": "North America organic growth: Aug-25 highlights “organic growth of 3% for the Group, 9% in North America” → Aug-26 highlights give Group and Defence only; division note “reflecting 12% growth from the acquisition of MT&S and a 4% adverse currency translation impact” on 8% revenue growth (implied ~0% organic)",
-    "span": "Headline in Aug-25 → body only Aug-26"
+    "type": "Pushed out",
+    "text": "ROIC vs WACC: MT&S “expected to meet our weighted average cost of capital in the second full year of ownership” → QQUS “expected to meet the Group’s weighted average cost of capital in the third full year of ownership”",
+    "span": "Jan-25 → Nov-26: one year later"
    },
    {
     "sev": "amber",
-    "type": "Demoted",
-    "text": "Cash conversion: Aug-25 highlights “good trading cash conversion of 84%” → Aug-26 highlights “on track for full year trading cash conversion of at least 80%”; the H1 figure is in the body: “cash conversion of 74% (2025: 84%)”",
-    "span": "Headline in Aug-25 → body only Aug-26"
+    "type": "Went quiet",
+    "text": "Acquired-business margin: MT&S headline gave “an underlying operating profit margin of approximately 11%” → QQUS gives “revenue of approximately $370m (£276m) and underlying operating profit of $21m (£16m)” with no margin stated (implied c.5.7%)",
+    "span": "Headline figure Jan-25 → absent Nov-26"
    },
    {
-    "sev": "grey",
-    "type": "Demoted",
-    "text": "Order book: highlights Aug-24 “order book remains strong at £13.5bn” and Aug-25 “Increased order book: £14.5bn” → Aug-26 not in highlights; body only “The order book increased to £14.6bn at the end of June 2026 (December 2025: £14.5bn).”",
-    "span": "In H1 highlights Aug-24, Aug-25 → first omission"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New figure: “Run-rate cost synergies of at least $3m are expected by 2028.” (none given for MT&S), and Group guide confirmed: “The acquisition does not change our 2026 guidance”",
+    "span": "MT&S Jan-25 RNS gave no synergy figure or Group guide reference"
    }
   ]
  }
