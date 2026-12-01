@@ -1,6 +1,6 @@
 {
  "ticker": "OTB",
- "v": "2026-11-11.4581",
+ "v": "2026-12-01.998c",
  "ccy": "GBX",
  "src": "AlphaVantage OTB.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,18 @@
   [
    "2026-11-06",
    175.8
+  ],
+  [
+   "2026-11-13",
+   171.2
+  ],
+  [
+   "2026-11-20",
+   163.0
+  ],
+  [
+   "2026-11-28",
+   151.0
   ]
  ],
  "marks": [
@@ -1245,38 +1257,41 @@
    "s": 1,
    "q": "FY26 adjusted PBT (“PBT”) of £22-23m, in the top half of the £18-25m guidance range at H1 results.",
    "file": "20260924_OTB_2026-Pre-Close-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board remains confident in delivering FY27 Adjusted PBT in the range of £28m-£35m, representing growth of c.20-50% versus FY26, reflecting the trading momentum and continued delivery against strategy outlined above, while remaining mindful of the ongoing conflict in the Middle East and the broader UK consumer backdrop.",
+   "file": "20261201_OTB_Final-Results-for-Year-Ended-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "YE-TU",
-  "file": "20260924_OTB_2026-Pre-Close-Trading-Update.md",
-  "vs": "YE-TU Sep-25 · H1 R May-26 · back to Sep-23",
+  "rns": "2026-12-01",
+  "doc": "FY R",
+  "file": "20261201_OTB_Final-Results-for-Year-Ended-30-September-2026.md",
+  "vs": "FY R Dec-25 · YE-TU Sep-26 · back to FY R Dec-24 · AGM Mar-26 · H1 May-26",
   "lines": [
    {
     "sev": "red",
+    "type": "Pushed out",
+    "text": "Medium Term Ambition: Dec-25 “The Group remains on track with its Medium Term Ambition; TTV of £2.5bn, EBITDA of £100m, Adjusted PBT of £85m and EPS of 38.7p.” (by FY29) → Dec-26 “the Board is confident in delivering adjusted basic EPS of 38.7p by FY30”; TTV/EBITDA/PBT targets left undated in the CFO report",
+    "span": "FY29 MTA set Dec-24, reaffirmed May-25, Dec-25, Mar-26 → one year later now"
+   },
+   {
+    "sev": "red",
     "type": "Anchor softened",
-    "text": "Consensus footnote dropped: Sep-24 “Consensus FY24 Adjusted PBT, per the Group's corporate website, of £31.0m” and Sep-25 “Consensus FY25 Adjusted PBT, per the Group's corporate website, is £38.4m” → Sep-26 only the company's own range, no consensus or market-expectations reference",
-    "span": "Market-expectations anchor in every pre-close TU Sep-22 to Sep-25 → first gap in 4 years"
+    "text": "Dec-25: “The Board is confident in delivering FY26 Adjusted PBT in the range of £39m-£43m, in line with market expectations.” → Dec-26 FY27 £28m-£35m guide with no market expectations or consensus reference",
+    "span": "Anchored Dec-24 (consensus £37.9m), Feb-25, May-25, Dec-25 → absent since FY27 guide set Sep-26"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Medium-term ambition: Sep-25 “medium-term ambition of TTV of £2.5bn, EBITDA of £100m and Adjusted PBT of £85m”, Mar-26 “medium-term ambition of £2.5bn TTV, £100m EBITDA, £85m PBT and 38.7p EPS” → not mentioned in May-26 or Sep-26",
-    "span": "Stated Dec-24, May-25, Sep-25, Mar-26"
-   },
-   {
-    "sev": "grey",
     "type": "Went quiet",
-    "text": "EBITDA margin: Sep-25 “EBITDA margin expected to be c.34% (FY24: 31.7%)” → Sep-26 no EBITDA or margin figure",
-    "span": "Headline bullet in Sep-25"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "New next-year guide at the pre-close: “FY27 PBT guidance in the range of £28-35m”; Sep-25 gave no FY26 figure",
-    "span": "First next-year PBT range in a pre-close TU"
+    "text": "Adjusted EBITDA margin: Dec-25 highlights “Further margin improvement of 150 bps with Adjusted EBITDA margin at 33.2% (FY24: 31.7%).” → Dec-26 no margin figure (EBITDA £28.2m on £117.0m revenue, c.24%)",
+    "span": "In highlights Dec-24, Dec-25 → missing Dec-26"
    }
   ]
  }

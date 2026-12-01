@@ -1,6 +1,6 @@
 {
  "ticker": "OPT",
- "v": "2026-11-10.f8e7",
+ "v": "2026-12-01.7f46",
  "ccy": "GBX",
  "src": "AlphaVantage OPT.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -452,6 +452,18 @@
   [
    "2026-11-06",
    246.0
+  ],
+  [
+   "2026-11-13",
+   245.0
+  ],
+  [
+   "2026-11-20",
+   244.0
+  ],
+  [
+   "2026-11-28",
+   235.0
   ]
  ],
  "marks": [
@@ -545,30 +557,47 @@
    "s": 0,
    "q": "The Board therefore continues to expect full year FY27 results to be in line with market expectations.",
    "file": "20261020_OPT_Half-Year-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "We look forward to making further progress in the second half of the year and remain confident in the outlook for the full year to 31 March 2027.",
+   "file": "20261201_OPT_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-20",
-  "doc": "H1 TU",
-  "file": "20261020_OPT_Half-Year-Trading-Update.md",
-  "vs": "H1 TU Nov-25 · FY R Aug-26 · Feb/Mar-26",
+  "rns": "2026-12-01",
+  "doc": "H1 R",
+  "file": "20261201_OPT_Interim-Results.md",
+  "vs": "H1 R Dec-25 · H1 TU Oct-26 · FY R Aug-26 · back to Dec-24",
   "lines": [
    {
-    "sev": "amber",
+    "sev": "red",
     "type": "Anchor softened",
-    "text": "Half-year anchor: Nov-25 H1 revenue “in line with market expectations” → Oct-26 “Trading remains in line with the Board's expectations”; the market anchor is kept only for the full year (“in line with current market expectations”)"
+    "text": "Oct-26 H1 TU: “The Board therefore continues to expect full year FY27 results to be in line with market expectations.” → Dec-26 interim, no expectations anchor anywhere: “remain confident in the outlook for the full year to 31 March 2027”",
+    "span": "Interims Dec-24 and Dec-25 carried a market-expectations anchor → first interim without"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "PAM synergies: Aug-26 “annualised cost synergies of £2.1 million delivered or, in progress, as at 31 July 2026, against a medium-term target of £5 million” → Oct-26 “synergy delivery remains on track”, no figure"
+    "type": "Pushed out",
+    "text": "UK Armed Forces contract: Dec-25 “planned to commence delivering service revenues from H1 2027”, Aug-26 “with service go-live expected in calendar year 2027” → Dec-26 “expected to commence full service revenues in FY28”",
+    "span": "Dec-25 → Aug-26 → Dec-26"
    },
    {
-    "sev": "grey",
-    "type": "Target dropped",
-    "text": "Medium-term targets: Aug-26 “medium-term targets of achieving annual revenues of £200 million and £40 million of adjusted EBITDA” and leverage target “below 1x net debt to adjusted EBITDA by the 3rd year” → neither mentioned in Oct-26 (net debt £70.4m given, no ratio)",
-    "span": "Targets restated Dec-25, Feb-26, Mar-26, Aug-26"
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Pipeline: Aug-26 “Our combined Group pipeline currently includes £33.9 million of annualised revenue.” → Dec-26 “Strong new business pipeline of c.£31 million annualised revenue”",
+    "span": "Aug-26 → Dec-26, down c.£3m"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Aug-26: “£2.1 million of annualised cost synergies had either been delivered” → Dec-26 FY27 figures: “annualised synergies expected to be in the range of £2.5–3.0 million for FY27” and “Phase 1 of the Group’s Transformation programme is expected to deliver a further £1.9 million of benefit in FY27”",
+    "span": "New FY27 synergy and transformation guides"
    }
   ]
  }

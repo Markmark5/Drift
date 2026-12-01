@@ -1,6 +1,6 @@
 {
  "ticker": "MERC",
- "v": "2026-11-17.db47",
+ "v": "2026-12-01.7ec9",
  "ccy": "GBX",
  "src": "AlphaVantage MERC.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1064,6 +1064,14 @@
   [
    "2026-11-13",
    29.5
+  ],
+  [
+   "2026-11-20",
+   28.75
+  ],
+  [
+   "2026-11-28",
+   28.5
   ]
  ],
  "marks": [
@@ -1228,14 +1236,42 @@
    "s": 0,
    "q": "Mercia has made a positive start to the current financial year across its many venture capital, development capital and property finance fund mandates.",
    "file": "20260924_MERC_AGM-Statement.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "With a broadly supportive Autumn Budget this year for the UK’s SME base, we would expect continued positive progress in H2 FY27.",
+   "file": "20261201_MERC_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-17",
-  "doc": "OPS",
-  "file": "20261117_MERC_Warwick-Acoustics-increases-production.md",
-  "vs": "Warwick Acoustics update Jun-23 · Presentation notice Nov-26 · AGM Sep-26",
-  "lines": []
+  "rns": "2026-12-01",
+  "doc": "H1 R",
+  "file": "20261201_MERC_Half-year-Financial-Report.md",
+  "vs": "H1 R Dec-25 · AGM Sep-26 · FY R Jun-26 · back to H1 R Dec-22",
+  "lines": [
+   {
+    "sev": "red",
+    "type": "Target dropped",
+    "text": "H1 Dec-25: “we remain confident of achieving in our three-year goals of growing AuM to £3.0billion, EBITDA to £10.0million, and EBITDA margin to 26% by 31 March 2027” → final-year H1 Dec-26 only recalls that “Mercia ’27 set ambitious targets”; no statement it will hit them, with AuM at £2,240m",
+    "span": "Plan targets reaffirmed at H1 Dec-22 (Mercia '20:20') and H1 Dec-25, restated Jun-26 → not reaffirmed now"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Recurring revenue share: Dec-25 “c.80% recurring revenues”, Jun-26 “With c.83% of our fund management fees contracted and recurring” → Dec-26 no percentage, only “long-term contracted recurring revenue”",
+    "span": "Given Dec-25, Jun-26 → missing Dec-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New H2 guide for property finance: “We anticipate that full-year deployment will exceed last year’s level.”",
+    "span": "Not given at H1 Dec-25"
+   }
+  ]
  }
 }

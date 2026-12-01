@@ -1,6 +1,6 @@
 {
  "ticker": "VNET",
- "v": "2026-11-19.83f9",
+ "v": "2026-12-01.c1fd",
  "ccy": "GBX",
  "src": "AlphaVantage VNET.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,14 @@
   [
    "2026-11-13",
    68.5
+  ],
+  [
+   "2026-11-20",
+   77.0
+  ],
+  [
+   "2026-11-28",
+   80.5
   ]
  ],
  "marks": [
@@ -1310,26 +1318,47 @@
    "s": 0,
    "q": "The Board continues to anticipate full year results in line with its expectations.",
    "file": "20261021_VNET_Trading-Update,-Notice-of-Results-and-Dividend.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Whilst mindful of the wider economic backdrop, the Board remains confident of delivering full year results in line with its expectations.",
+   "file": "20261201_VNET_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-18",
-  "doc": "OPS",
-  "file": "20261118_VNET_Commercial-Update.md",
-  "vs": "H1 TU Oct-26 · USA contract win Feb-26 · contract renewal Jun-26",
+  "rns": "2026-12-01",
+  "doc": "H1 R",
+  "file": "20261201_VNET_Interim-Results.md",
+  "vs": "H1 R Dec-25 · H1 TU Oct-26 · back to H1 R Dec-24, FY R Jun-26",
   "lines": [
    {
-    "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Recurring revenue share: H1 TU (21 Oct 2026) actual “representing approximately 84% of Group revenue” → this RNS repeats boilerplate “approximately 88% recurring revenue”",
-    "span": "88% also used in Jun-26 renewal RNS; latest reported figure is 84%"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "US (Vianet Americas) loss: Dec-25 “USA: momentum building, with losses reduced to £0.14m (H1 2025: £0.25m)” → now only “US Hospitality revenue increased approximately 60% to £0.12m”, no US loss figure",
+    "span": "Given at Dec-24 “reported a loss of £0.25m for the six-month period”, Dec-25, Jun-26 → first gap"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "US customer now named: Feb-26 “a large full-service restaurant company”, Oct-26 “a leading US hospitality group with an estate exceeding 2,000 locations” → now Darden, “approximately 100 Yard House restaurants in the United States”, rollout completed",
-    "span": "Feb-26 → Oct-26 → Nov-26"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "UK hospitality site count / installations: Dec-25 “taking UK estate up to 9,522 sites” → no UK site count or new-installation number in H1 27",
+    "span": "Dec-24 “This brings the total number of UK sites to 9,453”; Jun-26 “448 new site installations completed during the year”"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Hospitality contract wins: Dec-25 “6 new long-term contracts and 3 major renewals” → now only Unattended Retail given (“The division signed 57 new multi-year contracts in the period”)",
+    "span": "Jun-26 “8 new contracts and 4 long-term renewals secured”"
+   },
+   {
+    "sev": "grey",
+    "type": "Restated",
+    "text": "H1 27 statutory PBT: Oct-26 TU “Statutory profit before tax increased to £0.67m (H1 2026: £0.26m).” → interim “Statutory profit before tax increased 94.6% to £0.76m (H1 2026: £0.39m)”",
+    "span": "Same period, six weeks apart; restated upward"
    }
   ]
  }

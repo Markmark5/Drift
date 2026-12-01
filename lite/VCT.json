@@ -1,8 +1,8 @@
 {
  "ticker": "VCT",
- "v": "2026-10-21.5525",
+ "v": "2026-12-01.1a56",
  "ccy": "GBX",
- "src": "Yahoo VCT.L weekly",
+ "src": "Yahoo VCT.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,30 @@
   [
    "2026-10-21",
    916.0
+  ],
+  [
+   "2026-10-23",
+   898.0
+  ],
+  [
+   "2026-10-30",
+   910.0
+  ],
+  [
+   "2026-11-06",
+   911.0
+  ],
+  [
+   "2026-11-13",
+   942.0
+  ],
+  [
+   "2026-11-20",
+   913.0
+  ],
+  [
+   "2026-11-28",
+   900.0
   ]
  ],
  "marks": [
@@ -1252,38 +1276,47 @@
    "s": 2,
    "q": "The Board now expects FY 2026 underlying PBT to be in the range of £45m to £47m, ahead of prior guidance of £42m to £44m.",
    "file": "20260909_VCT_Pre-Close-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board expects FY 2027 performance to be in line with current market expectations representing strong growth in adjusted operating profit.",
+   "file": "20261201_VCT_Preliminary-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-09",
-  "doc": "YE-TU",
-  "file": "20260909_VCT_Pre-Close-Trading-Update.md",
-  "vs": "Q3 TU Jul-26 · no Sep-25 pre-close (first of its kind) · Q1 TU Feb-26, Q3 TU Jul-25",
+  "rns": "2026-12-01",
+  "doc": "FY R",
+  "file": "20261201_VCT_Preliminary-Results.md",
+  "vs": "FY R Dec-25 · CME Sep-26 · pre-close Sep-26 · back to FY R Dec-24",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Revenue and volume growth: Q3 TU “Group revenues grew 18% vs Q3 2025, driven by Group volumes increasing by 17%” → pre-close “strong momentum has continued into Q4”, no revenue or volume figure",
-    "span": "Quarterly revenue/volume % given at every TU (Feb-26, Jul-26, Jul-25)"
+    "type": "Went quiet",
+    "text": "Group sales volume and ASP: Dec-25 “Group sales volume of 4,164 tonnes was up 12% on the prior year” and “ASP of £70/kg, driven by sales mix and currency” → FY 2026 prelim gives no Group tonnes or ASP",
+    "span": "Given at Dec-24 and Dec-25 prelims and at every quarterly TU to Jul-26; also absent from Sep-26 pre-close"
+   },
+   {
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "Next-year guidance detail: Dec-25 FY 2026 guidance summary gave volumes, ASP, gross margin “Flat to slightly ahead (range 45.5%-46.5%)” and currency → FY 2027 outlook gives only the consensus anchor and that “currency is forecast to be broadly neutral on FY 2027 operating profit”",
+    "span": "Headline outlook table at Dec-25; no volume, ASP or gross margin guide now"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Average selling price: Q3 TU “Average selling price (ASP) of £68/kg was in line with the prior year” → no ASP in the pre-close",
-    "span": "ASP given at Feb-26, May-26, Jul-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Net debt: Q3 TU “Net debt at 30 June 2026 was £43.0m” → no net debt or cash figure in the pre-close",
-    "span": "Given at Jul-25, Feb-26, Jul-26"
+    "type": "Demoted",
+    "text": "Headline profit measure: Dec-25 headline “Underlying profit before tax (PBT)” → FY 2026 headline table leads with “Adjusted Operating profit”; “Adjusted profit before tax” (£46.2m, vs Sep-26 guide £45m–£47m) appears only in the APM notes",
+    "span": "FY 2026 guide was set on PBT; FY 2027 outlook is on adjusted operating profit"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "PBT guide raised: “ahead of prior guidance of £42m to £44m” → now £45m–£47m",
-    "span": "First upgrade after cuts at May-25, Jul-25, May-26"
+    "text": "Next-year view now anchored to consensus: Dec-25 “targeting solid progress on FY 2025” → FY 2027 “in line with current market expectations” with footnote “consensus Adjusted Operating Profit £55.2m (range £54m to £58m)”",
+    "span": "First consensus footnote in a Victrex prelim (Dec-24, Dec-25 had none)"
    }
   ]
  }

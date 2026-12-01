@@ -1,6 +1,6 @@
 {
  "ticker": "PNN",
- "v": "2026-10-27.39e7",
+ "v": "2026-12-01.9d04",
  "ccy": "GBX",
  "src": "AlphaVantage PNN.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,26 @@
   [
    "2026-10-23",
    333.0
+  ],
+  [
+   "2026-10-30",
+   349.8
+  ],
+  [
+   "2026-11-06",
+   348.2
+  ],
+  [
+   "2026-11-13",
+   335.2
+  ],
+  [
+   "2026-11-20",
+   321.0
+  ],
+  [
+   "2026-11-28",
+   340.2
   ]
  ],
  "marks": [
@@ -1242,14 +1262,48 @@
    "s": 0,
    "q": "The expected outlook for the current financial year remains consistent with expectations set out in the 2026 Annual Report and Accounts, with underlying EBITDA expected to increase by 5%-10% compared with 2025/2026.",
    "file": "20261007_PNN_Rights-Issue.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "On track to deliver a 5-10% underlying EBITDA growth for the full year despite lower second half revenues and continued cost pressure, as our focus remains on water resource resilience and leakage reduction",
+   "file": "20261201_PNN_Half-Year-Results-202627.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "OPS",
-  "file": "20261027_PNN_RESULTS-OF-RIGHTS-ISSUE.md",
-  "vs": "Results of Rights Issue Feb-25 · prev Rights Issue Oct-26",
-  "lines": []
+  "rns": "2026-12-01",
+  "doc": "H1 R",
+  "file": "20261201_PNN_Half-Year-Results-202627.md",
+  "vs": "H1 R Nov-25 · H1 TU/Rights Issue Oct-26 · FY R Jun-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "EBITDA guide held at 5-10%, but profit phasing now flagged: “lower anticipated H2 revenues and ongoing higher costs in response to ongoing drought conditions in the south of England will result in an expectation that profitability will be weighted to the first half of the year”",
+    "span": "Not in H1 R Nov-25, FY R Jun-26 or Oct-26 update → first time"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Water Group opex guide raised: FY R Jun-26 “2-5% higher year-on-year within the Water Group due to inflationary increases” → now “Increase of 5-7%”; EBITDA guide held only via higher revenue guide (“c.£50-£70 million higher” → “increasing by £70-£90 million”)",
+    "span": "FY R Jun-26 → H1 R Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Pollution incidents: H1 R Nov-25 “pollution incidents in 2025 reducing by c.50%”, Oct-26 “reduction in pollution incidents of approximately 34% year on year” → now no figure, “an increase in reported pollutions and storm overflow spills”",
+    "span": "Quantified Nov-25 and Oct-26 → words only"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "RoRE: H1 R Nov-25 “Targeting K8 7% Return on Regulated Equity”, FY R Jun-26 “2025/26 Return on Regulated Equity (RoRE) of 6.7%” → no RoRE figure or 7% target at H1 Dec-26 (definition only in APMs)",
+    "span": "Given Nov-24, Nov-25, Jun-26 → first gap"
+   }
+  ]
  }
 }

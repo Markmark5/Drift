@@ -1,6 +1,6 @@
 {
  "ticker": "GNC",
- "v": "2026-10-27.5a55",
+ "v": "2026-12-01.d6f1",
  "ccy": "GBX",
  "src": "Yahoo GNC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,26 @@
   [
    "2026-10-23",
    285.8
+  ],
+  [
+   "2026-10-30",
+   293.4
+  ],
+  [
+   "2026-11-06",
+   302.0
+  ],
+  [
+   "2026-11-13",
+   298.2
+  ],
+  [
+   "2026-11-20",
+   293.2
+  ],
+  [
+   "2026-11-28",
+   297.2
   ]
  ],
  "marks": [
@@ -1121,38 +1141,47 @@
    "s": 2,
    "q": "Given this strong performance, we now anticipate FY26 Adjusted Operating Profit for continuing operations (UK business) to be approximately £248m, ahead of current market expectations and previously raised guidance[1][2].",
    "file": "20261013_GNC_Q4-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-01",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Whilst early in the year, we are confident of delivering FY27 Adjusted Operating Profit in line with current market expectations.",
+   "file": "20261201_GNC_FY26-Full-Year-Results-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "YE-TU",
-  "file": "20261013_GNC_Q4-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · Q3 TU Jul-26 · Q1 TU Jan-26 · H1 R May-26",
+  "rns": "2026-12-01",
+  "doc": "FY R",
+  "file": "20261201_GNC_FY26-Full-Year-Results-Statement.md",
+  "vs": "FY R Nov-25 · YE-TU Oct-26 · H1 R May-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Target dropped",
-    "text": "Jul-26: “expect in-year cost synergy delivery of c.£15m in FY26” and “at least £80m in annual cost synergies” → Oct-26: “Synergy delivery from the Bakkavor acquisition has continued to progress strongly”, no figure",
-    "span": "£80m target given Jan-26, May-26, Jul-26 → first update without it"
+    "text": "Leverage target: FY R Nov-25 “medium-term target of 1.0-1.5x”, YE-TU Oct-26 “(medium-term target: 1-1.5x)” → FY26 leverage 1.7x with no target stated; targets deferred to a CMD to “provide more detail on its strategy and medium-term financial targets”",
+    "span": "Stated Nov-25, Oct-26 → absent Dec-26"
    },
    {
     "sev": "grey",
-    "type": "Split withheld",
-    "text": "Jul-26 Q3 TU revenue table split “Food for now categories” / “Food for later categories” (Oct-25 YE-TU also split by category) → Oct-26 gives only group “FY26 pro forma revenue grew 3.6% to £3,378m”",
-    "span": "Category split in Oct-25 and Jul-26 → none now"
-   },
-   {
-    "sev": "grey",
-    "type": "Pushed out",
-    "text": "Jul-26: “a Q4 and FY26 Trading Update on 8 October 2026” → Aug-26 notice: “will release its trading update for Q4 and FY26 on 13 October 2026”",
-    "span": "5 days later; moved by notice 28 Aug-26"
+    "type": "Wording vs number",
+    "text": "“Strong Free Cash Flow of £157.7m, up 30.9%” beside conversion falling: FY25 66.5% → “Free Cash Flow conversion declined to 46.0%” (deal costs and acquisition interest cited)",
+    "span": "FY R Nov-25 → FY R Dec-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY26 guide raised again to “approximately £248m” vs consensus “£238m” and prior £234-242m; new cross-sell wins quantified: “c.£30m of annualised revenue”",
-    "span": "Second raise of FY26 (Jul-26, Oct-26)"
+    "text": "Synergies pulled forward: “we now expect to realise the full £80m of annualised run-rate cost synergies by March 2028 – 10 months ahead of the original January 2029 schedule”",
+    "span": "vs original January 2029 schedule"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New capital allocation guides: “The Group is introducing a medium-term 30-40% dividend payout ratio target” and capex of “c.3% of revenues annually”; FY27 new-business revenue tailwind “expected to be c.150bps”",
+    "span": "Promised at YE-TU Oct-26 → delivered"
    }
   ]
  }
