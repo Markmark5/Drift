@@ -759,17 +759,17 @@
       "company": "Solid State plc",
       "kind": "ticker",
       "direction": "up",
-      "headline": "Third RAISE running: H1 beats the NSPA-loaded comparative, core up ~25%, order book £141.5m (+33%) — Board meeting upgraded FY27 expectations.",
-      "trigger": "2 of 3 green-shoot: Numbers & guide (G RAISE Apr-26, Jun-26, Nov-26 — Nov-26 reconfirms upgraded consensus £156.8m/£8.9m; order book +33% since March) + Language (rose twice from zero: Dec-25 0, Apr-26 +2, Jun-26 +3; Nov-26 ⚪ breaks the run, not the fire). Disclosure amber: consensus-table and margin baselines, not counted. R2/R4 H1 floors ◊ amber pending the 2-Dec H1 R.",
+      "headline": "Fourth RAISE running and the floors are beaten: H1 £88.5m / £5.3m, margin held at 6.5%, cash conversion 115% — H2 ask is now negative growth.",
+      "trigger": "2 of 3 green-shoot: Numbers & guide (G RAISE run Apr-26 → Dec-26; H1 beat both TU floors, order book +37.8% YoY) + Language (rose twice from zero: Dec-25 0, Apr-26 +2, Jun-26 +3; Nov-26/Dec-26 ⚪ break the run, not the fire). Disclosure amber: Berenberg gone from consensus, net-debt consensus first printed — baselines, not counted. R2/R4 Δrate reds are confirmation-only + NSPA-annotated, not counted.",
       "alert": true,
       "fired": 2,
       "fired_of": 3,
       "lights": "gga",
-      "rns_type": "H1 Trading Update",
-      "rns_date": "2026-11-16",
-      "build_date": "2026-11-16",
+      "rns_type": "H1 Results",
+      "rns_date": "2026-12-02",
+      "build_date": "2026-12-02",
       "spec_version": "v5.8",
-      "next_test": "H1 R (2 Dec 2026): adj operating margin vs 6.5%; working-capital swing; whether FY28 £161.5m/£9.9m survives memory-price inflation.",
+      "next_test": "YE-TU (Apr 2027): FY27 'ahead of' £156.3m/£8.9m — the house's upgrade slot; net debt vs −£3.2m consensus after the CAIN stock build.",
       "url": "SOLI.html",
       "grid": {
         "labels": [
@@ -792,19 +792,19 @@
         ],
         "rows": [
           "garragagg",
-          "--rrrrgga",
-          "a-a-r-g--",
-          "--rgrrgga",
+          "--rrrrggr",
+          "a-a-r-g-a",
+          "--rgrrggr",
           "rggagragg"
         ],
-        "note": "R1 order book & R5 net debt: sequential position scores at own print dates; R2 revenue & R4 adj PBT: banded YoY-rate scores (H1 FY27 = TU floors, ◊ amber); R3 margin: H1-only cadence, band 1.0pp. Strip = newest 9 of a 10-column record."
+        "note": "R1 order book & R5 net debt: sequential position scores at own print dates; R2 revenue & R4 adj PBT: banded YoY-rate scores (H1 FY27 reds = Δrate deceleration, NSPA-annotated); R3 margin: H1-only cadence, band 1.0pp. Strip = newest nine halves."
       },
       "prev": {
         "direction": "up",
         "fired": 2,
         "lights": "gga",
-        "rns_date": "2026-06-29",
-        "rns_type": "FY Results"
+        "rns_date": "2026-11-16",
+        "rns_type": "H1 Trading Update"
       },
       "trend": {
         "mode": "share",
@@ -812,7 +812,7 @@
         "rows": [
           {
             "m": "REV",
-            "gap": 2.8
+            "gap": 3.4
           },
           {
             "m": "EBITDA",
@@ -820,11 +820,11 @@
           },
           {
             "m": "PBT",
-            "gap": 4.9
+            "gap": 7.9
           }
         ]
       },
-      "chart": "charts/SOLI.json?v=2026-11-16.6e15"
+      "chart": "charts/SOLI.json?v=2026-12-02.6952"
     },
     {
       "ticker": "ALU",
