@@ -1,6 +1,6 @@
 {
  "ticker": "DSCV",
- "v": "2026-10-26.8bc3",
+ "v": "2026-12-02.c8ad",
  "ccy": "GBX",
  "src": "Yahoo DSCV.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,26 @@
   [
    "2026-10-23",
    804.0
+  ],
+  [
+   "2026-10-30",
+   846.0
+  ],
+  [
+   "2026-11-06",
+   775.0
+  ],
+  [
+   "2026-11-13",
+   811.0
+  ],
+  [
+   "2026-11-20",
+   798.0
+  ],
+  [
+   "2026-11-28",
+   763.0
   ]
  ],
  "marks": [
@@ -1324,32 +1344,47 @@
    "s": 2,
    "q": "The positive outlook continues with full year adjusted earnings running ahead of the Board's expectations and driving strong earnings growth over last year.",
    "file": "20261014_DSCV_First-Half-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 2,
+   "q": "Trading momentum remains strong and we expect full-year adjusted earnings to be ahead of the Board’s recently upgraded expectations.",
+   "file": "20261202_DSCV_FY27-Half-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-14",
-  "doc": "H1 TU",
-  "file": "20261014_DSCV_First-Half-Trading-Update.md",
-  "vs": "H1 TU Oct-25 · back to Oct-22 · Q1 TU Jul-26 · India expansion Aug-26",
+  "rns": "2026-12-02",
+  "doc": "H1 R",
+  "file": "20261202_DSCV_FY27-Half-Year-Results.md",
+  "vs": "H1 R Dec-25 · back to Dec-23 · H1 TU Oct-26, FY R Jun-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Margin commentary: Oct-25 “Gross margins have remained robust and working capital tightly managed.” (Jul-25 “Gross margins are robust and working capital tightly managed.”) → Oct-26 no gross or operating margin comment; Jul-26 Q1 also silent",
-    "span": "Margin line in every H1 TU Oct-22 to Oct-25 → first gap in 4 years"
+    "type": "New caution",
+    "text": "Gross margin: Dec-25 “organic gross margins improved by 0.4ppts” → now “£2.2m from increased supply chain costs which are now being passed on”; M&C margin 14.7%, down 1.1ppts at CER",
+    "span": "Supply chain costs not flagged in any earlier RNS"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Design wins: Dec-25 “estimated future lifetime revenue value of £210m” → now “new opportunities and design wins in our target markets and overall were ahead of last year”, no value",
+    "span": "ELV given at Dec-23, Dec-24 (£205m), Dec-25 interims → words only since Jun-26 finals"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "S&C organic sales +1%: “reflects longer supply lead times in certain segments and a tougher prior year comparator”, with recovery deferred: “With a strong order book, S&C growth is expected to accelerate in the second half”",
-    "span": "First lead-time caution since supply chains normalised (Jun-23 to Dec-24)"
+    "text": "Interest rates: Dec-25 “The Group will continue to benefit from reducing interest rates.” → now “Since the start of the Period, rates have been moving upwards”, a 1ppt rise would “reduce annual adjusted EPS by c.1.6p”",
+    "span": "Dec-25 → Dec-26"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Jul-26 “full year adjusted earnings tracking ahead of the Board's expectations” → Oct-26 “full year adjusted earnings running ahead of the Board's expectations and driving strong earnings growth over last year”; H1 orders +22% organic, book-to-bill 1.12",
-    "span": "Second upgrade step in FY27; still no numeric FY27 figure"
+    "sev": "grey",
+    "type": "Wording vs number",
+    "text": "LTM free cash conversion: Dec-25 “104% of adjusted earnings, again well ahead of our 85% target” → now “81% of adjusted earnings, compared with our 85% through-cycle target”, put down to working capital for growth",
+    "span": "Dec-25 → Dec-26"
    }
   ]
  }

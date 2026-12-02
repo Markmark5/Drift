@@ -1,6 +1,6 @@
 {
  "ticker": "BOWL",
- "v": "2026-10-29.cc9e",
+ "v": "2026-12-02.9c27",
  "ccy": "GBX",
  "src": "AlphaVantage BOWL.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,26 @@
   [
    "2026-10-23",
    274.0
+  ],
+  [
+   "2026-10-30",
+   274.5
+  ],
+  [
+   "2026-11-06",
+   296.5
+  ],
+  [
+   "2026-11-13",
+   292.5
+  ],
+  [
+   "2026-11-20",
+   290.5
+  ],
+  [
+   "2026-11-28",
+   295.0
   ]
  ],
  "marks": [
@@ -1243,32 +1263,47 @@
    "s": 0,
    "q": "Expected to deliver Group Adjusted PBT growth for FY26 in line with expectations2",
    "file": "20261007_BOWL_Trading-Statement---Year-Ended-30-September-2026.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "In the UK, the broader macroeconomic environment and tougher like-for-like comparatives in H1 relative to H2 may impact on trading. Like-for-like revenue could therefore decline in H1 before returning to growth in H2 as comparatives ease.",
+   "file": "20261202_BOWL_Final-Results---Year-ending-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-07",
-  "doc": "YE-TU",
-  "file": "20261007_BOWL_Trading-Statement---Year-Ended-30-September-2026.md",
-  "vs": "YE-TU Oct-25 · H1 R May-26 · back to Oct-22",
+  "rns": "2026-12-02",
+  "doc": "FY R",
+  "file": "20261202_BOWL_Final-Results---Year-ending-30-September-2026.md",
+  "vs": "FY R Dec-25 · back to Dec-24 · YE-TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Anchor softened",
-    "text": "Profit anchor switched from EBITDA to PBT: last year “The Group expects to report EBITDA in line with market expectations3” (with EBITDA consensus £68.0m) → now “Expected to deliver Group Adjusted PBT growth for FY26 in line with expectations2”, no EBITDA statement and no own figure",
-    "span": "EBITDA anchor used at Oct-22, Oct-23, Oct-24, Oct-25 → first change in 4 years"
+    "type": "New caution",
+    "text": "Last year’s outlook: “we are confident about our prospects for another exciting year ahead” → now “Like-for-like revenue could therefore decline in H1 before returning to growth in H2 as comparatives ease.”",
+    "span": "Dec-25 outlook carried no trading caution; first H1 LFL decline flag"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "UK LFL game volumes: Dec-24 “a 3.2 per cent decline in LFL game volumes”, Dec-25 “LFL game volumes were down 7.5% compared to the prior year” → now “We arrested the decline in games volumes”, only “second half game volume that was broadly flat”, no full-year figure",
+    "span": "Given at Dec-24, Dec-25 → first year without a number"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Headline “Resilient performance reflecting strength of business model” beside Group LFL revenue (1.0)% for the year and UK H2 LFL (5.6%), blamed on weather",
-    "span": "FY25 Group LFL was +0.6%"
+    "text": "Headline “deliver strong profit and growth” beside Adjusted EPS 23.0p, down 2.3%, “Reported PBT declined (1.2%) to £43.8m” and Canada “Adjusted EBITDA declined by (4.4%) to £5.7m”",
+    "span": "Group adjusted PBT +2.9% is the only profit line up"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Estate target pulled forward: “Remain on track for 130 Group centres by 2033” vs “on track to achieve 130 centres by 2035” last year",
-    "span": "2035 target stated Dec-24, Oct-25, Dec-25"
+    "text": "New: “From January 2027 the Group will instigate a quarterly trading update”; Canada target brought forward: “Targeting 35 centres in Canada by 2032 – acceleration on original 2035 target”",
+    "span": "Dec-25: 35 Canadian centres by 2035"
    }
   ]
  }

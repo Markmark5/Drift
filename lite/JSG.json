@@ -1,6 +1,6 @@
 {
  "ticker": "JSG",
- "v": "2026-12-01.774b",
+ "v": "2026-12-02.44f6",
  "ccy": "GBX",
  "src": "Yahoo JSG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1303,26 +1303,47 @@
    "s": -2,
    "q": "Although the seasonal uplift in HORECA was more modest than originally anticipated, we expect to deliver another year of progress and remain on track to achieve our targeted adjusted operating margin of at least 14.0% for the full year.",
    "file": "20260908_JSG_Interim-Results-Six-Months-ended-30-June-2026.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "YE-TU",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -3,
+   "q": "After taking into account the anticipated in-year benefit of the mitigating actions, the Board now expects adjusted operating profit for the year ending 31 December 2027 to be around 10% below current market expectations",
+   "file": "20261202_JSG_Trading-Update-and-FY27-Outlook.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-08",
-  "doc": "H1 R",
-  "file": "20260908_JSG_Interim-Results-Six-Months-ended-30-June-2026.md",
-  "vs": "H1 R Sep-25 · back to Sep-22 · H1 TU Jul-26",
+  "rns": "2026-12-02",
+  "doc": "YE-TU",
+  "file": "20261202_JSG_Trading-Update-and-FY27-Outlook.md",
+  "vs": "H1 R Sep-26 · YE-TU Jan-26 · FY R Mar-26 · AGM May-26 · H1 TU Jul-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Anchor softened",
-    "text": "Last year: “Confident in reporting full year adjusted operating profit in line with current market expectations.” → this year “the Board continues to expect to deliver another year of progress”, no market-expectations anchor",
-    "span": "Market anchor at interims Sep-22, Sep-23, Sep-24, Sep-25 → first gap in 4 years"
+    "type": "Target dropped",
+    "text": "FY26: Sep-26 “the Board continues to expect to deliver another year of progress” → now “around the lower end of the range of current market expectations”, no progress promise",
+    "span": "“another year of progress” given Jan-26, May-26, Jul-26, Sep-26 → first gap"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Customer retention: Sep-26 “customer retention levels maintained at 94%” → now “in some instances, higher levels of customer churn”, no figure",
+    "span": "94% given Jan-26, Mar-26, Sep-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "HORECA H2: Jul-26 “we anticipate that normal seasonality will support improved volumes over the remaining summer months” → now “we expect that softer trading will persist throughout the remainder of the year”",
-    "span": "Jul-26 → Sep-26"
+    "text": "Footprint review: “two sites are currently under consultation regarding possible closure”",
+    "span": "first mention in the record"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "First numeric next-year view: FY27 “around 10% below current market expectations”, with consensus footnote “for 2027 to be £79.3 million”",
+    "span": "no company-compiled consensus footnote in any earlier RNS"
    }
   ]
  }

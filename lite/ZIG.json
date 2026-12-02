@@ -1,6 +1,6 @@
 {
  "ticker": "ZIG",
- "v": "2026-11-04.765e",
+ "v": "2026-12-02.25b7",
  "ccy": "GBX",
  "src": "Yahoo ZIG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-30",
    462.0
+  ],
+  [
+   "2026-11-06",
+   467.5
+  ],
+  [
+   "2026-11-13",
+   467.5
+  ],
+  [
+   "2026-11-20",
+   443.5
+  ],
+  [
+   "2026-11-28",
+   444.0
   ]
  ],
  "marks": [
@@ -1265,26 +1281,46 @@
    "s": 1,
    "q": "The Group has performed well over the first four months of the financial year and as a result of recent strong performance in Spain and FMG in particular, we expect our adjusted PBT for the year to be at the top of the current range of market expectations of £163.2 - £170.0m.",
    "file": "20260929_ZIG_AGM-Statement.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Our full year profit outlook is now above the top end of expectations reflecting the upgrade in September 2026 driven by strong trading performance and the additional £3m due to the outperformance of the UK&I simplification programme",
+   "file": "20261202_ZIG_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-29",
-  "doc": "AGM",
-  "file": "20260929_ZIG_AGM-Statement.md",
-  "vs": "AGM Sep-25 · FY R Jul-26 · back to Sep-22",
+  "rns": "2026-12-02",
+  "doc": "H1 R",
+  "file": "20261202_ZIG_Interim-Results.md",
+  "vs": "H1 R Dec-25 · prev RNS AGM Sep-26 · FY R Jul-26 · back to Dec-24",
   "lines": [
    {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Residual values: Dec-25 “Disposal profits normalising as expected, on reduced volumes of 15,800 (H1 2025: 17,200) and lower UK&I PPUs, but stable residual values” → now “coupled with residual values softening in the UK and Spain”, disposal profit £18.8m → £8.6m, and “management continue to review the medium-term impact of these market dynamics in respect to depreciation rate setting”",
+    "span": "Jul-26: “No further depreciation rate changes have been made on the existing fleet.”"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Rental utilisation and minimum-term share: segment KPI tables carried “Average utilisation %” (Dec-24 91%, Dec-25, Jul-26) and Dec-25 “UK&I Rental's minimum term proposition accounted for 45% of average VoH” → new Northgate Mobility / Spain KPI tables show VOH only, neither figure given",
+    "span": "Given Dec-24, Dec-25, Jul-26 → first gap Dec-26 (segments redefined)"
+   },
+   {
     "sev": "grey",
-    "type": "Target dropped",
-    "text": "Steady state cash target: FY R Jul-26 “tracking well towards our target of generating in excess of £200m in steady state cash in FY2028” → not mentioned in the AGM statement",
-    "span": "Headlined at May-26 and Jul-26 → absent Sep-26"
+    "type": "Wording vs number",
+    "text": "Headline “Momentum driving strong underlying profitable growth.” beside “Underlying PBT up 3.5% as business growth offset a £10m disposal profit reduction on lower PPUs and reduced UK&I disposal volumes” and ROCE 11.9% → 10.9%",
+    "span": "ROCE: Dec-25 11.9%, FY26 11.2%, Dec-26 10.9%"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Last year’s AGM gave words only: “our outlook for the year remains unchanged” → this year a number: “at the top of the current range of market expectations of £163.2 - £170.0m”",
-    "span": "AGM Sep-24, Sep-25 words → Sep-26 quantified"
+    "text": "Sep-26 AGM: “at the top of the current range of market expectations of £163.2 - £170.0m” → now “above the top end of expectations”; savings “increased from £20m to £25m from FY2028”; cash target back after the AGM omitted it: “on track for at least £200m of steady state cash in FY2028”"
    }
   ]
  }

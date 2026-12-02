@@ -1,6 +1,6 @@
 {
  "ticker": "WPHO",
- "v": "2026-11-19.caa9",
+ "v": "2026-12-02.0a3f",
  "ccy": "GBX",
  "src": "Yahoo WPHO.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-13",
    3.6
+  ],
+  [
+   "2026-11-20",
+   3.1
+  ],
+  [
+   "2026-11-28",
+   3.05
   ]
  ],
  "marks": [
@@ -1280,37 +1288,47 @@
    "s": -1,
    "q": "Trading in H2 2026 remains in line with management expectations for the full year.",
    "file": "20260930_WPHO_Interim-Results.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "As a result, the remediated product will not return to market in time for the Company to secure sufficient new sales to meet market expectations for FY 2026.",
+   "file": "20261202_WPHO_Trading-and-Product-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "H1 R",
-  "file": "20260930_WPHO_Interim-Results.md",
-  "vs": "H1 R Sep-25 · FY R Aug-26 · back to H1 Sep-24",
+  "rns": "2026-12-02",
+  "doc": "YE-TU",
+  "file": "20261202_WPHO_Trading-and-Product-Update.md",
+  "vs": "YE-TU Dec-25 · H1 R Sep-26 · FY R Aug-26 · Apr/Jun-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Anchor softened",
-    "text": "H1 Sep-25: “to meet full year market expectations” → H1 Sep-26: “Trading in H2 2026 remains in line with management expectations for the full year”",
-    "span": "Market anchor used in H1 Sep-23 and Sep-25 → first interim on management’s own expectations"
-   },
-   {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "FY R Aug-26: “we now expect revenues of circa €1.8m for the year” → H1 Sep-26 gives no FY26 revenue figure, only “in line with management expectations”",
-    "span": "€1.8m given Jun-26 and Aug-26"
-   },
-   {
-    "sev": "amber",
     "type": "Went quiet",
-    "text": "H2 order book: “Orders for delivery in H2 2024 of €3.8m as at June 2024” and “orders for delivery in H2 2025 of €3.6m as of August 2025” → no H2 2026 order figure; FY R Aug-26 count “Ten IPPs are currently running tests” → now only “pipeline of customer trials”",
-    "span": "H2 order book given in H1 Sep-24 and Sep-25 → first gap"
+    "text": "EBITDA guide: Dec-25 “EBITDA is expected to be neutral”, Apr-26 “Adjusted EBITDA of at least €0.5m” → now revenue only, cut from Aug-26 “circa €1.8m” to a floor of “not less than €0.5m”, no EBITDA view",
+    "span": "EBITDA guided Dec-25, Apr-26 → absent Jun, Aug, Sep, Dec-26"
    },
    {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "FY R Aug-26: inventory at 30 June 2026 “€3.5m” → H1 Sep-26 “the corrected inventory figure as at 30 June 2026 is €3.1m”; H1 revenue “€315k” → “€0.4m” after a revenue-recognition change"
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Cash: Sep-26 “the fundraising removes previous cash constraints” → now “there is a risk that the current cash position may not be sufficient to support the Company through to cash flow breakeven”",
+    "span": "first funding-runway warning since the summer raise"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Product fix: Sep-26 “Good progress is being made towards implementing a solution” → now the issue “has taken longer than expected to resolve”, sales paused, validation expected December 2026, c.€1.2m provision",
+    "span": "revenue moved into FY 2027"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Pipeline quantified for the first time: “the unweighted pipeline for the period from Q4 2026 to the end of 2027 stands at €15.8m”",
+    "span": "no pipeline value in earlier RNS"
    }
   ]
  }

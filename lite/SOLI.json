@@ -1,6 +1,6 @@
 {
  "ticker": "SOLI",
- "v": "2026-11-16.addc",
+ "v": "2026-12-02.be32",
  "ccy": "GBX",
  "src": "Yahoo SOLI.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,14 @@
   [
    "2026-11-13",
    181.5
+  ],
+  [
+   "2026-11-20",
+   187.5
+  ],
+  [
+   "2026-11-28",
+   200.0
   ]
  ],
  "marks": [
@@ -1324,37 +1332,46 @@
    "s": 0,
    "q": "While mindful of the continuing geopolitical and macroeconomic uncertainties, the Board remains confident in meeting its expectations for the full year1.",
    "file": "20261116_SOLI_Trading-Update,-Notice-of-Results-&-Presentations.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The open order book has strengthened significantly at £120.3m at 30 September 2026, up 37.8% on the comparative period, meaning the Directors remain confident in meeting consensus market expectations for FY26/271.",
+   "file": "20261202_SOLI_Interim-Results,-Analyst-Briefing-&-Investor-Pres.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-16",
-  "doc": "H1 TU",
-  "file": "20261116_SOLI_Trading-Update,-Notice-of-Results-&-Presentations.md",
-  "vs": "H1 TU Nov-25 · prev RNS CAIN order 11 Nov-26 · FY R Jun-26",
+  "rns": "2026-12-02",
+  "doc": "H1 R",
+  "file": "20261202_SOLI_Interim-Results,-Analyst-Briefing-&-Investor-Pres.md",
+  "vs": "H1 R Dec-25 · prev TU 16 Nov-26 · CAIN order 11 Nov-26 · FY R Jun-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Anchor softened",
-    "text": "Jun-26 FY R: “we expect to exceed current market expectations for FY26/27” → now “the Board remains confident in meeting its expectations for the full year” (consensus adj PBT FY26/27 £8.1m at Jun-26 → £8.9m now: the upgraded consensus is met, no longer beaten)",
-    "span": "Nov-25 headline was “trading in line with market expectations”; footnote still defines market expectations"
+    "type": "Next-year view dropped",
+    "text": "Dec-25: “current earnings guidance for this year and next is deliverable”; 11 Nov-26: “underpins our existing guidance for FY26/27 and FY27/28” → now FY27/28 only “providing visibility into FY2027/28”; the £9.7m FY27/28 consensus is printed but not confirmed",
+    "span": "Next-year confirmation given Dec-25 and Nov-26 → absent Dec-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Net debt: Nov-24 TU “in line with net debt** expectations” → now “this may result in full year net debt increasing” (working-capital build in H2; ~£2.0m at 30 Sep 2026)",
-    "span": "First net-debt warning in an H1 TU"
+    "text": "Growth flagged as not repeatable: “the First Half rate of Components revenue growth is unlikely to be sustained”; supply constraints “expected to persist over the next 12 to 18 months”; Systems margin 10.8% (H1 25/26: 16.0%) “likely to remain down on FY25/26”",
+    "span": "Not in Dec-25 H1 R or Jun-26 FY R"
    },
    {
-    "sev": "amber",
+    "sev": "grey",
     "type": "New caution",
-    "text": "Components: “The division has seen a small number of customer projects delayed or put on hold due to memory price inflation making them commercially unviable” — memory supply/price risk named for the first time",
-    "span": "Not in Nov-25 TU or Jun-26 FY R"
+    "text": "Capacity: “recruiting and retaining the specialist engineering and technical talent needed to support further expansion remains challenging” — named as a constraint on converting demand into revenue",
+    "span": "Dec-25 and Jun-26 described talent investment only"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Consensus footnote widened: Nov-25 gave revenue and adjusted PBT only → now adds “Adj Op profit”, “Adj diluted EPS”, net debt and dividend for FY26/27 and FY27/28; open order book now £141.5m “up ~33% from 31 March 2026”"
+    "text": "Anchor restored: 16 Nov-26 TU “we remain confident in meeting our expectations for the full year” → now “the Directors remain confident in meeting consensus market expectations”; net debt £(7.1)m → £(2.3)m year on year; open order book £87.3m → £120.3m (+37.8%)"
    }
   ]
  }
