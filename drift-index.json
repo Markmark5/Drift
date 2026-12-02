@@ -1363,18 +1363,18 @@
       "ticker": "CHH",
       "company": "Churchill China plc",
       "kind": "ticker",
-      "direction": "watch",
-      "headline": "PBT £2.5m misses the ~£3.0m consensus anchor and the guide is now conditional on Q4 — language deteriorating while the hard data stabilises.",
-      "trigger": "Language fires undiscounted (guide made conditional on Q4; third consecutive negative print). Numbers & guide: green-shoot mirror technically met, discounted (level −19.4%, consensus miss). 1/3 counted, no alert.",
-      "alert": false,
-      "fired": 1,
+      "direction": "down",
+      "headline": "Guide CUT ~21% to £4.8m PBT — the Q4 the September guide leaned on failed, completing the Nov-24 sequence. Second November warning in three years.",
+      "trigger": "2-of-3 FIRED undiscounted: G-column CUT at the latest RNS (£4.8m vs £6.05m consensus, −20.7%) + Language warning print, fifth consecutive negative. Disclosure not fired. ALERT.",
+      "alert": true,
+      "fired": 2,
       "fired_of": 3,
-      "lights": "ar-",
-      "rns_type": "H1 R",
-      "rns_date": "2026-09-07",
-      "build_date": "2026-09-07",
-      "spec_version": "v5.5",
-      "next_test": "Jan 2027 YE-TU: the Q4 the guide depends on — FY PBT ~£6.0m needs H2 £3.5m (+21% on H2'25), or the conditional in-line breaks.",
+      "lights": "rr-",
+      "rns_type": "TU",
+      "rns_date": "2026-11-27",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "YE-TU ~Feb / FY R ~Apr 2027: does £4.8m hold — the company has never missed a numeric anchor — and does a hard pipeline number return.",
       "url": "CHH.html",
       "grid": {
         "labels": [
@@ -1406,29 +1406,30 @@
       },
       "prev": {
         "direction": "watch",
-        "fired": 0,
-        "lights": "aa-",
-        "rns_date": "2026-07-31",
-        "rns_type": "H1 TU"
+        "fired": 1,
+        "lights": "ar-",
+        "rns_date": "2026-09-07",
+        "rns_type": "H1 R"
       },
       "trend": {
         "mode": "share",
-        "cells": "rrr",
+        "cells": "ra-",
         "rows": [
           {
             "m": "REV",
-            "gap": -3
-          },
-          {
-            "m": "EBITDA",
             "gap": -2.4
           },
           {
+            "m": "EBITDA",
+            "gap": -1.9
+          },
+          {
             "m": "PBT",
-            "gap": -9.8
+            "gap": null
           }
         ]
-      }
+      },
+      "chart": "charts/CHH.json?v=2026-12-02.19f8"
     },
     {
       "ticker": "FNX",
