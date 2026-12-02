@@ -3985,18 +3985,18 @@
       "ticker": "ECEL",
       "company": "Eurocell plc",
       "kind": "ticker",
-      "direction": "watch",
-      "headline": "Hard numbers turn up — organic volumes and profit growth resume — but the company still won't anchor to market expectations.",
-      "trigger": "1 of 3 fired: Language (anchor absent third consecutive document). Numbers & guide amber (May-26 CUT context-discounted by improving prints); Disclosure cleared (volume re-quantified).",
-      "alert": false,
-      "fired": 1,
+      "direction": "up",
+      "headline": "The anchor returns — consensus named at £21.0m after three silent documents, organic sales accelerating and a new buyback launched.",
+      "trigger": "2 of 3 fired green: Numbers & guide (organic sales growth resumed and accelerating, +1% H1 to +7% in 4m H2), Language (lexicon rising three prints, −2 → −1 → 0, anchor restored). Disclosure not fired.",
+      "alert": true,
+      "fired": 2,
       "fired_of": 3,
-      "lights": "ar-",
-      "rns_type": "H1 R",
-      "rns_date": "2026-09-03",
-      "build_date": "2026-09-03",
-      "spec_version": "v5.5",
-      "next_test": "Jan 2027 YE-TU — an 'in line with market expectations' sentence returning, H2 organic volume, organic gross margin vs 52.6%",
+      "lights": "gg-",
+      "rns_type": "TU",
+      "rns_date": "2026-11-24",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "YE-TU Jan 2027 — delivery against the named £21.0m consensus, plus a clean ERP cutover in the same month",
       "url": "ECEL.html",
       "grid": {
         "labels": [
@@ -4024,14 +4024,14 @@
           "-rrggrrrg",
           "aaagaargr"
         ],
-        "note": "Rows are ledger Ranks 1-5; R1 renders H1/FY grain, FY scores occupy H2 slots; strip re-anchored on H1-26"
+        "note": "Rows are ledger Ranks 1-5; R1 renders H1/FY grain, FY scores occupy H2 slots; Buy/Sell TU quantifies no half, strip anchors on H1-26"
       },
       "prev": {
-        "direction": "down",
-        "fired": 2,
-        "lights": "rra",
-        "rns_date": "2026-05-14",
-        "rns_type": "AGM TU"
+        "direction": "watch",
+        "fired": 1,
+        "lights": "ar-",
+        "rns_date": "2026-09-03",
+        "rns_type": "H1 R"
       },
       "trend": {
         "mode": "share",
@@ -4039,18 +4039,19 @@
         "rows": [
           {
             "m": "REV",
-            "gap": -0.9
+            "gap": -0.8
           },
           {
             "m": "EBITDA",
-            "gap": -0.4
+            "gap": 0.4
           },
           {
             "m": "PBT",
-            "gap": -4.2
+            "gap": -2.6
           }
         ]
-      }
+      },
+      "chart": "charts/ECEL.json?v=2026-12-02.ab48"
     },
     {
       "ticker": "MACF",
