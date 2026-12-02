@@ -973,17 +973,17 @@
       "company": "Severfield plc",
       "kind": "ticker",
       "direction": "watch",
-      "headline": "Order books refilling hard and the FY27 guide reaffirmed — but profit's 71% off its FY24 peak and the recovery is management's own back-half promise, unproven.",
-      "trigger": "1 of 3 counted (Language) — Numbers & guide technically met, operator-discounted (amber); no alert",
+      "headline": "First raise in 29 months — profit nearly quadruples and the book hits £629m — but net debt doubled year-on-year and India's book printed its first fall.",
+      "trigger": "1 of 3 — Numbers & guide green-shoot (G RAISE + order-book refill); Language amber (red run superseded); Tier-1 net debt technically met, operator-discounted — no alert",
       "alert": false,
       "fired": 1,
       "fired_of": 3,
-      "lights": "ar-",
-      "rns_type": "AGM Trading Update",
-      "rns_date": "2026-07-29",
-      "build_date": "2026-08-09",
-      "spec_version": "v5.1",
-      "next_test": "24 Nov 2026 H1 FY27: guided weak-then-recover printed with £12m-£15m unchanged, or the break",
+      "lights": "ga-",
+      "rns_type": "H1 R",
+      "rns_date": "2026-11-24",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "FY27 Final ~Jun-27: underlying PBT ≥£14m, net debt broadly flat on £28.2m, JSSL book back above ₹4,143cr",
       "url": "SFR.html",
       "grid": {
         "labels": [
@@ -1006,13 +1006,39 @@
         ],
         "rows": [
           "-grrrgrgg",
-          "--gggrrg-",
-          "--ggrrrr-",
-          "--rrgrrg-",
-          "-aggggggg"
+          "--gggrrgg",
+          "--ggrrrra",
+          "--rrgrrgg",
+          "-aggggggr"
         ],
-        "note": "Rows = ledger ranks R1-R5 at half/print grain; rightmost cell = 29-Jul-26 AGM TU (Buy/Sell). R3 FY-grain cells span two slots each."
-      }
+        "note": "Rows = ledger ranks R1-R5 at half grain (R3 FY cells span two slots); rightmost = ⭐ H1 FY27 R, 24 Nov 2026."
+      },
+      "prev": {
+        "direction": "watch",
+        "fired": 1,
+        "lights": "ar-",
+        "rns_date": "2026-07-29",
+        "rns_type": "AGM Trading Update"
+      },
+      "trend": {
+        "mode": "share",
+        "cells": "a-g",
+        "rows": [
+          {
+            "m": "REV",
+            "gap": 0.2
+          },
+          {
+            "m": "EBITDA",
+            "gap": null
+          },
+          {
+            "m": "PBT",
+            "gap": 5.5
+          }
+        ]
+      },
+      "chart": "charts/SFR.json?v=2026-12-02.a604"
     },
     {
       "ticker": "GNS",
