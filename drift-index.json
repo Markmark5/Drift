@@ -4894,18 +4894,18 @@
       "ticker": "BBY",
       "company": "Balfour Beatty plc",
       "kind": "ticker",
-      "direction": "watch",
-      "headline": "Guide RAISED to low double-digit profit growth — but orders slowed: book-to-bill 1.05x, Support Services growth halved, second half implied down.",
-      "trigger": "Condition 1 fired both ways — lead metrics down (book-to-bill, Support Services revenue), guide RAISE up; lamp rendered red; no 2-of-3",
-      "alert": false,
-      "fired": 1,
+      "direction": "down",
+      "headline": "Guide RAISED again to 20–25% profit growth — but the year-end order book is missing for the first time, and Gammon is sold.",
+      "trigger": "2-of-3 deterioration: Hard (book-to-bill 1.05x, Support Services growth slowing two halves, lead metrics) + Drift (year-end order book withheld after a five-print YE-TU habit); Text fired green-shoot (rising two prints from 0); G RAISE on the latest RNS",
+      "alert": true,
+      "fired": 3,
       "fired_of": 3,
-      "lights": "r--",
-      "rns_type": "H1 R",
-      "rns_date": "2026-08-12",
-      "build_date": "2026-09-30",
-      "spec_version": "v5.6",
-      "next_test": "Early Dec 2026 trading update — year-end order book guide vs £22.7bn outside Gammon, and whether 'low double-digit' is reiterated.",
+      "lights": "rgr",
+      "rns_type": "YE-TU",
+      "rns_date": "2026-11-24",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "FY26 results, Mar 2027 — order book restated without Gammon vs c.£20.6bn at H1 26, and the first 2027 profit guide.",
       "url": "BBY.html",
       "grid": {
         "labels": [
@@ -4933,8 +4933,34 @@
           "gaaraaagg",
           "aaararrgg"
         ],
-        "note": "Ranks 1-5, half-year value rows, right-anchored on H1 26 (Buy/Sell)."
-      }
+        "note": "Ranks 1-5, half-year value rows, right-anchored on H1 26 (latest printed half; Buy/Sell is the Nov-26 YE-TU)."
+      },
+      "prev": {
+        "direction": "watch",
+        "fired": 1,
+        "lights": "r--",
+        "rns_date": "2026-08-12",
+        "rns_type": "H1 R"
+      },
+      "trend": {
+        "mode": "growth",
+        "cells": "---",
+        "rows": [
+          {
+            "m": "REV",
+            "gap": null
+          },
+          {
+            "m": "EBITDA",
+            "gap": null
+          },
+          {
+            "m": "PBT",
+            "gap": null
+          }
+        ]
+      },
+      "chart": "charts/BBY.json?v=2026-12-02.ed52"
     },
     {
       "ticker": "FVA",
