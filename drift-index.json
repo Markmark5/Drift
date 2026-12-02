@@ -5392,17 +5392,17 @@
       "company": "GB Group",
       "kind": "ticker",
       "direction": "down",
-      "headline": "Guide held at August's cut, but H1 profit fell 8.6% and organic growth slowed to 0.4% — all three lamps lit, Americas impairment next.",
+      "headline": "Guide reiterated, but margin fell 2.4pp, new-logo growth withheld again and £126m of Americas goodwill burned; the CFO is leaving too.",
       "trigger": "3 of 3 — Numbers & guide, Language and Disclosure all fired in the deterioration direction",
       "alert": true,
       "fired": 3,
       "fired_of": 3,
       "lights": "rrr",
-      "rns_type": "H1 TU",
-      "rns_date": "2026-10-20",
-      "build_date": "2026-10-20",
+      "rns_type": "H1 R",
+      "rns_date": "2026-11-24",
+      "build_date": "2026-12-02",
       "spec_version": "5.8",
-      "next_test": "24 Nov 2026 interims: NRR at 30 Sep 26 against 97.8%, whether new-logo growth is re-quantified, and the Americas recovery plan.",
+      "next_test": "FY27 YE-TU (April 2027): NRR with the attrition fully reflected, the 1–3% and c.21% landing, a named CFO and the GFS decision.",
       "url": "GBG.html",
       "grid": {
         "labels": [
@@ -5424,33 +5424,40 @@
           "H1 27"
         ],
         "rows": [
-          "---gggrr-",
+          "---gggrrg",
           "----ggraa",
-          "---a-rga-",
+          "---a-rgax",
           "----garaa",
           "--rggaaar"
         ],
         "note": "R1 NRR · R2 Identity CCY · R3 new-logo · R4 group CCY · R5 adj margin; YoY pp, H1/FY (R5 H1/H2)"
       },
+      "prev": {
+        "direction": "down",
+        "fired": 3,
+        "lights": "rrr",
+        "rns_date": "2026-10-20",
+        "rns_type": "H1 TU"
+      },
       "trend": {
         "mode": "share",
-        "cells": "a--",
+        "cells": "aaa",
         "rows": [
           {
             "m": "REV",
-            "gap": 0.2
+            "gap": 0.3
           },
           {
             "m": "EBITDA",
-            "gap": null
+            "gap": 1.7
           },
           {
             "m": "PBT",
-            "gap": null
+            "gap": 2
           }
         ]
       },
-      "chart": "charts/GBG.json?v=2026-10-20.daf1"
+      "chart": "charts/GBG.json?v=2026-12-02.f237"
     }
   ]
 }
