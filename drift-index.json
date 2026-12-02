@@ -3333,17 +3333,17 @@
       "company": "Vianet Group",
       "kind": "ticker",
       "direction": "up",
-      "headline": "G-column RAISE on the latest RNS: Q1 FY27 “ahead of expectations” after two cuts in 13 months — the turn is on, unconfirmed by the lead metric.",
-      "trigger": "2 of 3 fired, green-shoot mirror: G RAISE (Jul-26) + Text rising two prints from −2; Disclosure amber (first quantified AGM, no history).",
+      "headline": "The turn confirms in print: vending profit £0.98m, +7.7% in the segment note, margin up, dividend doubled — guide still \"in line\", still unraised.",
+      "trigger": "2 of 3 held, green-shoot mirror: Numbers & guide green (lead metric's rise printed in the segment note, margin expanding, G flat) + Disclosure green (resumed October update; US revenue newly quantified). Language unlit.",
       "alert": true,
       "fired": 2,
       "fired_of": 3,
-      "lights": "gga",
-      "rns_type": "AGM Statement",
-      "rns_date": "2026-07-07",
-      "build_date": "2026-08-20",
-      "spec_version": "v5.4",
-      "next_test": "Dec 2026 H1 FY27 interims: UR adjusted OP must print its first YoY rise in three years; 'in line'-beside-friction phrasing re-arms the cut pattern.",
+      "lights": "g-g",
+      "rns_type": "Interim Results",
+      "rns_date": "2026-12-01",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "Early Feb 2027: no warning by mid-February breaks the two-year New-Year-cut pattern; then the year-end update must beat the £4.4m EBITDA floor, not meet it.",
       "url": "VNET.html",
       "grid": {
         "labels": [
@@ -3354,7 +3354,6 @@
           "R5"
         ],
         "periods": [
-          "H2 22",
           "H1 23",
           "H2 23",
           "H1 24",
@@ -3362,17 +3361,44 @@
           "H1 25",
           "H2 25",
           "H1 26",
-          "H2 26"
+          "H2 26",
+          "H1 27"
         ],
         "rows": [
-          "-ggggrrag",
-          "-ggrggrrg",
-          "-ggrrgrar",
-          "-g-rgarrg",
-          "rrgggggrg"
+          "ggggrragg",
+          "ggrggrrgg",
+          "ggrrgrarg",
+          "g-rgarrgg",
+          "rgggggaga"
         ],
-        "note": "Ranks 1-5 at half grain, right-anchored on FY26 (H2 26 dagger), Buy/Sell = FY R Jun-26 column"
-      }
+        "note": "Ranks 1-5 at half grain, right-anchored on H1 27 (H1 R, 1 Dec 2026)"
+      },
+      "prev": {
+        "direction": "up",
+        "fired": 2,
+        "lights": "g-g",
+        "rns_date": "2026-10-21",
+        "rns_type": "H1 Trading Update"
+      },
+      "trend": {
+        "mode": "share",
+        "cells": "ag-",
+        "rows": [
+          {
+            "m": "REV",
+            "gap": 0.7
+          },
+          {
+            "m": "EBITDA",
+            "gap": 6.3
+          },
+          {
+            "m": "PBT",
+            "gap": null
+          }
+        ]
+      },
+      "chart": "charts/VNET.json?v=2026-12-02.fb57"
     },
     {
       "ticker": "CLBS",
