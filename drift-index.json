@@ -4030,17 +4030,17 @@
       "company": "Macfarlane Group",
       "kind": "ticker",
       "direction": "watch",
-      "headline": "Guide held “in line”, lead metric back to growth after four red halves — but the year is again a second-half promise.",
-      "trigger": "0 of 3 fired; Numbers & guide amber (green shoot watch-flagged) and Disclosure amber (Nov-25 withholding restored Feb-26)",
+      "headline": "The named test passed: “in line” held and 10-month profit ahead — but the full-year ask still leans on a +15% second half.",
+      "trigger": "0 of 3 fired; Numbers & guide amber (green shoot building, second print unquantified); Disclosure retired to unlit",
       "alert": false,
       "fired": 0,
       "fired_of": 3,
-      "lights": "a-a",
-      "rns_type": "H1 R",
-      "rns_date": "2026-08-27",
-      "build_date": "2026-08-28",
-      "spec_version": "v5.5",
-      "next_test": "YE-TU ~26 Nov 2026: “in line” held and Pitreavie delivering, not recovering; any “broadly” or Board’s-expectations switch breaks it.",
+      "lights": "a--",
+      "rns_type": "YE-TU",
+      "rns_date": "2026-11-26",
+      "build_date": "2026-12-02",
+      "spec_version": "v5.8",
+      "next_test": "FY26 results ~25 Feb 2027: FY adjusted operating profit ≥ £20.9m, Distribution's second consecutive green, Pitreavie delivering not recovering.",
       "url": "MACF.html",
       "grid": {
         "labels": [
@@ -4070,13 +4070,20 @@
         ],
         "note": "R1 Dist adj op profit, R2 Dist AOP margin, R3 group gross margin, R4 group adj op profit, R5 net bank debt"
       },
+      "prev": {
+        "direction": "watch",
+        "fired": 0,
+        "lights": "a-a",
+        "rns_date": "2026-08-27",
+        "rns_type": "H1 R"
+      },
       "trend": {
-        "mode": "share",
+        "mode": "growth",
         "cells": "a-r",
         "rows": [
           {
             "m": "REV",
-            "gap": -0.7
+            "gap": -0.9
           },
           {
             "m": "EBITDA",
@@ -4084,10 +4091,11 @@
           },
           {
             "m": "PBT",
-            "gap": -3.1
+            "gap": -12.2
           }
         ]
-      }
+      },
+      "chart": "charts/MACF.json?v=2026-12-02.c2df"
     },
     {
       "ticker": "GATC",
