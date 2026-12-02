@@ -4771,17 +4771,17 @@
       "company": "Impax Asset Management",
       "kind": "ticker",
       "direction": "down",
-      "headline": "Revenue guided down a fifth, run-rate profit hidden three results running, and Q3's AUM bounce was markets — clients are still leaving.",
-      "trigger": "3/3 fired: Numbers & guide (revenue guide cut Apr-26, withdrawn at May-26 interim; margin −7.7pp), Language (sub-zero prints Jan–May 26), Disclosure (run-rate profit and revenue withheld since May-25)",
+      "headline": "FY26 lands at the top of its own guide — but H2 adjusted pre-tax profit annualises at £12.2m against a consensus needing £15.5m next year.",
+      "trigger": "2/3 fired: Numbers & guide (margin 23.7%→14.6%, H2 outflows 18.6% of opening AUM, lead-metric red, no bounded event; April/May CUTs in window), Disclosure (run-rate profit withheld four results, run-rate revenue three, since May-25). Language unlit: third consecutive neutral print retired the amber.",
       "alert": true,
-      "fired": 3,
+      "fired": 2,
       "fired_of": 3,
-      "lights": "rrr",
-      "rns_type": "Q3 OPS",
-      "rns_date": "2026-07-10",
-      "build_date": "2026-09-17",
-      "spec_version": "5.5",
-      "next_test": "Oct-26 — Q4 AUM update: ex-IEM net outflow below £994m. Then FY26 results: revenue inside £109–113m, and whether run-rate revenue is printed again.",
+      "lights": "r-r",
+      "rns_type": "FY R",
+      "rns_date": "2026-11-25",
+      "build_date": "2026-12-02",
+      "spec_version": "5.8",
+      "next_test": "Jan-27 — Q1 FY27 AUM update: quarterly outflows inside ~£1.9bn (half the H2 run), first US conversion evidence, and FY27 revenue tracking against £98.6m consensus.",
       "url": "IPX.html",
       "grid": {
         "labels": [
@@ -4800,24 +4800,24 @@
           "H1 25",
           "H2 25",
           "H1 26",
-          "Q3 26"
+          "H2 26"
         ],
         "rows": [
           "-rrrrrrgr",
-          "rgrgrxxx-",
-          "r-agrrxx-",
-          "rrrarrrr-",
-          "rrgrrrra-"
+          "rgrgrxxxx",
+          "r-agrrxxx",
+          "rrrarrrrr",
+          "rrgrrrrag"
         ],
-        "note": "Ranks R1–R5 value rows; rightmost = Q3 OPS Jul-26 (Buy/Sell)"
+        "note": "Ranks R1-R5 value rows; rightmost = FY R Nov-26 (Buy/Sell)"
       },
       "trend": {
-        "mode": "share",
-        "cells": "a-g",
+        "mode": "growth",
+        "cells": "r-r",
         "rows": [
           {
             "m": "REV",
-            "gap": 0.9
+            "gap": -4.2
           },
           {
             "m": "EBITDA",
@@ -4825,10 +4825,18 @@
           },
           {
             "m": "PBT",
-            "gap": 10.4
+            "gap": -37.4
           }
         ]
-      }
+      },
+      "prev": {
+        "direction": "down",
+        "fired": 2,
+        "lights": "rar",
+        "rns_date": "2026-10-13",
+        "rns_type": "Q4 OPS"
+      },
+      "chart": "charts/IPX.json?v=2026-12-02.4203"
     },
     {
       "ticker": "Housebuilders Sector",
