@@ -1,6 +1,6 @@
 {
  "ticker": "TTG",
- "v": "2026-11-20.0f58",
+ "v": "2026-12-03.45c9",
  "ccy": "GBX",
  "src": "AlphaVantage TTG.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,14 @@
   [
    "2026-11-13",
    180.4
+  ],
+  [
+   "2026-11-20",
+   180.8
+  ],
+  [
+   "2026-11-28",
+   176.8
   ]
  ],
  "marks": [
@@ -1294,38 +1302,46 @@
    "s": 2,
    "q": "Reflecting this momentum, together with the benefits of our cost reduction programme, the Board now expects adjusted operating profit for FY2026 to be ahead of current market expectations.",
    "file": "20260902_TTG_Half-year-Report.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 3,
+   "q": "Reflecting strong recent trading momentum across all divisions, the Board now expects 2026 adjusted operating profit to be no less than £45 million (2025: £37.2 million), materially ahead of current market expectations¹.",
+   "file": "20261203_TTG_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-02",
-  "doc": "H1 R",
-  "file": "20260902_TTG_Half-year-Report.md",
-  "vs": "H1 R Sep-25 · back to Aug-24 · AGM May-26, FY R Mar-26",
+  "rns": "2026-12-03",
+  "doc": "YE-TU",
+  "file": "20261203_TTG_Trading-Update.md",
+  "vs": "Nov TU Nov-25 · back to Nov-22 · H1 Sep-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Inventory target: last interim “We are on track to deliver our target of a £15 million reduction in net inventory levels by the end of 2026.” → now no £15m target, instead “targeted inventory investment in H1 to support anticipated growth”",
-    "span": "Target given Aug-24, Apr-25, Sep-25 → absent Mar-26 and now"
+    "sev": "red",
+    "type": "Next-year view dropped",
+    "text": "Last year: 2026 trading “is expected to be broadly in line with 2025” → this year no FY27 view at all; detail deferred to the 14 Jan 2027 post-close update",
+    "span": "Next-year view in Nov TU 2022, 2023, 2025 (Nov-23: “a robust order book providing good visibility of revenues for 2024”) → first gap"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Cash conversion 135% (H1 25) → 42% (H1 26), free cash outflow £0.4m (H1 25: £6.4m inflow), beside “Cash generation remains a key priority”; FY guide “in the range of 70-80%” vs FY25 150%",
-    "span": "Sep-25 → Sep-26"
+    "type": "Went quiet",
+    "text": "Period revenue and net debt: Nov-25 “Group revenue* in the 4 month period from 1 July to 25 October 2025 was £150.4 million” and “Net debt (excluding lease liabilities)* as at 25 October 2025 was £77 million” → no revenue, net debt or leverage figure now",
+    "span": "Revenue growth and leverage given in every Nov TU 2022–2025"
    },
    {
-    "sev": "grey",
-    "type": "Pushed out",
-    "text": "UK pension buy-out: “We continue to move towards buy-out which we anticipate completing in 2026” → now “expected to complete the buy-out transaction with the insurer and wind-up in 2026 or H1 2027”",
-    "span": "Aug-24 said end-2024 or early 2025; Sep-25 said 2026; now 2026 or H1 2027"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Order intake / book-to-bill: H1 Sep-26 “a book-to-bill ratio of 112%”, Nov-24 “Order intake in the period was 2 per cent higher than the previous year” → no order intake, order book or book-to-bill now",
+    "span": "Order intake or order book in Nov TU 2022–2025 and H1 Sep-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Profit guide: “in line with company compiled consensus” (May-26) → “ahead of current market expectations” (consensus £35.0m); plus a new full-year cash conversion guide of 70-80%",
-    "span": "Mar-26, May-26 in line → Sep-26 ahead"
+    "text": "Profit guide re-quantified: H1 Sep-26 “ahead of current market expectations” (no number) → now “no less than £45 million”, a stated floor"
    }
   ]
  }

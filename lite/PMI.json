@@ -1,8 +1,8 @@
 {
  "ticker": "PMI",
- "v": "2026-10-22.b09c",
+ "v": "2026-12-03.6655",
  "ccy": "GBX",
- "src": "AlphaVantage PMI.LON weekly",
+ "src": "AlphaVantage PMI.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1052,6 +1052,30 @@
   [
    "2026-10-16",
    30.5
+  ],
+  [
+   "2026-10-23",
+   30.5
+  ],
+  [
+   "2026-10-30",
+   29.75
+  ],
+  [
+   "2026-11-06",
+   28.75
+  ],
+  [
+   "2026-11-13",
+   29.5
+  ],
+  [
+   "2026-11-20",
+   29.25
+  ],
+  [
+   "2026-11-28",
+   28.75
   ]
  ],
  "marks": [
@@ -1309,38 +1333,47 @@
    "s": -1,
    "q": "A period of weaker investment performance across several of our larger strategies has resulted in substantial outflows and put pressure on both AuM and profitability.",
    "file": "20261015_PMI_Q4-AuM-update-and-Notice-of-results.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Structural pressures on active asset management are unlikely to diminish in the near term, and it would be premature to assume that the recent moderation in outflows will translate immediately into a return to positive net flows. Nevertheless, I believe there are grounds for cautious optimism.",
+   "file": "20261203_PMI_Full-Year-Results-For-The-Year-Ended-30-Sep-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-15",
-  "doc": "YE-TU",
-  "file": "20261015_PMI_Q4-AuM-update-and-Notice-of-results.md",
-  "vs": "YE-TU Oct-25 · Q3 TU Jul-26 · H1 R Jun-26",
+  "rns": "2026-12-03",
+  "doc": "FY R",
+  "file": "20261203_PMI_Full-Year-Results-For-The-Year-Ended-30-Sep-2026.md",
+  "vs": "FY R Dec-25 · YE-TU Oct-26 · Q3 TU Jul-26",
   "lines": [
    {
-    "sev": "red",
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Gross sales: Q3 TU “expected to be broadly consistent with recent years at approximately £3 billion for the financial year” → YE-TU “gross sales of over £2.7 billion for the seventh consecutive year” → FY R gives no FY26 figure, only “Gross sales have, however, remained relatively resilient”",
+    "span": "Jul-26 → Oct-26 → Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Offshore platform: FY R Dec-25 highlights “Offshore fund platform AuM now above £100m” and “Fourth fund now due to be added in early 2026” → FY R Dec-26 no offshore AuM figure and no fourth fund, only “growing activity in Ireland, South Africa, the Channel Islands and Switzerland”",
+    "span": "Dec-25 highlight → gone Dec-26"
+   },
+   {
+    "sev": "amber",
     "type": "Wording vs number",
-    "text": "Jul-26 Q3 guide: “The Group remains on track to deliver approximately £3 billion of gross sales for the financial year” → Oct-26 outturn reframed as “gross sales of over £2.7 billion for the seventh consecutive year”",
-    "span": "Guide set Jul-26 (first numeric sales guide) → c.10% short three months later"
+    "text": "AuM after year end: highlights headed “Encouraging outlook” beside “£7.8 billion closing AuM at 30 November 2026” (30 Sep: £8.1bn), a further fall after the year end; last year “£9.7 billion closing AuM at 30 November 2025”",
+    "span": "Post-period AuM falling two years running"
    },
    {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Oct-25 Q4: “confidence in returning the overall business to net inflows, assuming stable or improving market conditions in 2026” → Oct-26 Q4: “a clear opportunity to stabilise net flows and, over time, return the business to growth”",
-    "span": "Oct-25 → Oct-26; FY26 net outflows £2,578m; return to inflows now undated"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Jul-26 Q3: “Absolute return strategies showing signs of greater stability following elevated redemptions” → Oct-26 Q4: “Absolute return has also experienced a challenging period for performance”, with £244m quarterly net outflows on £644m opening AuM",
-    "span": "Q3-26 → Q4-26"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Oct-25 Q4: “We look forward to the coming year with confidence.” → Oct-26 Q4: “A period of weaker investment performance across several of our larger strategies has resulted in substantial outflows and put pressure on both AuM and profitability.”",
-    "span": "First Q4 update to name profit pressure"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Fund performance KPI new to the FY highlights: “Investment performance improved materially throughout the year, with 74% of AuM outperforming the median YTD and 71% over one year” — no above-median figure in FY R Dec-25",
+    "span": "First given Oct-26 YE-TU"
    }
   ]
  }

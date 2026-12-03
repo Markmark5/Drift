@@ -1,6 +1,6 @@
 {
  "ticker": "MONY",
- "v": "2026-12-01.5962",
+ "v": "2026-12-03.3511",
  "ccy": "GBX",
  "src": "Yahoo MONY.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1239,32 +1239,39 @@
    "s": 0,
    "q": "Our recent trading performance and the breadth of our portfolio combined with disciplined cost management, gives the Board confidence that we will deliver Adjusted EBITDA for 2026 within our current published consensus[3].",
    "file": "20260721_MONY_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 1,
+   "q": "Improving conditions across several of our core markets, together with strong execution, underpin the Board’s expectation that Adjusted EBITDA for FY26 will be towards the upper end of the current market consensus range¹.",
+   "file": "20261203_MONY_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-21",
-  "doc": "H1 R",
-  "file": "20260721_MONY_Half-year-Financial-Report.md",
-  "vs": "H1 R Jul-25 · FY R Feb-26 · AGM Apr-26",
+  "rns": "2026-12-03",
+  "doc": "YE-TU",
+  "file": "20261203_MONY_Trading-Statement.md",
+  "vs": "Trading Statement Dec-25 · H1 Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “Strong results, executing with pace, delivering with purpose” beside “Gross margin decreased to 63% (2025: 66%)” on “sustained PPC cost inflation”; H1-25 had “gross margin decreased to 66% (2024: 68%)”",
-    "span": "Third straight half-year fall in gross margin"
+    "type": "New caution",
+    "text": "Energy, the H2 growth leader, now carries a caveat for FY27: “the impact of the Market Stabilisation Charge will depend on how wholesale energy markets develop” → not in Dec-25 or H1 Jul-26",
+    "span": "First mention since Feb-23 Prelims"
    },
    {
     "sev": "grey",
-    "type": "Restated",
-    "text": "Growth now led on a like-for-like basis excluding Travel: revenue “up 6% to £227m on a like-for-like1 basis and +1% on a reported basis”; H1-25 headline growth was reported only",
-    "span": "New basis after the Ice Travel Group move to a minority stake (Dec-25)"
+    "type": "Target dropped",
+    "text": "Shareholder returns: H1 Jul-26 “In 2026 we plan to return over £90m to shareholders, incorporating our progressive dividend and our ongoing £25m share buyback” → no capital allocation or buyback update now (Dec-25 had a Capital Allocation section)"
    },
    {
-    "sev": "grey",
-    "type": "Anchor softened",
-    "text": "FY26 anchor: Feb-26 and Apr-26 “in line with our current published consensus range” → now “within our current published consensus”, with the range quoted as “ranges from £148m to £140m” vs Feb-26 “a range of £142m to £153m”",
-    "span": "Feb-26 → Apr-26 → Jul-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "New engagement figure: “Monthly active users are up more than 25% year on year.” → no user metric in the Dec-25 statement"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "FUTR",
- "v": "2026-11-02.d769",
+ "v": "2026-12-03.03f0",
  "ccy": "GBX",
  "src": "Yahoo FUTR.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-30",
    288.8
+  ],
+  [
+   "2026-11-06",
+   319.8
+  ],
+  [
+   "2026-11-13",
+   315.0
+  ],
+  [
+   "2026-11-20",
+   286.0
+  ],
+  [
+   "2026-11-28",
+   265.2
   ]
  ],
  "marks": [
@@ -1274,32 +1290,47 @@
    "s": 0,
    "q": "Overall, trends in the second half have been largely as expected and the Group will deliver in line with  market expectations1 for FY 2026 as it executes against its strategy.",
    "file": "20260930_FUTR_Pre-close-trading-update.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -2,
+   "q": "The Group expects to deliver an adjusted EBITDA margin in the range of 22-24%, reflecting the change in revenue mix.",
+   "file": "20261203_FUTR_2026-Full-Year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "YE-TU",
-  "file": "20260930_FUTR_Pre-close-trading-update.md",
-  "vs": "YE-TU Sep-25 · H1 R May-26 · SheerLuxe deal Jan-26",
+  "rns": "2026-12-03",
+  "doc": "FY R",
+  "file": "20261203_FUTR_2026-Full-Year-Results.md",
+  "vs": "FY R Dec-25 · pre-close TU Sep-26 · H1 R May-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Leverage: Jan-26 “The Group is expected to be at 1.1x by 30 September 2026, consistent with its leverage policy.” → Sep-26 consensus footnote “leverage 1.7x”, buyback paused “to focus on deleveraging in FY 2027”",
-    "span": "Target set Jan-26; H1 R May-26 already at 1.6x"
+    "sev": "red",
+    "type": "Target dropped",
+    "text": "Medium-term revenue target: FY R Dec-25 “In the medium term, we expect sustainable revenue growth of 2-4%.” → FY R Dec-26 outlook has no medium-term target; impairment note cites “moderated near- and medium-term revenue growth assumptions”",
+    "span": "Headline outlook bullet at Dec-25 → gone Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Sep-25 pre-close gave divisional commentary (B2C, Go.Compare, B2B, e.g. “B2B's performance remains soft but with an improving trend compared to the first half.”) → Sep-26 one line: “trends in the second half have been largely as expected”, no divisional split",
-    "span": "Divisional colour given in every TU since Feb-25"
+    "type": "Wording vs number",
+    "text": "FY27 revenue anchored “in line with consensus”, but the EBITDA margin guide of 22-24% carries no anchor: on consensus revenue of £694.8m it implies c.£153-167m vs consensus EBITDA of £172.5m (FY26 actual £180.1m at 25%)",
+    "span": "Dec-25 margin guide ~30% → Mar-26 25-27% → Dec-26 22-24% for FY27"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“strong cash conversion with net Free Cash Flow expected to be at ~£85-90m” for FY27 vs FY26 “net free cash flow of £126.5m (FY 2025: £103.3m)” — c.30% lower",
+    "span": "Dec-25 guide was cash conversion ~95%, no figure"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "H1 R May-26 numeric FY26 guides (“mid to low single-digit organic revenue decline”, EBITDA margin “in the range of 25-27%”, cash conversion “~90%”) → not restated at Sep-26; only “in line with  market expectations1”",
-    "span": "Consensus EBITDA £183m (May-26) → £180m (Sep-26)"
+    "type": "Restated",
+    "text": "Free cash flow KPI redefined: FY R Dec-25 “adjusted free cash flow of £177.0m” → FY R Dec-26 shows FY25 as £103.3m net free cash flow; adjusted operating profit margin (28% headline at Dec-25) replaced by adjusted EBITDA margin in the highlights",
+    "span": "Dec-25 → Dec-26"
    }
   ]
  }

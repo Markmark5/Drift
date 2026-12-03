@@ -1,6 +1,6 @@
 {
  "ticker": "FVA",
- "v": "2026-11-02.1300",
+ "v": "2026-12-03.cbc5",
  "ccy": "GBX",
  "src": "Yahoo FVA.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,22 @@
   [
    "2026-10-30",
    153.0
+  ],
+  [
+   "2026-11-06",
+   143.0
+  ],
+  [
+   "2026-11-13",
+   148.0
+  ],
+  [
+   "2026-11-20",
+   143.0
+  ],
+  [
+   "2026-11-28",
+   145.5
   ]
  ],
  "marks": [
@@ -1259,32 +1275,47 @@
    "s": 2,
    "q": "The Group expects to report a strong FY26 performance from continuing operations with revenue expected to be approximately c.£86 million (FY25: £78.8 million), representing 8% like-for-like growth year-on-year, and adjusted EBIT expected to be ahead of market expectations1, at approximately £6.0 million (FY25: £3.7 million), representing c.60% growth year-on-year.",
    "file": "20260930_FVA_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Trading in FY27 to date is in line with our expectations. Our peak winter season, driven largely by volumes in our northern hemisphere markets, is now under way and progressing as planned. The outlook for the full year is unchanged.",
+   "file": "20261203_FVA_Unaudited-Preliminary-Annual-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "YE-TU",
-  "file": "20260930_FVA_Trading-Update.md",
-  "vs": "YE-TU Sep-25 · H1 R Apr-26 · Brazil acquisition Mar-26",
+  "rns": "2026-12-03",
+  "doc": "FY R",
+  "file": "20261203_FVA_Unaudited-Preliminary-Annual-Results.md",
+  "vs": "FY R Dec-25 · YE-TU Sep-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Pushed out",
-    "text": "São Paulo facility: Mar-26 “Production and distribution of Fevara's specialist products from the acquired facility is expected in Q2 next year” → Sep-26 “product launch scheduled from Q4 FY27”",
-    "span": "Mar-26 → Sep-26"
+    "type": "Anchor softened",
+    "text": "Next-year view: FY R Dec-25 “started strongly with outlook for existing markets ahead of last year and in line with expectations”; YE-TU Sep-26 “trading through the first few weeks of FY27 has been encouraging and in line with expectations” → now “Trading in FY27 to date is in line with our expectations” and “The outlook for the full year is unchanged.” — “ahead of last year” and “encouraging” gone, expectations now “our”",
+    "span": "Dec-25 · Sep-26 → Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Cash conversion: “Strong operating cash generation of £3.7 million (FY25: £3.9 million), which represented 49.9% of adjusted EBITDA” vs FY25 “which represents 112% of adjusted EBITDA”; company cites “Cash conversion and net debt impacted by cash investments of £10.1 million in Brazil.”",
+    "span": "112% → 49.9%"
    },
    {
     "sev": "grey",
     "type": "Wording vs number",
-    "text": "Cash: Sep-25 “The Group closed the year with net cash of £3.4m” → Sep-26 “a better than previously anticipated net debt position of c.£2.0 million”, after two Brazil acquisitions",
-    "span": "YE-TU Sep-25 → Sep-26"
+    "text": "UK & Europe revenue: headline “driven by a strong performance across UK, European and USA operations” while UK and Europe “revenue of £39.6 million (FY25: £41.4 million) fell 4.3% on a reported basis”; FY25 “UK/Europe performed strongly with revenue up 8.4% at £41.4m” (segment profit still up 37.7%)",
+    "span": "+8.4% → −4.3%"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Profit quantified: Sep-25 gave only “adjusted operating profit in line with current market expectations” with no figure → Sep-26 adjusted EBIT “ahead of market expectations1, at approximately £6.0 million”",
-    "span": "YE-TU Sep-25 → Sep-26"
+    "text": "Brazil now reported as its own line: “The Brazil operations delivered a net breakeven position at adjusted operating profit.”",
+    "span": "First full-year disclosure after Dec-25 and Mar-26 acquisitions"
    }
   ]
  }

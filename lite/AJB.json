@@ -1,8 +1,8 @@
 {
  "ticker": "AJB",
- "v": "2026-10-22.7280",
+ "v": "2026-12-03.8b96",
  "ccy": "GBX",
- "src": "AlphaVantage AJB.LON weekly",
+ "src": "AlphaVantage AJB.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1056,6 +1056,30 @@
   [
    "2026-10-16",
    588.5
+  ],
+  [
+   "2026-10-23",
+   597.5
+  ],
+  [
+   "2026-10-30",
+   591.0
+  ],
+  [
+   "2026-11-06",
+   582.5
+  ],
+  [
+   "2026-11-13",
+   572.5
+  ],
+  [
+   "2026-11-20",
+   551.5
+  ],
+  [
+   "2026-11-28",
+   569.0
   ]
  ],
  "marks": [
@@ -1348,20 +1372,47 @@
    "s": 0,
    "q": "I am delighted to report an excellent year in which we achieved record customer growth, record gross and net inflows and record assets under administration.",
    "file": "20261022_AJB_Year-end-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Overall, we are guiding to a moderation in PBT margin in FY27, reflecting lower revenue margin and increased business investment, noting that PBT margin for FY26 was well ahead of the expectation we set out this time last year.",
+   "file": "20261203_AJB_Final-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-22",
-  "doc": "YE-TU",
-  "file": "20261022_AJB_Year-end-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · Q3 TU Jul-26 · H1 R May-26",
+  "rns": "2026-12-03",
+  "doc": "FY R",
+  "file": "20261203_AJB_Final-Results.md",
+  "vs": "FY R Dec-25 · back to Dec-24 · YE-TU Oct-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "Third-party SIPP exit: H1 R May-26 “We expect to exit our remaining third-party SIPP arrangement in the second half of the year” → now “will complete in Q1 FY27”",
-    "span": "H1 R May-26 → YE-TU Oct-26"
+    "text": "PBT margin: last year “provides opportunities for PBT margin expansion beyond FY26” → now “we are guiding to a moderation in PBT margin in FY27”, expansion only “long-term PBT margin expansion”",
+    "span": "Dec-25 → Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Revenue margin: “we expect our revenue margins to moderate slightly” → now “We expect revenue margin to moderate from the level achieved in FY26”, “slightly” dropped and cash balances per customer named as a new driver",
+    "span": "“slightly” at Dec-24 and Dec-25 → dropped Dec-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Restated",
+    "text": "Headline PBT moved to an underlying measure: FY25 was “PBT margin of 43.4% (FY24: 42.0%)” → now “underlying PBT margin remaining strong at 43.1% (FY25: 43.7%)”, a 0.6ppt fall",
+    "span": "Dec-25 → Dec-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Revenue margin split by channel given for the first time: “23.4 bps in Advised (FY25: 23.7 bps)” and 47.1 bps in D2C",
+    "span": "Not in Dec-24 or Dec-25 finals"
    }
   ]
  }
