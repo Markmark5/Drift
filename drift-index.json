@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "tickers": [
     {
       "ticker": "STAF",
@@ -4417,18 +4417,18 @@
       "company": "TT Electronics plc",
       "kind": "ticker",
       "direction": "up",
-      "headline": "First guidance raise in the record, on 37% profit growth and a third straight book-to-bill above 100%.",
-      "trigger": "G RAISE plus Lexicon rising from -2 to +2; Disclosure amber and not counted",
+      "headline": "Second raise in three months — a £45m floor set materially ahead of a consensus that had already caught up.",
+      "trigger": "Second G RAISE (£45m floor vs £40m consensus) plus Lexicon at +3, four rising prints; Disclosure amber, not counted",
       "alert": true,
       "fired": 2,
       "fired_of": 3,
       "lights": "gga",
-      "rns_type": "H1 R",
-      "rns_date": "2026-09-02",
-      "build_date": "2026-09-03",
-      "spec_version": "v5.5",
-      "next_test": "Whether the November year-end update puts a number on “ahead”, and whether EMS and Components book-to-bill are finally printed.",
-      "url": "TTG.html",
+      "rns_type": "YE-TU",
+      "rns_date": "2026-12-03",
+      "build_date": "2026-12-03",
+      "spec_version": "v5.8",
+      "next_test": "14 Jan 2027 post-close update: the outturn against the £45m floor, and whether book-to-bill and FY27 language appear.",
+      "url": "20261203_TTG_Drift_Tracker.html",
       "grid": {
         "labels": [
           "R1",
@@ -4459,11 +4459,11 @@
       },
       "trend": {
         "mode": "share",
-        "cells": "r-g",
+        "cells": "r-a",
         "rows": [
           {
             "m": "REV",
-            "gap": -2.6
+            "gap": -3.4
           },
           {
             "m": "EBITDA",
@@ -4471,10 +4471,18 @@
           },
           {
             "m": "PBT",
-            "gap": 10.5
+            "gap": 0.3
           }
         ]
-      }
+      },
+      "prev": {
+        "direction": "up",
+        "fired": 2,
+        "lights": "gga",
+        "rns_date": "2026-09-02",
+        "rns_type": "H1 R"
+      },
+      "chart": "charts/TTG.json?v=2026-12-03.94da"
     },
     {
       "ticker": "BAB",
