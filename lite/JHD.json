@@ -1,8 +1,8 @@
 {
  "ticker": "JHD",
- "v": "2026-10-22.cd52",
+ "v": "2026-12-04.8df3",
  "ccy": "GBX",
- "src": "Yahoo JHD.L weekly",
+ "src": "Yahoo JHD.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1048,6 +1048,30 @@
   [
    "2026-10-16",
    134.2
+  ],
+  [
+   "2026-10-23",
+   130.2
+  ],
+  [
+   "2026-10-30",
+   135.0
+  ],
+  [
+   "2026-11-06",
+   136.8
+  ],
+  [
+   "2026-11-13",
+   128.0
+  ],
+  [
+   "2026-11-20",
+   121.6
+  ],
+  [
+   "2026-11-28",
+   123.2
   ]
  ],
  "marks": [
@@ -1268,38 +1292,29 @@
    "s": -1,
    "q": "Short term ongoing headwinds in Europe (particularly the UK) are affecting repair, renewal and roll-out budgets that have been constrained by additional employment costs in education, healthcare and hospitality sectors",
    "file": "20261014_JHD_Preliminary-Results.md"
+  },
+  {
+   "d": "2026-12-04",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "The UK represents our largest segment of sales (c.43%) and revenue in the UK remains robust as we navigate continued market challenges and the impact of Headlam entering administration.",
+   "file": "20261204_JHD_AGM-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-14",
-  "doc": "FY R",
-  "file": "20261014_JHD_Preliminary-Results.md",
-  "vs": "FY R Oct-25 · YE-TU Jul-26 · back to FY R Oct-23/Oct-24",
+  "rns": "2026-12-04",
+  "doc": "AGM",
+  "file": "20261204_JHD_AGM-Statement.md",
+  "vs": "AGM Dec-25 · FY R Oct-26 · back to AGM Dec-23/Dec-24",
   "lines": [
    {
     "sev": "amber",
     "type": "Anchor softened",
-    "text": "Last year: “FY25 was a year of solid performance - the Board expects to make further progress in FY26” → this year FY27 only “The Board remains confident in the Group’s prospects for the year ahead”, no progress promise",
-    "span": "Progress view in FY R Oct-23 and Oct-25 → dropped"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Oct-25 outlook: “in the UK we continue to see good growth prospects” → now “Short term ongoing headwinds in Europe (particularly the UK)”; UK slowdown tied to Headlam, which “entered administration in September 2026”",
-    "span": "UK named as a headwind for the first time; Headlam first mentioned Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "“Our dividend cover in this year fell below 1 for the first time.” PBT £48.2m (2025: £55.1m), 12.7% down, within the Jul-26 guide of 10-15% below",
-    "span": "First mention in the 5-year record"
-   },
-   {
-    "sev": "grey",
-    "type": "New caution",
-    "text": "Australia: “A consequence of these difficulties was that Australia made a loss in the year.” and “fell below expectations with sales in local currency down 6.8%”",
-    "span": "Oct-26 vs Oct-25 FY R"
+    "text": "AGM Dec-25: “remain confident that the future offers many opportunities and on-going profitable growth” → AGM Dec-26: “continued overseas growth backed by a robust home market”, no profit or expectations view",
+    "span": "Expectations anchor at AGM Dec-23 (“full year market expectations”) and Dec-24 (“on track to meet our expectations”); absent Dec-25 and Dec-26"
    }
   ]
  }
