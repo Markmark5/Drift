@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:42:03Z",
+ "updated": "2026-12-04T03:43:02Z",
  "tickers": [
   {
    "ticker": "STAF",
@@ -5036,17 +5036,17 @@
    "company": "Fevara plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "First profit upgrade in the record — EBIT £6.0m against £5.5m consensus — but the balance sheet has tipped into net debt.",
-   "trigger": "Numbers & guide green (first G RAISE, EBIT £6.0m vs £5.5m); Language green (−1 → 0 → +2); Disclosure amber (central costs silent, discounted).",
-   "alert": true,
-   "fired": 2,
+   "headline": "The September upgrade held — £6.1m delivered, margins up five points — but UK block growth halved and the FY27 outlook drops the market anchor.",
+   "trigger": "Numbers & guide green (gross margin +5.5pp both halves); Language amber (our expectations at year-end, habit); Disclosure unlit.",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gga",
-   "rns_type": "Trading Update",
-   "rns_date": "2026-09-30",
-   "build_date": "2026-09-30",
-   "spec_version": "5.6",
-   "next_test": "Dec 2026 — FY26 results: audited EBIT of at least £6.0m, the first H2 gross margin, a central-cost figure, the Iowa impact, and the FY27 guide against £93.7m / £7.0m.",
+   "lights": "ga-",
+   "rns_type": "Preliminary Results",
+   "rns_date": "2026-12-03",
+   "build_date": "2026-12-03",
+   "spec_version": "5.8",
+   "next_test": "Apr 2027 — H1 FY27: gross margin holding above 28%, UK volume back above +7%, and whether the market anchor returns.",
    "url": "FVA.html",
    "grid": {
     "labels": [
@@ -5068,20 +5068,20 @@
      "H2 26"
     ],
     "rows": [
-     "-----gag-",
-     "---ggaaaa",
-     "-rrg-gar-",
-     "-raaggrr-",
+     "-----gagg",
+     "---ggaaar",
+     "-rrg-gara",
+     "-raaggrrg",
      "-----grgg"
     ],
-    "note": "Ranks 3-4 on the Agriculture segment from H1 FY22; R1/R5 early blanks are the disposals; H2 26 blanks await the December results."
+    "note": "Ranks 3-4 on the Agriculture segment from H1 FY22; R1/R5 early blanks are the disposals."
    },
    "prev": {
-    "direction": "watch",
-    "fired": 0,
-    "lights": "aa-",
-    "rns_date": "2026-04-22",
-    "rns_type": "Interim Results"
+    "direction": "up",
+    "fired": 2,
+    "lights": "gga",
+    "rns_date": "2026-09-30",
+    "rns_type": "Trading Update"
    },
    "trend": {
     "mode": "growth",
@@ -5089,7 +5089,7 @@
     "rows": [
      {
       "m": "REV",
-      "gap": 16.5
+      "gap": 21.2
      },
      {
       "m": "EBITDA",
@@ -5100,7 +5100,8 @@
       "gap": null
      }
     ]
-   }
+   },
+   "chart": "charts/FVA.json?v=2026-12-03.dc9c"
   },
   {
    "ticker": "AVON",
