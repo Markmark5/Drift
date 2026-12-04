@@ -1,38 +1,10 @@
 {
  "ticker": "CSC",
- "v": "2026-10-21.df70",
+ "v": "2026-12-04.d29f",
  "ccy": "GBX",
- "src": "AlphaVantage CSC.LON weekly",
+ "src": "AlphaVantage CSC.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-15",
-   80.0
-  ],
-  [
-   "2021-10-22",
-   80.0
-  ],
-  [
-   "2021-10-29",
-   76.5
-  ],
-  [
-   "2021-11-05",
-   78.5
-  ],
-  [
-   "2021-11-12",
-   78.5
-  ],
-  [
-   "2021-11-19",
-   76.5
-  ],
-  [
-   "2021-11-26",
-   74.0
-  ],
   [
    "2021-12-03",
    73.5
@@ -1036,18 +1008,33 @@
   [
    "2026-10-20",
    36.0
+  ],
+  [
+   "2026-10-23",
+   36.0
+  ],
+  [
+   "2026-10-30",
+   35.0
+  ],
+  [
+   "2026-11-06",
+   35.0
+  ],
+  [
+   "2026-11-13",
+   35.0
+  ],
+  [
+   "2026-11-20",
+   33.0
+  ],
+  [
+   "2026-11-28",
+   33.0
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-12",
-   "doc": "YE-TU",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "The Group expects to report full-year results in line with market expectations.",
-   "file": "20211112_CSC_Full-Year-Trading-Update.md"
-  },
   {
    "d": "2022-01-18",
    "doc": "FY R",
@@ -1275,32 +1262,41 @@
    "s": -2,
    "q": "The Company expects modest revenue growth in FY27 from defence newbuild contracts and lifecycle services, while hydrogen newbuild revenues, prudently removed from its forecasts, represent a potential upside.",
    "file": "20260728_CSC_Board-Changes-and-Reconfirmation-of-FY26-Outlook.md"
+  },
+  {
+   "d": "2026-10-27",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The Company expects to report FY26 full-year adjusted EBITDA* of approximately £0.8m (FY25: £0.8m), in line with previous guidance, on revenue of approximately £15.6m (FY25: £16.6m) and a closing net cash** position of approximately £1.4m (FY25: £2.1m).",
+   "file": "20261027_CSC_Trading-Update-and-Notice-of-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-28",
-  "doc": "OPS",
-  "file": "20260728_CSC_Board-Changes-and-Reconfirmation-of-FY26-Outlook.md",
-  "vs": "H1 R May-26 (previous RNS) · FY R Dec-25 · TU Apr-26 · no board-change RNS a year earlier",
+  "rns": "2026-10-27",
+  "doc": "YE-TU",
+  "file": "20261027_CSC_Trading-Update-and-Notice-of-Results.md",
+  "vs": "YE-TU Oct-25 · OPS Jul-26 (previous RNS) · YE-TUs Sep-24/Oct-23",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Target dropped",
-    "text": "Dec-25 “a clear strategic focus for the delivery of mid-term targets to 2028”; May-26 hydrogen projects “included in our mid-term growth targets” → now “hydrogen newbuild revenues, prudently removed from its forecasts, represent a potential upside” and the 2028 targets are not mentioned",
-    "span": "2028 targets set Feb-25, reconfirmed Dec-25"
-   },
    {
     "sev": "amber",
     "type": "Anchor softened",
-    "text": "Next-year view cut back: Dec-25 “Further revenue and earnings growth is anticipated from FY27 onwards” → “The Company expects modest revenue growth in FY27”, with no word on earnings",
-    "span": "FY R Dec-25 → Jul-26"
+    "text": "Oct-25 “ahead of market expectations”; Jul-26 “supporting full-year market forecasts at levels similar to the prior year” → now “in line with previous guidance”, with no reference to market expectations or forecasts",
+    "span": "Market anchor in Oct-25 and Jul-26; Sep-24 and Oct-23 YE-TUs also measured against previous guidance"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "New cost figure: “these changes will result in a reduction to annual central costs of £0.3 million”, with further savings “of at least the same amount” targeted",
-    "span": "Central costs £0.8m in FY25"
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“An improved revenue performance in the second half of the year” beside FY26 revenue of “approximately £15.6m (FY25: £16.6m)”, under the Jul-26 “levels similar to the prior year”; net cash “approximately £1.4m (FY25: £2.1m)”",
+    "span": "Jul-26 → Oct-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Number to words",
+    "text": "Jul-26 “these changes will result in a reduction to annual central costs of £0.3 million” plus further savings “of at least the same amount” → now “cost reduction measures have now been fully implemented”, no figure",
+    "span": "Jul-26 → Oct-26"
    }
   ]
  }

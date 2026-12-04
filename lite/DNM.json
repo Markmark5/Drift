@@ -1,38 +1,10 @@
 {
  "ticker": "DNM",
- "v": "2026-10-21.bafe",
+ "v": "2026-12-04.f982",
  "ccy": "GBX",
- "src": "AlphaVantage DNM.LON weekly",
+ "src": "AlphaVantage DNM.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-15",
-   447.0
-  ],
-  [
-   "2021-10-22",
-   447.0
-  ],
-  [
-   "2021-10-29",
-   447.0
-  ],
-  [
-   "2021-11-05",
-   430.0
-  ],
-  [
-   "2021-11-12",
-   424.0
-  ],
-  [
-   "2021-11-19",
-   424.0
-  ],
-  [
-   "2021-11-26",
-   400.0
-  ],
   [
    "2021-12-03",
    380.0
@@ -1060,6 +1032,30 @@
   [
    "2026-10-20",
    64.5
+  ],
+  [
+   "2026-10-23",
+   64.5
+  ],
+  [
+   "2026-10-30",
+   64.5
+  ],
+  [
+   "2026-11-06",
+   66.0
+  ],
+  [
+   "2026-11-13",
+   66.0
+  ],
+  [
+   "2026-11-20",
+   66.0
+  ],
+  [
+   "2026-11-28",
+   66.0
   ]
  ],
  "marks": [
@@ -1256,22 +1252,10 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-07",
-  "doc": "H1 R",
-  "file": "20260907_DNM_Half-year-Financial-Report.md",
-  "vs": "H1 R Sep-25 · H1 TU Jul-26 · FY R May-26",
-  "lines": [
-   {
-    "sev": "amber",
-    "type": "Restated",
-    "text": "Profit KPI redefined: H1 R Sep-25 headline “Adjusted EBITDA loss* of £0.6 million”, defined “before deducting net finance costs, tax, depreciation and share-based payment charges” → H1 R Sep-26 headline “EBITDA loss* decreased to £0.1 million”, defined “before deducting net finance costs, tax and depreciation” (share-based payments no longer added back)",
-    "span": "Adjusted EBITDA in H1-24, H1-25 and FY25 results → plain EBITDA in H1-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Post-period trading quantified: H1 R Sep-25 “Revenue in July and August was flat year on year” → H1 R Sep-26 “Positive trading momentum has continued into H2, with revenue in July and August increasing by 14% year-on-year.”"
-   }
-  ]
+  "rns": "2026-11-02",
+  "doc": "OPS",
+  "file": "20261102_DNM_Updated-Scheme-Timetable.md",
+  "vs": "Recommended acquisition announcement Sep-26 (no same-type document a year earlier)",
+  "lines": []
  }
 }

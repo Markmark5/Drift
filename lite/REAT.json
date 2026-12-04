@@ -1,34 +1,10 @@
 {
  "ticker": "REAT",
- "v": "2026-10-21.4cf9",
+ "v": "2026-12-04.3661",
  "ccy": "GBX",
- "src": "Yahoo REAT.L weekly",
+ "src": "Yahoo REAT.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   112.5
-  ],
-  [
-   "2021-10-29",
-   98.75
-  ],
-  [
-   "2021-11-05",
-   93.75
-  ],
-  [
-   "2021-11-12",
-   88.75
-  ],
-  [
-   "2021-11-19",
-   80.75
-  ],
-  [
-   "2021-11-26",
-   78.75
-  ],
   [
    "2021-12-03",
    78.75
@@ -1052,18 +1028,33 @@
   [
    "2026-10-21",
    40.5
+  ],
+  [
+   "2026-10-23",
+   40.5
+  ],
+  [
+   "2026-10-30",
+   40.5
+  ],
+  [
+   "2026-11-06",
+   40.5
+  ],
+  [
+   "2026-11-13",
+   40.0
+  ],
+  [
+   "2026-11-20",
+   42.0
+  ],
+  [
+   "2026-11-28",
+   45.5
   ]
  ],
  "marks": [
-  {
-   "d": "2021-10-28",
-   "doc": "YE-TU",
-   "fy": "FY21",
-   "g": "CUT",
-   "s": -3,
-   "q": "The Board expects EBITDA (before exceptional items relating to the acquisition of Fidelis and some restructuring costs)  for the year ended 30 September 2021 to be in the range of £725,000 - £775,000* (FY 2021 market forecast: £850,000) (FY 2020: £261,000), representing year-on-year EBITDA growth of between 178% - 197%*.",
-   "file": "20211028_REAT_Trading-update.md"
-  },
   {
    "d": "2022-01-31",
    "doc": "FY R",
@@ -1290,31 +1281,48 @@
    "s": -1,
    "q": "Against this backdrop, the Board maintains a measured and disciplined approach to the remainder of FY26. Early activity in the second half has been encouraging, and the Group continues to execute well against its operational priorities.",
    "file": "20260519_REAT_Interim-Results-and-Investor-Presentation.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": -1,
+   "q": "Based on the Group's unaudited management accounts, trading for the year was broadly in line with market expectations.",
+   "file": "20261203_REAT_Disposal-of-Fidelis-Contract-Services-and-RSC.md",
+   "gnote": "discounted: disposal of Fidelis and RSC"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-05-19",
-  "doc": "H1 R",
-  "file": "20260519_REAT_Interim-Results-and-Investor-Presentation.md",
-  "vs": "H1 R May-25 · back to Jun-23, May-24 · FY R Feb-26, AGM Mar-26",
+  "rns": "2026-12-03",
+  "doc": "YE-TU",
+  "file": "20261203_REAT_Disposal-of-Fidelis-Contract-Services-and-RSC.md",
+  "vs": "YE-TU Oct-25 · back to Oct-21 · H1 R May-26",
   "lines": [
    {
     "sev": "red",
     "type": "Anchor softened",
-    "text": "Last interim: “results are now expected to be below market expectations”; May-24: “high degree of confidence in achieving full year consensus market expectations” → this interim: “the Board maintains a measured and disciplined approach to the remainder of FY26”, no expectations anchor",
-    "span": "Market-expectations anchor in Jun-23, May-24, May-25 interims → first gap in 3 years"
+    "text": "Last year-end update: “results ahead of previously revised market expectations” with a consensus footnote (£24.50m revenue, £2.75m Adj. EBITDA) → FY26 “broadly in line with market expectations”, no consensus figures given",
+    "span": "Consensus footnote given Oct-25 YE-TU and Feb-26 FY R → dropped"
    },
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "H1-25: “First time five months' Adjusted EBITDA contribution from 24hr Aquaflow Services of £827k” and FY25: “excluding the contribution from 24hr Aquaflow, revenue was £18,938,000” → now only “Strong contribution from 24hr Aquaflow Services”, no figure or ex-acquisition growth",
-    "span": "Given May-25, Feb-26"
+    "type": "Went quiet",
+    "text": "Revenue, gross profit and Adj. EBITDA outturn: Oct-25 “Adjusted EBITDA¹ expected to be at least £3.0 million” and revenue c.£25.0m → no FY26 revenue or EBITDA figure",
+    "span": "Figures given in every year-end update Oct-21 to Oct-25 → first gap in 5 years"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Net debt up and cash down: “Cash of £1.1m at period end (H1 2025: £2.8m)” and “Net debt of £2.5m (H1 2025: £1.9m) - remaining well within comfortable levels”"
+    "type": "Pushed out",
+    "text": "Year-end trading update timing: late October/mid-November (28 Oct 2025, 28 Oct 2024, 16 Nov 2023, 26 Oct 2022) → 3 December 2026, folded into a disposal announcement",
+    "span": "Oct-22 to Oct-25 → latest in 5 years"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Disposal businesses face “a market backdrop of increasing competition and pricing pressure”; not flagged in earlier RNS",
+    "span": "First mention Dec-26"
    }
   ]
  }
