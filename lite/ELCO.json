@@ -1,34 +1,10 @@
 {
  "ticker": "ELCO",
- "v": "2026-10-21.3f60",
+ "v": "2026-12-07.447d",
  "ccy": "GBX",
- "src": "Yahoo ELCO.L weekly",
+ "src": "Yahoo ELCO.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   112.0
-  ],
-  [
-   "2021-10-29",
-   109.5
-  ],
-  [
-   "2021-11-05",
-   110.5
-  ],
-  [
-   "2021-11-12",
-   108.0
-  ],
-  [
-   "2021-11-19",
-   107.0
-  ],
-  [
-   "2021-11-26",
-   101.0
-  ],
   [
    "2021-12-03",
    101.0
@@ -1052,6 +1028,34 @@
   [
    "2026-10-21",
    230.5
+  ],
+  [
+   "2026-10-23",
+   230.5
+  ],
+  [
+   "2026-10-30",
+   231.0
+  ],
+  [
+   "2026-11-06",
+   231.0
+  ],
+  [
+   "2026-11-13",
+   231.0
+  ],
+  [
+   "2026-11-20",
+   234.0
+  ],
+  [
+   "2026-11-28",
+   234.0
+  ],
+  [
+   "2026-12-04",
+   234.0
   ]
  ],
  "marks": [
@@ -1284,34 +1288,16 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-15",
-  "doc": "H1 R",
-  "file": "20260915_ELCO_Interim-Results.md",
-  "vs": "H1 R Sep-25 · back to Sep-22 · Jul-26 TU, Sep-26 offer",
+  "rns": "2026-11-13",
+  "doc": "OPS",
+  "file": "20261113_ELCO_Update-On-Conditions-And-Expected-Scheme-Timetable.md",
+  "vs": "Rule 2.7 offer Sep-26 · prev RNS LoI update 12-Nov-26 · no same-type doc a year earlier",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "H1-25: “the Board remains confident in delivering results in line with market expectations for the full year” → H1-26: “The Board remains confident in Eleco’s future.”, no full-year expectations anchor (first print in the offer period)",
-    "span": "Full-year market-expectations line at every interim Sep-22, Sep-24, Sep-25 and in the Jul-26 TU → first interim without it"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "R&D spend: H1-25 “The Group invested 16 per cent of total revenue (H1 2024: 17 per cent) in Technology and Innovation” → H1-26 no R&D spend or engineer headcount figure",
-    "span": "Given H1-25 and FY-25 (“reinvested 15 per cent of revenue in research and development”) → absent Sep-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Target dropped",
-    "text": "Progressive dividend: H1-25 interim dividend 0.35p, up 17% → H1-26 “the Board does not intend to declare or pay any further dividends prior to the acquisition becoming effective”",
-    "span": "Interim dividend raised Sep-23, Sep-24, Sep-25 → none Sep-26 (offer)"
-   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Free cash flow now in the financial highlights: £3.5m (H1 2025: £3.4m), +3%; H1-25 highlights gave no free cash flow figure",
-    "span": "New in highlights Sep-26"
+    "text": "Completion timing: Rule 2.7 offer “the Scheme is expected to become Effective during or prior to Q1 2027” → now “the Scheme is expected to become Effective on 30 November 2026”, with all merger control and foreign investment approvals satisfied",
+    "span": "10-Sep-26 → 13-Nov-26; firm date, earlier than the Q1 2027 window"
    }
   ]
  }

@@ -1,34 +1,10 @@
 {
  "ticker": "ENT",
- "v": "2026-10-22.3a6a",
+ "v": "2026-12-07.0fe6",
  "ccy": "GBX",
- "src": "AlphaVantage ENT.LON weekly",
+ "src": "AlphaVantage ENT.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   2125.0
-  ],
-  [
-   "2021-10-29",
-   2048.0
-  ],
-  [
-   "2021-11-05",
-   2048.0
-  ],
-  [
-   "2021-11-12",
-   1997.5
-  ],
-  [
-   "2021-11-19",
-   1918.5
-  ],
-  [
-   "2021-11-26",
-   1724.0
-  ],
   [
    "2021-12-03",
    1639.0
@@ -1052,6 +1028,34 @@
   [
    "2026-10-16",
    443.7
+  ],
+  [
+   "2026-10-23",
+   452.1
+  ],
+  [
+   "2026-10-30",
+   464.1
+  ],
+  [
+   "2026-11-06",
+   489.9
+  ],
+  [
+   "2026-11-13",
+   475.6
+  ],
+  [
+   "2026-11-20",
+   444.6
+  ],
+  [
+   "2026-11-28",
+   477.2
+  ],
+  [
+   "2026-12-04",
+   475.0
   ]
  ],
  "marks": [
@@ -1487,38 +1491,35 @@
    "s": 0,
    "q": "Entain reiterates its FY26 guidance provided on 28th September 2026, which reflects Brazil's year to date performance and the assumption that the immediate ban of online gambling in Brazil will be upheld for the remainder of 2026:",
    "file": "20261015_ENT_Q3-Trading-Update.md"
+  },
+  {
+   "d": "2026-10-28",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "Entain’s FY26 guidance3 and expectation of generating £500m annual adjusted cashflow4 in 2028, both remain unchanged.",
+   "file": "20261028_ENT_Statement-Regarding-UK-Gambling-Tax-Increases.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-15",
-  "doc": "Q3 TU",
-  "file": "20261015_ENT_Q3-Trading-Update.md",
-  "vs": "Q3 TU Oct-25 · BetMGM Q3 13-Oct-26 · FY26 update 28-Sep-26 · Mar/Apr/Jun/Aug-26",
+  "rns": "2026-11-27",
+  "doc": "OPS",
+  "file": "20261127_ENT_Preliminary-agreement-reached-with-AUSTRAC.md",
+  "vs": "AUSTRAC RNS Dec-24 · UK tax statement 28-Oct-26 · H1 R Aug-26, FY R Mar-26, H1 R Aug-25",
   "lines": [
    {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Was “remains comfortable with market expectations” for FY26 Group Underlying EBITDA, with a consensus footnote → now “expected at the lower end of £910m to £960m range”, no market-expectations or consensus reference",
-    "span": "Given at Mar-26, Apr-26, Jun-26, Aug-26 → dropped since the 28-Sep-26 Brazil update"
-   },
-   {
     "sev": "amber",
-    "type": "New caution",
-    "text": "2028 cash target now prefaced “Whilst any potential impacts from forthcoming taxation and regulatory developments remain unknown”; CEO urges the Government to “carefully consider any further gambling tax increases”",
-    "span": "Aug-26 stated the same target with no caveat"
+    "type": "Wording vs number",
+    "text": "Provision held at AUD$100m (“it is appropriate to maintain the provision recognised at 31 December 2025 of AUD$100m”, Aug-26) → now “a civil penalty of AU$185 million plus the costs incurred by AUSTRAC”, c.AU$85m above the provision; the RNS does not mention the provision or the extra charge, and the CEO is “pleased to have reached a preliminary agreement”",
+    "span": "AUD$100m provision at Aug-25, Mar-26, Aug-26 → AU$185m settlement Nov-26"
    },
    {
-    "sev": "amber",
-    "type": "Anchor softened",
-    "text": "Oct-25: “generating over £0.5bn of annual adjusted cash flow from 2028” → Mar/Apr-26 “at least £500m” → now “will generate £500m of annual adjusted cashflow”, including the 47.5% Entain CEE minority stake",
-    "span": "Oct-25 → Mar-26 → Aug-26 → Oct-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Demoted",
-    "text": "Oct-25 led with Total Group NGR “including 50% share of BetMGM, up +6%, +7%cc1” and “BetMGM Q3 net revenue of $667m” → now Group NGR exc. US only, no BetMGM quarterly figure",
-    "span": "Given at Apr-25, Oct-25, Mar-26, Apr-26 → absent Aug-26 and Oct-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Dec-24: “it may result in a penalty being levied which could be potentially material”, no figure → now quantified at AU$185m, “expected to be paid in full in late December 2026” (subject to Board, AUSTRAC and Court approval)",
+    "span": "Dec-24 → Nov-26"
    }
   ]
  }
