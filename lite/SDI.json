@@ -1,6 +1,6 @@
 {
  "ticker": "SDI",
- "v": "2026-11-12.0a01",
+ "v": "2026-12-07.39a7",
  "ccy": "GBX",
  "src": "Yahoo SDI.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,22 @@
   [
    "2026-11-06",
    95.4
+  ],
+  [
+   "2026-11-13",
+   93.2
+  ],
+  [
+   "2026-11-20",
+   90.5
+  ],
+  [
+   "2026-11-28",
+   89.0
+  ],
+  [
+   "2026-12-04",
+   87.0
   ]
  ],
  "marks": [
@@ -1244,20 +1260,41 @@
    "s": 0,
    "q": "As noted at the final results, the Company saw strong momentum moving into the current financial year, with good organic growth driven by strong contributions from recent additions to the portfolio. As a result, SDI reaffirms that it expects to deliver full year results in line with market expectations",
    "file": "20260923_SDI_AGM-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-07",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The first half of this year has continued our growth momentum and we remain on track to meet full-year market expectations, thanks to our operating model, clear growth strategy and our dedicated portfolio teams.",
+   "file": "20261207_SDI_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-23",
-  "doc": "AGM",
-  "file": "20260923_SDI_AGM-Trading-Update.md",
-  "vs": "AGM Sep-25 · FY R Jul-26 · back to AGM Sep-24",
+  "rns": "2026-12-07",
+  "doc": "H1 R",
+  "file": "20261207_SDI_Interim-Results.md",
+  "vs": "H1 R Dec-25 · AGM Sep-26 · FY R Jul-26",
   "lines": [
    {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "H2 order cover: Dec-25 “We have good visibility on the orders for the second half, with multiple significant contracts to be executed in H2 FY26, including:” (named contracts £1.3m, £0.9m, US$4m) → now only “good visibility of orders into H2 FY27”, no contracts or values",
+    "span": "H1 R Dec-25 → H1 R Dec-26"
+   },
+   {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "H1/H2 phasing: Sep-24 “Profit and revenue delivery in FY25 will be weighted more towards H2 than in FY24” and Sep-25 “The Company anticipates profit and revenue will again be weighted towards H2” → Sep-26 AGM update gives no phasing comment",
-    "span": "Given at Sep-24, Sep-25 AGMs → first AGM without it"
+    "type": "New caution",
+    "text": "Laboratory Equipment: “The rest of the division experienced a slower summer period which, through the effect of operational gearing, led to reduced margins during the half.” Not flagged at Dec-25, when the division grew 5.9% organically",
+    "span": "H1 R Dec-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Number to words",
+    "text": "Constant-currency organic growth: Dec-25 “Organic revenue growth of 3.2%, 3.0% on a constant currency basis” → now “Organic revenue growth was 5.4% in total, with currency impact being minimal.”, no constant-currency figure",
+    "span": "Given at H1 R Dec-25 and FY R Jul-26"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "TPT",
- "v": "2026-11-02.1ac8",
+ "v": "2026-12-07.3596",
  "ccy": "GBX",
  "src": "Yahoo TPT.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,26 @@
   [
    "2026-10-30",
    33.7
+  ],
+  [
+   "2026-11-06",
+   35.0
+  ],
+  [
+   "2026-11-13",
+   34.2
+  ],
+  [
+   "2026-11-20",
+   34.6
+  ],
+  [
+   "2026-11-28",
+   34.0
+  ],
+  [
+   "2026-12-04",
+   32.7
   ]
  ],
  "marks": [
@@ -1330,37 +1350,47 @@
    "s": 0,
    "q": "The Group expects Adjusted Profit Before Tax5 for the full year to be in line with current market expectations6.",
    "file": "20261001_TPT_Full-Year-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-07",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "The macro and geopolitical environment remains challenging, with double headwinds from one of the lowest GfK Consumer Confidence scores since Brexit in October and November 2026 and ongoing cost inflation in National Living Wage, cost of goods sold and energy.",
+   "file": "20261207_TPT_Annual-Financial-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
-  "doc": "YE-TU",
-  "file": "20261001_TPT_Full-Year-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · back to Oct-23/Oct-24 · Q3 TU Jul-26",
+  "rns": "2026-12-07",
+  "doc": "FY R",
+  "file": "20261207_TPT_Annual-Financial-Results.md",
+  "vs": "FY R Dec-25 · YE-TU Oct-26 · back to Nov-23",
   "lines": [
    {
-    "sev": "red",
-    "type": "Next-year view dropped",
-    "text": "Last year: “well positioned to continue to grow sales and profit into 2026” → this year no FY27 view at all",
-    "span": "Forward view given at Oct-23, Oct-24, Oct-25 → first gap in 3 years"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Early-weeks Group sales growth: last year “Group sales growth in first nine weeks (excl. CTD) are up 3.3% year-on-year” → this year only Topps Tiles LFL “down 1.7% in the first nine weeks of FY27”, no Group sales figure",
+    "span": "Group figure given Nov-23, Nov-24, Dec-25 → first gap in 3 years"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Mission 365: Oct-25 “increasing total Group sales to £365 million in the medium term while achieving an adjusted profit before tax margin of between 8% and 10%” → Oct-26 no mention of the goal",
-    "span": "Cited Oct-24, Oct-25, Jul-26"
+    "type": "Restated",
+    "text": "FY25 Adjusted PBT: reported £9.2m (Dec-25) → now “FY25 Adjusted profit before tax including CTD” £7.5m, so FY26 £6.6m shows as −12.0% instead of c.−28% on the reported base",
+    "span": "Dec-25 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “profitability in line with guidance despite challenging market” — the guide is the Jul-26 cut to “above £6.5 million”, vs Oct-25 FY25 range “£8.3 million to £9.2 million”; no year-on-year profit change stated"
+    "type": "Restated",
+    "text": "FY26 trade sales KPI redefined: YE-TU “Group trade revenue (including CTD) was down c.1.4% year on year” → results “Trade revenue rose 1.4% across Group (ex. CTD)”",
+    "span": "Oct-26 → Dec-26"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Cash: Oct-25 “The business expects to finish the year in a net positive cash position” → Oct-26 no cash or balance sheet comment",
-    "span": "Oct-23 “Our cash flow and balance sheet are also in line with our expectations”"
+    "type": "Target dropped",
+    "text": "Medium-term targets: “Gross margins between 51% and 52%, depending on changes in business mix” and 8–10% PBT margin → now “an Adjusted profit before tax margin of at least 8%”, no gross margin target; Mission 365 revenue bridge gone",
+    "span": "Given Nov-24, May-25, Dec-25; absent since May-26"
    }
   ]
  }
