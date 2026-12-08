@@ -1,34 +1,10 @@
 {
  "ticker": "RIO",
- "v": "2026-10-22.7bc1",
+ "v": "2026-12-08.8d24",
  "ccy": "GBX",
- "src": "Yahoo RIO.L weekly",
+ "src": "Yahoo RIO.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   4672.5
-  ],
-  [
-   "2021-10-29",
-   4560.5
-  ],
-  [
-   "2021-11-05",
-   4424.5
-  ],
-  [
-   "2021-11-12",
-   4562.5
-  ],
-  [
-   "2021-11-19",
-   4455.0
-  ],
-  [
-   "2021-11-26",
-   4542.5
-  ],
   [
    "2021-12-03",
    4578.5
@@ -1048,6 +1024,34 @@
   [
    "2026-10-16",
    6816.0
+  ],
+  [
+   "2026-10-23",
+   6260.0
+  ],
+  [
+   "2026-10-30",
+   6206.0
+  ],
+  [
+   "2026-11-06",
+   6270.0
+  ],
+  [
+   "2026-11-13",
+   6325.0
+  ],
+  [
+   "2026-11-20",
+   5770.0
+  ],
+  [
+   "2026-11-28",
+   5800.0
+  ],
+  [
+   "2026-12-04",
+   6171.0
   ]
  ],
  "marks": [
@@ -1369,34 +1373,22 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-14",
+  "rns": "2026-10-23",
   "doc": "OPS",
-  "file": "20261014_RIO_Third-quarter-production-results.md",
-  "vs": "Q3 OPS Oct-25 · Q2 OPS Jul-26 · H1 R Jul-26",
+  "file": "20261023_RIO_Investing-$1.9b-in-Kangwinan-bauxite-project.md",
+  "vs": "Q3 OPS Oct-26 · H1 R Jul-26 · project RNS Mar/Jun/Oct-25",
   "lines": [
    {
-    "sev": "red",
-    "type": "Wording vs number",
-    "text": "“Unit cost guidance is maintained” while the notes quantify Pilbara headwinds outside the guide basis: diesel “the full-year impact is expected to increase to $1.1/t” and FX “around $1.0/t relative to the guidance assumption of US$0.67/A$” (Jul-26: diesel ~$0.8/t H1, no FX hit), against a 23.5 - 25.0 $/t range",
-    "span": "Q2/H1 Jul-26 → Q3 Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "Lithium LCE guidance 61 - 64 kt: Jul-26 “Unchanged” → Oct-26 “Unchanged” “(at lower end)”, after “adverse weather impacting Q3 operations”",
-    "span": "First lower-end flag on lithium in 2026"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“We are finishing the year with momentum” beside “~1% YTD increase in copper equivalent” production (H1 Jul-26: 3%; Q3 Oct-25: Q3 CuEq up 9% YoY), with Q3 Pilbara production -1% and bauxite -4% YoY",
-    "span": "Growth slowing through 2026"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Kangwinan capex and returns quantified: Q3 Oct-26 “Final investment decision expected in Q4 2026”, no cost given → now “Rio Tinto will invest $1.9 billion” with an “internal rate of return of approximately 22%”",
+    "span": "FID delivered on the Q4 2026 timetable (H1 Jul-26 said around the end of 2026); no IRR in the 2025 Brockman, Hope Downs 2 or West Angelas investment RNS"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New capital-release figure: more than $2 billion agreed year-to-date, and “We remain on track to announce around $5 billion in total of capital release initiatives by end 2026”",
-    "span": "First quantified progress on the $5-10bn programme from CMD Dec-25"
+    "text": "Timeline firmed: Q3 Oct-26 “first production targeted as early as 2029” → now “first output targeted in 2029 and full production expected by 2032”",
+    "span": "Full-production date given for the first time; capex still “incorporated within Rio Tinto’s mid-term capital guidance”, as in the 2025 project RNS"
    }
   ]
  }
