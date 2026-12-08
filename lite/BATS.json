@@ -1,6 +1,6 @@
 {
  "ticker": "BATS",
- "v": "2026-12-03.4ee8",
+ "v": "2026-12-08.8664",
  "ccy": "GBX",
  "src": "AlphaVantage BATS.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-28",
    4599.0
+  ],
+  [
+   "2026-12-04",
+   4668.0
   ]
  ],
  "marks": [
@@ -1320,38 +1324,47 @@
    "s": 1,
    "q": "FY26 adjusted diluted EPS1,2,3 now expected to be towards the middle of our 5-8% guidance range",
    "file": "20260730_BATS_Half-year-Report.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "YE-TU",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -1,
+   "q": "Taken together, we are confident in delivering within our algorithm in FY27 and expect our growth to be comparable to FY26 across each of the three guidance ranges6, with our performance H2 weighted.",
+   "file": "20261208_BATS_2026-H2-Pre-Close-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-30",
-  "doc": "H1 R",
-  "file": "20260730_BATS_Half-year-Report.md",
-  "vs": "H1 R Jul-25 · H1 TU Jun-26 · FY R Feb-26",
+  "rns": "2026-12-08",
+  "doc": "YE-TU",
+  "file": "20261208_BATS_2026-H2-Pre-Close-Trading-Update.md",
+  "vs": "YE-TU Dec-25 · H1 TU Jun-26 · H1 R Jul-26 · CMD Sep-26",
   "lines": [
+   {
+    "sev": "red",
+    "type": "Pushed out",
+    "text": "Dec-25: “Confident in sustainably delivering mid-term growth algorithm from 2026”, with only 2026 at the lower end → Dec-26: “Expect our FY27 growth to be comparable to FY26 and H2 weighted”",
+    "span": "Lower-end delivery now runs into a second year (FY26 → FY27), with a prudent macro view and higher excise named"
+   },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Headline “H1 in line with expectations; Confident in FY26 guidance” beside “partly offset by a slower than expected recovery in APMEA (down 6.3%)”; Jun-26 had promised “we expect a sequential improvement” in APMEA",
-    "span": "APMEA weakness named Jul-25, Jun-26, Jul-26"
+    "text": "Combustibles share: Dec-25 “Group value share in top markets5 flat, volume share -10bps”; Jun-26 “Group value share in top markets6 -20bps, volume share -30bps” → Dec-26 “Group value share in top markets7 -50bps, volume share -30bps” under “Resilient combustibles delivery”",
+    "span": "Value share loss widened at each update: flat → -20bps → -50bps"
    },
    {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "Market share KPI redefined: “the Group has decoupled the value share and volume share metrics from a combined Cigarettes and HP view”, so cigarette share (−30 bps volume, −40 bps value) no longer compares with the combined figure in earlier reports",
-    "span": "Combined Cigarettes+HP share used through FY25 → cigarettes only from H1-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Demoted",
-    "text": "Smokeless consumer count left the CEO statement and highlights: Jul-25 “We added 1.4 million consumers (to 30.5 million) of our smokeless brands.”, Feb-26 “Added 4.7 million consumers (to 34.1 million) of our Smokeless brands” → H1-26 only in the KPI table (35.0m, +0.9m)",
-    "span": "In the headline text at H1-25 and FY-25"
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "glo Hilo premium share: Jun-26 by market “2.6% (Japan), 8.8% (Poland) and 1.5% (Italy)” → Dec-26 one blended figure, “reaching 2.2% share of the premium11 segment”",
+    "span": "glo FY revenue guide also worse: Jun-26 “Expect low double-digit revenue decline in H1 and FY” → Dec-26 “Expect mid-teens FY revenue decline”"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "EPS guide moved up: Jun-26 “with 2026 performance still expected at the lower end of these ranges” → “FY26 adjusted diluted EPS1,2,3 now expected to be towards the middle of our 5-8% guidance range”; revenue and APFO stay at the lower end",
-    "span": "Lower end at Dec-25, Feb-26, Apr-26, Jun-26"
+    "text": "Buy-back stepped up: Dec-25 “increased £1.3bn announced for FY26” → Dec-26 “announcing a £1.5bn share buy-back for FY27”",
+    "span": "Next-year buy-back announced at the YE-TU for a second year"
    }
   ]
  }
