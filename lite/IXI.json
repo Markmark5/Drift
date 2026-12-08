@@ -1,6 +1,6 @@
 {
  "ticker": "IXI",
- "v": "2026-11-02.c00d",
+ "v": "2026-12-08.12e5",
  "ccy": "GBX",
  "src": "AlphaVantage IXI.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1068,6 +1068,26 @@
   [
    "2026-10-30",
    11.75
+  ],
+  [
+   "2026-11-06",
+   14.5
+  ],
+  [
+   "2026-11-13",
+   13.0
+  ],
+  [
+   "2026-11-20",
+   13.0
+  ],
+  [
+   "2026-11-28",
+   12.5
+  ],
+  [
+   "2026-12-04",
+   14.25
   ]
  ],
  "marks": [
@@ -1334,14 +1354,48 @@
    "s": 1,
    "q": "Full year loss before interest, tax, depreciation, and amortisation (“EBITDA”) is expected to improve on market expectations.",
    "file": "20261020_IXI_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Our core iCRO business is growing with an accelerated path towards profitability, and we are investing to unlock the significant commercial potential of IXI™ through our TechBio strategy. Consequently, we believe IXICO is well positioned to deliver continued growth in the new financial year.",
+   "file": "20261208_IXI_Financial-Results-for-year-ended-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-22",
-  "doc": "OPS",
-  "file": "20261022_IXI_Alzheimer's-contract-wins.md",
-  "vs": "Contract wins Oct-25, Nov-25 · prev TU 20-Oct-26 · back to Aug-25, Feb-26, May-26",
-  "lines": []
+  "rns": "2026-12-08",
+  "doc": "FY R",
+  "file": "20261208_IXI_Financial-Results-for-year-ended-30-September-2026.md",
+  "vs": "FY R Dec-25 · back to Dec-23, Dec-24 · prev TU Oct-26 / contract wins Oct-26, Nov-26",
+  "lines": [
+   {
+    "sev": "red",
+    "type": "Next-year view dropped",
+    "text": "Last year: “The benefit of these investments being an expected continued delivery of double-digit revenue growth and strengthening gross margins.” → this year FY27 only “we believe IXICO is well positioned to deliver continued growth in the new financial year”, no growth rate",
+    "span": "Double-digit growth view in FY R Dec-23, Dec-24, Dec-25 → first gap in 3 years"
+   },
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Revenue targets: Dec-25 “The ambition is to grow long term revenues towards £20 million+ with a target of reaching £10 million revenues in the medium term.” → Dec-26 neither the £10m nor the £20m+ target is mentioned (FY26 revenue £8.3m)",
+    "span": "Set Dec-24, repeated Dec-25"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Post-period order book: Dec-25 highlights “the order book has grown to £17.7 million (as at 30 November 2025)” → Dec-26 only the year-end “Closing order book increased 16% to £16.0 million”, no post-period total despite the Oct-26 and Nov-26 contract wins",
+    "span": "Headline figure in FY R Dec-25"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Profitability now dated: Dec-25 “in the medium term returning IXICO to profitability” → Dec-26 “grow the iCRO business towards sustainable profitability, latest by 2028”",
+    "span": "FY R Dec-25 → FY R Dec-26"
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "VIC",
- "v": "2026-10-27.17d7",
+ "v": "2026-12-08.6815",
  "ccy": "GBX",
  "src": "Yahoo VIC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    87.0
+  ],
+  [
+   "2026-10-30",
+   87.0
+  ],
+  [
+   "2026-11-06",
+   86.3
+  ],
+  [
+   "2026-11-13",
+   89.3
+  ],
+  [
+   "2026-11-20",
+   81.0
+  ],
+  [
+   "2026-11-28",
+   77.7
+  ],
+  [
+   "2026-12-04",
+   80.4
   ]
  ],
  "marks": [
@@ -1239,38 +1263,47 @@
    "s": 1,
    "q": "Strong momentum has continued throughout the second half of FY26 with the Group delivering record revenue, further market share gains and adjusted PBT ahead of market expectations1.",
    "file": "20261013_VIC_Full-Year-Trading-Update-and-Notice-of-Results.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "We are comfortable with current market expectations13 for 2027 revenue and adjusted PBT. MFI’s loss is expected to be broadly in line with 2026.",
+   "file": "20261208_VIC_Final-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "YE-TU",
-  "file": "20261013_VIC_Full-Year-Trading-Update-and-Notice-of-Results.md",
-  "vs": "YE-TU Oct-25 · H1 R May-26 · back to Oct-23",
+  "rns": "2026-12-08",
+  "doc": "FY R",
+  "file": "20261208_VIC_Final-Results.md",
+  "vs": "FY R Dec-25 · back to Dec-21 · YE-TU Oct-26",
   "lines": [
    {
-    "sev": "red",
-    "type": "Wording vs number",
-    "text": "Dec-25: “our expectation for MFI to incur an overall loss of between £2.6m and £3.4m in the current year remains unchanged” → Oct-26 “a c.£4m loss at MFI (FY25: £2.5m loss)”, above the top of the range, beside “MFI has delivered a successful first full year of trading”",
-    "span": "MFI loss guided May-25 and Dec-25, figure dropped May-26 → outturn above guide"
+    "sev": "amber",
+    "type": "Anchor softened",
+    "text": "Dec-25 start-of-year read: “continued revenue growth across all categories, and in line with market expectation” → now “Group revenue growth in line with management's expectations”; FY27 profit still “comfortable with current market expectations”",
+    "span": "Current-trading line on market anchor at FY R Dec-25 → management’s now"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Dec-25: “our expectation for MFI to incur an overall loss of between £2.6m and £3.4m in the current year remains unchanged” → now “MFI’s loss is expected to be broadly in line with 2026”, no range, after “MFI recorded an adjusted EBITDA loss of £4.1m, slightly above our original plan”",
+    "span": "MFI loss range given May-25 and Dec-25 → words for FY27"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Oct-25: “Adjusted EBITDA increased by c.17% to c.£31.8m (FY24: £27.2m), in line with the top end of market expectations” → Oct-26 no adjusted EBITDA figure or EBITDA anchor; profit given only as adjusted PBT",
-    "span": "EBITDA anchor in YE-TU Oct-23, Oct-24, Oct-25 → first gap"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Oct-25: “a record 1,080,000 orders delivered in the year” (Oct-24: “a record 1,021,000 orders delivered in the year”) → Oct-26 only “a c.13% increase in total orders”, no order count",
-    "span": "Order count given Oct-24, Oct-25 → dropped"
+    "text": "Dec-25 KPI table: “Active customers” 713k (2024: 699k) → not reported now; orders and AOV redefined to a retail basis (2025 orders 1,080k → 1,060k)",
+    "span": "Active customers in every FY R Dec-21 to Dec-25 → first gap"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New PBT split: “c.£26m profit at Victorian Plumbing (FY25: £24.3m profit)” and MFI loss re-quantified after the May-26 gap",
-    "span": "First segment PBT split in a YE-TU"
+    "text": "New numeric guides: “expect to end the year with net cash of between £27m and £33m” and medium-term targets “Annual mid-to-high single digit revenue growth” and “Operating cash conversion of at least 60%”",
+    "span": "First net cash guide and first stated medium-term financial targets"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "GAW",
- "v": "2026-11-30.3387",
+ "v": "2026-12-08.d810",
  "ccy": "GBX",
  "src": "Yahoo GAW.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-28",
    16200.0
+  ],
+  [
+   "2026-12-04",
+   16570.0
   ]
  ],
  "marks": [
@@ -1265,26 +1269,35 @@
    "s": -1,
    "q": "Since February 2026 there have been further changes to US tariff legislation; our current estimate is that we will pay c.£13 million of new US tariffs in 2026/27.",
    "file": "20260728_GAW_Results-for-the-52-week-period-ended-31-May-2026.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Group’s profit before tax (“PBT”) is estimated to be not less than £150 million (2025/26: £140.8 million).",
+   "file": "20261208_GAW_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
-  "doc": "Admission",
-  "file": "20261001_GAW_Admission-of-Further-Securities-to-Trading.md",
-  "vs": "Admission Jul-26 · prev RNS Admission to Trading Sep-26 · Q1 TUs Sep-22/23/24 · Q3 TUs Mar-22/23/24/25",
+  "rns": "2026-12-08",
+  "doc": "H1 TU",
+  "file": "20261208_GAW_Trading-Update.md",
+  "vs": "H1 TU Nov-25 · back to Dec-21, Dec-22, Dec-23, Nov-24 · FY R Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Skipped update",
-    "text": "September Q1 trading update, e.g. Sep-24 “trading for the three months to 1 September 2024 has been in line with the Board's expectations” → none issued Sep-25 or Sep-26; 2026 AGM (16 Sep) results carry no trading statement",
-    "span": "Issued Sep-22, Sep-23, Sep-24 → gap two years running"
+    "type": "Anchor softened",
+    "text": "H1 TU expectations line: Nov-24 “trading since the last update on 18 September 2024 is ahead of expectations”, Dec-23 “trading since the last update in September 2023 is in line with expectations” → Nov-25 and Dec-26 floors only, no expectations statement",
+    "span": "Carried Dec-21, Dec-22, Dec-23, Nov-24 → absent second year running"
    },
    {
     "sev": "grey",
     "type": "Skipped update",
-    "text": "March Q3 trading update, last Mar-25 “trading in January and February has been ahead of expectations” → none issued Mar-26 (only a share admission notice on 30 Mar)",
-    "span": "Issued Mar-22, Mar-23, Mar-24, Mar-25 → first gap in 4 years"
+    "text": "September Q1 trading update, e.g. Sep-24 “trading for the three months to 1 September 2024 has been in line with the Board's expectations” → none before this update; the Sep-26 AGM results carry no trading statement",
+    "span": "Issued Sep-22, Sep-23, Sep-24 → none Sep-25, Sep-26"
    }
   ]
  }

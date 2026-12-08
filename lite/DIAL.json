@@ -1,6 +1,6 @@
 {
  "ticker": "DIAL",
- "v": "2026-10-26.d208",
+ "v": "2026-12-08.9111",
  "ccy": "GBX",
  "src": "Yahoo DIAL.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,30 @@
   [
    "2026-10-23",
    33.5
+  ],
+  [
+   "2026-10-30",
+   29.5
+  ],
+  [
+   "2026-11-06",
+   29.5
+  ],
+  [
+   "2026-11-13",
+   29.5
+  ],
+  [
+   "2026-11-20",
+   28.5
+  ],
+  [
+   "2026-11-28",
+   27.5
+  ],
+  [
+   "2026-12-04",
+   30.0
   ]
  ],
  "marks": [
@@ -1211,38 +1235,47 @@
    "s": 2,
    "q": "The Group expects to deliver underlying* operating profit from continuing operations for FY2026 of not less than £1.8 million (FY2025: £1.5 million, as restated for discontinued operations), representing growth of at least 20% and performance ahead of market guidance.",
    "file": "20261019_DIAL_Year-End-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 1,
+   "q": "While global economic and geopolitical uncertainty persists, the Board believes the Group is well positioned to deliver further sustainable improvements in profitability and shareholder value.",
+   "file": "20261208_DIAL_Preliminary-Results-–-Year-Ended-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-19",
-  "doc": "YE-TU",
-  "file": "20261019_DIAL_Year-End-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · back to Oct-24, Sep-23 · H1 R Jun-26, FY R Dec-25",
+  "rns": "2026-12-08",
+  "doc": "FY R",
+  "file": "20261208_DIAL_Preliminary-Results-–-Year-Ended-30-September-2026.md",
+  "vs": "FY R Dec-25 · back to Dec-24 · YE-TU Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Last year: “There is a strong pipeline of new business leads across our key markets which signals a good start to FY2026.” → this year no pipeline or start-of-year read, only “we look forward to building on this momentum in FY2027”",
-    "span": "Start-of-year signal given Oct-24 and Oct-25 → first gap"
+    "type": "Wording vs number",
+    "text": "Dec-25: “Utilisation decreased slightly to 71.6% (2024: 72.6%)” → now “was 69.1% (2025: 71.6%), reflecting the continuing focus on resource allocation and higher-value specialist work”",
+    "span": "Utilisation down two years running, the drop widening from 1.0 to 2.5 points"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Jun-26: “Geographic performance was particularly strong in the UK and Europe” → now “market conditions have remained challenging in certain territories, particularly across parts of the Middle East and Europe”",
-    "span": "Europe named as challenging for the first time; Middle East uncertainty flagged Jun-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“robust balance sheet and strong liquidity” beside cash down in H2: “£3.3 million as at 30 September 2026 (31 March 2026: £3.9 million)”; last year cash was “improving to £3.0 million as at 30 September 2025” from £2.4m at 31 March 2025",
-    "span": "H2 cash rose at Oct-24 and Oct-25 → first H2 fall; c.£1.0m collected after year end"
+    "text": "Dec-25: Middle East “increased segmental underlying operating profit pre-central cost recharge of £0.6m” → now “£0.2m (2025: £0.6m)” and “The Group Board expects improved trading in this region over the next 12 months subject to any further re-escalation of regional hostilities.”",
+    "span": "First conditional regional outlook"
    },
    {
     "sev": "grey",
     "type": "Restated",
-    "text": "FY25 underlying operating profit was “£1.4m (FY24: £1.2m)” at Dec-25 → now “FY2025: £1.5 million, as restated for discontinued operations”; FY25 revenue “£42.6 million” → “FY2025: £41.2 million, as restated for discontinued operations”",
-    "span": "Discontinued unit not named in the Oct-26 update"
+    "text": "Dec-25 FY25 revenue “£43.0m” and underlying operating profit “£1.4m” → now “£41.2m” and “£1.5m” restated for Canada and Australia closures; Canada no longer a separate segment, UK and Europe now “Europe & Americas”",
+    "span": "FY25 profit restated up, base for the 27% growth"
+   },
+   {
+    "sev": "grey",
+    "type": "Demoted",
+    "text": "Dec-25 outlook bullet: “Strong start to FY26 with a promising and convertible pipeline of leads” → start-of-year read now only in the body: “a positive start to FY27 with a pleasing pipeline of opportunities”",
+    "span": "Start-of-year read in the outlook at Dec-25 → off the outlook section"
    }
   ]
  }

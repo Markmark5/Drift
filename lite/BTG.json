@@ -1,6 +1,6 @@
 {
  "ticker": "BTG",
- "v": "2026-11-19.fc08",
+ "v": "2026-12-08.cea7",
  "ccy": "GBX",
  "src": "Yahoo BTG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1068,6 +1068,18 @@
   [
    "2026-11-13",
    113.0
+  ],
+  [
+   "2026-11-20",
+   114.0
+  ],
+  [
+   "2026-11-28",
+   113.5
+  ],
+  [
+   "2026-12-04",
+   117.0
   ]
  ],
  "marks": [
@@ -1349,26 +1361,47 @@
    "s": 0,
    "q": "We are confident of delivering market expectations for the full year as we continue to build on our track record of profitable growth.",
    "file": "20261119_BTG_Half-year-trading-update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "RAISE",
+   "s": 0,
+   "q": "The strong first half performance and current activity levels give the board confidence of delivering results for the full year in line with recently upgraded market expectations.",
+   "file": "20261208_BTG_Half-year-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-19",
-  "doc": "H1 TU",
-  "file": "20261119_BTG_Half-year-trading-update.md",
-  "vs": "H1 TU Nov-25 · prev AGM Sep-26 / Acquisition Sep-26",
+  "rns": "2026-12-08",
+  "doc": "H1 R",
+  "file": "20261208_BTG_Half-year-Results.md",
+  "vs": "H1 R Dec-25 · back to Dec-24 · prev H1 TU Nov-26 / Acquisitions Dec-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Cash conversion: Nov-25 net debt of £5.7m explained only by “acquisition earn out payments of £3.8m, share buy-backs of £1.2m and dividends of £2.2m” → Nov-26 net debt £10.2m and a first working-capital caveat: “Cash conversion in the period also reflected increased working capital requirements from organic growth and longer lock-up periods on higher value cases.”",
-    "span": "H1 TU Nov-25 → H1 TU Nov-26"
+    "type": "Went quiet",
+    "text": "Order book split (contingent vs non-contingent): Dec-25 “The non-contingent element was £38.3m (30 April 2025: £39.2m, 31 October 2024: £38.8m).” → Dec-26 only the total “The order book increased to £98.2m at 31 October 2026”, no non-contingent figure",
+    "span": "Given at Dec-24, Dec-25 → first gap"
+   },
+   {
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "Restructuring vs advisory revenue: Dec-25 “restructuring revenue of £5.6m (13%) to £47.6m” and advisory “revenue reducing by £1.5m to £9.3m” → Dec-26 only the combined line “Revenue from restructuring and advisory increased by 8% to £61.6m”",
+    "span": "Insolvency/restructuring revenue given separately at Dec-24, Dec-25"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Next update date: Dec-25 “We will provide an update on third quarter trading in late February 2026.” → Dec-26 no Q3 trading update date given",
+    "span": "Given at Dec-24, Dec-25"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Organic growth now quantified: Nov-25 “Revenue increased by c.7% and adjusted profit before tax increased by c.5%” → Nov-26 “Revenue increased by c.11% including c.7% organic growth”, with the consensus range narrowed to “£26.5m-£26.9m”",
-    "span": "H1 TU Nov-25 → H1 TU Nov-26"
+    "text": "Consensus upgraded: Nov-26 TU “Current range of analyst forecasts for adjusted PBT of £26.5m-£26.9m” → Dec-26 “Current range of analyst forecasts for adjusted PBT of £26.7m-£27.4m”, now “in line with recently upgraded market expectations”",
+    "span": "H1 TU Nov-26 → H1 R Dec-26 (after Bannon/Sigma acquisitions)"
    }
   ]
  }

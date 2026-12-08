@@ -1,6 +1,6 @@
 {
  "ticker": "KETL",
- "v": "2026-11-23.8125",
+ "v": "2026-12-08.cc86",
  "ccy": "GBX",
  "src": "Yahoo KETL.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1072,6 +1072,14 @@
   [
    "2026-11-20",
    29.4
+  ],
+  [
+   "2026-11-28",
+   31.9
+  ],
+  [
+   "2026-12-04",
+   35.7
   ]
  ],
  "marks": [
@@ -1324,38 +1332,41 @@
    "s": 0,
    "q": "The Board is pleased with the performance in the six months to 30 September 2026 and expects FY27 results to be in line with market expectations, despite continued uncertainty in consumer confidence and ongoing macro headwinds.",
    "file": "20261123_KETL_Business-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board is pleased to confirm that the Group remains on track to report results of FY27 in line with market expectations.",
+   "file": "20261208_KETL_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-23",
-  "doc": "H1 TU",
-  "file": "20261123_KETL_Business-Update.md",
-  "vs": "H1 TU Nov-25 · FY R Aug-26 · YE-TU May-26 · TU Mar-26",
+  "rns": "2026-12-08",
+  "doc": "H1 R",
+  "file": "20261208_KETL_Interim-Results.md",
+  "vs": "H1 R Sep-25 · H1 TU Nov-26 · FY R Aug-26 · TU Mar-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Net cash: Aug-26 “Net cash of £38.7m provides financial flexibility to invest and ability to return funds to shareholders.” → now only “given the Group’s cash position”, no figure",
-    "span": "Net debt/cash figure given Nov-25, Jan-26, Mar-26, Aug-26 → first update without it"
+    "type": "Wording vs number",
+    "text": "Highlights lead with “Adjusted Profit Before Tax improved by 95.7%” while “Strix has seen a decrease in adjusted operating profit, down (39.8)% to £3.0m at CER”; the PBT rise comes from finance costs swinging from £(3.4)m to income of £0.1m, and Controls gross margin fell “down (800)bps to 29.6%”",
+    "span": "HY26 → HY27"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "H1 revenue: Nov-25 “the Group delivered revenue of £64.6m” for the six months to 30 September 2025, with “These figures are to be used as comparators for future reporting periods.” → now no H1 revenue figure, only “pleased with the performance in the six months to 30 September 2026”",
-    "span": "Comparator set Nov-25 → not used in the first comparable update"
-   },
-   {
-    "sev": "grey",
-    "type": "Target dropped",
-    "text": "Cost savings: Aug-26 “Already identified cost optimisation initiatives are expected to secure savings ahead of the previously reported £2.0m gross annualised target” → no mention of the savings programme now",
-    "span": "Target stated Mar-26, updated Aug-26"
+    "type": "Number to words",
+    "text": "Cost savings: Aug-26 “Cost optimisation programme remains on track to deliver gross annualised savings, before investment, ahead of initial £2.0m target.” → now “remains on track and on budget, with further savings expected in FY28”, no figure",
+    "span": "£2.0m target stated Mar-26 and Aug-26 → first update without it"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Expectations anchor back: Nov-25 “broadly in line with market expectations”, Aug-26 FY R gave no anchor for FY27 → now “expects FY27 results to be in line with market expectations” (qualitative, no FY27 number)",
-    "span": "First FY27 expectations anchor"
+    "text": "Interim anchor back to market: Sep-25 H1 R results for the 15 months to 31 March 2026 “in line with management expectations” → now “remains on track to report results of FY27 in line with market expectations”",
+    "span": "Market anchor restored Nov-26, held at H1 R"
    }
   ]
  }

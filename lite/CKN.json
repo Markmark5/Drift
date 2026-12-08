@@ -1,6 +1,6 @@
 {
  "ticker": "CKN",
- "v": "2026-10-29.11f8",
+ "v": "2026-12-08.8fbf",
  "ccy": "GBX",
  "src": "AlphaVantage CKN.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,30 @@
   [
    "2026-10-23",
    4966.0
+  ],
+  [
+   "2026-10-30",
+   5090.0
+  ],
+  [
+   "2026-11-06",
+   4710.0
+  ],
+  [
+   "2026-11-13",
+   4646.0
+  ],
+  [
+   "2026-11-20",
+   4594.0
+  ],
+  [
+   "2026-11-28",
+   4532.0
+  ],
+  [
+   "2026-12-04",
+   4686.0
   ]
  ],
  "marks": [
@@ -1261,20 +1285,35 @@
    "s": 2,
    "q": "Consequently, whilst this trading environment remains very volatile the Board now expects underlying profit before tax for the full year to 31 December 2026 to be not less than £135m.",
    "file": "20261006_CKN_Trading-Statement.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "Consequently, the Board now expects underlying profit before tax for the full year to 31 December 2026 to be not less than £152.5m.",
+   "file": "20261208_CKN_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-06",
-  "doc": "H1 TU",
-  "file": "20261006_CKN_Trading-Statement.md",
-  "vs": "H1 R Aug-26 · closed-period TS Jan-26 · back to Jan-25, Jan-24",
+  "rns": "2026-12-08",
+  "doc": "YE-TU",
+  "file": "20261208_CKN_Trading-Statement.md",
+  "vs": "TS Oct-26 · closed-period TS Jan-26 · back to Jan-25, Jan-24",
   "lines": [
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Oct-26 “in some areas we have seen record freight rates and this has also then passed through to asset prices” → Dec-26 rates and values high “despite some easing from the exceptional levels seen earlier in the year”; first flag of easing in the Broking drivers",
+    "span": "Oct-26 → Dec-26"
+   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY26 profit re-quantified: Aug-26 “the Board now expects the full year outcome to be materially ahead of market expectations” (no figure) → Oct-26 “not less than £135m” underlying PBT; first FY26 number, vs FY25 floor “not less than £90m” (Jan-26)",
-    "span": "Aug-26 → Oct-26"
+    "text": "FY26 floor raised again: Oct-26 “not less than £135m” → Dec-26 “not less than £152.5m” underlying PBT (+13%); vs FY25 floor “not less than £90m” (Jan-26)",
+    "span": "Aug-26 materially ahead → Oct-26 £135m → Dec-26 £152.5m"
    }
   ]
  }

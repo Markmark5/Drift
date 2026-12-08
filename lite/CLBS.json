@@ -1,6 +1,6 @@
 {
  "ticker": "CLBS",
- "v": "2026-10-30.17d6",
+ "v": "2026-12-08.767d",
  "ccy": "GBX",
  "src": "AlphaVantage CLBS.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,30 @@
   [
    "2026-10-23",
    52.0
+  ],
+  [
+   "2026-10-30",
+   52.0
+  ],
+  [
+   "2026-11-06",
+   49.5
+  ],
+  [
+   "2026-11-13",
+   55.5
+  ],
+  [
+   "2026-11-20",
+   59.0
+  ],
+  [
+   "2026-11-28",
+   58.5
+  ],
+  [
+   "2026-12-04",
+   56.5
   ]
  ],
  "marks": [
@@ -1271,38 +1295,47 @@
    "s": -3,
    "q": "Following the Board's review of the period and of the second half pipeline, results for FY27 are now expected to be below current market expectations1, with total revenue expected to be between $20.0 million and $20.5 million (FY26: $23.6 million), software revenue between $19.0 million and $19.5 million (FY26: $20.3 million), and adjusted loss before tax is expected to be between $2.8 million and  $3.0 million (FY26: profit of $0.2 million).",
    "file": "20261006_CLBS_Half-Year-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -1,
+   "q": "Despite the aforementioned business challenges, we continue to grow our existing customer base and are working diligently to continue to evolve our new business approach. For these reasons, the Board remains confident of delivering a full-year performance broadly in line with current market expectations.",
+   "file": "20261208_CLBS_Half-year-Results-and-Board-Changes.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-06",
-  "doc": "H1 TU",
-  "file": "20261006_CLBS_Half-Year-Trading-Update.md",
-  "vs": "H1 TU Oct-25 · back to Oct-24 · FY R Jul-26",
+  "rns": "2026-12-08",
+  "doc": "H1 R",
+  "file": "20261208_CLBS_Half-year-Results-and-Board-Changes.md",
+  "vs": "H1 R Dec-25 · H1 TU Oct-26",
   "lines": [
+   {
+    "sev": "red",
+    "type": "Number to words",
+    "text": "Oct-26: “total revenue expected to be between $20.0 million and $20.5 million” and adjusted loss “between $2.8 million and  $3.0 million” → Dec-26 no range, only “broadly in line with current market expectations”, with consensus at the weak end: “revenue of $20.0m, and adjusted loss before tax of $3.0m”",
+    "span": "Numeric ranges Oct-26 → words two months later"
+   },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Jul-26 FY R: “strong customer retention performance” → now first customer loss flagged: “the loss of a customer following the exercise of a contractual break”, with reductions of $0.9m in Celebrus ARR",
-    "span": "First named customer loss in the H1 TUs back to Oct-24"
+    "text": "Post-period customer loss: Oct-26 Celebrus ARR “$14.7 million” → Dec-26 “This brings Celebrus ARR down to $13.6 million as at 30 November 2026.”",
+    "span": "Second customer loss in two months (Oct-26 loss was $0.9m of reductions)"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“We have seen improvement from the changes that we made within Marketing, Sales, and Customer Success at the start of this year.” beside Celebrus ARR “decreased 2.0% during the period to $14.7 million” (Oct-25 H1 TU: “increased 14.7% during the first half to $15.6 million”)",
-    "span": "Oct-25 → Oct-26"
+    "type": "Target dropped",
+    "text": "Interim dividend: Dec-25 “Interim dividend of 0.98p per share, up 3.2% (H1 FY25: 0.95p)” → Dec-26 “It has, therefore, not declared an interim dividend for the period (H1 FY26: 0.98p per share).”",
+    "span": "Progressive interim dividend Dec-24, Dec-25 → nil"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Oct-25 H1 TU gave no full-year view and Jul-26 FY R only “We will continue to put all our effort into delivering market expectations.” → now numeric FY27 ranges (revenue $20.0–20.5m, adjusted loss before tax $2.8–3.0m) with a consensus footnote of “revenue of $23.7 million, and adjusted loss before tax of $0.9 million”",
-    "span": "First numeric full-year guide in an H1 TU (Oct-24, Oct-25 had none)"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "New Celebrus ARR bridge in the H1 TU: “new logo wins of $0.2 million and upsells of $0.4 million”, offset by reductions of $0.9 million (Oct-25 H1 TU gave the ARR total only)",
-    "span": "Oct-25 → Oct-26"
+    "text": "New renewal and retention KPIs: “Out of $7.2 million of Celebrus ARR due for renewal during FY27, a total of $4.6 million (64.0%) has been signed by 30 November” and Celebrus NRR 96.5% (H1 FY26: 100.6%); neither given in the Dec-25 H1 R",
+    "span": "First time in an H1 R"
    }
   ]
  }

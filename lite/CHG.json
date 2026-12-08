@@ -1,6 +1,6 @@
 {
  "ticker": "CHG",
- "v": "2026-11-12.388a",
+ "v": "2026-12-08.b88a",
  "ccy": "GBX",
  "src": "AlphaVantage CHG.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1072,6 +1072,22 @@
   [
    "2026-11-06",
    533.0
+  ],
+  [
+   "2026-11-13",
+   510.0
+  ],
+  [
+   "2026-11-20",
+   532.5
+  ],
+  [
+   "2026-11-28",
+   568.0
+  ],
+  [
+   "2026-12-04",
+   593.5
   ]
  ],
  "marks": [
@@ -1290,38 +1306,47 @@
    "s": -2,
    "q": "However, Roke’s FY26 performance was below expectations due to delays in defence contract awards, principally from the UK Ministry of Defence (“UK MOD”) and sales of electronic warfare systems to international customers.",
    "file": "20261112_CHG_Post-close-trading-update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Trading since the start of the current financial year is in line with our plans and the Board’s expectations for the Group’s FY27 operating performance remain unchanged, with material year-on-year growth in earnings.",
+   "file": "20261208_CHG_Results-for-the-year-ended-31-October-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-12",
-  "doc": "YE-TU",
-  "file": "20261112_CHG_Post-close-trading-update.md",
-  "vs": "YE-TU Nov-25 · back to Oct/Nov-24, Nov-23 · H1 R Jun-26",
+  "rns": "2026-12-08",
+  "doc": "FY R",
+  "file": "20261208_CHG_Results-for-the-year-ended-31-October-2026.md",
+  "vs": "FY R Dec-25 · back to Dec-24 · YE-TU Nov-26",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Nov-25: “FY25 adjusted operating profit in line with analyst expectations*” (Nov-24: “in-line with consensus expectations of £70.9m”) → Nov-26 no in-line statement, only “Subject to audit, FY26 underlying operating profit expected to be c.£79 million” against a stated consensus of £80.3m",
-    "span": "In-line anchor in every year-end update Nov-23, Oct-24, Nov-24, Nov-25 → first gap"
-   },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Next-year order cover: Nov-25 “Countermeasures & Energetics having c.95% (31 October 2024: 97%) order cover of expected revenue” (Oct-24: “Countermeasures & Energetics having 95% (2023: 87%) order cover”) → Nov-26 no order-cover figure for FY27",
-    "span": "Given Oct-24, Nov-25 → first gap"
+    "text": "Group order intake: Dec-24 “Order intake for 2024 remained strong at £673m (2023: £756m)”, Dec-25 “Order intake for 2025 remained strong, up 20.3% at £781m (2024: £649m)” → Dec-26 no Group figure, segment intakes only",
+    "span": "Given Dec-24, Dec-25 → first gap"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Order intake: Nov-25 “order intake for the year was c.£781m (31 October 2024: £648m)” → Nov-26 no Group intake figure, only “Roke’s order intake reached record levels in FY26”",
-    "span": "Group intake quantified Oct-24, Nov-25"
+    "type": "Wording vs number",
+    "text": "Countermeasures & Energetics: “Order intake of £376.5m remained strong against a very elevated comparative level in the prior year (2025: £604.8m)” – down 38%",
+    "span": "FY R Dec-25 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Kilgore restructuring: H1-26 “impairment charges relating to the retirement of legacy Countermeasure operations in Tennessee £6.7m” → Nov-26 “a non-cash impairment charge of c.£50 million alongside exceptional cash costs of c.£3.5 million”",
-    "span": "H1 R Jun-26 → YE-TU Nov-26"
+    "type": "Restated",
+    "text": "Prior-period inventory error at Kilgore and CSES: “The restatement decreases the Group’s inventory balance by £11.1m at 1 November 2024 and by a further £6.6m for the year ended 31 October 2025.”",
+    "span": "FY25 accounts as published Dec-25 → restated Dec-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Dec-25 outlook gave only “the Board's expectations for the Group's 2026 operating performance remain unchanged” plus capex → Dec-26 “FY27 revenue growth of 11-13% (FY26: +6%) and adjusted operating profit margins of 15.0%-15.5% (FY26: 14.8%) are targeted”",
+    "span": "First numeric revenue and margin guide in a FY R"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "LST",
- "v": "2026-11-28.620c",
+ "v": "2026-12-08.5ee9",
  "ccy": "GBX",
  "src": "Yahoo LST.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-20",
    0.9
+  ],
+  [
+   "2026-11-28",
+   0.85
+  ],
+  [
+   "2026-12-04",
+   0.825
   ]
  ],
  "marks": [
@@ -1236,37 +1244,47 @@
    "s": -3,
    "q": "Second half revenue is expected to be approximately 50% higher than the first half, demonstrating continuing momentum, however the full year outturn is below previous expectations.",
    "file": "20261001_LST_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "Full year update: Group revenue expected to be £9.5m (FY25: £8.6m); adjusted loss before tax expected to be in line with previous guidance",
+   "file": "20261208_LST_Year-End-Trading-Update-and-Strategic-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
+  "rns": "2026-12-08",
   "doc": "YE-TU",
-  "file": "20261001_LST_Trading-Update.md",
-  "vs": "H1 R Aug-26 · FY R Apr-26 · Mar-26 fundraise · YE-TU Dec-24 (no FY25 YE-TU issued)",
+  "file": "20261208_LST_Year-End-Trading-Update-and-Strategic-Update.md",
+  "vs": "YE-TU Dec-24 · FY25 trading Mar-26 (no Dec-25 YE-TU) · prev TU Oct-26 · FY R Apr-26 / H1 R Aug-26",
   "lines": [
    {
-    "sev": "red",
-    "type": "Pushed out",
-    "text": "Aug-26: “two factors underpin management's expectation of a materially stronger H2 2026” → Oct-26: two PFP installation contracts “which will now no longer occur during FY2026”; H2 now “expected to be at breakeven”",
-    "span": "Strong-H2 guide given Apr-26 and Aug-26"
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "Divisional revenue: Dec-24 “Revenues from the CEM division grew by approximately 5% to c.£9.5m” (plus CEA and PFP figures); Mar-26 “The CEM division contributed £6.3 million of revenue (FY24: £9.5 million)” with AGT and PFP → Dec-26 Group revenue only, no divisional figures",
+    "span": "Divisional split at Dec-24 and Mar-26 year-end updates → absent now"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Mar-26: “The 2026 financial year is expected to be cash generative for the Group.” → Oct-26: no cash-generation statement and no cash figure (Aug-26: “£2.10m cash and £0.83m undrawn facilities”)",
-    "span": "Cash given at Dec-24 YE-TU and Aug-26 → absent now"
+    "type": "Went quiet",
+    "text": "Gross margin: Dec-24 “Gross margins grew to c.28.0% (2023: 23.4%)”; Apr-26 “Gross margin increased by 11.5% to 33.8% (2024: 30.3%)” → Dec-26 no gross margin figure",
+    "span": "Given Dec-24, Apr-26, Aug-26 → absent now"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "PFP pipeline: Apr-26 “approximately £20m sales pipeline” (Dec-24 Group: “valued at over £50m”) → Oct-26 “a growing pipeline of opportunities”, no value",
-    "span": "Pipeline quantified Dec-24, Apr-26 → unquantified now"
+    "type": "Wording vs number",
+    "text": "Order book: Aug-26 “The Group's committed forward order book value at 31 July 2026 was £3.09m” → Dec-26 “£2.8m of secured orders entering FY27”, lower, yet described as “We enter FY27 with stronger commercial momentum and a healthy order book”",
+    "span": "H1 R Aug-26 → YE-TU Dec-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY26 guide quantified for the first time: Apr-26 “a stronger performance in FY2026” → Oct-26 revenue “in the range of £9.0 million to £9.5 million” and adjusted loss before tax “in the range of £0.8 million to £1 million”"
+    "text": "Cash back: Oct-26 no cash figure (Aug-26 “£2.10m cash”) → Dec-26 “Group cash balance of c.£2.4m as at 30 November 2026”",
+    "span": "Missing at Oct-26 TU → restored"
    }
   ]
  }

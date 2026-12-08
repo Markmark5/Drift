@@ -1,6 +1,6 @@
 {
  "ticker": "SSPG",
- "v": "2026-10-28.9858",
+ "v": "2026-12-08.d092",
  "ccy": "GBX",
  "src": "Yahoo SSPG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    179.6
+  ],
+  [
+   "2026-10-30",
+   184.0
+  ],
+  [
+   "2026-11-06",
+   190.0
+  ],
+  [
+   "2026-11-13",
+   184.8
+  ],
+  [
+   "2026-11-20",
+   178.8
+  ],
+  [
+   "2026-11-28",
+   183.4
+  ],
+  [
+   "2026-12-04",
+   179.5
   ]
  ],
  "marks": [
@@ -1283,38 +1307,41 @@
    "s": -2,
    "q": "We expect operating profit to be slightly lower than planned at c.£230m including an impact from subdued North American passenger numbers through the summer.",
    "file": "20261009_SSPG_Q4-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-08",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -2,
+   "q": "Assuming the current environment remains substantially unchanged, the resilience of our current trading momentum, together with the actions we are taking to drive performance, give us confidence in delivering strong EPS growth in FY27.",
+   "file": "20261208_SSPG_2026-FULL-YEAR-RESULTS-ANNOUNCEMENT.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-09",
-  "doc": "YE-TU",
-  "file": "20261009_SSPG_Q4-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · back to Oct-24 · Q3 TU Jul-26 · H1 R May-26",
+  "rns": "2026-12-08",
+  "doc": "FY R",
+  "file": "20261208_SSPG_2026-FULL-YEAR-RESULTS-ANNOUNCEMENT.md",
+  "vs": "FY R Dec-25 · YE-TU Oct-26 · back to Dec-24, Dec-23 · H1 R May-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Next-year view dropped",
-    "text": "Oct-25: “we currently expect to deliver EPS for FY26 within the current range of market expectations” → Oct-26 no FY27 view, only “We enter the new financial year with confidence”",
-    "span": "Next-year section given Oct-24 and Oct-25 → first gap"
+    "type": "Number to words",
+    "text": "Next-year guide: Dec-25 “towards the upper end of the EPS range referenced at the Q4 Trading Update (i.e. 12.9p - 13.9p at October spot rates)” and “we expect to improve free cash flow (pre-dividend) to >£100m in FY26” → Dec-26 “give us confidence in delivering strong EPS growth in FY27” and “we expect to materially improve free cash flow generation”, no EPS or FCF figure",
+    "span": "Numeric next-year guide at FY R Dec-23, Dec-24, Dec-25 → first FY R without"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Technical guidance: Dec-25 and May-26 carried a “2026 Technical Guidance on a pre-IFRS 16 basis” table (net finance costs, tax rate, minorities, capex) and capex “no higher than £200m” → Dec-26 no FY27 table, only “The latest currency impacts can be found in the supplementary detail section on page 9.” and capex “exercise discipline in capital expenditure”",
+    "span": "Given Dec-25, May-26 → first gap"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "Free cash flow: May-26 “we continue to expect free cash flow (pre-dividend, pre-buyback) of >£100m” → Oct-26 “Free cash flow (post-interest) expected to be c.£70m”, described as “modestly below our prior expectation for FY26” and on a changed basis",
-    "span": "May-26 → Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Net debt: Oct-24 “Net debt is expected to be in a range of c.£610-630m”, Oct-25 “net debt is expected to be below £600m, leaving leverage at approximately 1.6x net debt/EBITDA” → Oct-26 no net debt or leverage figure, only “leverage expected to return towards the lower end of our medium-term target range”",
-    "span": "Given Oct-24, Oct-25 → first gap"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Group operating margin: Oct-24 “with a corresponding margin of c.6%, up c.50bps”, Oct-25 “with a corresponding margin of c.6.2%, up c.20bps” → Oct-26 operating profit “slightly lower than planned at c.£230m” with no Group margin figure",
-    "span": "Given Oct-24, Oct-25 → first gap"
+    "text": "Highlights lead with “EPS: 14.3p, up 22% (on a constant currency basis), ahead of consensus despite external headwinds” while “free cashflow for FY26 of £55m landed below the >£100m target set at the beginning of the year”, and below Oct-26 “Free cash flow (post-interest) expected to be c.£70m”",
+    "span": ">£100m Dec-25 → c.£70m Oct-26 → £55m Dec-26"
    }
   ]
  }
