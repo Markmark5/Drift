@@ -1,6 +1,6 @@
 {
  "ticker": "STEM",
- "v": "2026-12-01.9ba2",
+ "v": "2026-12-09.26f4",
  "ccy": "GBX",
  "src": "Yahoo STEM.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-28",
    317.0
+  ],
+  [
+   "2026-12-04",
+   318.0
   ]
  ],
  "marks": [
@@ -1339,14 +1343,42 @@
    "s": 0,
    "q": "In accordance with Rule 28.1(c)(i) of the Code, the Board of SThree confirms that, as at the date of this announcement, the profit forecast remains valid and has been properly compiled on the basis of the assumptions stated and that the basis of accounting used is consistent with SThree's accounting policies.",
    "file": "20260924_STEM_FY26-PBT-Profit-Forecast.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "SThree plc (\"SThree\" or the \"Group\"), the global STEM workforce consultancy, today announces that FY26 PBT is now expected to be approximately £14 million, ahead of the previously announced guidance of at least £12 million PBT(1).",
+   "file": "20261209_STEM_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-01",
-  "doc": "OPS",
-  "file": "20261001_STEM_Admission-to-Trading.md",
-  "vs": "Admission to Trading Sep-26 · Q3 TU Sep-26",
-  "lines": []
+  "rns": "2026-12-09",
+  "doc": "YE-TU",
+  "file": "20261209_STEM_Trading-Update.md",
+  "vs": "Q3 TU Sep-26 · Rule 28 confirmation Sep-26 · YE-TU Dec-25",
+  "lines": [
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Q3 TU Sep-26 gave net fees, order book (“Contractor order book grew 5% YoY to £148 million”) and net cash; YE-TU Dec-25 gave the next-year view (“reiteration of FY26 PBT guidance”) → this update gives FY26 PBT only, no KPIs and no FY27 view",
+    "span": "Full year trading update set for 16 Dec 2026, so likely deferred rather than dropped"
+   },
+   {
+    "sev": "grey",
+    "type": "Wording vs number",
+    "text": "Second raise again comes from non-trading items: “a continued focus on working capital efficiencies and other one-off benefits, which are not expected to recur”",
+    "span": "Same caveat as the Sep-26 raise"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Sep-26: “FY26 PBT is expected to be at least £12 million” → now “approximately £14 million”",
+    "span": "FY26 guide c.£10m (Sep-25) → at least £12m (Sep-26) → c.£14m (Dec-26)"
+   }
+  ]
  }
 }

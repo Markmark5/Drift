@@ -1,6 +1,6 @@
 {
  "ticker": "SRT",
- "v": "2026-11-09.46c2",
+ "v": "2026-12-09.39ca",
  "ccy": "GBX",
  "src": "Yahoo SRT.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1064,6 +1064,22 @@
   [
    "2026-11-06",
    67.5
+  ],
+  [
+   "2026-11-13",
+   65.2
+  ],
+  [
+   "2026-11-20",
+   69.0
+  ],
+  [
+   "2026-11-28",
+   68.5
+  ],
+  [
+   "2026-12-04",
+   66.5
   ]
  ],
  "marks": [
@@ -1285,39 +1301,23 @@
    "s": -1,
    "q": "In the financial year ahead (FY27), we expect a similar pattern whereby H1 will be loss making due a heavy weighting of low margin infrastructure completions but balanced by higher margin SRT Tech Modules deliverables in H2.",
    "file": "20261109_SRT_Final-Results.md"
+  },
+  {
+   "d": "2026-11-26",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "In the financial year ahead (FY2027), the Company expects H1 will be loss making due to a heavy weighting of low margin infrastructure completions but balanced by higher margin SRT Tech Modules deliverables in H2",
+   "file": "20261126_SRT_Fundraising-&-Capital-Access-Window.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-09",
-  "doc": "FY R",
-  "file": "20261109_SRT_Final-Results.md",
-  "vs": "FY R Oct-25 · YE-TU Jul-26 · H1 R Mar-26",
-  "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "YE-TU Jul-26 on FY27: “we are confident of existing market expectations” → FY R Nov-26: “we entered FY2027 with confidence”, no reference to market expectations anywhere in the results",
-    "span": "Market-expectations anchor given at H1 R Mar-26 and YE-TU Jul-26 → dropped"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "First flag of a loss-making half: FY27 “H1 will be loss making due a heavy weighting of low margin infrastructure completions”, profit carried by H2",
-    "span": "Not in FY R Oct-25 or any earlier results; H1 FY26 was profitable"
-   },
-   {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "FY26 revenue in YE-TU Jul-26 estimated at £116m → audited “46% increase in revenues to £114.1m” (PBT £10m estimate → £10.7m)",
-    "span": "YE-TU Jul-26 → FY R Nov-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Post-period cash: FY R Oct-25 headline “Balance at 30th September 2025 of £13.6m.” → no post year-end cash figure in FY R Nov-26",
-    "span": "FY R Oct-25 financial summary → absent"
-   }
-  ]
+  "rns": "2026-12-09",
+  "doc": "AGM",
+  "file": "20261209_SRT_AGM,-General-Meeting,-Investor-Open-Morning.md",
+  "vs": "AGM notice Nov-25 · back to Jan-25 · Increase of Retail Offer 30-Nov-26",
+  "lines": []
  }
 }

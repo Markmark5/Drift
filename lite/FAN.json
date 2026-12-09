@@ -1,6 +1,6 @@
 {
  "ticker": "FAN",
- "v": "2026-10-28.f9f5",
+ "v": "2026-12-09.dd27",
  "ccy": "GBX",
  "src": "AlphaVantage FAN.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    616.0
+  ],
+  [
+   "2026-10-30",
+   652.0
+  ],
+  [
+   "2026-11-06",
+   642.0
+  ],
+  [
+   "2026-11-13",
+   653.0
+  ],
+  [
+   "2026-11-20",
+   622.0
+  ],
+  [
+   "2026-11-28",
+   641.0
+  ],
+  [
+   "2026-12-04",
+   629.0
   ]
  ],
  "marks": [
@@ -1247,38 +1271,47 @@
    "s": 0,
    "q": "With a strong platform for growth and an increasingly positive demand backdrop across key markets, the Board is confident of delivering another year of good progress and continuing to deliver sustainable growth and value for all our stakeholders.",
    "file": "20261008_FAN_Preliminary-Results-for-year-ended-31-July-2026.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "With strong momentum, a resilient business model and supportive long-term structural drivers for energy efficient, healthy indoor air, the Board is confident of delivering full year results in line with current market expectations",
+   "file": "20261209_FAN_AGM-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-08",
-  "doc": "FY R",
-  "file": "20261008_FAN_Preliminary-Results-for-year-ended-31-July-2026.md",
-  "vs": "FY R Oct-25 · back to Oct-24 · Pre-close TU Jul-26, getAir Aug-26",
+  "rns": "2026-12-09",
+  "doc": "AGM",
+  "file": "20261209_FAN_AGM-Trading-Update.md",
+  "vs": "AGM Dec-25 · back to Dec-22 · FY R Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Demoted",
-    "text": "UK organic growth: Oct-25 highlights “highest in UK at 9.5% driven by residential, supported by regulations and share gain” → Oct-26 highlights say only “UK market challenging”; the figure moved to the body: “UK delivered more modest organic growth of 0.1% cc”",
-    "span": "Oct-25 → Oct-26"
-   },
-   {
-    "sev": "amber",
     "type": "Wording vs number",
-    "text": "Organic growth vs 3-5% target: Oct-25 “Organic revenue growth of 5.7% at constant currency (cc) exceeded our target range of 3-5%” → Oct-26 highlights “Robust overall organic growth performance” beside “Organic revenue growth was 2.8% cc, just below our long-term target range of 3-5%”",
-    "span": "Target range met or beaten Oct-25 → first miss Oct-26"
+    "text": "Headline “Strong start to FY27” beside organic growth of c.2%; Dec-25 AGM “organic revenue growth at constant currency of c.5%” and the stated target “organic revenue growth of at least 3-5%”",
+    "span": "Organic run-rate below target for a second period (FY26 2.8%)"
    },
    {
     "sev": "amber",
-    "type": "Demoted",
-    "text": "Accident frequency: Oct-25 highlight “Continued improvement in reportable accident frequency, down from 0.20 (2024) to 0.17 (2025) per 100,000 hours worked” → Oct-26 dropped from highlights; body: “Our reportable accident frequency rate increased to 0.29 per 100,000 hours worked in the year, compared with 0.17 in FY25”",
-    "span": "Oct-25 → Oct-26"
+    "type": "Went quiet",
+    "text": "Regional organic growth: Dec-25 “All three regions delivered organic growth in the period” → now only “Continental Europe delivering good growth and Australasia performing particularly strongly” and “The UK market remains challenging.”",
+    "span": "All-region growth stated at Dec-22 and Dec-25 AGMs"
    },
    {
     "sev": "grey",
-    "type": "Demoted",
-    "text": "Recycled plastics: Oct-25 highlight “Recycled plastics use in our production rose to 83.9% (2024: 78.1%)” → Oct-26 dropped from highlights; body: “The use of recycled plastics in our manufactured products was 81.3% (2025: 83.9%)”",
-    "span": "In highlights Oct-24 and Oct-25 → dropped Oct-26"
+    "type": "Split withheld",
+    "text": "Revenue bridge: Dec-25 “Combined with inorganic growth of 25% from the prior year acquisition of Fantech” → now “revenue growth of c.12% through a combination of contributions from acquisitions and positive organic growth”, no inorganic or currency split",
+    "span": "Inorganic % given at Dec-23 and Dec-25 AGMs"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Expectations anchor: Dec-25 “we expect to deliver another year of good growth in revenue, operating profit and cash generation” → now “the Board is confident of delivering full year results in line with current market expectations” with a “company-compiled consensus” footnote",
+    "span": "No market anchor at Dec-24 or Dec-25 AGMs; last used Dec-23"
    }
   ]
  }

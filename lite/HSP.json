@@ -1,6 +1,6 @@
 {
  "ticker": "HSP",
- "v": "2026-10-28.9c02",
+ "v": "2026-12-09.c0f8",
  "ccy": "GBX",
  "src": "Yahoo HSP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    864.0
+  ],
+  [
+   "2026-10-30",
+   870.0
+  ],
+  [
+   "2026-11-06",
+   878.0
+  ],
+  [
+   "2026-11-13",
+   894.0
+  ],
+  [
+   "2026-11-20",
+   874.0
+  ],
+  [
+   "2026-11-28",
+   904.0
+  ],
+  [
+   "2026-12-04",
+   922.0
   ]
  ],
  "marks": [
@@ -1383,32 +1407,47 @@
    "s": 0,
    "q": "The Board remains confident in the Group's prospects and expects to deliver results for the year ending 31 May 2027 in line with current market expectations.",
    "file": "20261028_HSP_AGM-Statement-and-Notice-of-Interim-Results.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The overall performance met management expectations, and the Board remains confident that the Group will deliver full year results in line with market expectations.",
+   "file": "20261209_HSP_Trading-Update-and-Notice-of-Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-28",
-  "doc": "AGM",
-  "file": "20261028_HSP_AGM-Statement-and-Notice-of-Interim-Results.md",
-  "vs": "AGM Oct-25 · back to AGM Oct-24 · prev RNS Oct-22 (Re.Group contract) · Oct-09 (Sizewell C)",
+  "rns": "2026-12-09",
+  "doc": "H1 TU",
+  "file": "20261209_HSP_Trading-Update-and-Notice-of-Interim-Results.md",
+  "vs": "H1 TU Dec-25 · back to Dec-24 · AGM Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Divisional trading: Oct-25 “all three business units; Services, Hargreaves Land and HRMS, have performed in line with expectations throughout the first four months of the year”, with separate Land and HRMS paragraphs (“Trading at HRMS has remained stable despite the continued challenges with the German economy”) → Oct-26 group only, “with trading in line with the Board's expectations”; no Land or HRMS trading comment",
-    "span": "Unit-by-unit AGM statement Oct-24 and Oct-25 → first group-only AGM"
+    "type": "New caution",
+    "text": "HRMS (Germany): Dec-25 “The Group's joint venture, HRMS, has continued to trade steadily across the first six months of the year.” → now “were this to continue this will likely have a downward effect on the full year contribution from the joint venture”",
+    "span": "First flag of a full-year JV drag; Group guide held in line"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "H1 growth statement: Dec-24 “a strong set of results for the period with growth in both revenue and profit before tax”, Dec-25 “another strong set of results for the period with growth in both revenue and profit before tax” → now only “The overall performance met management expectations”",
+    "span": "Given at Dec-24 and Dec-25 H1 TUs → first gap"
    },
    {
     "sev": "grey",
-    "type": "Anchor softened",
-    "text": "Current trading now “in line with the Board's expectations” (Oct-25: “in line with expectations”); full-year anchor kept: “expects to deliver results for the year ending 31 May 2027 in line with current market expectations”",
-    "span": "Full-year market anchor unchanged; FY27 consensus held (Oct-09 “revenue of £292.1 million and underlying PBT of £17.9m” → £292.1m, PBT £17.8m)"
+    "type": "Wording vs number",
+    "text": "Net cash: Nov-25 cash £37.3m and “is free from bank debt” → now “net bank cash of £17.4m (Nov 2025: £37.3m), which includes a two-year term loan of £10m”",
+    "span": "Debt-free stated Dec-24, Dec-25 → first bank loan"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Consensus footnote complete again: Oct-09 revenue and PBT only → now “EPS of 48.8p and cash of £26.3m” restored",
-    "span": "EPS and cash dropped Oct-09 → back Oct-26"
+    "text": "Segment guide: Oct-26 AGM gave a Group-only anchor → now “The Board is confident that the Services business will deliver full year underlying profit before tax ahead of the current market expectations.”",
+    "span": "New divisional PBT guide for FY27"
    }
   ]
  }

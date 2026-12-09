@@ -1,6 +1,6 @@
 {
  "ticker": "SYS1",
- "v": "2026-11-11.f079",
+ "v": "2026-12-09.a848",
  "ccy": "GBX",
  "src": "AlphaVantage SYS1.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1092,6 +1092,22 @@
   [
    "2026-11-06",
    325.0
+  ],
+  [
+   "2026-11-13",
+   305.0
+  ],
+  [
+   "2026-11-20",
+   305.0
+  ],
+  [
+   "2026-11-28",
+   300.0
+  ],
+  [
+   "2026-12-04",
+   330.0
   ]
  ],
  "marks": [
@@ -1464,38 +1480,48 @@
    "s": 0,
    "q": "Following the results for 5M FY27, the Board has reviewed its forecasts for FY27 and confirms that it now expects adjusted profit before tax1 for FY27 to be approximately £5.0m, 19% higher than current market consensus expectations2 (“FY27 Profit Forecast”), which is a return to the profit levels achieved in the year ended 31 March 2025 (“FY25”).",
    "file": "20260924_SYS1_Replacement-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -2,
+   "q": "With the benefits of these initiatives continuing to come through, the Company continues to trade in line with management expectations for FY27.",
+   "file": "20261209_SYS1_Interim-Results.md",
+   "gnote": "discounted: lapsed Brave Bison offer (£5.0m Rule 28 forecast not repeated)"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "TU",
-  "file": "20260924_SYS1_Replacement-Trading-Update.md",
-  "vs": "5M TU 10-Sep-26 · Q2 TU Sep-25 · TU Mar-26, Q4 TU Apr-26, FY R Jul-26",
+  "rns": "2026-12-09",
+  "doc": "H1 R",
+  "file": "20261209_SYS1_Interim-Results.md",
+  "vs": "H1 R Dec-25 · back to Dec-24 · TU Sep-26 · Lapse notice Oct-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Revenue guide not raised: “Double digit revenue growth demonstrates the momentum we are seeing across the business” (5M FY27 £15.9m vs £14.3m, +11%) but “Revenue is expected to remain in line with consensus” of £38.8m vs FY26 £37.0m (FY R Jul-26) → implies c.£22.9m for Sep–Mar vs c.£22.7m a year earlier, roughly flat",
-    "span": "Consensus £38.8m unchanged since Mar-26, Apr-26, Jul-26, 10-Sep-26"
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Sep-26: “it now expects adjusted profit before tax1 for FY27 to be approximately £5.0m, 19% higher than current market consensus expectations2” → now “the Company continues to trade in line with management expectations for FY27”, no number and no consensus footnote",
+    "span": "Interims Dec-24 (consensus footnote) and Dec-25 (numeric guidance footnote) both quantified → first unquantified interim"
    },
    {
     "sev": "amber",
-    "type": "Restated",
-    "text": "Adjusted PBT redefined: Mar-26 “Adjusted Profit is Profit before Taxation excluding share-based payments” → now “before share based payments and expenditure incurred as a result of the Offer period”; offer costs not quantified, so the £5.0m guide vs £4.2m consensus is on a wider add-back",
-    "span": "Definition Mar-26 / FY R Jul-26 → Sep-26"
+    "type": "Skipped update",
+    "text": "Sep-26: “We look forward to updating shareholders on our progress with our half year trading update in late October.” → no H1 trading update issued; Oct-26 lapse notice only set interims for early December",
+    "span": "H1 TU issued Oct-22, Oct-23, Oct-24, Oct-25 → first gap in 4 years"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“We are winning new customers” beside “win 132 new platform clients in H1 (H1 FY26: 160)”; new client revenue flat at £3.4m",
+    "span": "H1 R Dec-25 vs Dec-26"
    },
    {
     "sev": "grey",
     "type": "New caution",
-    "text": "FY27 forecast now conditional on the bid failing: first principal assumption “Brave Bison’s Offer does not become unconditional.”, plus no material customer losses or staff departures caused by the Offer",
-    "span": "First time in a System1 trading update"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "10-Sep-26 “comfortable with consensus” (£4.2m adj. PBT, no own number) → now own guide “from £4.2m to £5.0m”, and a first 5-month profit figure “£2.1m (5M FY26: £0.3m)”",
-    "span": "FY27 adj. PBT guide +c.19%"
+    "text": "Receivables up £0.9m with “increasing pressure on payment terms, particularly in the US market”",
+    "span": "First mention in the record"
    }
   ]
  }

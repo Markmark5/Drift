@@ -1,8 +1,8 @@
 {
  "ticker": "BKG",
- "v": "2026-12-03.ebeb",
+ "v": "2026-12-09.9a08",
  "ccy": "GBX",
- "src": "AlphaVantage BKG.LON weekly",
+ "src": "AlphaVantage BKG.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1056,6 +1056,10 @@
   [
    "2026-12-02",
    2942.0
+  ],
+  [
+   "2026-12-04",
+   3068.0
   ]
  ],
  "marks": [
@@ -1265,37 +1269,47 @@
    "s": -3,
    "q": "Reflecting this, we are now targeting pre-tax profit of around £265 million for FY27, with negligible sales risk for the remainder of the year to achieve this.",
    "file": "20261202_BKG_Trading-Statement.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Reflecting this, we are now targeting pre-tax profit of around £265 million for FY27, with negligible sales risk for the remainder of the year to achieve this.",
+   "file": "20261209_BKG_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-12-02",
-  "doc": "H1 TU",
-  "file": "20261202_BKG_Trading-Statement.md",
-  "vs": "AGM TU Sep-26 · FY R Jun-26 · Strategy update Apr-26 · H1 R Dec-25 (no pre-interim TU a year earlier)",
+  "rns": "2026-12-09",
+  "doc": "H1 R",
+  "file": "20261209_BKG_Half-year-Financial-Report.md",
+  "vs": "H1 R Dec-25 · H1 TU Dec-26 (previous RNS) · AGM Sep-26 · FY R Jun-26",
   "lines": [
    {
     "sev": "red",
     "type": "Next-year view dropped",
-    "text": "Sep-26: “we continue to operate within our four-year £1.4 billion pre-tax profit plan” (FY27–FY30) → now FY27 only: “We will provide updated guidance for FY28 with our FY27 full-year results announcement.”",
-    "span": "Four-year plan given Apr-26, Jun-26, Sep-26 → first print without it"
+    "text": "H1 R Dec-25: “We remain on track to meet our pre-tax profit guidance of £450 million for this year and a similar level for FY27” → H1 R Dec-26 gives FY27 only: “We will provide updated guidance for FY28 with our FY27 full-year results announcement.”",
+    "span": "Next-year view at H1 R Dec-24, Dec-25 and the four-year plan Apr/Jun/Sep-26 → gone since H1 TU Dec-26"
    },
    {
     "sev": "amber",
     "type": "Target dropped",
-    "text": "Operating margin target, Apr-26: “Berkeley will target operating margin within its historic range of 17.5% to 19.5%.” → now “we are likely to see operating margins in the near-term fall below the historic range until this has been completed.”",
-    "span": "17.5%–19.5% range targeted since Dec-24"
+    "text": "Operating margin and ROE targets, H1 R Dec-25: “We continue to target operating margin of 17.5% to 19.5% and a long-term pre-tax ROE of 15%.” → now “we are likely to see operating margins in the near-term fall below the historic range until this has been completed.” (H1 operating margin 17.3%, pre-tax ROE 9.7%)",
+    "span": "Targeted since Dec-24 → first interim without it"
    },
    {
     "sev": "amber",
     "type": "Target dropped",
-    "text": "Shareholder returns, Sep-26: Berkeley 2035 target of “£640 million from October 2025 to 30 September 2030” → now “it is our current intention to target shareholder returns at around 1 x cover”, £640m target not mentioned",
+    "text": "Shareholder returns, H1 R Dec-25: “The next shareholder returns target is £640 million by 30 September 2030” → now “it is our current intention to target shareholder returns at around 1 x cover”; neither the £640m nor Berkeley 2035 is named in the report",
     "span": "£640m target stated Sep-25, Dec-25, Jun-26, Sep-26"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Sales reservations re-quantified: Sep-26 words only (“with a consequential effect on trading and general housing market activity”) → now “some 15% lower than the same period last year; with the last three months some 25% lower”"
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Build to Rent, FY R Jun-26: “We remain firmly committed to our strategy to deliver 4,000 BTR homes by the end of FY35” → now “we are not committing to any further BTR investment while macro-economic conditions, which are driving higher exit yields, persist.”",
+    "span": "4,000-home BTR goal in Apr-26 and Jun-26 → capped at the £500m first phase (also in H1 TU Dec-26)"
    }
   ]
  }
