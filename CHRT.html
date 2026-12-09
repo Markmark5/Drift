@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHRT — Cohort plc — Longitudinal Drift Tracker v5.3e</title>
+<title>CHRT — Cohort plc — Longitudinal Drift Tracker v5.8</title>
 <style>
 :root{
  --red:#b3261e; --green:#1e7a45; --amber:#9a6a00;
@@ -13,14 +12,12 @@
 }
 body{background:#fff;color:#1a1a1a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:1800px;margin:0 auto;padding:26px 24px 40px;font-size:13.5px;line-height:1.45}
 h2{font-size:18px;margin:34px 0 10px}
-.sub{font-size:12px;color:var(--mute);margin:-6px 0 12px}
-.cav{font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700}
+.sub{font-size:12px;color:var(--mute);margin:-6px 0 12px;max-width:1100px}
 table.std{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:12.5px}
 table.std th,table.std td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
 table.std th{background:var(--paper);font-weight:600}
 .small{font-size:11.5px;color:var(--mute)}
 .pink{background:#fce8ef !important}
-/* five top-level drawers */
 details.top{border:1px solid #c6c2b9;background:var(--paper);border-radius:10px;margin:16px 0 30px;font-size:12.5px;line-height:1.55}
 details.top>summary{font-size:14px;padding:13px;cursor:pointer;font-weight:600}
 details.top>div{padding:0 13px 13px}
@@ -132,7 +129,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 table.grid{table-layout:fixed; width:100%; min-width:1000px; border-collapse:collapse; font-size:12.5px}
 table.grid th, table.grid td{border:1px solid var(--line); text-align:center; padding:7px 4px; vertical-align:top}
 table.grid col.lab{width:190px}
-table.grid col.per{width:calc((100% - 190px)/8)}
+table.grid col.per{width:calc((100% - 190px)/9)}
 .yband{background:#efedE7; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; font-weight:700}
 th.phead{cursor:pointer; user-select:none; font-size:11.5px; background:var(--paper)}
 th.phead:hover{background:#eceae4}
@@ -159,25 +156,31 @@ th.bs-col{font-weight:800}
 /* §2.0 */
 .s20{display:flex;gap:16px;align-items:stretch;flex-wrap:wrap;margin:8px 0 14px}
 .bridge{flex:1 1 560px;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
-.dark{background:#2b2a26;color:#fff;padding:8px 15px}
+.dark{background:#2b2a26;color:#fff;padding:8px 15px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .dark .ti{font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:20px}
-.dark .em{font-size:22px;margin-right:6px}
+.dark .em{font-size:22px}
+.dark .bsr{margin-left:auto;font-size:12px;opacity:.8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 .brow{display:grid;grid-template-columns:200px 90px 1fr;gap:10px;padding:9px 14px;font-size:13px;align-items:start;border-top:1px solid #eee}
 .brow .drv{font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:19px;line-height:1.15}
 .brow .con{font-weight:700;text-align:right}
-.tg{background:#e9f5ee}.tr{background:#fdecea}.ta{background:#fdf4e3}
+.tg{background:#e9f5ee}.trr{background:#fdecea}.ta{background:#fdf4e3}
 .bcap{background:#fafafa;color:var(--mute);font-size:11px;padding:9px 14px;line-height:1.5}
-.bar{flex:1 1 400px;background:#fdf4e3;border:2px solid #c98f16;border-radius:10px;padding:0;overflow:hidden;min-width:0}
-.bar .in{padding:13px 16px 16px;max-width:1100px}
-.bar .lead{font-weight:700;margin:6px 0 8px}
-.bar ul{margin:0;padding-left:18px;font-size:13px;line-height:1.5}
-.bar li{margin-bottom:4px}
+.cbar{flex:1 1 400px;background:#fdecea;border:2px solid #d94436;border-radius:10px;padding:0;overflow:hidden;min-width:0}
+.cbar .in{padding:13px 16px 16px;max-width:1100px}
+.cbar .lead{font-weight:700;margin:6px 0 8px}
+.cbar ul{margin:0;padding-left:18px;font-size:13px;line-height:1.5}
+.cbar li{margin-bottom:4px}
 /* §3 */
 #text3 td.doc{cursor:pointer;white-space:nowrap}
 #text3 tr.chg td{background:#fdf3e3}
 #text3 tr.old{display:none}
 #text3.open tr.old{display:table-row}
 #text3 tr.exp td{background:#efede7;cursor:pointer;font-size:12px;text-align:center}
+/* §3 overlay */
+.ovl{border:1px solid var(--line);border-radius:10px;max-width:1100px;margin:14px 0 30px;overflow:hidden}
+.ovl .ohead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 14px;border-bottom:1px solid var(--line);font-weight:600;font-size:13px}
+.ovl .ohead .lg{margin-left:auto;font-size:11px;color:var(--mute)}
+.ovl .ocap{padding:8px 14px;font-size:11px;color:var(--mute);border-top:1px solid var(--line)}
 /* §4 */
 #drift th.dh{cursor:pointer;text-align:center;font-size:11.5px;white-space:nowrap}
 #drift td{text-align:center}
@@ -185,66 +188,66 @@ th.bs-col{font-weight:800}
 .stripview{font-family:ui-monospace,Menlo,monospace;font-size:12px}
 .stripview span{display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;margin:1px;border-radius:3px;color:#fff}
 .cg{background:#1e7a45}.ca{background:#c98f16}.cr{background:#b3261e}.cx{background:#111}.cd{background:#ddd;color:#999}
-pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid var(--line);padding:8px;border-radius:6px}
+pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid var(--line);padding:8px;border-radius:6px;word-break:break-all;max-height:260px;overflow:auto}
 </style>
 </head>
 <body>
 
-<div class="sub">Cohort plc (CHRT) · Longitudinal Drift Tracker · spec v5.3e · H-reporter (Rule Set H) · Buy/Sell RNS: AGM Statement 24-Sep-26 · incremental read on the audited FY26 build · updated 24-Sep-26 · movement row per v5.5+</div>
-
+<div class="sub">Cohort plc (CHRT) · Longitudinal Drift Tracker · spec v5.8 · H-reporter (Rule Set H, all ranks ⚠ REDUCED-GRAIN H1/FY, operator-confirmed) · ⭐ Buy/Sell RNS: H1 FY27 Results 09-Dec-26 · built 09-Dec-26 · Caveat font file absent from project — Comic Sans fallback per Stage 6</div>
 <!-- 🏁 VERDICT CARD -->
-<div class="card watch">
+<div class="card down">
  <div class="rail">
-  <div class="badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" y1="12" x2="22" y2="12"/></svg></div>
-  <div class="raillab">Stable — watch</div>
+  <div class="badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg></div>
+  <div class="raillab">Turning down</div>
   <div class="railgap"></div>
   <div class="railtkr">CHRT</div>
   <div class="railco">Cohort plc</div>
   <div class="railgap"></div>
  </div>
  <div class="cbody">
-  <h1 class="chead">AGM holds the FY27 guide with no first-half warning and a record ~£700m book — but strip out Saab and the refill still looks thin.</h1>
+  <h1 class="chead">FY27 guide cut ten weeks after the AGM held it: £7.3m of legacy SEA sonar costs, £18.5m goodwill written off, EPS guided below last year.</h1>
   <div class="pills">
-   <span class="pill">AGM Statement · 24 Sep 2026</span>
+   <span class="pill">H1 Results · 09 Dec 2026</span>
    <span class="pill">FY-end 30 Apr</span>
    <span class="dot">·</span>
-   <span class="pill">B/S: clean · net cash</span>
+   <span class="pill">B/S: net debt, seasonal</span>
   </div>
   <div class="lights">
    <div class="lamp">
-    <div class="ldate">May-26 · Jul-26</div>
-    <div class="bulb b-g"></div>
+    <div class="ldate">Dec-26</div>
+    <div class="bulb b-r"></div>
     <div class="lname">Numbers &amp; guide</div>
-    <div class="lreason">"Ahead of expectations" RAISE; revenue-rate −19.9pp red, M&amp;A-base discounted</div>
+    <div class="lreason">Guide revised to c.£38m/60p — EPS 11% below consensus, a down-year</div>
    </div>
-   <div class="lamp off">
-    <div class="bulb b-o"></div>
+   <div class="lamp">
+    <div class="ldate">Dec-26</div>
+    <div class="bulb b-r"></div>
     <div class="lname">Language</div>
-    <div class="lreason">🟢🟢 back to ⚪ — "consistent with the Board's expectations"; one fall only</div>
+    <div class="lreason">🟢🟢 to 🔴🔴🔴 — "disappointing", unflagged after the AGM's "consistent"</div>
    </div>
    <div class="lamp off">
     <div class="bulb b-o"></div>
     <div class="lname">Disclosure</div>
-    <div class="lreason">No ranked metric withheld; H1 net-funds guide dropped (unranked)</div>
+    <div class="lreason">Nothing withheld; covenant ratios and divisional intake newly printed</div>
    </div>
-   <div class="tally"><b>1/3</b><span>FIRED</span></div>
+   <div class="tally"><b>2/3</b><span>FIRED</span></div>
    <div class="bstrip" style="flex-basis:100%">
     <div class="bsweep">
      <div class="bbulb b-g"></div>
-     <div><div class="t">clean · net cash · facility tripled</div>
+     <div><div class="t">seasonal net debt · covenants clear</div>
      <div class="s">Sweep sits outside the 2-of-3 count</div></div>
     </div>
     <div class="tw">
-     <div class="plab">TREND WATCH · FY27 FC (SEP-26) VS H2 (Y-ON-Y) GROWTH</div>
+     <div class="plab">TREND WATCH · H1% VS 3YR% · FC DEC-26</div>
      <div class="dset">
       <div class="dcell"><div class="dnm">REVENUE</div>
        <svg width="50" height="50" viewBox="0 0 42 42">
        <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
-       <circle cx="21" cy="21" r="15.915" fill="none" stroke="#21d05e" stroke-width="5" stroke-dasharray="50 100" transform="rotate(-90 21 21)" stroke-linecap="round"/>
+       <circle cx="21" cy="21" r="15.915" fill="none" stroke="#ff3b30" stroke-width="5" stroke-dasharray="20 100" transform="rotate(-162 21 21)" stroke-linecap="round"/>
        <line x1="21" y1="2.5" x2="21" y2="7" stroke="#8d8981" stroke-width="1"/>
        </svg>
-       <div class="dfig" style="color:#7bd88f">+10.6pp</div>
-       <div class="dtrend">+9.0% → <b>+17.0%</b></div><div class="dfc">fc +6.4% · at FY R</div></div>
+       <div class="dfig" style="color:#ff6b63">-2.2pp</div>
+       <div class="dtrend">41.9 vs 44.1</div><div class="dfc">at H1 R</div></div>
       <div class="dcell"><div class="dnm">EBITDA</div>
        <svg width="50" height="50" viewBox="0 0 42 42">
        <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
@@ -255,19 +258,19 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
       <div class="dcell"><div class="dnm">PBT</div>
        <svg width="50" height="50" viewBox="0 0 42 42">
        <circle cx="21" cy="21" r="15.915" fill="none" stroke="#3f3c36" stroke-width="5"/>
-       <circle cx="21" cy="21" r="15.915" fill="none" stroke="#21d05e" stroke-width="5" stroke-dasharray="62 100" transform="rotate(-90 21 21)" stroke-linecap="round"/>
+       <circle cx="21" cy="21" r="15.915" fill="none" stroke="#ff3b30" stroke-width="5" stroke-dasharray="83 100" transform="rotate(-389 21 21)" stroke-linecap="round"/>
        <line x1="21" y1="2.5" x2="21" y2="7" stroke="#8d8981" stroke-width="1"/>
        </svg>
-       <div class="dfig" style="color:#7bd88f">+25.4pp</div>
-       <div class="dtrend">−16.8% → <b>+49.0%</b></div><div class="dfc">fc +23.6% · at FY R</div></div>
+       <div class="dfig" style="color:#ff6b63">-68.4pp</div>
+       <div class="dtrend">-44.0 vs 24.5</div><div class="dfc">at H1 R</div></div>
      </div>
     </div>
    </div>
    <div class="mvrow" style="flex-basis:100%">
     <span class="mvlab">Since last RNS</span>
-    <span class="mvval">Stable — watch · 1/3 held —
-    <span class="mvarw dn">Language amber → off</span></span>
-    <span class="mvsince">measured from FY R · 15 Jul 2026</span>
+    <span class="mvval"><span class="was">Stable — watch · 1/3</span>
+    <span class="mvarw dn">→</span> Turning down · 2/3</span>
+    <span class="mvsince">measured from AGM · 2026-09-24</span>
    </div>
   </div>
 
@@ -275,60 +278,56 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
    <summary><span class="em">💡</span>Idiot's guide to the company — What Cohort plc actually does</summary>
    <div class="gbody">
     <h4>What it is</h4><p>A holding company that owns seven small defence-technology firms and lets each run itself. It sells kit and services to navies, armies and governments: sonar for submarines, military radios and satellite terminals, cameras that track drones, electronic-warfare support and training. Listed on AIM since 2006, year-end 30 April.</p>
-    <h4>Where it's based</h4><p>Reading, England. Businesses in the UK (SEA, Chess, MASS, MCL), Germany (ELAC sonar), Portugal (EID radios), Australia (EM Solutions satellite terminals). About 1,700 staff.</p>
-    <h4>How it makes money</h4><p>Two halves. <b>Communications &amp; Intelligence</b> (roughly half of sales, most of the profit): radios, satellite dishes, data and electronic-warfare work — shorter contracts, ~20% profit margins. <b>Sensors &amp; Effectors</b> (the other half of sales, a fifth of the profit): sonar, gun/drone trackers, naval launchers — long multi-year builds, margins stuck around 7–9% because big development projects (the Italian submarine sonar) are booked cautiously until the risk is out.</p><p><b>Who controls the price.</b> Governments and prime contractors (UK MOD, Portuguese Navy, Saab, the Royal Australian Navy) — fixed-price contracts won by tender, so profit depends on delivering what was promised at the cost that was promised.</p>
-    <h4>What's changed recently</h4><p>Bought EM Solutions (Australia) in Jan-25 for £75m; sold SEA's small Transport arm in Jun-25; renewed and tripled its bank facility to £175m in Apr-26; new Group Chief Operating Officer appointed to fix Chess. Sensors &amp; Effectors' profit and order book both slipped in FY26 while the other half surged.</p>
-    <p class="vintage"><em>The bet, in one line: the strong half keeps growing while the weak half's order book stops shrinking and its margin recovers — if only the first happens, the Group beat is a mask.</em></p>
-    <p class="vintage">Stable facts, as at 15 Jul 2026.</p>
+    <h4>Where it's based</h4><p>Reading, England. Businesses in the UK (SEA, Chess, MASS, MCL), Germany (ELAC sonar), Portugal (EID radios), Australia (EM Solutions satellite terminals). About 1,800 staff.</p>
+    <h4>How it makes money</h4><p>Two halves. <b>Communications &amp; Intelligence</b> (now the bigger half of sales and nearly all the profit): radios, satellite dishes, data and electronic-warfare work — shorter contracts, ~20% profit margins. <b>Sensors &amp; Effectors</b>: sonar, gun/drone trackers, naval launchers — long multi-year builds at thin margins, because big fixed-price development projects are booked cautiously, and sometimes cost more to finish than was priced.</p><p><b>Who controls the price.</b> Governments and prime contractors (UK MOD — 38% of H1 FY27 revenue — the Portuguese Navy, Saab, the Royal Australian Navy) — fixed-price contracts won by tender, so profit depends on delivering what was promised at the cost that was promised.</p>
+    <h4>What's changed recently</h4><p>Won the €140.7m ORKA sonar order from Saab for Poland's new submarines (Aug-26). Then, at the Dec-26 half-year: eight old fixed-price sonar-refit contracts at SEA, signed in 2021–22 for the UK MOD, were found to need £7.3m more to finish, SEA's £18.5m of goodwill was written off, and the year's profit guide was cut. SEA will take no more contracts of that kind; the last one runs out in mid-2028.</p>
+    <p class="vintage"><em>The bet, in one line: the radio-and-satellite half keeps compounding while SEA's legacy contracts burn off on schedule — if new orders beyond ORKA don't pick up, the growth story thins with them.</em></p>
+    <p class="vintage">Stable facts, as at 09 Dec 2026.</p>
    </div>
   </details>
 
   <div class="boxes">
-   <div class="box"><div class="lb">Current state</div><div class="hl2">Guide held</div>
-    <p>FY27 growth outlook "unchanged", trading "consistent with the Board's expectations"; order book ~£700m, cover nearly 90% of consensus revenue.</p></div>
-   <div class="box"><div class="lb">Warning you get</div><div class="hl2">1–2 halves</div>
-    <p>Intake/revenue ratio and S&amp;E margin turned one to two prints before the May-25 and Sep-25 CUTs; both currently red at S&amp;E level, flat at Group.</p></div>
-   <div class="box"><div class="lb">Argues against</div><div class="hl2">Guide beaten every year</div>
-    <p>Every FY guide since 2023 was met or beaten; no first-half warning this year, unlike Sep-25; FY26 exit growth runs well ahead of what FY27 consensus needs.</p></div>
-   <div class="box"><div class="lb">Next test</div><div class="hl2">Dec 2026</div>
-    <p>H1 FY27 results: printed intake ex-Saab against H1 revenue, S&amp;E margin and Chess progress, and the net-funds position the AGM stopped guiding.</p></div>
+   <div class="box"><div class="lb">Current state</div><div class="hl2">Guide cut</div>
+    <p>FY27 revised to c.£38m adjusted operating profit, £325m revenue, 60p EPS vs 67.3p consensus; H1 margin 4.1%, statutory loss on the SEA write-off.</p></div>
+   <div class="box"><div class="lb">Warning you get</div><div class="hl2">2–3 prints</div>
+    <p>The intake ratio and S&amp;E margin were red from mid-to-late 2025 into this cut — and both are still red once ORKA is stripped out.</p></div>
+   <div class="box"><div class="lb">Argues against</div><div class="hl2">Bounded, cashed, held</div>
+    <p>Eight named contracts expiring by H1 FY29, no more taken; operating cash +£10.9m; FY28/29 and mid-teens-2030 targets held; dividend +10%; record book.</p></div>
+   <div class="box"><div class="lb">Next test</div><div class="hl2">~May-27 YE-TU</div>
+    <p>Delivery of c.£38m/£325m/60p, "FY28/29 unchanged" surviving, and second-half intake beyond ORKA running above revenue.</p></div>
   </div>
 
   <ul class="cbul">
-   <li>The lead mechanism: the ratio peaked at 1.9x on the £135m Royal Navy order (FY24), and its roll-off ran straight into the May-25 CUT — the same single-contract shape now recurs with Saab, so the H1 FY27 intake must be read ex that order.</li>
-   <li>The AGM book rose ~£81m in 4½ months; Saab alone is roughly £120m, so other intake appears to have run below revenue — an illustrative ex-Saab book-to-bill of ~0.6–0.7x, unscored until H1 prints it.</li>
-   <li>What flips it: H1 FY27 intake ex-Saab above revenue and an S&amp;E margin recovery turns this up; a sub-1x underlying ratio plus any "slightly behind" or Chess slippage in December turns it down.</li>
+   <li>The May-26 RAISE and FY26 beat were C&amp;I masking S&amp;E — the framework's two LEAD metrics never confirmed the raise, and the cut arrived from the masked half.</li>
+   <li>Wedge: adjusted £5.7m profit against a £(15.8)m statutory operating loss — one-off write-off, but it prices SEA's future cash flows, not just this half; legacy-contract margins stay depressed to H1 FY29.</li>
+   <li>What turns it back: a YE-TU delivering the revised guide, with intake beyond ORKA above 1x in both divisions — C&amp;I refilled at 0.45x and S&amp;E ex-ORKA at ~0.55x this half.</li>
   </ul>
  </div>
 </div>
-
-<!-- §1 -->
 <h2>§1 · Metric Ledger</h2>
 <details class="top"><summary>§1 — Metric ledger (five ranks, roles, backtest, bands)</summary><div>
 <table class="std">
 <tr><th>Rank</th><th>Metric</th><th>Plain sentence</th><th>Measured</th><th>Type · grain · unit</th><th>Role</th><th>Backtest &amp; why chosen</th></tr>
-<tr><td>1</td><td>Order intake / revenue ratio</td><td>Orders won in the period divided by sales delivered in it — above 1.0x the book is growing.</td><td>Company-printed ratio (RNS prints 103%/105%, 0.9x/1.2x); cross-checked intake £m ÷ revenue £m</td><td>FLOW ratio · H1 / FY (⚠ REDUCED-GRAIN, operator-confirmed: H2 intake never printed) · x</td><td>LEAD</td><td>LED the May-25 CUT by 1 half (1.3x→1.2x at Dec-24) and the Sep-25 CUT by 1 print (1.1x Jul-25). Never MISLED. Rank 1.</td></tr>
-<tr><td>2</td><td>Order book revenue cover %</td><td>How much of next year's expected sales is already contracted.</td><td>Company-printed % at each document</td><td>SNAPSHOT · own grain (every doc) · %</td><td>CONFIRM</td><td>COINCIDENT: fell to 79% at the Jul-25 print alongside, not before, the CUT; the 80% Sep-24 AGM print MISLED (RAISE followed). Rank 4 role, listed second for reader flow.</td></tr>
-<tr><td>3</td><td>Sensors &amp; Effectors net margin %</td><td>Profit per pound of sales in the weaker division.</td><td>Segment adjusted operating profit ÷ segment revenue, from segment note; company prints it too</td><td>RATE METRIC · H1 / FY (⚠ REDUCED-GRAIN: H2 derived only) · % · band ±2.0pp</td><td>LEAD</td><td>LED the Sep-25 CUT by 1 print (10.7%→8.7% at Jul-25); H1-grain 8.4%→4.8% coincided with the Dec-25 print. Rank 2 by evidence.</td></tr>
-<tr><td>4</td><td>Revenue £m</td><td>Total sales; scored on whether growth is speeding up or slowing.</td><td>Primary statement (S)</td><td>FLOW · H1 / FY (⚠ REDUCED-GRAIN chosen for spine consistency; H2† retained in workings) · £m · band ±2.0pp on Δrate</td><td>CONFIRM</td><td>COINCIDENT at both CUTs. Never leads at this company; confirms.</td></tr>
-<tr><td>5</td><td>Group adjusted operating margin %</td><td>Profit per pound of sales for the whole Group.</td><td>Adjusted operating profit ÷ revenue (S)</td><td>RATE METRIC · H1 / FY · % · band ±2.0pp</td><td>CONFIRM</td><td>COINCIDENT/lagging: fell at Dec-25 (7.5% vs 8.6%) after the Sep-25 CUT already fired.</td></tr>
+<tr><td>1</td><td>Order intake / revenue ratio</td><td>Orders won in the period divided by sales delivered in it — above 1.0x the book is growing.</td><td>Company-printed ratio (RNS prints 1.4x, 0.9x, 103%); cross-checked intake £m ÷ revenue £m</td><td>FLOW ratio · H1 / FY (⚠ REDUCED-GRAIN, operator-confirmed: H2 intake never printed) · x</td><td>LEAD</td><td>LED the May-25 CUT by 1 half (1.3x→1.2x at Dec-24), the Sep-25 CUT by 1 print, and the Dec-26 CUT by 2–3 prints (0.9x Dec-25, 1.03x flat Jul-26, S&amp;E 0.87x). Never MISLED — the 1.4x at the cut itself is single-contract (ORKA), decomposition-flagged. Rank 1.</td></tr>
+<tr><td>2</td><td>Order book revenue cover %</td><td>How much of the year's expected sales is already contracted.</td><td>Company-printed % at each document</td><td>SNAPSHOT · own grain (every doc) · %</td><td>CONFIRM</td><td>COINCIDENT at May-25; <b>MISLED at Dec-26</b> ("nearly 90%" at the Sep-26 AGM directly before the cut — cover measures volume, not contract profitability). Proposed demotion to WATCH next build, with S&amp;E closing order book promoted in its place.</td></tr>
+<tr><td>3</td><td>Sensors &amp; Effectors net margin %</td><td>Profit per pound of sales in the weaker division.</td><td>Segment adjusted operating profit ÷ segment revenue, from the segment note; company prints it too</td><td>RATE METRIC · H1 / FY (⚠ REDUCED-GRAIN: H2 derived only) · % · band ±2.0pp</td><td>LEAD</td><td>LED the Sep-25 CUT by 1 print (10.7%→8.7% at Jul-25) and the Dec-26 CUT by 3 prints (red from Jul-25: 8.7 → 4.8 → 7.1 → (7.7)). The division that warned is the division that broke. Rank 2 by evidence.</td></tr>
+<tr><td>4</td><td>Revenue £m</td><td>Total sales; scored on whether growth is speeding up or slowing.</td><td>Primary statement (S)</td><td>FLOW · H1 / FY (⚠ REDUCED-GRAIN chosen for spine consistency; H2† retained in workings) · £m · band ±2.0pp on Δrate</td><td>CONFIRM</td><td>COINCIDENT at every turn; three consecutive H1 decelerations into the Dec-26 cut (+25.3 → +9.0 → +6.3) satisfied the decelerating-2+-periods clause but never led.</td></tr>
+<tr><td>5</td><td>Group adjusted operating margin %</td><td>Profit per pound of sales for the whole Group.</td><td>Adjusted operating profit ÷ revenue (S)</td><td>RATE METRIC · H1 / FY · % · band ±2.0pp</td><td>CONFIRM</td><td>COINCIDENT/lagging at every turn, including Dec-26 (4.1% arrived with the cut, not before it).</td></tr>
 </table>
-<p><b>Turn inventory (calibration set):</b> 23-May-24 FY24 TU · G RAISE ("slightly ahead") · strong H2, RN order · 24-Sep-24 AGM · G RAISE ("a little ahead") · S&amp;E order book · 29-May-25 FY25 TU · G CUT ("in line" from "a little ahead") · S&amp;E flat, Chess costs, MCL normalising · 25-Sep-25 AGM · G CUT, H1-specific ("slightly behind") · MCL down, sonar/SEA mix, Transport sale · 27-May-26 FY26 TU · G RAISE ("ahead") · C&amp;I/EM Solutions. Five turns; Rank 1 carries LED at two.</p>
-<p><b>WATCH (unscored, Drift rows):</b> S&amp;E closing order book £m — RNS-printed at every results doc (£202.4→245.6→410.7→406.8→414.0→400.9→389.3m); proposed for promotion to a scored SNAPSHOT rank at the next build (would carry the −6% FY26 fall as a 🔴). Also net funds, statutory PBT, adjusted EPS.</p>
-<p><b>Bands:</b> H-grain ±2.0pp on Δrate and on rate metrics; snapshot cover scored on direction of the pp move; ratio scored on direction (±0.05x noise floor). Absolute bands: revenue £30m; ratio 0.2x; margins 1.0pp. Rejected in favour: statutory PBT (lags), adjusted EPS (never leads; tax-driven FY25 beat), net funds (working-capital timing MISLED at Dec-24). No qualitative ladder. FY-end 30 April, unchanged across the record.</p>
+<p><b>Turn inventory (calibration set):</b> 23-May-24 FY24 TU · G RAISE ("slightly ahead") · strong H2, RN order · 24-Sep-24 AGM · G RAISE ("a little ahead") · S&amp;E order book · 29-May-25 FY25 TU · G CUT ("in line" from "a little ahead") · S&amp;E flat, Chess costs, MCL normalising · 25-Sep-25 AGM · G CUT, H1-specific ("slightly behind") · MCL down, mix, Transport sale · 27-May-26 FY26 TU · G RAISE ("ahead") · C&amp;I/EM Solutions · <b>09-Dec-26 H1 R · G CUT + first statutory loss · £7.3m legacy SEA contract costs, £18.5m goodwill write-off</b>. Six turns; Rank 1 carries LED at three, Rank 3 at two.</p>
+<p><b>WATCH (unscored, Drift rows):</b> S&amp;E closing order book £m — RNS-printed at every results doc (£202.4→245.6→410.7→406.8→414.0→400.9→389.3→484.7m); proposed for promotion to a scored SNAPSHOT rank at the next build, alongside cover's demotion. Also net funds, statutory PBT, adjusted EPS, and (new) divisional order intake, first printed at Dec-26.</p>
+<p><b>Bands:</b> H-grain ±2.0pp on Δrate and on rate metrics; snapshot cover scored on the direction of the pp move; ratio scored on direction (0.05x noise floor). Absolute bands: revenue £30m; ratio 0.2x; margins 1.0pp. Rejected in favour: statutory PBT (lags), adjusted EPS (never leads), net funds (working-capital timing MISLED at Dec-24). No qualitative ladder. FY-end 30 April, unchanged across the record.</p>
 </div></details>
-
-<!-- §2 -->
 <h2>§2 · Unified Forward Grid</h2>
-<div class="sub">5 ranks = 5 grid blocks · 8 period columns (H1 / FY at reduced grain, FY23–FY26; ᶜ = comparator sourced from a later RNS) · Buy/Sell is now the Sep-26 AGM, which carries no grid column at H1/FY grain — the rightmost column is the last scored print</div>
+<div class="sub">5 ranks = 5 grid blocks · 9 period columns (H1 / FY at reduced grain, FY23–H1 FY27; ᶜ = comparator sourced from a later RNS) · ⭐ marks the Buy/Sell column</div>
 <div class="gridwrap">
 <table class="grid" id="grid">
-<colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup>
-<tr class="yband"><th></th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="2">FY26</th></tr>
-<tr><th class="lab"></th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead bs-col" data-p="FY">FY R · Jul-26</th></tr>
+<colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup>
+<tr class="yband"><th></th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="2">FY26</th><th>FY27</th></tr>
+<tr><th class="lab"></th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="FY">FY</th><th class="phead bs-col" data-p="H1">⭐ H1 R · Dec-26</th></tr>
 
-<tr class="secbar"><td colspan="9">Rank 1 — Order intake / revenue ratio x <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td></tr>
+<tr class="secbar"><td colspan="10">Rank 1 — Order intake / revenue ratio x <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td></tr>
 <tr class="vrow"><td class="lab">x · vs same period last year</td>
 <td><span class="val">1.1ᶜ</span><span class="delta">—</span></td>
 <td><span class="val">1.2</span><span class="delta">🔴↘</span></td>
@@ -337,10 +336,11 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <td><span class="val">1.2</span><span class="delta">🔴↘</span></td>
 <td><span class="val">1.1</span><span class="delta">🔴↘</span></td>
 <td><span class="val">0.9</span><span class="delta">🔴↘</span></td>
-<td class="bs-col"><span class="val">1.03</span><span class="delta">🟡→</span></td></tr>
+<td><span class="val">1.03</span><span class="delta">🟡→</span></td>
+<td class="bs-col"><span class="val">1.4</span><span class="delta">🟢↗</span></td></tr>
 
-<tr class="secbar"><td colspan="9">Rank 2 — Order book revenue cover % <span class="nat">· arrow = up or down since the last print</span></td></tr>
-<tr class="strip"><td class="lab">Position at</td><td>Oct-22</td><td>Apr-23</td><td>Oct-23</td><td>Apr-24</td><td>Oct-24</td><td>Apr-25</td><td>Oct-25</td><td>Apr-26</td></tr>
+<tr class="secbar"><td colspan="10">Rank 2 — Order book revenue cover % <span class="nat">· arrow = up or down since the last print</span></td></tr>
+<tr class="strip"><td class="lab">Position at</td><td>Oct-22</td><td>Apr-23</td><td>Oct-23</td><td>Apr-24</td><td>Oct-24</td><td>Apr-25</td><td>Oct-25</td><td>Apr-26</td><td>Oct-26</td></tr>
 <tr class="vrow"><td class="lab">% · Δ vs prior print</td>
 <td><span class="val">—</span><span class="delta">outside cadence</span></td>
 <td><span class="val">80</span><span class="delta">—</span></td>
@@ -349,10 +349,11 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <td><span class="val">99</span><span class="delta">+9pp 🟢↗</span></td>
 <td><span class="val">79</span><span class="delta">−20pp 🔴↘</span></td>
 <td><span class="val">94</span><span class="delta">+15pp 🟢↗</span></td>
-<td class="bs-col"><span class="val">83</span><span class="delta">−11pp 🔴↘</span></td></tr>
+<td><span class="val">83</span><span class="delta">−11pp 🔴↘</span></td>
+<td class="bs-col"><span class="val">93</span><span class="delta">+10pp 🟢↗</span></td></tr>
 
-<tr class="secbar"><td colspan="9">Rank 3 — Sensors &amp; Effectors net margin % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td></tr>
+<tr class="secbar"><td colspan="10">Rank 3 — Sensors &amp; Effectors net margin % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td></tr>
 <tr class="vrow"><td class="lab">% · margin</td>
 <td><span class="val">5.6ᶜ</span><span class="delta">—</span></td>
 <td><span class="val">9.7</span><span class="delta">🟡→</span></td>
@@ -361,10 +362,11 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <td><span class="val">8.4</span><span class="delta">🟢↗</span></td>
 <td><span class="val">8.7ʳ</span><span class="delta">🔴↘</span></td>
 <td><span class="val">4.8</span><span class="delta">🔴↘</span></td>
-<td class="bs-col"><span class="val">7.1</span><span class="delta">🟡→</span></td></tr>
+<td><span class="val">7.1</span><span class="delta">🟡→</span></td>
+<td class="bs-col"><span class="val"><span class="neg">(7.7)</span></span><span class="delta neg">🔴↘</span></td></tr>
 
-<tr class="secbar"><td colspan="9">Rank 4 — Revenue £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td></tr>
+<tr class="secbar"><td colspan="10">Rank 4 — Revenue £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td></tr>
 <tr class="vrow"><td class="lab">£m · vs same period last year</td>
 <td><span class="val">77.5ᶜ</span><span class="delta">—</span></td>
 <td><span class="val">182.7 (32.6%)</span><span class="delta">—</span></td>
@@ -373,72 +375,74 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <td><span class="val">118.2 (25.3%)</span><span class="delta">🟢↗</span></td>
 <td><span class="val">270.0 (33.3%)</span><span class="delta">🟢↗</span></td>
 <td><span class="val">128.8 (9.0%)</span><span class="delta">🔴↘</span></td>
-<td class="bs-col"><span class="val">306.4 (13.5%)</span><span class="delta">🔴↘</span></td></tr>
+<td><span class="val">306.4 (13.5%)</span><span class="delta">🔴↘</span></td>
+<td class="bs-col"><span class="val">136.9 (6.3%)</span><span class="delta">🔴↘</span></td></tr>
 
-<tr class="secbar"><td colspan="9">Rank 5 — Group adjusted operating margin % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
-<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td></tr>
+<tr class="secbar"><td colspan="10">Rank 5 — Group adjusted operating margin % <span class="nat">· arrow = up or down versus the same period last year, band 2 points</span></td></tr>
+<tr class="strip"><td class="lab">Period</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td><td>FY</td><td>H1</td></tr>
 <tr class="vrow"><td class="lab">% · margin</td>
 <td><span class="val">6.5ᶜ</span><span class="delta">—</span></td>
-<td><span class="val">10.5</span><span class="delta">🟡→</span></td>
+<td><span class="val">10.5</span><span class="delta">—</span></td>
 <td><span class="val">6.4</span><span class="delta">🟡→</span></td>
 <td><span class="val">10.4</span><span class="delta">🟡→</span></td>
 <td><span class="val">8.5ʳ</span><span class="delta">🟢↗</span></td>
 <td><span class="val">10.2</span><span class="delta">🟡→</span></td>
 <td><span class="val">7.5</span><span class="delta">🟡→</span></td>
-<td class="bs-col"><span class="val">11.8</span><span class="delta">🟡→</span></td></tr>
+<td><span class="val">11.8</span><span class="delta">🟡→</span></td>
+<td class="bs-col"><span class="val">4.1</span><span class="delta neg">🔴↘</span></td></tr>
 </table>
 </div>
 
 <details class="top"><summary>§2 workings — card strip · notes, ranks 1–5 · turn methodology &amp; restatement basis</summary><div>
  <details class="subd"><summary>🔲 Card strip — wall preview &amp; index entry</summary><div>
   <div class="stripview">
-   R1 <span class="cd">-</span><span class="cd">-</span><span class="cr">r</span><span class="cg">g</span><span class="cg">g</span><span class="cr">r</span><span class="cr">r</span><span class="cr">r</span><span class="ca" style="outline:2px solid #111">a</span><br>
-   R2 <span class="cd">-</span><span class="cd">-</span><span class="cd">-</span><span class="cg">g</span><span class="cr">r</span><span class="cg">g</span><span class="cr">r</span><span class="cg">g</span><span class="cr" style="outline:2px solid #111">r</span><br>
-   R3 <span class="cd">-</span><span class="cd">-</span><span class="ca">a</span><span class="ca">a</span><span class="ca">a</span><span class="cg">g</span><span class="cr">r</span><span class="cr">r</span><span class="ca" style="outline:2px solid #111">a</span><br>
-   R4 <span class="cd">-</span><span class="cd">-</span><span class="cd">-</span><span class="cd">-</span><span class="cr">r</span><span class="cg">g</span><span class="cg">g</span><span class="cr">r</span><span class="cr" style="outline:2px solid #111">r</span><br>
-   R5 <span class="cd">-</span><span class="cd">-</span><span class="ca">a</span><span class="ca">a</span><span class="ca">a</span><span class="cg">g</span><span class="ca">a</span><span class="ca">a</span><span class="ca" style="outline:2px solid #111">a</span>
+   R1 <span class="cd">-</span><span class="cr">r</span><span class="cg">g</span><span class="cg">g</span><span class="cr">r</span><span class="cr">r</span><span class="cr">r</span><span class="ca">a</span><span class="cg" style="outline:2px solid #111">g</span><br>
+   R2 <span class="cd">-</span><span class="cd">-</span><span class="cg">g</span><span class="cr">r</span><span class="cg">g</span><span class="cr">r</span><span class="cg">g</span><span class="cr">r</span><span class="cg" style="outline:2px solid #111">g</span><br>
+   R3 <span class="cd">-</span><span class="ca">a</span><span class="ca">a</span><span class="ca">a</span><span class="cg">g</span><span class="cr">r</span><span class="cr">r</span><span class="ca">a</span><span class="cr" style="outline:2px solid #111">r</span><br>
+   R4 <span class="cd">-</span><span class="cd">-</span><span class="cd">-</span><span class="cr">r</span><span class="cg">g</span><span class="cg">g</span><span class="cr">r</span><span class="cr">r</span><span class="cr" style="outline:2px solid #111">r</span><br>
+   R5 <span class="cd">-</span><span class="cd">-</span><span class="ca">a</span><span class="ca">a</span><span class="cg">g</span><span class="ca">a</span><span class="ca">a</span><span class="ca">a</span><span class="cr" style="outline:2px solid #111">r</span>
   </div>
-  <p class="small">Nine cells, right-anchored on ⭐ FY26; the record has 8 scored columns so cell 1 pads blank. Periods run H1 23 … FY 26 at reduced grain (H1/FY), so "FY" here is a scored in-grid cell, not an aggregate row.</p>
+  <p class="small">Nine cells, right-anchored on ⭐ H1 FY27; the grid now has exactly nine scored columns so no pad remains. Housekeeping: the previous entry's R5 string carried a one-cell transcription slip ("--aaagaaa" where its own grid read "---aagaaa"); the re-anchored strip above is transcribed cell-by-cell from the grid.</p>
   <pre class="json" id="jsonview"></pre>
  </div></details>
  <details class="subd"><summary>Notes — Ranks 1–5</summary><div>
-  <p><b>Rank 1.</b> FY23 fell vs FY22's 1.35x (186.4/137.8) even as intake hit a record. FY24's 1.9x carried the £135m Royal Navy order — decomposition flag at entry; the FY25 fall is its roll-off (bounded, exhausted); non-recovery even to 1.2x is the new information. 0.9x at H1 FY26 is company-printed. FY26 1.03x (RNS: 103% vs 105%) is flat inside the 0.05x floor — and C&amp;I-only: C&amp;I 1.17x (1.09x), S&amp;E 0.87x (1.02x), both RNS-printed. The Saab €140.7m award (14-Aug-26) will enter H1 FY27 intake as a single large contract: size noted now so its roll-off can be netted.</p>
-  <p><b>Rank 2.</b> Snapshot, so each print compares with the last print, whatever its type; TU/AGM prints (84 · 93 · 90 · 90 · ~80 · ~90 · ~80 · 88-at-print) sit between grid columns and live in Drift. FY25's base newly excluded the ~£80m EM Solutions acquired book (basis change flagged). FY23 TU printed 84%.</p>
-  <p><b>Rank 3.</b> FY26 exact 10.5/147.5; ʳ FY25 8.7% company-printed, restated to 8.6% at the FY26 TU post-Transport reclass. H2† FY26 = (10.5−3.2)/(147.5−66.6) = 9.0% — pure RNS derivation, watch flag until printed; recovering near FY25. The segment's order book, not its margin, is the unresolved signal: £414.0m→£389.3m, first year-end decline in the printed series.</p>
-  <p><b>Rank 4.</b> FY26 −19.9pp fires by band; annotation: FY25's +33.3% carried three months of EM Solutions, FY26 laps a full year — partly M&amp;A phasing, partly the pre-flagged MCL normalisation; annotated, never suppressed. H2† FY26 +17.0% vs H2† FY25 +40.3% (−23.3pp), same direction at derived grain.</p>
-  <p><b>Rank 5.</b> ʳ H1 FY25 margin printed 8.5%; the H1 FY26 RNS restates the comparator to 8.6%. FY26 +1.6pp is inside the ±2.0pp band despite "improved" language — the band governs.</p>
+  <p><b>Rank 1.</b> H1 FY27's 1.4x is company-printed and fires 🟢↗ by rule — with the entry-sized decomposition flag: the €140.7m ORKA order (~£122m at ~0.87 €/£, rate not printed) is ~64% of the period's £189.5m intake. Ex-ORKA ≈ £67m against £136.9m revenue ≈ <b>0.5x</b>; S&amp;E ex-ORKA ≈ 0.55x and C&amp;I (intake £35.5m†, derived 189.5 − 154.0) ≈ <b>0.45x</b> — the underlying refill is sub-parity in both divisions. The FY24 precedent (1.9x on the £135m RN order, rolled off into the May-25 CUT) is the shape to watch.</p>
+  <p><b>Rank 2.</b> Snapshot, each print vs the last print; TU/AGM prints sit between grid columns and live in Drift. 93% covers the company's own revised c.£325m, not the pre-cut consensus. MISLED at the Dec-26 turn — see ledger.</p>
+  <p><b>Rank 3.</b> H1 FY27 exact: £(4,535)k / £58,579k = (7.7)%, −12.5pp. Ex the £7.3m one-off: +£2.8m, 4.8% — exactly flat on last year, which is itself the annotation: even clean, S&amp;E is not recovering. ELAC "very good, low-teens margin"; Chess delays resolved; the compression is SEA. ʳ FY25 8.7% company-printed, restated 8.6% at the FY26 TU (Transport reclass).</p>
+  <p><b>Rank 4.</b> +6.3% vs +9.0%: Δrate −2.7pp fires by band — the third consecutive H1 deceleration (+25.3 → +9.0 → +6.3), satisfying the decelerating-2+-periods clause at H1 grain.</p>
+  <p><b>Rank 5.</b> 4.1% vs 7.5% = −3.4pp 🔴↘. Ex the £7.3m one-off: 9.5%, +2.0pp — at the band edge; the clean half was fine, the booked half was not, and the grid scores what was booked. Annotated, never suppressed. ʳ H1 FY25 8.5% restated to 8.6% by the H1 FY26 RNS.</p>
  </div></details>
  <details class="subd"><summary>Turn methodology &amp; restatement basis</summary><div>
-  <p>Comparison basis per rank: R1 FLOW ratio — YEAR-ON-YEAR (H1-vs-H1, FY-vs-FY), scored on direction of the x move (0.05x noise floor). R2 SNAPSHOT — SEQUENTIAL Δ in pp versus the prior print. R3, R5 RATE METRIC — the pp move YEAR-ON-YEAR against ±2.0pp. R4 FLOW — YEAR-ON-YEAR growth shown; Δrate (change in that growth vs the like period a year earlier) banded ±2.0pp is the score; the SEQUENTIAL comparison is computed and retained here, never displayed. All five render under B.2a (operator-confirmed REDUCED-GRAIN: Cohort prints no H2 sub-period; H2† = FY − H1 is derived and used only as a watch flag in §2.0). Units: R1 x · R2 % · R3 % · R4 £m · R5 %. Zero-crossing guard: not fired (no negative bases). Absolute bands as stated in §1. No ladder rank.</p>
-  <p>Restatements: H1 FY25 group margin 8.5%→8.6%ʳ (H1 FY26 RNS); FY25 S&amp;E margin 8.7%→8.6%ʳ and S&amp;E revenue £145.1m→£147.1m at the FY26 TU (Transport reclass); H1 FY25 IAS 32 gross-up of overdraft presentation (net-funds measure unaffected). Later audited governs "c.": FY23 TU c.£218m/84% → Final £220.9m/80% (FY23 cover restated by the company on consensus revision); FY24 TU c.£387m → £392.1m; FY25 TU c.£285m → £284.7m; FY26 TU £303m/c.£36m/+£2.9m → £306.4m/£36.3m/+£2.2m. ᶜ cells (H1 FY23) are transcribed from H1 FY24 comparators. Buy/Sell column: FY26 Final, all figures verified against primary statements and the segment note.</p>
-  <p>Retained SEQUENTIAL comparisons (not displayed): revenue H2†FY26 £177.6m vs H1 £128.8m (+38%, seasonal); adj op H2† £26.6m vs £9.7m; statutory PBT H2† £25.519m vs £7.081m.</p>
+  <p>Comparison basis per rank: R1 FLOW ratio — YEAR-ON-YEAR (H1-vs-H1, FY-vs-FY), scored on direction (0.05x noise floor). R2 SNAPSHOT — SEQUENTIAL Δ in pp vs the prior print. R3, R5 RATE METRIC — the pp move YEAR-ON-YEAR against ±2.0pp. R4 FLOW — YEAR-ON-YEAR growth shown; Δrate banded ±2.0pp is the score; SEQUENTIAL retained here, never displayed. All five render under B.2a (operator-confirmed REDUCED-GRAIN: Cohort prints no H2 sub-period; H2† = FY − H1 is derived, watch-flag only, used in §2.0). Units: R1 x · R2 % · R3 % · R4 £m · R5 %. Zero-crossing guard: not fired — R3's negative H1 FY27 value is a rate metric scored on the pp move, not a percentage-of-base. No ladder rank.</p>
+  <p>Restatements and basis: 31-Oct-25 and 30-Apr-26 balance sheets restated in this RNS (gross tax assets/liabilities now offset; net funds and every scored metric unaffected) · H1 FY25 group margin 8.5%→8.6%ʳ (H1 FY26 RNS) · FY25 S&amp;E margin 8.7%→8.6%ʳ and S&amp;E revenue £145.1m→£147.1m at the FY26 TU (Transport reclass) · H1 FY25 IAS 32 overdraft gross-up (net funds unaffected). Later audited governs "c.": FY23 TU c.£218m/84% → £220.9m/80%; FY24 TU c.£387m → £392.1m; FY25 TU c.£285m → £284.7m; FY26 TU £303m/c.£36m/+£2.9m → £306.4m/£36.3m/+£2.2m. ᶜ cells (H1 FY23) transcribed from H1 FY24 comparators. ⭐ Buy/Sell column: every figure verified against this RNS's income statement, segment note, EPS note and net-funds reconciliation (revenue 136,931 · AOP 5,664 · C&amp;I 78,389/15,799 · S&amp;E 58,579/(4,535) · central (5,600) · PBT (17,668) · adj EPS 10.34 · net debt (8,460)).</p>
+  <p>Retained SEQUENTIAL comparisons (not displayed): H1 FY27 revenue vs H2† FY26 £177.6m (−23%, seasonal); adjusted operating profit vs H2† £26.6m; statutory PBT vs H2† £25.5m.</p>
  </div></details>
 </div></details>
-
-<!-- §2.0 -->
-<h2>§2.0 · Most-recent-RNS read — ⭐ AGM (24 Sep 2026)</h2>
+<h2>§2.0 · Most-recent-RNS read — ⭐ H1 FY27 R (09 Dec 2026)</h2>
 <div class="s20">
  <div class="bridge">
-  <div class="dark"><span class="em">🍺</span><span class="ti">IDIOT'S GUIDE TO THE ADJUSTED OPERATING PROFIT BRIDGE — why profit went up (£27.5m → £36.3m)</span><span style="float:right;font-size:12px;opacity:.8">⭐ AGM · Sep-26 · bridge carried from FY R — AGM prints no profit</span></div>
-  <div class="brow tg"><div class="drv">📡 The dish that ate the year</div><div class="con" style="color:var(--green)">+£11.3m</div><div>Communications &amp; Intelligence went from £21.1m to £32.4m. Most of it is EM Solutions — the Australian satellite-terminal maker bought in Jan-25 — being inside for twelve months instead of three, plus MASS breaking £50m of sales at a 20% margin. This one row is bigger than the whole rise.</div></div>
-  <div class="brow tr"><div class="drv">🐟 Sonar sold at cost price</div><div class="con" style="color:var(--red)">−£2.2m</div><div>Sensors &amp; Effectors slipped from £12.7m to £10.5m on flat sales. ELAC is still booking the Italian submarine sonar at a "we'll take the profit when it's proven" margin, SEA sold its higher-margin Transport bit, and Chess made a small profit but not the one it was asked for.</div></div>
-  <div class="brow ta"><div class="drv">🏢 Head office, a whisker dearer</div><div class="con" style="color:var(--amber)">−£0.3m</div><div>Central costs edged up from £6.3m to £6.6m (the new Group Chief Operating Officer arrives in this line). Rounding-sized.</div></div>
-  <div class="bcap"><b>So in one sentence:</b> a satellite-dish business bought last year did nearly all the lifting, and the sonar half handed a slice of it back. <b>Profit falls when:</b> the C&amp;I surge normalises (MCL already has), or the Italian sonar stays booked at cost for another year while Chess misses again; <b>it goes back up when:</b> the first Italian boat is delivered by end-2026 and ELAC starts booking real margin, and Chess's H2 turnaround shows up.</div>
+  <div class="dark"><span class="em">🍺</span><span class="ti">IDIOT'S GUIDE TO THE ADJUSTED OPERATING PROFIT BRIDGE — why profit went down (£9.7m → £5.7m)</span><span class="bsr">⭐ H1 R · Dec-26</span></div>
+  <div class="brow tg"><div class="drv">📡 Satellite dishes on a hot streak</div><div class="con" style="color:var(--green)">+£5.4m</div><div>Communications &amp; Intelligence went from £10.4m to £15.8m. EM Solutions' Australian naval satcom terminals and MASS's electronic-warfare data work both delivered big — a fifth of every sales pound in this half came back as profit.</div></div>
+  <div class="brow trr"><div class="drv">⚓ Eight old sonar refits, priced in 2021 money</div><div class="con" style="color:var(--red)">−£7.3m</div><div>SEA agreed fixed prices in 2021–22 to refresh ageing Royal Navy sonar kit. Fresh engineering reviews found finishing those jobs costs £7.3m more than was priced, and the whole overrun lands at once. The last of the eight runs out in mid-2028.</div></div>
+  <div class="brow ta"><div class="drv">🐠 The rest of the sensors shop, treading water</div><div class="con" style="color:var(--amber)">−£0.4m</div><div>ELAC's submarine sonar earned a low-teens margin and Chess got past its parts delays — but set SEA's hit aside and the division still only matched last year.</div></div>
+  <div class="brow trr"><div class="drv">🏛 Head office, pricier</div><div class="con" style="color:var(--red)">−£1.6m</div><div>Central costs rose from £4.0m to £5.6m, over £1m of it a bigger share-award bill as the team and the plans grow.</div></div>
+  <div class="bcap"><b>So in one sentence:</b> the radio-and-satellite half earned £5m more, and one subsidiary's decade-old fixed-price sonar refits swallowed all of it and then some. <b>Profit goes back up when:</b> the eight SEA contracts burn off (last one gone by autumn 2028), Chess and EID deliver the heavy second half they're loaded for, and new orders beyond the Polish submarine win start covering what's being shipped.</div>
  </div>
- <div class="bar">
+ <div class="cbar">
   <div class="in">
-   <div class="dark" style="margin:-13px -16px 0;"><span class="em">🌡️</span><span class="ti">CURRENT STATE — the read right now</span><span style="float:right;font-size:12px;opacity:.8">⭐ AGM · Sep-26</span></div>
-   <div class="lead">🟡 STABLE—WATCH — guide held, refill unproven</div>
+   <div class="dark" style="margin:-13px -16px 0;"><span class="em">🌡️</span><span class="ti">CURRENT STATE — the read right now</span><span class="bsr">⭐ H1 R · Dec-26</span></div>
+   <div class="lead">🔴 TURNING DOWN — guide cut, leads vindicated</div>
    <ul>
-    <li>Latest: AGM 24-Sep-26, trading "consistent with the Board's expectations"; FY27 growth outlook "unchanged".</li>
-    <li>No first-half warning — Sep-25 said "slightly behind"; this year says nothing of the kind.</li>
-    <li>Order book ~£700m, up ~£81m since April — a record, mostly the €140.7m Saab sonar order.</li>
-    <li>Cover "nearly 90%" of FY27 consensus revenue, versus 88% in mid-July: Saab adds little to FY27.</li>
-    <li>Language 🟢🟢 → ⚪ on the AGM's usual own-expectations anchor; one fall, nothing fires.</li>
-    <li>Guide RAISE of May-26 still the only live condition: 1/3, no alert.</li>
-    <li>⚠️ Ex-Saab intake appears below revenue (illustrative ~0.6–0.7x); December prints the real number.</li>
-    <li>⚠️ Net-funds guide dropped; S&amp;E and Chess not mentioned — Chess recovery still promised "mostly second half".</li>
-    <li>⚠️ Second-half weighting reaffirmed "as in previous years" — habit, but the year's delivery again sits late.</li>
+    <li>Latest period: revenue £136.9m (+6.3%); adjusted operating profit £5.7m (−41.5%); statutory loss before tax £(17.7)m.</li>
+    <li>Guide: FY27 "revised" to c.£38m / £325m / 60p EPS — 11% below the 67.3p pre-announcement consensus.</li>
+    <li>Fired: G CUT, unflagged — the Sep-26 AGM said "consistent with the Board's expectations" ten weeks earlier.</li>
+    <li>Fired: Text 🟢🟢 → 🔴🔴🔴 on "disappointing cost increase… underperforming projects at SEA".</li>
+    <li>£18.5m SEA goodwill written off; eight 2021–22 fixed-price MOD sonar contracts, margin tail to H1 FY29.</li>
+    <li>Intake 1.4x headline; ~0.5x in both divisions once ORKA is stripped — C&amp;I book fell £43m.</li>
+    <li>Cash the bright spot: operations +£10.9m vs −£27.9m; net debt £8.5m vs £32.5m a year ago.</li>
+    <li>⚠️ c.£38m needs ~£32m of H2 profit — the most back-loaded year in the record.</li>
+    <li>⚠️ Causes of the SEA overruns still "under review… at SEA or elsewhere in the Group" — not yet closed.</li>
+    <li>⚠️ Second S&amp;E execution failure in three years (Chess 2024–25, SEA 2026).</li>
    </ul>
   </div>
  </div>
@@ -446,39 +450,32 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 
 <details class="top"><summary>§2.0 workings — the four checks · notes · balance-sheet sweep · Trend Watch workings · trigger detail &amp; audit record</summary><div>
  <details class="subd"><summary>The four checks — workings behind the read</summary><div>
-  <p><b>⭐ AGM 24-Sep-26.</b> <b>1 · Sequential (vs FY R Jul-26):</b> order book ~£700m vs £618.8m (+~£81m); cover "nearly 90%" vs 88% at mid-July; no profit or revenue figures. <b>2 · Same-type vs last year (Sep-25 AGM):</b> "first half… slightly behind" (G CUT) → "consistent with the Board's expectations", no H1 line — better. <b>3 · Sub-period:</b> none printed; "weighting to the second half as in previous years" is seasonal habit. <b>4 · Guide vs prior guide:</b> "outlook for growth in FY2027 remains unchanged" — flat. Illustrative, unscored: ~£120m Saab (no FX rate printed) against a ~£81m book rise implies other intake of ~£60–80m against ~£100–120m of revenue (unprinted, usual H1 phasing) — roughly 0.6–0.7x ex-Saab. Drawer spot-check: Sep-25 AGM verified. Text re-read: 3 documents re-opened (Sep-23, Sep-24, Sep-25 AGMs) — AGMs have never used a market-expectations anchor, so "Board's expectations" is habit, not a switch.</p>
-  <p><b>Prior read — FY26 Final (15-Jul-26), retained:</b></p>
-  <p><b>1 · Sequential (FY26 vs FY25):</b> revenue +13.5%, adj op +32%, statutory PBT +27.2% (£32.6m vs £25.628m), margin 11.8% vs 10.2%; ratio 1.03x vs 1.1x. Segment split: C&amp;I 1.17x/20.4% both up; S&amp;E 0.87x/7.1%/book −6% all down.</p>
-  <p><b>2 · Same-type vs last year (vs FY25 Final 16-Jul-25):</b> FY25 "in line with market expectations" after a May-25 CUT; FY26 "ahead of consensus market expectations" — genuine improvement, soft comparator.</p>
-  <p><b>3 · Derivable sub-period (H2† FY26):</b> revenue £177.6m (+17.0% vs H2† FY25 £151.8m, which was +40.3%); adj op £26.6m; statutory PBT £25.519m; net funds £(32.5)m→+£2.2m. H1 red fires, H2 green — divergence flag, watch until printed. S&amp;E H2† margin 9.0% (7.3/80.9).</p>
-  <p><b>4 · Guidance vs prior guide:</b> RAISE fired at the TU; the Final's "double-digit earnings growth in each of 2026/27 and the subsequent two years" is firmer than FY25's "potential for c.10% earnings growth in the following two financial years" — reiteration in direction, fires nothing. New £120m 3-year cashflow guide and "low-teens FY27 → mid-teens by end of decade" margin path (verified absent from FY25 Final and FY26 TU).</p>
+  <p><b>⭐ H1 FY27 R, 09-Dec-26.</b> <b>1 · Sequential (vs FY26 and vs H1 FY26):</b> revenue +6.3% YoY (136,931 vs 128,816); adjusted operating profit −41.5% (5,664 vs 9,680); margin 4.1% vs 7.5%; statutory PBT £(17.668)m vs £7.081m; adj EPS 10.34p vs 16.16p; net funds +£2.2m → net debt £(8.5)m (reconciliation: FX −0.4, cash flow −10.3). <b>2 · Same-type vs last year (H1 FY26, 10-Dec-25):</b> that print was "slightly short, as expected… outlook unchanged" (⚪, pre-flagged); this one is an unflagged cut — worse in kind. <b>3 · Sub-period / segments:</b> C&amp;I 78.4/15.8/20.2% all records; C&amp;I book 229.5→186.6, derived intake £35.5m† = 0.45x. S&amp;E 58.6/(4.5)/(7.7)%; ex-one-off +2.8/4.8% flat; S&amp;E book 389.3→484.7 (ORKA); S&amp;E intake 154.0, ex-ORKA ≈ 0.55x. Central (5.6) vs (4.0). <b>4 · Guide vs prior guide:</b> "revised expectation… c.£38m / £325m / 60p / closing net funds" against "double-digit earnings growth in each of 2026/27 and the subsequent two years" (FY26 Final) and the AGM's "unchanged". Sized vs pre-announcement consensus (block 09-Dec 07:06): EPS −10.8% (60 vs 67.3), AOP ~−6–8%, revenue in line (325 vs 326.7). FY28/29 "unchanged"; mid-teens-by-2030 held; 3-year cash line now "£140m operating cash projection" vs Jul-26's "£120m before capex and dividends" — basis differs, not scored. Net-funds guide restored after the AGM dropped it.</p>
+  <p><b>Prior read — FY26 Final (15-Jul-26), retained:</b> sequential beat (+13.5%/+32%), G RAISE confirmed, C&amp;I-driven; H2† backward-loading and S&amp;E book −6% flagged; full workings in the chat record and the superseded build.</p>
  </div></details>
  <details class="subd"><summary>Notes — §2.0</summary><div>
-  <p>Same-day brokers (yardstick only): Equity Development FV 1,930p→2,150p (FY27E £327.4m / £41.6m / 66.9p); Zeus BUY 1,500p→1,600p (FY27E £325.0m / £41.3m / 65.6p dil.). Neither flags the S&amp;E book decline despite tabulating it ("Source: Company data"). Open item: the ShareScope weekly consensus cited in an earlier build is not in the project files — unverified, not used.</p>
+  <p>Decomposition clocks: ORKA sized at entry (~£122m, Aug-26) so H1 FY27's 1.4x and the S&amp;E book jump are netted; the SEA legacy-contract explanation is on first use — a second half leaning on it exhausts the discount. Boilerplate drift noted: the Notes-to-Editors country list dropped Italy and Canada this print. Same-day consensus (block 09-Dec, pre-announcement): FY27 67.3p / £326.7m / PBT £40.2m; FY28 76.4p — the FY28 number is now the one the "unchanged" claim must defend.</p>
  </div></details>
  <details class="subd"><summary>Balance-sheet sweep</summary><div>
-  <p>Tier 1: none — net funds +£2.2m (FY25 +£5.3m; H1 FY26 £(32.5)m, guided and reversed); operating cash flow positive (H2 inflow £43.7m). Facility renewed 29-Apr-26: £125m RCF + c.£25m term loans, £50m accordion, to Apr-2031, seven banks; covenants passed, expected to pass "out to 31 July 2027 and beyond". Going concern: boilerplate. Tier 2: none — dividend +10% (17.90p), share count stable (45.8m vs 45.5m). Solvency grep hits: covenant (benign), material uncertainty (auditor boilerplate negation). Wedge: adjusted £36.3m vs IFRS operating profit — gap is amortisation/FX/exceptionals only, stable; no recurring add-back inflation. Green shoots: net debt→net cash at year end; facility extended.</p>
+  <p>Tier 1: none. Net funds → net debt at the half is the guided seasonal working-capital build (inventories +£15.5m ahead of H2 deliveries), smaller than last year's £(32.5)m, with "closing net funds" guided; covenants printed for the first time at H1 grain — debt cover 0.25x vs 2.5x limit, interest cover 17.26x vs 4x floor. Operating cash <b>inflow</b> £10.9m (LY: −£27.9m). Tier 2: none — dividend +10% (6.40p), facility £125m RCF + c.£50m term loans + £50m accordion to Apr-2031, share count 46.2m weighted (EBT bought £3.0m, not creep). Going concern: boilerplate, downside modelling to 30-Apr-28 passed; EY review clean. <b>Wedge:</b> adjusted +£5.7m vs statutory operating loss £(15.8)m — the widest in the record; £18.5m goodwill impairment (non-cash, SEA value-in-use below carrying) + £3.7m amortisation − £1.0m RDEC credit − £0.2m FX marks. One-off in form; the impairment itself prices SEA's future cash flows lower — verdict bullet. Also noted: RDEC credits (£1.0m) newly inside the adjusted-exclusions list — a definition addition, flagged for the FY27 wedge check.</p>
  </div></details>
  <details class="subd"><summary>Trend Watch workings</summary><div>
-  <p>Buy/Sell document is the Sep-26 AGM: numbers-light (no period actuals), so the last quantified reading — GROWTH mode, at FY R 15-Jul-26 — is carried forward, labelled. FY1 forecast re-fetched from database.json: _meta.savedAt 23-Sep-26 (1 day before the RNS → current, pre-announcement consensus). Sign: delivered − required.</p>
-  <table class="std"><tr><th>Metric</th><th>Basis</th><th>H1 YoY</th><th>H2† YoY (latest, at FY R)</th><th>FY26 actual</th><th>FY1 fc (Sep-26)</th><th>Required growth</th><th>Gap</th><th>Sources</th><th>Ranked?</th></tr>
-  <tr><td>REVENUE</td><td>Reported</td><td>+9.0%</td><td>+17.0% (177.6 vs 151.8)</td><td>306.4</td><td>326.0</td><td>+6.4%</td><td><b style="color:var(--green)">+10.6pp</b> green</td><td>RNS income statements; H2† derived</td><td>Y — ties to §2 R4</td></tr>
-  <tr><td>EBITDA</td><td>—</td><td colspan="5">n/a — company never prints EBITDA (block fc 50.6 not used)</td><td>n/a</td><td>—</td><td>N</td></tr>
-  <tr><td>PBT</td><td>Statutory</td><td>−16.8%</td><td>+49.0% (25.519 vs 17.122)</td><td>32.6</td><td>40.3</td><td>+23.6%</td><td><b style="color:var(--green)">+25.4pp</b> green</td><td>RNS income statements; H2† derived</td><td>N — own audit trail; block fc may be adjusted-basis, sign unaffected</td></tr></table>
-  <p>C.3 rows: revenue → growth 10pp row (LEN 50, ROT −90); PBT → growth 25pp row (LEN 62, ROT −90). Consensus moved up since August: FY27 revenue £325.0m → £326.0m, EPS 66.8p → 67.2p.</p>
+  <p>Mode SHARE (H1 document). Datablock fetched from database.json in the code container: top-level keys _meta first, uploadZone present; _meta.savedAt <b>2026-12-09T07:06Z</b> — six minutes after the RNS hit the wire but synced before any forecast change: the pre-announcement consensus, inside the 14-day window, used. Sign: delivered − required (as % of year); negative is behind.</p>
+  <table class="std"><tr><th>Metric</th><th>Basis</th><th>H1 actual</th><th>Prior-year H1</th><th>Norm — 3yr avg H1 share (FY24 · FY25 · FY26)</th><th>FY1 fc (Dec-26)</th><th>Actual share</th><th>Gap</th><th>Sources</th><th>Ranked?</th></tr>
+  <tr><td>REVENUE</td><td>Reported</td><td>136.931</td><td>128.816</td><td>44.1% (46.6 · 43.8 · 42.0)</td><td>326.7</td><td>41.9%</td><td><b style="color:var(--red)">−2.2pp</b> red</td><td>RNS income statements, all S</td><td>Y — ties to §2 R4 (136.9, 128.8; history 94.3/202.5, 118.2/270.0, 128.8/306.4)</td></tr>
+  <tr><td>EBITDA</td><td>—</td><td colspan="6">n/a — company never prints EBITDA; no norm on the company's own basis (block fc 50.7 unused)</td><td>—</td><td>N</td></tr>
+  <tr><td>PBT</td><td>Statutory (only PBT printed at H1 grain)</td><td>(17.668)</td><td>7.081</td><td>24.5% (18.5 · 33.2 · 21.7)</td><td>40.2</td><td>−44.0%</td><td><b style="color:var(--red)">−68.4pp</b> red, clipped at the two-o'clock row</td><td>RNS income statements, all S</td><td>N — own audit trail. Caveats, stated: the fc is likely adjusted-basis while the actual carries the £18.5m goodwill write-off; ex-impairment the statutory share is ~+2.1% of the year, gap ~−22pp — red on any reading</td></tr></table>
+  <p>Arc rows read from C.3, share column: revenue −2.2pp → 2.0pp row, LEN 20, ROT −162; PBT clipped → 25.0pp row, LEN 83, ROT −389; EBITDA grey ring only. Revenue's −2.2pp is the quiet corroboration: even before SEA's charge, the top line sat just behind what the pre-cut forecast needed — consistent with revenue being trimmed to £325m in the same breath.</p>
  </div></details>
  <details class="subd"><summary>Trigger detail &amp; audit record</summary><div>
-  <p><b>Update at ⭐ AGM 24-Sep-26:</b> G flat (no new fire); Language ⚪ after 🟢🟢 — the single rise lapses, amber → off, one fall does not meet the deterioration test; Disclosure unlit (net-funds guide dropped, unranked). Count 1/3, lights <code>g--</code>, no alert. Movement: watch 1/3 held, Language amber → off, from FY R 15-Jul-26.</p>
-  <p><b>At FY R (retained):</b> <b>Condition 1 Numbers &amp; guide — FIRED green (full weight):</b> G RAISE 27-May-26, confirmed 15-Jul-26. Deterioration clauses also met at the same print — revenue Δrate −19.9pp (M&amp;A-base annotated), S&amp;E ratio/margin/book — context-discounted; recorded, not counted. <b>Condition 2 Language — amber:</b> ⚪ (Dec-25) → 🟢🟢 (May-26) → 🟢🟢 (Jul-26): one rise then held; "rising 2+ consecutive prints" not met. <b>Condition 3 Disclosure — not fired:</b> nothing withheld against cadence; the £120m guide is a first-ever quantification (green shoot with no history), not a restored metric. Count 1/3, lights <code>ga-</code>, no alert. Prior deterioration fires (May-25 CUT, Sep-25 CUT, Dec-25 level declines) are >6 months old and superseded by the RAISE; none retracted.</p>
-  <p><b>Audit record:</b> Appendix A Stages A–E run 16-Jul-26 on the v3.4 build; 15 defects corrected (FY23 TU cover 84%; FY22 margin/EPS; FY26 revenue Turn 🟡→🔴; H2† FY26 filled; H1 FY24 basic EPS; H2† EPS cross-basis; S&amp;E order book re-sourced to RNS; footnote 11 relabelled D†; Drift ❌→— re-keys; EBITDA row deleted; missing FY25 Final G row added). Direction unchanged.</p>
+  <p><b>⭐ 09-Dec-26 verdict record.</b> <b>Condition 1 Numbers &amp; guide — FIRED red, full weight:</b> G-column CUT on the latest RNS ("revised expectation"), plus margin compression (−3.4pp), S&amp;E loss, and the decelerating-2+-periods clause (H1 revenue rate 25.3 → 9.0 → 6.3). The one-off annotation explains the magnitude, not the guide — a cut is a cut. <b>Condition 2 Language — FIRED red:</b> 🟢🟢 → 🔴🔴🔴, any print ≤ −1 fires; scored per the lexicon's explicit-unflagged-cut anchor, mitigants (bounded, one unit, FY28/29 held, dividend up) recorded in the §3 Context. <b>Condition 3 Disclosure — not fired:</b> nothing withheld against cadence; expansions instead (covenant ratios, divisional intake, C&amp;I book). <b>Count 2/3, lights rr-, ALERT — two conditions converging in the same direction.</b> Direction call TURNING DOWN. Movement: watch 1/3 → down 2/3, from AGM 24-Sep-26.</p>
+  <p><b>Audit record:</b> first build audited 16-Jul-26 (Appendix A, 15 defects corrected, direction unchanged); incremental reads 24-Sep-26 (AGM, flat) and 09-Dec-26 (this read) ran the drawer spot-check (H1 FY26 verified) and re-read the FY26 Final and Sep-26 AGM guides from source for the G CUT call. Prior-period comparators in this read re-verified from the H1 FY26 and FY26 Final source documents, not the build.</p>
  </div></details>
 </div></details>
-
-<!-- §3 -->
 <h2>§3 · Text + G — Language track</h2>
 <table class="std" id="text3">
 <tr><th>Date</th><th>Doc</th><th>G</th><th>Verbatim forward-guidance phrase</th><th>Context</th><th>Score</th></tr>
-<tr class="exp"><td colspan="6" id="expbar">▸ Show 8 earlier prints — May-23 to Dec-24</td></tr>
+<tr class="exp"><td colspan="6" id="expbar">▸ Show 9 earlier prints — May-23 to May-25</td></tr>
 <tr class="old"><td>25-May-23</td><td class="doc" data-rowtype="YE-TU">FY23<br>YE-TU</td><td>—</td><td>"…slightly ahead of expectations on higher revenue."</td><td>First guide in record; anchor "expectations"; net funds also ahead.</td><td>🟢</td></tr>
 <tr class="old"><td>19-Jul-23</td><td class="doc" data-rowtype="FY R">FY23<br>FY R</td><td>flat</td><td>"…came in slightly above market expectations…"</td><td>Anchor market expectations; FY24 guided "ahead of" FY23; outturn later beat.</td><td>🟢</td></tr>
 <tr class="old chg"><td>26-Sep-23</td><td class="doc" data-rowtype="AGM">FY24<br>AGM</td><td>flat</td><td>"…encouraging start…our expectations for the full year remain unchanged"</td><td>Reiteration; Q1 figures printed (last time).</td><td>⚪</td></tr>
@@ -487,29 +484,36 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <tr class="old"><td>17-Jul-24</td><td class="doc" data-rowtype="FY R">FY24<br>FY R</td><td>flat</td><td>"…exceeding market expectations."</td><td>FY25: "another year of good growth"; net funds to decrease.</td><td>🟢</td></tr>
 <tr class="old chg"><td>24-Sep-24</td><td class="doc" data-rowtype="AGM">FY25<br>AGM</td><td>🟢 RAISE</td><td>"…revenue and profit performance will be a little ahead of our previous expectations."</td><td>Explicit forecast raise; H1 "significantly ahead"; cover ~90%.</td><td>🟢🟢</td></tr>
 <tr class="old chg"><td>11-Dec-24</td><td class="doc" data-rowtype="H1 R">FY25<br>H1 R</td><td>flat</td><td>"…all ahead of recent guidance…we remain on track to achieve our expectations…"</td><td>Reiterates the raised Sep-24 guide; anchor "expectations".</td><td>🟢</td></tr>
-<tr class="chg"><td>29-May-25</td><td class="doc" data-rowtype="YE-TU">FY25<br>YE-TU</td><td>🔴 CUT</td><td>"…strong growth in revenue and profit…in line with market expectations."</td><td>From "a little ahead"; consensus printed £27.6m/£245m/46.1p; net funds "significantly ahead"; FY26 "unchanged".</td><td>⚪</td></tr>
-<tr><td>16-Jul-25</td><td class="doc" data-rowtype="FY R">FY25<br>FY R</td><td>🟢 RAISE</td><td>"…adjusted EPS are likely to be ahead of our previous expectations…"</td><td>Forward FY26 EPS raise, tax-driven; trading "in line"; "potential for c.10% earnings growth in the following two" years; net funds £10–15m guided. Added at audit.</td><td>⚪</td></tr>
+<tr class="old chg"><td>29-May-25</td><td class="doc" data-rowtype="YE-TU">FY25<br>YE-TU</td><td>🔴 CUT</td><td>"…strong growth in revenue and profit…in line with market expectations."</td><td>From "a little ahead"; consensus printed £27.6m/£245m/46.1p; net funds "significantly ahead"; FY26 "unchanged".</td><td>⚪</td></tr>
+<tr><td>16-Jul-25</td><td class="doc" data-rowtype="FY R">FY25<br>FY R</td><td>🟢 RAISE</td><td>"…adjusted EPS are likely to be ahead of our previous expectations…"</td><td>Forward FY26 EPS raise, tax-driven; trading "in line"; "potential for c.10% earnings growth in the following two" years. Added at audit.</td><td>⚪</td></tr>
 <tr class="chg"><td>25-Sep-25</td><td class="doc" data-rowtype="AGM">FY26<br>AGM</td><td>🔴 CUT</td><td>"Trading performance in the first half is expected to be slightly behind the strong comparative period…"</td><td>H1-specific; FY "expectations for growth…remain unchanged"; net debt ~£30m at H1 pre-flagged.</td><td>🔴</td></tr>
 <tr class="chg"><td>10-Dec-25</td><td class="doc" data-rowtype="H1 R">FY26<br>H1 R</td><td>flat</td><td>"As expected, adjusted operating profit was slightly short…our outlook for the full year remains unchanged…"</td><td>Holds FY guide on revenue, AOP, EPS and net funds despite the H1 miss; cover 94%→96%.</td><td>⚪</td></tr>
 <tr class="chg"><td>27-May-26</td><td class="doc" data-rowtype="YE-TU">FY26<br>YE-TU</td><td>🟢 RAISE</td><td>"Revenue and adjusted operating profit…ahead of market expectations."</td><td>Consensus printed £34.7m/£293.9m/58.9p; net funds £2.9m "slightly below" (timing).</td><td>🟢🟢</td></tr>
-<tr><td>15-Jul-26</td><td class="doc" data-rowtype="FY R">FY26<br>FY R</td><td>flat</td><td>"…ahead of consensus market expectations, driven by very strong performance in…Communications and Intelligence…"</td><td>Attributes the beat to one division; FY27 "double-digit earnings growth"; new ~£120m 3-yr cashflow guide (green shoot, baseline).</td><td>🟢🟢</td></tr>
-<tr class="chg"><td>⭐ 24-Sep-26</td><td class="doc" data-rowtype="AGM">FY27<br>AGM</td><td>flat</td><td>"…consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged…"</td><td>No H1 comparison line (Sep-25 had "slightly behind"); habitual own-expectations anchor, not a switch; H2 weighting "as in previous years"; book ~£700m, cover nearly 90%; net-funds guide dropped; FY27 "low-teens" margin step not repeated.</td><td>⚪</td></tr>
+<tr><td>15-Jul-26</td><td class="doc" data-rowtype="FY R">FY26<br>FY R</td><td>flat</td><td>"…ahead of consensus market expectations, driven by very strong performance in…Communications and Intelligence…"</td><td>Attributes the beat to one division; FY27 "double-digit earnings growth"; new ~£120m 3-yr cashflow guide.</td><td>🟢🟢</td></tr>
+<tr class="chg"><td>24-Sep-26</td><td class="doc" data-rowtype="AGM">FY27<br>AGM</td><td>flat</td><td>"…consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged…"</td><td>No H1 comparison line; habitual own-expectations anchor; book ~£700m, cover nearly 90%; net-funds guide dropped.</td><td>⚪</td></tr>
+<tr class="chg"><td>⭐ 09-Dec-26</td><td class="doc" data-rowtype="H1 R">FY27<br>H1 R</td><td>🔴 CUT</td><td>"Underlying performance… was in line with or ahead of our expectations, apart from a disappointing cost increase arising from underperforming projects at SEA" …… "Our revised expectation for the full 2026/27 year is adjusted operating profit of c.£38m on revenue of £325m, adjusted EPS of c.60 pence"</td><td>Unflagged — the AGM held the guide 10 weeks earlier; EPS −10.8% vs 67.3p consensus, a guided down-year (FY26: 61.9p); ring-fenced to 8 legacy SEA MOD contracts (tail to H1 FY29, "no further contracts of a similar nature"); FY28/29 held; H2 "much stronger"; dividend +10%; £18.5m goodwill write-off.</td><td>🔴🔴🔴</td></tr>
 </table>
 <details class="top"><summary>§3 workings — notes · guidance passages (trailing 12 months)</summary><div>
- <details class="subd"><summary>Notes — §3</summary><div><p>G-vs-outturn scan: every RAISE was met or beaten and both CUTs delivered as guided — a mild serial guide-beater, so the May-26 RAISE carries little discount; the guide-H1-down-recover-in-H2 pattern is now twice repeated and is calibration. Watch the Sep-26 AGM for "in line" replacing "ahead" (that switch fired the May-25 CUT).</p></div></details>
+ <details class="subd"><summary>Notes — §3</summary><div><p>The G-vs-outturn scan now carries its first unflagged CUT: every prior guide move was delivered as stated, and both prior CUTs were pre-flagged or H1-specific — the Dec-26 cut after the Sep-26 "consistent" is the first break in that record, and future RAISEs carry the discount it earns until a revised guide is delivered on time.</p></div></details>
  <details class="subd"><summary>Guidance passages — trailing 12 months, verbatim</summary><div>
-  <p><b>25-Sep-25 AGM (Trading):</b> "Our expectations for growth in FY2026 remain unchanged, with a weighting to the second half as in previous years. Trading performance in the first half is expected to be slightly behind the strong comparative period last year. In the first quarter's trading, a strong maiden contribution from EM Solutions was offset by a reduction in MCL's activity, which was at a record level last year, and a weaker mix at both ELAC and SEA including the sale of the latter's transport business in May 2025."</p>
   <p><b>10-Dec-25 H1 FY26 (Outlook):</b> "The order book of £604.5m includes around £145m of revenue deliverable in the second half. Together with H1 revenues, this covers 94% of consensus forecast revenue for the full financial year. As of early December, this cover was 96%. Increased delivery in both divisions is expected to contribute to the anticipated full-year growth in Group profit performance and our outlook for the full year remains unchanged in terms of revenue, adjusted operating profit, adjusted earnings per share and closing net funds."</p>
   <p><b>27-May-26 FY26 TU (Highlights / Market expectations):</b> "Revenue of £303m and adjusted operating profit of c.£36m, both subject to audit, ahead of market expectations." … "The consensus market expectations for the full year ended 30 April 2026 were £34.7m of adjusted operating profit on £293.9m of revenue, and adjusted earnings per share of 58.9 pence." … "Overall, our expectation for the coming financial year remains unchanged."</p>
-  <p><b>24-Sep-26 AGM (Trading):</b> "Trading performance in the year to date has been consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged, with a weighting to the second half as in previous years. As at mid-September, the order book was around £700m, underpinning nearly 90% of current market consensus revenue expectations for FY2027. We continue to see good prospects for further order intake this year and beyond…" <i>Editorial: no H1 comparison, no net-funds guide, no divisional or Chess reference anywhere in the document.</i></p>
-  <p><b>15-Jul-26 FY26 Final (Chairman / Outlook):</b> "Our trading performance and earnings were ahead of consensus market expectations, driven by very strong performance in our Communications and Intelligence division." … "Our order book underpins approximately £264m of 2026/27 revenue (2025/26: £230m), representing 83% of consensus expectations for the year. Following contract wins since the start of the financial year that cover now stands at 88%." … "With the underpinning of our strong order book, we continue to target double-digit earnings growth in each of 2026/27 and the subsequent two years. In the same period, we expect to generate cashflow before capital expenditure and dividends of around £120m." <i>Editorial: no numeric FY27 revenue or profit guide anywhere in the document; margin path stated qualitatively ("low-teens" FY27, "mid-teens" by end of decade).</i></p>
+  <p><b>15-Jul-26 FY26 Final (Chairman / Outlook):</b> "Our trading performance and earnings were ahead of consensus market expectations, driven by very strong performance in our Communications and Intelligence division." … "With the underpinning of our strong order book, we continue to target double-digit earnings growth in each of 2026/27 and the subsequent two years. In the same period, we expect to generate cashflow before capital expenditure and dividends of around £120m."</p>
+  <p><b>24-Sep-26 AGM (Trading):</b> "Trading performance in the year to date has been consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged, with a weighting to the second half as in previous years. As at mid-September, the order book was around £700m, underpinning nearly 90% of current market consensus revenue expectations for FY2027." <i>Editorial: no H1 comparison, no net-funds guide, no divisional or Chess reference anywhere in the document.</i></p>
+  <p><b>⭐ 09-Dec-26 H1 FY27 (Key points / Outlook):</b> "Underlying performance across the Group in the first half was in line with or ahead of our expectations, apart from a disappointing cost increase arising from underperforming projects at SEA, which has impacted overall group adjusted and statutory profitability." … "Our revised expectation for the full 2026/27 year is adjusted operating profit of c.£38m on revenue of £325m, adjusted EPS of c.60 pence, and closing net funds." … "We continue to see a positive outlook for organic growth in the coming years… Our expectations for 2027/28 and 2028/29 are unchanged." … "We remain confident that the Group is on target to achieve a mid-teen percent operating profit margin by 2030. We continue to maintain our three-year operating cash projection of £140m for the Group for the period 2026/27 to 2028/29." <i>Editorial: the 09:15 analyst meeting is same-day; the £140m "operating cash" line replaces Jul-26's "£120m before capital expenditure and dividends" — basis differs.</i></p>
+  <p class="small">Aged out of the trailing window this read and deleted per spec: 16-Jul-25 FY25 Final and 25-Sep-25 AGM passages (rows and scores unaffected).</p>
  </div></details>
 </div></details>
 
-<!-- §4 -->
-<h2 id="drifth">§4 · Drift — what they've gone quiet about</h2>
-<div class="sub">Which numbers get shared, hedged, or dropped, document by document — going quiet is the signal. Manifest 15 qualifying documents = 15 columns (Sep-26 AGM added; 14-Aug-26 Saab contract award is noise). ✅ quantified · 🟡 qualitative only · ❌ withheld vs cadence · ⊘ update not issued · — outside that doc-type's cadence.</div>
-<table class="std" id="drift">
+<!-- §3 price overlay -->
+<div class="ovl">
+ <div class="ohead">§3 overlay — share price vs Text + G prints <span class="lg" id="ovlegend"></span></div>
+ <div data-drift-chart style="padding:6px 8px"></div>
+ <div class="ocap">AlphaVantage CHRT.LON weekly closes · last close 1,330p (08-Dec-26; the ⭐ 09-Dec-26 CUT mark sits on it) · adj none · Display only: scores nothing, fires nothing.</div>
+</div>
+<h2 id="drift">§4 · Drift — what they've gone quiet about</h2>
+<div class="sub">Which numbers get shared, hedged, or dropped, document by document — going quiet is the signal. Manifest 16 qualifying documents = 16 columns (14-Aug-26 Saab contract award is noise). ✅ quantified · 🟡 qualitative only · ❌ withheld vs cadence · ⊘ update not issued · — outside that doc-type's cadence. Click a header to highlight every column sharing its period-type key.</div>
+<table class="std" id="drifttab">
 <tr><th>Metric</th>
 <th class="dh" data-k="YETU">May-23<br><span class="small">YETU</span></th>
 <th class="dh" data-k="FYR">Jul-23<br><span class="small">FYR</span></th>
@@ -525,33 +529,523 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
 <th class="dh" data-k="H1R">Dec-25<br><span class="small">H1R</span></th>
 <th class="dh" data-k="YETU">May-26<br><span class="small">YETU</span></th>
 <th class="dh" data-k="FYR">Jul-26<br><span class="small">FYR</span></th>
-<th class="dh" data-k="AGM">⭐ Sep-26<br><span class="small">AGM</span></th></tr>
-<tr><td>R1 Order intake £m</td><td>✅ c.218</td><td>✅ 220.9</td><td>🟡</td><td>✅ 119.1</td><td>✅ c.387</td><td>✅ 392.1</td><td>🟡</td><td>✅ 139.2</td><td>✅ c.285</td><td>✅ 284.7</td><td>🟡</td><td>✅ 122.3</td><td>✅ c.313</td><td>✅ 314.2</td><td>🟡</td></tr>
-<tr><td>R2 Order book cover %</td><td>✅ 84</td><td>✅ 80</td><td>✅ 93</td><td>✅ &gt;95</td><td>✅ 90</td><td>✅ &gt;90</td><td>✅ ~90</td><td>✅ &gt;99</td><td>✅ ~80</td><td>✅ 79</td><td>✅ ~90</td><td>✅ 94</td><td>✅ ~80</td><td>✅ 83</td><td>✅ ~90</td></tr>
-<tr><td>R3 S&amp;E net margin %</td><td>🟡</td><td>✅ 9.7</td><td>🟡</td><td>✅ 4.5</td><td>🟡</td><td>✅ 10.7</td><td>🟡</td><td>✅ 8.4</td><td>✅ ~9</td><td>✅ 8.7</td><td>🟡</td><td>✅ 4.8</td><td>✅ ~7</td><td>✅ 7.1</td><td>—</td></tr>
-<tr><td>R4 Revenue £m</td><td>✅ c.183</td><td>✅ 182.7</td><td>🟡</td><td>✅ 94.3</td><td>✅ c.202.5</td><td>✅ 202.5</td><td>🟡</td><td>✅ 118.2</td><td>✅ c.270</td><td>✅ 270.0</td><td>🟡</td><td>✅ 128.8</td><td>✅ 303</td><td>✅ 306.4</td><td>🟡</td></tr>
-<tr><td>R5 Group margin %</td><td>🟡</td><td>✅ 10.5</td><td>🟡</td><td>✅ 6.4</td><td>🟡</td><td>✅ 10.4</td><td>🟡</td><td>✅ 8.5</td><td>✅ 10.2</td><td>✅ 10.2</td><td>🟡</td><td>✅ 7.5</td><td>✅ 11.9</td><td>✅ 11.8</td><td>🟡</td></tr>
-<tr><td>W S&amp;E order book £m</td><td>—</td><td>✅ 202.4</td><td>—</td><td>✅ 245.6</td><td>—</td><td>✅ 410.7</td><td>—</td><td>✅ 406.8</td><td>—</td><td>✅ 414.0</td><td>—</td><td>✅ 400.9</td><td>—</td><td>✅ 389.3</td><td>—</td></tr>
-<tr><td>Order book (closing) £m</td><td>✅ &gt;325</td><td>✅ 329.1</td><td>✅ 370</td><td>✅ 353.9</td><td>✅ c.518</td><td>✅ 518.7</td><td>✅ &gt;575</td><td>✅ 541.1</td><td>✅ c.615</td><td>✅ 616.4</td><td>✅ &gt;590</td><td>✅ 604.5</td><td>✅ c.620</td><td>✅ 618.8</td><td>✅ ~700</td></tr>
-<tr><td>Net funds/(debt) £m</td><td>✅ c.15</td><td>✅ 15.6</td><td>✅ 15.2</td><td>✅ 13.3</td><td>✅ c.23</td><td>✅ 23.1</td><td>✅ guide</td><td>✅ 37.9</td><td>✅ &gt;5</td><td>✅ 5.3</td><td>✅ guide</td><td>✅ (32.5)</td><td>✅ c.2.9</td><td>✅ 2.2</td><td>🟡</td></tr>
-<tr><td>Statutory PBT £m</td><td>—</td><td>✅ 13.9</td><td>—</td><td>✅ 3.7</td><td>—</td><td>✅ 19.8</td><td>—</td><td>✅ 8.5</td><td>—</td><td>✅ 25.6</td><td>—</td><td>✅ 7.1</td><td>—</td><td>✅ 32.6</td><td>—</td></tr>
-<tr><td>Adjusted EPS p</td><td>—</td><td>✅ 36.48</td><td>—</td><td>✅ 10.36</td><td>—</td><td>✅ 42.89</td><td>—</td><td>✅ 20.00</td><td>—</td><td>✅ 54.44</td><td>—</td><td>✅ 16.16</td><td>—</td><td>✅ 61.9</td><td>—</td></tr>
-<tr><td>Consensus figures printed</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td></tr>
-<tr><td>Discrete Q1 £ figures</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<th class="dh" data-k="AGM">Sep-26<br><span class="small">AGM</span></th>
+<th class="dh" data-k="H1R">⭐ Dec-26<br><span class="small">H1R</span></th></tr>
+<tr><td>R1 Order intake £m</td><td>✅ c.218</td><td>✅ 220.9</td><td>🟡</td><td>✅ 119.1</td><td>✅ c.387</td><td>✅ 392.1</td><td>🟡</td><td>✅ 139.2</td><td>✅ c.285</td><td>✅ 284.7</td><td>🟡</td><td>✅ 122.3</td><td>✅ c.313</td><td>✅ 314.2</td><td>🟡</td><td>✅ 189.5</td></tr>
+<tr><td>R2 Order book cover %</td><td>✅ 84</td><td>✅ 80</td><td>✅ 93</td><td>✅ &gt;95</td><td>✅ 90</td><td>✅ &gt;90</td><td>✅ ~90</td><td>✅ &gt;99</td><td>✅ ~80</td><td>✅ 79</td><td>✅ ~90</td><td>✅ 94</td><td>✅ ~80</td><td>✅ 83</td><td>✅ ~90</td><td>✅ 93</td></tr>
+<tr><td>R3 S&amp;E net margin %</td><td>🟡</td><td>✅ 9.7</td><td>🟡</td><td>✅ 4.5</td><td>🟡</td><td>✅ 10.7</td><td>🟡</td><td>✅ 8.4</td><td>✅ ~9</td><td>✅ 8.7</td><td>🟡</td><td>✅ 4.8</td><td>✅ ~7</td><td>✅ 7.1</td><td>—</td><td>✅ (7.7)</td></tr>
+<tr><td>R4 Revenue £m</td><td>✅ c.183</td><td>✅ 182.7</td><td>🟡</td><td>✅ 94.3</td><td>✅ c.202.5</td><td>✅ 202.5</td><td>🟡</td><td>✅ 118.2</td><td>✅ c.270</td><td>✅ 270.0</td><td>🟡</td><td>✅ 128.8</td><td>✅ 303</td><td>✅ 306.4</td><td>🟡</td><td>✅ 136.9</td></tr>
+<tr><td>R5 Group margin %</td><td>🟡</td><td>✅ 10.5</td><td>🟡</td><td>✅ 6.4</td><td>🟡</td><td>✅ 10.4</td><td>🟡</td><td>✅ 8.5</td><td>✅ 10.2</td><td>✅ 10.2</td><td>🟡</td><td>✅ 7.5</td><td>✅ 11.9</td><td>✅ 11.8</td><td>🟡</td><td>✅ 4.1</td></tr>
+<tr><td>W S&amp;E order book £m</td><td>—</td><td>✅ 202.4</td><td>—</td><td>✅ 245.6</td><td>—</td><td>✅ 410.7</td><td>—</td><td>✅ 406.8</td><td>—</td><td>✅ 414.0</td><td>—</td><td>✅ 400.9</td><td>—</td><td>✅ 389.3</td><td>—</td><td>✅ 484.7</td></tr>
+<tr><td>Order book (closing) £m</td><td>✅ &gt;325</td><td>✅ 329.1</td><td>✅ 370</td><td>✅ 353.9</td><td>✅ c.518</td><td>✅ 518.7</td><td>✅ &gt;575</td><td>✅ 541.1</td><td>✅ c.615</td><td>✅ 616.4</td><td>✅ &gt;590</td><td>✅ 604.5</td><td>✅ c.620</td><td>✅ 618.8</td><td>✅ ~700</td><td>✅ 671.3</td></tr>
+<tr><td>Net funds/(debt) £m</td><td>✅ c.15</td><td>✅ 15.6</td><td>✅ 15.2</td><td>✅ 13.3</td><td>✅ c.23</td><td>✅ 23.1</td><td>✅ guide</td><td>✅ 37.9</td><td>✅ &gt;5</td><td>✅ 5.3</td><td>✅ guide</td><td>✅ (32.5)</td><td>✅ c.2.9</td><td>✅ 2.2</td><td>🟡</td><td>✅ (8.5)</td></tr>
+<tr><td>Statutory PBT £m</td><td>—</td><td>✅ 13.9</td><td>—</td><td>✅ 3.7</td><td>—</td><td>✅ 19.8</td><td>—</td><td>✅ 8.5</td><td>—</td><td>✅ 25.6</td><td>—</td><td>✅ 7.1</td><td>—</td><td>✅ 32.6</td><td>—</td><td>✅ (17.7)</td></tr>
+<tr><td>Adjusted EPS p</td><td>—</td><td>✅ 36.48</td><td>—</td><td>✅ 10.36</td><td>—</td><td>✅ 42.89</td><td>—</td><td>✅ 20.00</td><td>—</td><td>✅ 54.44</td><td>—</td><td>✅ 16.16</td><td>—</td><td>✅ 61.9</td><td>—</td><td>✅ 10.34</td></tr>
+<tr><td>Divisional order intake £m</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✅ᵉ</td><td>—</td><td>—</td><td>—</td><td>✅ᵉ</td><td>—</td><td>✅ 154.0 S&amp;E</td></tr>
+<tr><td>Consensus figures printed</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Discrete Q1 £ figures</td><td>—</td><td>—</td><td>✅</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
 </table>
 <details class="top"><summary>§4 workings — notes</summary><div>
- <p><b>Rightmost column (⭐ Sep-26 AGM):</b> order book (~£700m) and cover (nearly 90%) quantified as every AGM since 2023. Newly qualitative: net funds — Sep-23 printed £15.2m and Sep-24/Sep-25 guided the H1 position; this AGM says only "anticipated fluctuations in its working capital". Unranked, so nothing fires; watch it at December. S&amp;E margin not mentioned at all (prior AGMs gave qualitative colour) — no quantified AGM cadence existed, so — not ❌. </p><p><b>Prior column (Jul-26):</b> nothing withheld or turned qualitative against the FY-results cadence; net expansion — first-ever quantified 3-year cashflow guide (~£120m) and a dated margin path; green shoot with no history, baseline 15-Jul-26. AGM 🟡 cells: AGMs quantify only "over £Xm of wins since year start" — a floor on a different definition. Statutory PBT, adjusted EPS and the S&amp;E book are results-only metrics (— at TU/AGM; no cadence to withhold against). The Sep-23 AGM's discrete Q1 figures are a single print, not a cadence — later AGM cells are —, nothing fires, but the ticker gives one fewer early read than 2023 implied. Consensus figures appear only at YE-TUs from May-25 (a disclosure expansion, start date stated). No cadence break, no format shift, no year-end change in the record.</p>
+ <p><b>Rightmost column (⭐ Dec-26, H1R):</b> nothing withheld or turned qualitative against the H1-results cadence while delivering a cut — the opposite, a net expansion: covenant ratios quantified at H1 grain for the first time (debt cover 0.25x, interest cover 17.26x), S&amp;E divisional intake printed for the first time at a half (£154.0m, making C&amp;I's derivable), C&amp;I order book printed (£186.6m), and the net-funds guide restored after the Sep-26 AGM dropped it (a dropped element resuming — green shoot, recorded here, not fired). ᵉ FY-results divisional intake has printed as ratio-or-£ at FY Finals since Jul-25; the Dec-26 half-grain print starts a new baseline, say so rather than judge it. S&amp;E margin at the Sep-26 AGM is — (that AGM carried no divisional commentary at all, a first — noted at the time, unranked). Boilerplate drift: the country list in Notes-to-Editors dropped Italy and Canada this print. No cadence break, no format shift, no year-end change.</p>
 </div></details>
+<script type="application/json" id="drift-chart">{"ticker": "CHRT", "v": "2026-12-09.21b2", "ccy": "GBX", "src": "AlphaVantage CHRT.LON weekly", "adj": [], "px": [["2021-12-03", 580.0], ["2021-12-10", 600.0], ["2021-12-17", 522.0], ["2021-12-24", 535.0], ["2021-12-31", 535.0], ["2022-01-07", 534.0], ["2022-01-14", 503.5], ["2022-01-21", 486.0], ["2022-01-28", 458.0], ["2022-02-04", 479.0], ["2022-02-11", 479.0], ["2022-02-18", 465.0], ["2022-02-25", 526.0], ["2022-03-04", 547.0], ["2022-03-11", 520.0], ["2022-03-18", 490.0], ["2022-03-25", 471.5], ["2022-04-01", 455.0], ["2022-04-08", 460.0], ["2022-04-14", 476.0], ["2022-04-22", 500.0], ["2022-04-29", 544.0], ["2022-05-06", 551.0], ["2022-05-13", 524.0], ["2022-05-20", 520.0], ["2022-05-27", 508.5], ["2022-06-01", 524.0], ["2022-06-10", 514.0], ["2022-06-17", 494.0], ["2022-06-24", 465.5], ["2022-07-01", 490.5], ["2022-07-08", 497.5], ["2022-07-15", 518.0], ["2022-07-22", 529.0], ["2022-07-29", 550.0], ["2022-08-05", 544.0], ["2022-08-12", 541.0], ["2022-08-19", 540.0], ["2022-08-26", 534.0], ["2022-09-02", 500.0], ["2022-09-09", 530.0], ["2022-09-16", 510.0], ["2022-09-23", 506.0], ["2022-09-30", 475.0], ["2022-10-07", 452.5], ["2022-10-14", 476.0], ["2022-10-21", 481.5], ["2022-10-28", 473.0], ["2022-11-04", 404.0], ["2022-11-11", 435.0], ["2022-11-18", 425.0], ["2022-11-25", 420.0], ["2022-12-02", 417.0], ["2022-12-09", 413.5], ["2022-12-16", 470.0], ["2022-12-23", 500.5], ["2022-12-30", 503.0], ["2023-01-06", 540.0], ["2023-01-13", 512.0], ["2023-01-20", 516.0], ["2023-01-27", 510.0], ["2023-02-03", 529.0], ["2023-02-10", 508.0], ["2023-02-17", 497.0], ["2023-02-24", 529.0], ["2023-03-03", 520.0], ["2023-03-10", 480.0], ["2023-03-17", 451.0], ["2023-03-24", 464.5], ["2023-03-31", 469.5], ["2023-04-06", 459.0], ["2023-04-14", 445.0], ["2023-04-21", 450.0], ["2023-04-28", 435.0], ["2023-05-05", 460.0], ["2023-05-12", 500.5], ["2023-05-19", 499.0], ["2023-05-26", 495.0], ["2023-06-02", 482.0], ["2023-06-09", 485.0], ["2023-06-16", 484.5], ["2023-06-23", 495.0], ["2023-06-30", 478.0], ["2023-07-07", 460.0], ["2023-07-14", 445.5], ["2023-07-21", 480.0], ["2023-07-28", 520.0], ["2023-08-04", 520.0], ["2023-08-11", 518.0], ["2023-08-18", 471.0], ["2023-08-25", 501.0], ["2023-09-01", 496.0], ["2023-09-08", 505.0], ["2023-09-15", 489.0], ["2023-09-22", 510.0], ["2023-09-29", 492.0], ["2023-10-06", 498.0], ["2023-10-13", 498.0], ["2023-10-20", 480.0], ["2023-10-27", 475.5], ["2023-11-03", 480.0], ["2023-11-10", 490.0], ["2023-11-17", 485.5], ["2023-11-24", 499.0], ["2023-12-01", 514.0], ["2023-12-08", 522.0], ["2023-12-15", 536.0], ["2023-12-22", 556.0], ["2023-12-29", 556.0], ["2024-01-05", 552.0], ["2024-01-12", 550.0], ["2024-01-19", 550.0], ["2024-01-26", 550.0], ["2024-02-02", 604.0], ["2024-02-09", 576.0], ["2024-02-16", 538.0], ["2024-02-23", 544.0], ["2024-03-01", 530.0], ["2024-03-08", 572.0], ["2024-03-15", 590.0], ["2024-03-22", 570.0], ["2024-03-28", 670.0], ["2024-04-05", 718.0], ["2024-04-12", 740.0], ["2024-04-19", 740.0], ["2024-04-26", 758.0], ["2024-05-03", 814.0], ["2024-05-10", 810.0], ["2024-05-17", 806.0], ["2024-05-24", 830.0], ["2024-05-31", 820.0], ["2024-06-07", 808.0], ["2024-06-14", 782.0], ["2024-06-21", 780.0], ["2024-06-28", 750.0], ["2024-07-05", 770.0], ["2024-07-12", 810.0], ["2024-07-19", 820.0], ["2024-07-26", 826.0], ["2024-08-02", 832.0], ["2024-08-09", 832.0], ["2024-08-16", 868.0], ["2024-08-23", 878.0], ["2024-08-30", 888.0], ["2024-09-06", 858.0], ["2024-09-13", 836.0], ["2024-09-20", 826.0], ["2024-09-27", 902.0], ["2024-10-04", 902.0], ["2024-10-11", 868.0], ["2024-10-18", 898.0], ["2024-10-25", 870.0], ["2024-11-01", 894.0], ["2024-11-08", 960.0], ["2024-11-15", 944.0], ["2024-11-22", 1050.0], ["2024-11-29", 1030.0], ["2024-12-06", 1025.0], ["2024-12-13", 1070.0], ["2024-12-20", 1095.0], ["2024-12-24", 1120.0], ["2024-12-27", 1105.0], ["2025-01-03", 1210.0], ["2025-01-10", 1150.0], ["2025-01-17", 1175.0], ["2025-01-24", 1160.0], ["2025-01-31", 1150.0], ["2025-02-07", 1075.0], ["2025-02-14", 996.0], ["2025-02-21", 1065.0], ["2025-02-28", 1085.0], ["2025-03-07", 1205.0], ["2025-03-14", 1260.0], ["2025-03-21", 1170.0], ["2025-03-28", 1210.0], ["2025-04-04", 1198.0], ["2025-04-11", 1130.0], ["2025-04-17", 1260.0], ["2025-04-25", 1276.0], ["2025-05-02", 1404.0], ["2025-05-09", 1452.0], ["2025-05-16", 1460.0], ["2025-05-23", 1536.0], ["2025-05-30", 1476.0], ["2025-06-06", 1588.0], ["2025-06-13", 1518.0], ["2025-06-20", 1518.0], ["2025-06-27", 1546.0], ["2025-07-04", 1552.0], ["2025-07-11", 1540.0], ["2025-07-18", 1552.0], ["2025-07-25", 1532.0], ["2025-08-01", 1396.0], ["2025-08-08", 1348.0], ["2025-08-15", 1264.0], ["2025-08-22", 1230.0], ["2025-08-29", 1282.0], ["2025-09-05", 1242.0], ["2025-09-12", 1390.0], ["2025-09-19", 1338.0], ["2025-09-26", 1354.0], ["2025-10-03", 1394.0], ["2025-10-10", 1304.0], ["2025-10-17", 1240.0], ["2025-10-24", 1380.0], ["2025-10-31", 1340.0], ["2025-11-07", 1246.0], ["2025-11-14", 1196.0], ["2025-11-21", 1118.0], ["2025-11-28", 1090.0], ["2025-12-05", 1086.0], ["2025-12-12", 985.0], ["2025-12-19", 920.0], ["2025-12-24", 899.0], ["2026-01-02", 897.0], ["2026-01-09", 1120.0], ["2026-01-16", 1148.0], ["2026-01-23", 1154.0], ["2026-01-30", 1152.0], ["2026-02-06", 1102.0], ["2026-02-13", 1120.0], ["2026-02-20", 1212.0], ["2026-02-27", 1292.0], ["2026-03-06", 1380.0], ["2026-03-13", 1380.0], ["2026-03-20", 1242.0], ["2026-03-27", 1164.0], ["2026-04-02", 1306.0], ["2026-04-10", 1262.0], ["2026-04-17", 1352.0], ["2026-04-24", 1262.0], ["2026-05-01", 1224.0], ["2026-05-08", 1128.0], ["2026-05-15", 1124.0], ["2026-05-22", 1196.0], ["2026-05-29", 1382.0], ["2026-06-05", 1274.0], ["2026-06-12", 1268.0], ["2026-06-19", 1240.0], ["2026-06-26", 1182.0], ["2026-07-03", 1424.0], ["2026-07-10", 1304.0], ["2026-07-17", 1300.0], ["2026-07-24", 1290.0], ["2026-07-31", 1226.0], ["2026-08-07", 1298.0], ["2026-08-14", 1434.0], ["2026-08-21", 1234.0], ["2026-08-28", 1226.0], ["2026-09-04", 1158.0], ["2026-09-11", 1140.0], ["2026-09-18", 1178.0], ["2026-09-25", 1154.0], ["2026-10-02", 1206.0], ["2026-10-09", 1208.0], ["2026-10-16", 1300.0], ["2026-10-23", 1298.0], ["2026-10-30", 1412.0], ["2026-11-06", 1244.0], ["2026-11-13", 1248.0], ["2026-11-20", 1208.0], ["2026-11-27", 1310.0], ["2026-12-04", 1372.0], ["2026-12-08", 1330.0]], "marks": [{"d": "2023-05-25", "doc": "YE-TU", "fy": "FY23", "g": "flat", "s": 1, "q": "Trading performance for the year ended 30 April 2023 is slightly ahead of expectations on higher revenue."}, {"d": "2023-07-19", "doc": "FY R", "fy": "FY23", "g": "flat", "s": 1, "q": "This was a record performance for Cohort, which came in slightly above market expectations"}, {"d": "2023-09-26", "doc": "AGM", "fy": "FY24", "g": "flat", "s": 0, "q": "we have had an encouraging start to the 2023/24 financial year and our expectations for the full year remain unchanged"}, {"d": "2023-12-13", "doc": "H1 R", "fy": "FY24", "g": "flat", "s": 0, "q": "we anticipate a stronger performance in the second half and thus remain on track to achieve our expectations for the full year"}, {"d": "2024-05-23", "doc": "YE-TU", "fy": "FY24", "g": "RAISE", "s": 1, "q": "Trading performance for the year ended 30 April 2024 is slightly ahead of expectations, with growth in revenue and profits"}, {"d": "2024-07-17", "doc": "FY R", "fy": "FY24", "g": "flat", "s": 1, "q": "Record revenue, adjusted operating profit, order intake, closing order book and net funds, exceeding market expectations."}, {"d": "2024-09-24", "doc": "AGM", "fy": "FY25", "g": "RAISE", "s": 2, "q": "For FY2025, we now forecast that the Group's revenue and profit performance will be a little ahead of our previous expectations."}, {"d": "2024-12-11", "doc": "H1 R", "fy": "FY25", "g": "flat", "s": 1, "q": "Revenue, adjusted operating profit and net funds all ahead of recent guidance... we remain on track to achieve our expectations for the full year"}, {"d": "2025-05-29", "doc": "YE-TU", "fy": "FY25", "g": "CUT", "s": 0, "q": "showed strong growth in revenue and profit... in line with market expectations"}, {"d": "2025-07-16", "doc": "FY R", "fy": "FY25", "g": "RAISE", "s": 0, "q": "adjusted EPS are likely to be ahead of our previous expectations... with the potential for c.10% earnings growth in the following two financial years"}, {"d": "2025-09-25", "doc": "AGM", "fy": "FY26", "g": "CUT", "s": -1, "q": "Trading performance in the first half is expected to be slightly behind the strong comparative period last year"}, {"d": "2025-12-10", "doc": "H1 R", "fy": "FY26", "g": "flat", "s": 0, "q": "As expected, adjusted operating profit was slightly short of last year's record performance... our outlook for the full year remains unchanged"}, {"d": "2026-05-27", "doc": "YE-TU", "fy": "FY26", "g": "RAISE", "s": 2, "q": "Revenue and adjusted operating profit... ahead of market expectations"}, {"d": "2026-07-15", "doc": "FY R", "fy": "FY26", "g": "flat", "s": 2, "q": "Our trading performance and earnings were ahead of consensus market expectations, driven by very strong performance in our Communications and Intelligence division."}, {"d": "2026-09-24", "doc": "AGM", "fy": "FY27", "g": "flat", "s": 0, "q": "Trading performance in the year to date has been consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged"}, {"d": "2026-12-09", "doc": "H1 R", "fy": "FY27", "g": "CUT", "s": -3, "q": "Our revised expectation for the full 2026/27 year is adjusted operating profit of c.£38m on revenue of £325m, adjusted EPS of c.60 pence"}]}</script>
+<script>
+/* ==== DRIFT PRICE OVERLAY — chart.js — master copy (Drift repo) ====
+   Spec: "Drift price overlay — architecture note", 17 Oct 2026.
+   ONE renderer, two themes. Drift dashboards paste this file in verbatim
+   (light theme, frozen at build); Database and the wall load it live (dark).
+   Display only: it scores nothing and fires nothing.
 
-<script type="application/json" id="drift-entry">{"ticker": "CHRT", "company": "Cohort plc", "kind": "ticker", "direction": "watch", "headline": "AGM holds the FY27 guide with no first-half warning and a record ~£700m book — but strip out Saab and the refill still looks thin.", "trigger": "1 of 3: Numbers & guide green (G RAISE May-26); Language and Disclosure unlit", "alert": false, "fired": 1, "fired_of": 3, "lights": "g--", "rns_type": "AGM", "rns_date": "2026-09-24", "build_date": "2026-09-24", "spec_version": "5.6", "next_test": "H1 FY27 results, Dec-26: intake ex-Saab vs H1 revenue, S&E margin/Chess, net funds", "url": "CHRT.html", "trend": {"mode": "growth", "cells": "g-g", "rows": [{"m": "REV", "gap": 10.6}, {"m": "EBITDA", "gap": null}, {"m": "PBT", "gap": 25.4}]}, "grid": {"labels": ["R1", "R2", "R3", "R4", "R5"], "periods": ["", "H1 23", "FY 23", "H1 24", "FY 24", "H1 25", "FY 25", "H1 26", "FY 26"], "rows": ["--rggrrra", "---grgrgr", "--aaagrra", "----rggrr", "--aaagaaa"], "note": "Ranks 1-5, H1/FY reduced-grain columns FY23-FY26, right-anchored on FY26 Final; cell 1 pads blank"}, "prev": {"direction": "watch", "fired": 1, "lights": "ga-", "rns_date": "2026-07-15", "rns_type": "FY R"}}</script>
+   API
+     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso})
+     DriftChart.legend(theme)                  -> HTML string
+     DriftChart.validate(data)                 -> [] or list of error strings
+     DriftChart.parseTail(rows4, ticker, ccy, afterIso) -> [[iso,price],…] (dark theme only)
+     DriftChart.mountFromPage()                -> renders the dashboard panel from #drift-chart
+*/
+(function (root) {
+  'use strict';
+
+  var THEMES = {
+    light: { line: '#2f9e5c', fill: '#2f9e5c', fillOp: 0.08, pos: '#2546f0', neg: '#ff2d2d',
+             zeroFill: '#fff', zeroStroke: '#6b6860', outline: '#fff', grid: '#e4e1da',
+             axis: '#6b6860', adj: '#8d8981', tipBg: '#fff', tipFg: '#16150f', tipBorder: '#d8d5cf' },
+    dark:  { line: '#c9c6d8', fill: '#fff', fillOp: 0.04, pos: '#00d97e', neg: '#ff4757',
+             zeroFill: '#0a0a0f', zeroStroke: '#9a9ab5', outline: '#0a0a0f', grid: '#1e1e28',
+             axis: '#5a5a72', adj: '#3a3a50', tail: '#8a8aa0', tipBg: '#1a1a24', tipFg: '#f2f2f8',
+             tipBorder: '#3a3a50' }
+  };
+  /* geometry per size: viewBox W×H, padding, mark radius, arrow width, line width, font size */
+  var SIZES = {
+    page:    { W: 1100, H: 400, pl: 46, pr: 16, pt: 24, pb: 40, r: 8,   aw: 22, lw: 1.4, fs: 11 },
+    modal:   { W: 940,  H: 340, pl: 10, pr: 46, pt: 14, pb: 22, r: 6,   aw: 16, lw: 1.6, fs: 11 },
+    preview: { W: 360,  H: 110, pl: 4,  pr: 34, pt: 8,  pb: 14, r: 2.6, aw: 8,  lw: 1.1, fs: 8 },
+    card:    { W: 340,  H: 92,  pl: 4,  pr: 34, pt: 8,  pb: 14, r: 2.6, aw: 8,  lw: 1.1, fs: 8 }
+  };
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DAY = 86400000;
+
+  function t(iso) { return Date.parse(iso + 'T00:00:00Z'); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmtDate(iso, short) { var p = iso.split('-');
+    return short ? (p[2] + ' ' + MON[+p[1] - 1]) : (p[2] + ' ' + MON[+p[1] - 1] + ' ' + p[0]); }
+  function fmtPx(v, ccy) {
+    if (ccy === 'USD') return '$' + v.toFixed(2);
+    var s = Math.abs(v) >= 100 ? v.toFixed(0) : (Math.round(v * 10) / 10).toString();
+    return s + 'p';
+  }
+  function fmtScore(s) { return s > 0 ? '+' + s : (s < 0 ? '−' + Math.abs(s) : '0'); }
+  function niceStep(max) {
+    var raw = max / 4, mag = Math.pow(10, Math.floor(Math.log10(raw))), steps = [1, 2, 2.5, 5, 10];
+    for (var i = 0; i < steps.length; i++) if (steps[i] * mag >= raw) return steps[i] * mag;
+    return 10 * mag;
+  }
+
+  /* ---------- validation (used by the upload panel) ---------- */
+  function validate(d) {
+    var e = [];
+    if (!d || typeof d !== 'object') return ['drift-chart is not an object'];
+    if (!d.ticker) e.push('ticker missing');
+    if (!d.v) e.push('v missing');
+    if (d.ccy !== 'GBX' && d.ccy !== 'USD') e.push('ccy must be GBX or USD');
+    if (!Array.isArray(d.px) || d.px.length < 2) { e.push('px must be an array of at least 2 weeks'); return e; }
+    for (var i = 0; i < d.px.length; i++) {
+      var p = d.px[i];
+      if (!Array.isArray(p) || !/^\d{4}-\d{2}-\d{2}$/.test(p[0]) || typeof p[1] !== 'number' || !isFinite(p[1])) {
+        e.push('px[' + i + '] is not [YYYY-MM-DD, number]'); return e; }
+      if (i && p[0] <= d.px[i - 1][0]) { e.push('px not in ascending date order at ' + p[0]); return e; }
+    }
+    var first = t(d.px[0][0]), last = t(d.px[d.px.length - 1][0]);
+    if (!Array.isArray(d.marks)) { e.push('marks must be an array'); return e; }
+    d.marks.forEach(function (m, i) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(m.d || '')) { e.push('marks[' + i + '] date invalid'); return; }
+      var md = t(m.d);
+      if (md < first - 7 * DAY || md > last + 7 * DAY)
+        e.push('mark ' + m.d + ' falls outside the price range (allowed up to 7 days after the last close)');
+      if (['RAISE', 'CUT', 'flat'].indexOf(m.g) < 0) e.push('mark ' + m.d + ' g must be RAISE, CUT or flat');
+      if (typeof m.s !== 'number' || m.s < -3 || m.s > 3 || Math.round(m.s) !== m.s) e.push('mark ' + m.d + ' s must be an integer −3..+3');
+    });
+    return e;
+  }
+
+  /* ---------- snapshot tail from Database uploadZone.rows4 (§7) ---------- */
+  function parseTail(rows4, ticker, ccy, afterIso) {
+    if (!Array.isArray(rows4)) return [];
+    var tk = String(ticker).toUpperCase(), out = {};
+    rows4.forEach(function (row) {
+      if (!row || !row.Date || !row.Snapshot) return;
+      var dp = String(row.Date).split('/');
+      if (dp.length !== 3) return;
+      var iso = dp[2] + '-' + ('0' + dp[1]).slice(-2) + '-' + ('0' + dp[0]).slice(-2);
+      if (afterIso && iso <= afterIso) return;
+      var recs = String(row.Snapshot).split(';');
+      for (var i = 0; i < recs.length; i++) {
+        var f = recs[i].split(',');
+        if ((f[0] || '').toUpperCase() !== tk) continue;
+        var raw = (f[6] || '').trim();            /* 7th field — never the last field */
+        if (!raw) break;
+        var v = null, m;
+        if ((m = raw.match(/^([\d.]+)p$/)))        { if (ccy === 'GBX') v = +m[1]; }
+        else if ((m = raw.match(/^([\d.]+)$/)))    { if (ccy === 'GBX') v = Math.round(+m[1] * 10000) / 100; }  /* pounds */
+        else if ((m = raw.match(/^([\d.]+)¢$/))) { if (ccy === 'USD') v = +m[1] / 100; } /* cents */
+        else if ((m = raw.match(/^\$([\d.]+)$/)))  { if (ccy === 'USD') v = +m[1]; }
+        if (v != null && isFinite(v) && v > 0) out[iso] = v;
+        break;
+      }
+    });
+    var tail = Object.keys(out).sort().map(function (k) { return [k, out[k]]; });
+    for (var j = 1; j < tail.length; j++) {
+      var a = tail[j - 1][1], b = tail[j][1];
+      if (b / a > 5 || a / b > 5) return [];       /* cliff check */
+    }
+    return tail;
+  }
+
+  /* ---------- shared tooltip ---------- */
+  var tipEl = null;
+  function tip(theme) {
+    if (!tipEl) {
+      tipEl = document.createElement('div');
+      tipEl.id = 'dc-tip';
+      tipEl.style.cssText = 'position:fixed;pointer-events:none;z-index:10000;display:none;max-width:300px;' +
+        'padding:7px 9px;border-radius:4px;font:11px/1.45 Inter,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)';
+      document.body.appendChild(tipEl);
+    }
+    var T = THEMES[theme];
+    tipEl.style.background = T.tipBg; tipEl.style.color = T.tipFg; tipEl.style.border = '1px solid ' + T.tipBorder;
+    return tipEl;
+  }
+  function showTip(theme, html, ev) {
+    var el = tip(theme); el.innerHTML = html; el.style.display = 'block';
+    var x = ev.clientX + 14, y = ev.clientY + 14, w = el.offsetWidth, h = el.offsetHeight;
+    if (x + w > window.innerWidth - 8) x = ev.clientX - w - 14;
+    if (y + h > window.innerHeight - 8) y = ev.clientY - h - 14;
+    el.style.left = x + 'px'; el.style.top = y + 'px';
+  }
+  function hideTip() { if (tipEl) tipEl.style.display = 'none'; }
+
+  /* ---------- render ---------- */
+  function render(el, d, opt) {
+    opt = opt || {};
+    var theme = opt.theme === 'dark' ? 'dark' : 'light', T = THEMES[theme];
+    var size = SIZES[opt.size] ? opt.size : (theme === 'light' ? 'page' : 'preview'), S = SIZES[size];
+    var errs = validate(d);
+    if (errs.length) { el.innerHTML = '<div style="font:12px sans-serif;color:' + T.axis + ';padding:10px">no price data</div>'; return; }
+    var px = d.px, ccy = d.ccy;
+    var tail = theme === 'dark' && opt.tail && opt.tail.length ? opt.tail : [];
+    var all = px.concat(tail);
+    var x0 = t(px[0][0]), x1 = t(all[all.length - 1][0]);
+    var vals = all.map(function (p) { return p[1]; });
+    var vmin = Math.min.apply(null, vals), vmax = Math.max.apply(null, vals);
+    var lo, hi;
+    if (theme === 'light') { var st = niceStep(vmax); lo = 0; hi = Math.ceil(vmax / st) * st; }
+    else { var pad = (vmax - vmin) * 0.04 || 1; lo = vmin - pad; hi = vmax + pad; }
+    var LANE = (opt.scoreLane === 'top' || opt.scoreLane === 'bottom') && opt.scores && opt.scores.length ? opt.scoreLane : null;
+    var BR = size === 'modal' || size === 'page' ? 9 : 5.5, laneH = LANE ? BR * 2 + 10 : 0, pt0 = S.pt, pb0 = S.pb;
+    if (LANE) { S = Object.assign({}, S); if (LANE === 'top') S.pt += laneH; else S.pb += laneH; }
+    var W = S.W, H = S.H;
+    function X(ms) { return S.pl + (ms - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
+    function Y(v) { return S.pt + (hi - v) / ((hi - lo) || 1) * (H - S.pt - S.pb); }
+    var base = H - S.pb, s = '';
+    s += '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" role="img" ' +
+         'aria-label="Weekly share price with Text and G markers" style="display:block;width:100%;height:auto">';
+
+    /* axes */
+    if (theme === 'light') {
+      for (var g = lo; g <= hi + 1e-9; g += niceStep(vmax)) {
+        s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="' + Y(g).toFixed(1) + '" y2="' + Y(g).toFixed(1) + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (S.pl - 8) + '" y="' + (Y(g) + 4).toFixed(1) + '" text-anchor="end" font-size="' + S.fs + '" fill="' + T.axis + '">' + esc(fmtPx(g, ccy)) + '</text>';
+      }
+    } else {
+      [[vmax], [vmin]].forEach(function (a) {
+        var y = Y(a[0]).toFixed(1);
+        s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="' + y + '" y2="' + y + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (W - S.pr + 4) + '" y="' + (+y + S.fs * 0.35).toFixed(1) + '" font-size="' + S.fs + '" fill="' + T.axis + '">' + esc(fmtPx(a[0], ccy)) + '</text>';
+      });
+    }
+    var y0 = new Date(x0).getUTCFullYear(), y1 = new Date(x1).getUTCFullYear();
+    if (x1 - x0 < 550 * DAY) {                       /* short record (e.g. snapshots only): month labels */
+      var step = size === 'modal' || size === 'page' ? 1 : 2, d0 = new Date(x0), mi = 0;
+      for (var mm = Date.UTC(d0.getUTCFullYear(), d0.getUTCMonth() + 1, 1); mm <= x1; mm = Date.UTC(new Date(mm).getUTCFullYear(), new Date(mm).getUTCMonth() + 1, 1)) {
+        if ((mi++) % step) continue;
+        var md_ = new Date(mm), mo = md_.getUTCMonth();
+        var ml = MON[mo] + (mo === 0 || mi === 1 ? " '" + String(md_.getUTCFullYear()).slice(2) : '');
+        s += '<text x="' + X(mm).toFixed(1) + '" y="' + (H - (theme === 'light' ? 18 : 2)) + '" text-anchor="middle" font-size="' + S.fs + '" fill="' + T.axis + '">' + ml + '</text>';
+      }
+      y1 = y0 - 1;                                   /* skip year labels */
+    }
+    for (var yr = y0; yr <= y1; yr++) {
+      var mid = Date.UTC(yr, 6, 1);                    /* label mid-year, tick at 1 Jan */
+      var jan = Date.UTC(yr, 0, 1);
+      if (jan >= x0 && jan <= x1 && theme === 'light')
+        s += '<line x1="' + X(jan).toFixed(1) + '" x2="' + X(jan).toFixed(1) + '" y1="' + base + '" y2="' + (base + 5) + '" stroke="' + T.adj + '"/>';
+      if (mid < x0 || mid > x1) continue;
+      var lab = theme === 'light' || size === 'modal' ? String(yr) : "'" + String(yr).slice(2);
+      s += '<text x="' + X(mid).toFixed(1) + '" y="' + (H - (theme === 'light' ? 18 : 2)) + '" text-anchor="middle" font-size="' + S.fs + '" fill="' + T.axis + '">' + lab + '</text>';
+    }
+
+    /* consolidation rule(s) */
+    (d.adj || []).forEach(function (a) {
+      var ax = X(t(a.before)).toFixed(1);
+      if (+ax < S.pl || +ax > W - S.pr) return;
+      var why = a.factor + ':1 consolidation — earlier closes ×' + a.factor;
+      s += '<g class="dc-adj" data-tip="' + esc(why) + '">';
+      s += '<line x1="' + ax + '" x2="' + ax + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + T.adj + '" stroke-dasharray="4 4"' + (theme === 'dark' ? ' opacity=".7"' : '') + '/>';
+      s += '<rect x="' + (+ax - 5) + '" y="' + S.pt + '" width="10" height="' + (base - S.pt) + '" fill="transparent"/>';
+      if (theme === 'light') s += '<text x="' + (+ax + 5) + '" y="' + (S.pt + 12) + '" font-size="' + (S.fs - 1) + '" fill="' + T.axis + '">' + a.factor + ':1 consolidation</text>';
+      s += '</g>';
+    });
+
+    /* price area + line */
+    var pts = px.map(function (p) { return X(t(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ');
+    var fx0 = X(t(px[0][0])).toFixed(1), fx1 = X(t(px[px.length - 1][0])).toFixed(1);
+    s += '<polygon points="' + fx0 + ',' + base + ' ' + pts + ' ' + fx1 + ',' + base + '" fill="' + T.fill + '" fill-opacity="' + T.fillOp + '"/>';
+    s += '<polyline points="' + pts + '" fill="none" stroke="' + T.line + '" stroke-width="' + S.lw + '" stroke-linejoin="round"/>';
+
+    /* snapshot tail (dark only) */
+    if (tail.length) {
+      var lp = px[px.length - 1];
+      var tp = [lp].concat(tail).map(function (p) { return X(t(p[0])).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ');
+      s += '<polyline points="' + tp + '" fill="none" stroke="' + T.tail + '" stroke-opacity=".7" stroke-width="' + S.lw + '" stroke-dasharray="3 3"/>';
+      if (size === 'modal') {
+        var tx = X(t(tail[0][0]));
+        s += '<line x1="' + tx.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + T.grid + '"/>';
+        s += '<text x="' + (tx - 4).toFixed(1) + '" y="' + (base - 5) + '" text-anchor="end" font-size="' + (S.fs - 1) + '" fill="' + T.axis + '">ShareScope weekly snapshots \u2192</text>';
+      }
+    }
+
+    /* marks: each on the close of the week containing its RNS date */
+    function weekIndex(iso) {
+      var md = t(iso);
+      for (var i = 0; i < px.length; i++) if (t(px[i][0]) >= md) return i;
+      return px.length - 1;                         /* within 7 days after the last close */
+    }
+    var tips = [], hits = [];   /* hits: [x, y, tipIndex, radius] in viewBox units, for nearest-mark hover */
+    var dots = '', arrows = '', r = S.r, aw = S.aw / 2, ah = S.aw * 0.95, starAt = null;
+    /* a mark newer than the last weekly close sits on the live tail (the point on or after its date) rather
+       than back on that close, so it lines up with the RNS Scorecard badge for the same day (1.9) */
+    var lastPxMs = t(px[px.length - 1][0]);
+    function tailPoint(iso) {
+      var md = t(iso);
+      if (!tail.length || md <= lastPxMs) return null;
+      for (var i = 0; i < tail.length; i++) if (t(tail[i][0]) >= md) return tail[i];
+      return tail[tail.length - 1];
+    }
+    (d.marks || []).forEach(function (m, idx) {
+      var wi = weekIndex(m.d), tp = tailPoint(m.d), wk = tp || px[wi], cx = X(t(wk[0])), cy = Y(wk[1]);
+      var gtxt = (m.g === 'flat' ? 'flat' : (m.g === 'RAISE' ? '▲ RAISE' : '▼ CUT')) + (m.gnote ? ' (' + m.gnote + ')' : '');
+      var tipHtml = '<b>' + esc(fmtDate(m.d)) + ' · ' + esc(m.fy || '') + ' ' + esc(m.doc || '') + '</b><br>' +
+        'Text ' + fmtScore(m.s) + ' · G ' + esc(gtxt) + '<br>' +
+        (tp ? 'Latest price ' : 'Week close ') + esc(fmtPx(wk[1], ccy)) + ' (' + esc(fmtDate(wk[0], true)) + ')' +
+        (m.q ? '<div style="margin-top:4px;opacity:.85;font-style:italic">“' + esc(m.q) + '”</div>' : '');
+      var g = '<g class="dc-mk" data-i="' + idx + '" style="cursor:default">';
+      var hit = '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 3).toFixed(1) + '" fill="transparent"/>';
+      var sw = size === 'page' ? 1.8 : 1;
+      if (m.g === 'RAISE' || m.g === 'CUT') {
+        var c = m.g === 'RAISE' ? T.pos : T.neg, up = m.g === 'RAISE';
+        var tip_ = up ? (cy - ah * 0.6) : (cy + ah * 0.6), b = up ? (cy + ah * 0.4) : (cy - ah * 0.4);
+        arrows += g + '<polygon points="' + cx.toFixed(1) + ',' + tip_.toFixed(1) + ' ' + (cx - aw).toFixed(1) + ',' + b.toFixed(1) + ' ' +
+          (cx + aw).toFixed(1) + ',' + b.toFixed(1) + '" fill="' + c + '" stroke="' + T.outline + '" stroke-width="' + sw + '"/>' + hit + '</g>';
+      } else if (m.s === 0) {
+        dots += g + '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.88).toFixed(1) + '" fill="' + T.zeroFill +
+          '" stroke="' + T.zeroStroke + '" stroke-width="' + (size === 'page' ? 2.2 : 1.2) + '"/>' + hit + '</g>';
+      } else {
+        dots += g + '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + r + '" fill="' + (m.s > 0 ? T.pos : T.neg) +
+          '" stroke="' + T.outline + '" stroke-width="' + sw + '"/>' + hit + '</g>';
+      }
+      tips[idx] = tipHtml;
+      hits.push([cx, cy, idx, r]);
+      /* opt.star = ISO date of the latest RNS: a small star above that mark (Database popup) */
+      if (opt.star && m.d === opt.star) starAt = [cx, cy - (m.g === 'RAISE' ? ah * 0.6 : r) - 5];
+    });
+    /* RNS Scorecard badges (opt.scores = [{d, s, t}]): score in a band-coloured circle on the price
+       line at the RNS date, faint full-height guide, same scheme as Database's broker target chart.
+       Lifted clear of a Text/G mark in the same week; one newer than the last close pins to it, dashed. */
+    var badges = '', badgePts = [];
+    if (opt.scores && opt.scores.length) {
+      var markWk = {};
+      (d.marks || []).forEach(function (m) { markWk[weekIndex(m.d)] = 1; });
+      var lastMs = t(all[all.length - 1][0]);
+      var yAt = function (ms) {
+        for (var i = 0; i < all.length; i++) {
+          var ti = t(all[i][0]);
+          if (ti >= ms) {
+            if (!i) return all[0][1];
+            var tp = t(all[i - 1][0]), f = (ms - tp) / (ti - tp);
+            return all[i - 1][1] + (all[i][1] - all[i - 1][1]) * f;
+          }
+        }
+        return all[all.length - 1][1];
+      };
+      var R = BR, bfs = size === 'modal' || size === 'page' ? 8 : 5.5;
+      render._laneX = null;
+      opt.scores.slice().sort(function (a, b) { return a.d < b.d ? -1 : 1; }).forEach(function (b) {
+        if (!/^\d{4}-\d{2}-\d{2}/.test(b.d || '') || typeof b.s !== 'number') return;
+        var ms = t(b.d.slice(0, 10)); if (ms < x0) return;
+        var pinned = ms > lastMs + 3 * DAY, bx = X(Math.min(ms, lastMs)), by = Y(yAt(Math.min(ms, lastMs)));
+        var tx = bx, ty = by;                         /* true point on the price line */
+        if (LANE) {
+          bx = Math.max(bx, (render._laneX || -1e9) + 2 * R + 2); render._laneX = bx;
+          by = LANE === 'top' ? pt0 + R + 3 : base + 7 + R;
+        }
+        var wi = weekIndex(b.d.slice(0, 10));
+        if (!LANE) {
+          if (!tail.length || ms <= t(px[px.length - 1][0])) { if (markWk[wi]) by -= r + R + 3; }
+          by = Math.max(S.pt + R, Math.min(base - R, by));
+        }
+        var sc = Math.max(0, Math.min(100, Math.round(b.s)));
+        var col = sc >= 75 ? '#00c814' : sc >= 50 ? '#ffc400' : '#e02525';
+        var faint = sc >= 75 ? 'rgba(0,200,20,.18)' : sc >= 50 ? 'rgba(245,179,47,.18)' : 'rgba(224,37,37,.18)';
+        var ti_ = tips.length;
+        tips.push('<b>' + esc(fmtDate(b.d.slice(0, 10))) + ' · RNS Scorecard</b><br>Score <b style="color:' + col + '">' + sc +
+          '</b>/100' + (b.t ? ' · ' + esc(b.t) : '') + (pinned ? '<br><i>after the last weekly close</i>' : ''));
+        if (LANE) {
+          var ey = LANE === 'top' ? by + R : by - R;
+          badges += '<line x1="' + tx.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + faint + '"/>';
+          badges += '<polyline points="' + bx.toFixed(1) + ',' + ey.toFixed(1) + ' ' + tx.toFixed(1) + ',' + (LANE === 'top' ? S.pt : base) + '" fill="none" stroke="' + col + '" stroke-opacity=".55" stroke-width="1"/>';
+          badges += '<circle cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="' + (R * 0.28).toFixed(1) + '" fill="' + col + '"/>';
+        } else
+        badges += '<line x1="' + bx.toFixed(1) + '" x2="' + bx.toFixed(1) + '" y1="' + S.pt + '" y2="' + base + '" stroke="' + faint + '"/>';
+        badgePts.push([bx, by, R]);
+        hits.push([bx, by, ti_, R]);
+        badges += '<g class="dc-mk" data-i="' + ti_ + '"><circle cx="' + bx.toFixed(1) + '" cy="' + by.toFixed(1) + '" r="' + R + '" fill="' + col +
+          '" stroke="rgba(255,255,255,.85)" stroke-width="1"' + (pinned ? ' stroke-dasharray="2 2"' : '') + '/>' +
+          '<text x="' + bx.toFixed(1) + '" y="' + (by + bfs * 0.36).toFixed(1) + '" text-anchor="middle" font-size="' + bfs +
+          '" font-weight="700" fill="#0d0d16" font-family="Inter,system-ui,sans-serif">' + sc + '</text>' +
+          '<circle cx="' + bx.toFixed(1) + '" cy="' + by.toFixed(1) + '" r="' + (R * 2) + '" fill="transparent"/></g>';
+      });
+    }
+    s += badges + dots + arrows;                     /* arrows last: on top of a same-week dot */
+    if (starAt) s += '<text x="' + starAt[0].toFixed(1) + '" y="' + Math.max(S.pt + 4, starAt[1]).toFixed(1) +
+      '" text-anchor="middle" font-size="' + (size === 'modal' || size === 'page' ? 15 : 8) +
+      '" fill="#ffc400" stroke="' + T.outline + '" stroke-width=".6" style="pointer-events:none">★</text>';
+
+    /* no last-close dot: it sat on top of the newest marks and score badges (removed in 1.8) */
+    s += '</svg>';
+    el.innerHTML = s;
+    el._dcTips = tips;
+    el._dcHits = hits;
+
+    if (!el._dcBound) {
+      el._dcBound = true;
+      el.addEventListener('mousemove', function (ev) {
+        /* nearest mark wins: when marks sit close together, the one under the cursor is
+           the one whose centre is closest, not whichever invisible hit area was drawn last */
+        var svg = el.querySelector('svg'), best = null;
+        if (svg && el._dcHits && el._dcHits.length && svg.getScreenCTM()) {
+          var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+          var p = pt.matrixTransform(svg.getScreenCTM().inverse()), bd = Infinity;
+          el._dcHits.forEach(function (h) {
+            var d = Math.sqrt((h[0] - p.x) * (h[0] - p.x) + (h[1] - p.y) * (h[1] - p.y));
+            if (d <= h[3] * 2.5 && d < bd) { bd = d; best = h; }
+          });
+        }
+        var ad = ev.target.closest && ev.target.closest('.dc-adj');
+        if (best) {
+          /* two prints in the same week share one point: show them together, oldest first */
+          var same = el._dcHits.filter(function (h) { return Math.abs(h[0] - best[0]) < 1.5 && Math.abs(h[1] - best[1]) < 1.5; });
+          showTip(el._dcTheme, same.map(function (h) { return el._dcTips[h[2]]; })
+            .join('<hr style="border:0;border-top:1px solid rgba(128,128,128,.35);margin:6px 0">'), ev);
+        }
+        else if (ad) showTip(el._dcTheme, esc(ad.getAttribute('data-tip')), ev);
+        else hideTip();
+      });
+      el.addEventListener('mouseleave', hideTip);
+    }
+    el._dcTheme = theme;
+  }
+
+  function legend(theme) {
+    var T = THEMES[theme === 'dark' ? 'dark' : 'light'];
+    var dot = function (c, ring) { return '<i style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:0;' +
+      (ring ? 'border:1.5px solid ' + T.zeroStroke + ';background:' + T.zeroFill : 'background:' + c) + '"></i>'; };
+    return '<span class="dc-leg" style="display:inline-flex;gap:10px;flex-wrap:wrap;font-size:inherit">' +
+      '<span>' + dot(T.pos) + 'Text +</span><span>' + dot(T.neg) + 'Text −</span><span>' + dot(null, true) + '0</span>' +
+      '<span style="color:' + T.pos + '">▲ G raise</span><span style="color:' + T.neg + '">▼ G cut</span></span>';
+  }
+
+  function mountFromPage() {
+    var src = document.getElementById('drift-chart'), el = document.querySelector('[data-drift-chart]');
+    if (!src || !el) return;
+    try { render(el, JSON.parse(src.textContent), { theme: 'light', size: 'page' }); }
+    catch (e) { el.innerHTML = '<div style="padding:10px;color:#6b6860">no price data</div>'; }
+  }
+
+
+  /* ---------- EPS forecasts from rows4 (fields 2 and 3: FY1, FY2) ---------- */
+  function parseEps(rows4, ticker) {
+    var tk = String(ticker).toUpperCase(), out = {};
+    (rows4 || []).forEach(function (row) {
+      if (!row || !row.Date || !row.Snapshot) return;
+      var dp = String(row.Date).split('/'); if (dp.length !== 3) return;
+      var iso = dp[2] + '-' + ('0' + dp[1]).slice(-2) + '-' + ('0' + dp[0]).slice(-2);
+      var recs = String(row.Snapshot).split(';');
+      for (var i = 0; i < recs.length; i++) {
+        var f = recs[i].split(',');
+        if ((f[0] || '').toUpperCase() !== tk) continue;
+        var a = parseFloat(f[1]), b = parseFloat(f[2]);
+        out[iso] = [iso, isFinite(a) ? a : null, isFinite(b) ? b : null];
+        break;
+      }
+    });
+    return Object.keys(out).sort().map(function (k) { return out[k]; });
+  }
+  /* year-end roll: the new FY1 is within 12% of the old FY2 and has moved >15% from the old FY1 */
+  function epsYears(e, given) {
+    var R = given ? given.slice() : [];
+    for (var i = 1; !given && i < e.length; i++) {
+      var a = e[i - 1], b = e[i];
+      if (a[1] && a[2] && b[1] && Math.abs(b[1] - a[2]) / Math.abs(a[2]) < 0.12 && Math.abs(b[1] - a[1]) / Math.abs(a[1]) > 0.15) R.push(i);
+    }
+    var yrs = {}, ri = 0;
+    e.forEach(function (r, i) {
+      while (ri < R.length && R[ri] <= i) ri++;
+      if (r[1] != null) (yrs[ri] = yrs[ri] || []).push([r[0], r[1]]);
+      if (r[2] != null) (yrs[ri + 1] = yrs[ri + 1] || []).push([r[0], r[2]]);
+    });
+    return { rolls: R, cur: yrs[R.length] || [], nxt: yrs[R.length + 1] || [] };
+  }
+  /* EPS panel under a modal chart. opt.x0/x1 = the price chart's date range (ms) so the axes line up.
+     style 'lines': this year solid amber, next year dashed purple. style 'bars': one bar per week for this
+     year's forecast, coloured by the week's change (green up / red down / grey flat). */
+  function epsPanel(el, e, opt) {
+    opt = opt || {};
+    var S = SIZES[opt.size || 'modal'], W = S.W, H = opt.h || 130, pt = 14, pb = 16, A = '#ffb347', P = '#c07ef7';
+    if (!e || e.length < 2) { el.innerHTML = ''; return; }
+    var Y_ = epsYears(e, opt.rolls), cur = Y_.cur, nxt = opt.style === 'bars' ? [] : Y_.nxt;
+    if (cur.length < 2) { el.innerHTML = ''; return; }
+    var x0 = opt.x0, x1 = opt.x1;
+    function X(iso) { return S.pl + (t(iso) - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
+    var v = cur.concat(nxt).map(function (p) { return p[1]; }), lo = Math.min.apply(null, v), hi = Math.max.apply(null, v);
+    var pad = (hi - lo) * 0.12 || Math.abs(hi) * 0.05 || 1; lo -= pad; hi += pad;
+    function Y(x) { return pt + (hi - x) / (hi - lo) * (H - pt - pb); }
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto">';
+    s += '<line x1="' + S.pl + '" x2="' + (W - S.pr) + '" y1="0.5" y2="0.5" stroke="#1e1e28"/>';
+    s += '<text x="' + S.pl + '" y="10" font-size="9" letter-spacing=".08em" fill="#5a5a72">EPS FORECASTS</text>';
+    var labels = '';
+    function pctLab(ser) {
+      for (var i = 1; i < ser.length; i++) {
+        var ch = (ser[i][1] / ser[i - 1][1] - 1) * 100;
+        if (Math.abs(ch) >= 3 && isFinite(ch)) {
+          var x = X(ser[i][0]), y = Y(ser[i][1]);
+          labels += '<text x="' + x.toFixed(1) + '" y="' + (ch > 0 ? Math.max(pt + 8, y - 5) : y + 11).toFixed(1) + '" text-anchor="middle" font-size="9" fill="' +
+            (ch > 0 ? '#00d97e' : '#ff4757') + '">' + (ch > 0 ? '+' : '') + ch.toFixed(1) + '%</text>';
+        }
+      }
+    }
+    if (opt.style === 'bars') {
+      var bw = Math.max(2, Math.min(14, (W - S.pl - S.pr) / ((x1 - x0) / (7 * DAY)) * 0.7)), bot = H - pb;
+      cur.forEach(function (p, i) {
+        var ch = i ? p[1] - cur[i - 1][1] : 0, col = ch > 0 ? '#00d97e' : ch < 0 ? '#ff4757' : '#3a3a50', x = X(p[0]), y = Y(p[1]);
+        s += '<rect x="' + (x - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + Math.max(1, bot - y).toFixed(1) + '" fill="' + col + '" rx="1"/>';
+      });
+    } else if (opt.style === 'area') {
+      /* Earnings Whispers-style forward-estimate step area, drawn in its own strip */
+      var step = function (ser) { var o = [];
+        ser.forEach(function (p, i) { var x = X(p[0]).toFixed(1), y = Y(p[1]).toFixed(1);
+          if (i) o.push(x + ',' + Y(ser[i - 1][1]).toFixed(1)); o.push(x + ',' + y); }); return o; };
+      var bot2 = H - pb, sc_ = step(cur);
+      s += '<polygon points="' + X(cur[0][0]).toFixed(1) + ',' + bot2 + ' ' + sc_.join(' ') + ' ' + X(cur[cur.length - 1][0]).toFixed(1) + ',' + bot2 +
+        '" fill="#d9a066" fill-opacity=".22"/>';
+      s += '<polyline points="' + sc_.join(' ') + '" fill="none" stroke="#d9a066" stroke-width="1.4"/>';
+      if (nxt.length > 1) s += '<polyline points="' + step(nxt).join(' ') + '" fill="none" stroke="' + P + '" stroke-width="1.1" stroke-dasharray="4 3"/>';
+      A = '#d9a066';
+    } else {
+      [[nxt, P, true], [cur, A, false]].forEach(function (z) {
+        if (z[0].length < 2) return;
+        s += '<polyline points="' + z[0].map(function (p) { return X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1); }).join(' ') +
+          '" fill="none" stroke="' + z[1] + '" stroke-width="' + (z[2] ? 1.2 : 1.6) + '"' + (z[2] ? ' stroke-dasharray="4 3"' : '') + '/>';
+      });
+    }
+    pctLab(cur);
+    Y_.rolls.forEach(function (i) {
+      var x = X(e[i][0]);
+      s += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + pt + '" y2="' + (H - pb) + '" stroke="#9a9ab5" stroke-dasharray="2 3" opacity=".5"/>' +
+        '<text x="' + (x + 4).toFixed(1) + '" y="' + (H - pb - 3) + '" font-size="9" fill="#9a9ab5">results · year rolled</text>';
+    });
+    var l1 = cur[cur.length - 1][1], l2 = nxt.length ? nxt[nxt.length - 1][1] : null, y1 = Y(l1), y2 = l2 != null ? Y(l2) : null;
+    if (y2 != null && Math.abs(y1 - y2) < 11) { if (y1 > y2) y1 = y2 + 11; else y2 = y1 + 11; }
+    labels += '<text x="' + (W - S.pr + 4) + '" y="' + (y1 + 3).toFixed(1) + '" font-size="10" fill="' + A + '">' + l1 + 'p</text>';
+    if (y2 != null) labels += '<text x="' + (W - S.pr + 4) + '" y="' + (y2 + 3).toFixed(1) + '" font-size="10" fill="' + P + '">' + l2 + 'p</text>';
+    el.innerHTML = s + labels + '</svg>';
+  }
+
+  root.DriftChart = { render: render, legend: legend, validate: validate, parseTail: parseTail,
+                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.9' };
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script type="application/json" id="drift-entry">{"ticker": "CHRT", "company": "Cohort plc", "kind": "ticker", "direction": "down", "headline": "FY27 guide cut ten weeks after the AGM held it: £7.3m of legacy SEA sonar costs, £18.5m goodwill written off, EPS guided below last year.", "trigger": "2 of 3 fired, deterioration: Numbers & guide red (G CUT Dec-26), Language red (🟢🟢 to 🔴🔴🔴); Disclosure unlit", "alert": true, "fired": 2, "fired_of": 3, "lights": "rr-", "rns_type": "H1 R", "rns_date": "2026-12-09", "build_date": "2026-12-09", "spec_version": "5.8", "next_test": "YE-TU ~May-27: delivery of c.£38m/£325m/60p, FY28/29 'unchanged' surviving, H2 intake ex-ORKA above revenue", "url": "CHRT.html", "grid": {"labels": ["R1", "R2", "R3", "R4", "R5"], "periods": ["H1 23", "FY 23", "H1 24", "FY 24", "H1 25", "FY 25", "H1 26", "FY 26", "H1 27"], "rows": ["-rggrrrag", "--grgrgrg", "-aaagrrar", "---rggrrr", "--aagaaar"], "note": "Ranks 1-5, H1/FY reduced-grain columns FY23-H1 FY27, right-anchored on the H1 FY27 results"}, "prev": {"direction": "watch", "fired": 1, "lights": "g--", "rns_date": "2026-09-24", "rns_type": "AGM"}, "trend": {"mode": "share", "cells": "r-r", "rows": [{"m": "REV", "gap": -2.2}, {"m": "EBITDA", "gap": null}, {"m": "PBT", "gap": -68.4}]}, "chart": "charts/CHRT.json?v=2026-12-09.21b2"}</script>
 <script>
 (function(){
  document.getElementById('jsonview').textContent=document.getElementById('drift-entry').textContent;
- // §2 highlight: period header row only, skip colspan rows
+ // §2 highlight: period header row only, skip rows with colspans
  var grid=document.getElementById('grid'),ph=grid.rows[1],act=null;
  ph.querySelectorAll('th.phead').forEach(function(th){
   th.addEventListener('click',function(){
-   var k=th.dataset.p,idx=[];ph.querySelectorAll('th').forEach(function(t,i){if(t.dataset.p===k)idx.push(i);});
+   var k=th.dataset.p,idx=[];
+   Array.prototype.forEach.call(ph.cells,function(t,i){ if(t.dataset&&t.dataset.p===k) idx.push(i); });
    var clr=(act===k);act=clr?null:k;
    Array.prototype.forEach.call(grid.rows,function(tr){
     if(Array.prototype.some.call(tr.cells,function(c){return c.colSpan>1;}))return;
@@ -561,7 +1055,7 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
   });
  });
  // §4 highlight by period-type key
- var d=document.getElementById('drift'),dh=d.querySelectorAll('th.dh'),dact=null;
+ var d=document.getElementById('drifttab'),dh=d.querySelectorAll('th.dh'),dact=null;
  dh.forEach(function(th){th.addEventListener('click',function(){
   var k=th.dataset.k,idx=[];dh.forEach(function(t,i){if(t.dataset.k===k)idx.push(i+1);});
   var clr=(dact===k);dact=clr?null:k;
@@ -569,14 +1063,17 @@ pre.json{white-space:pre-wrap;font-size:11px;background:#fff;border:1px solid va
  });});
  // §3 expander + doc highlight reaching hidden rows
  var t3=document.getElementById('text3'),bar=document.getElementById('expbar'),tact=null;
- function setOpen(o){t3.classList.toggle('open',o);bar.textContent=(o?'▾ Hide':'▸ Show')+' 8 earlier prints — May-23 to Dec-24';}
+ function setOpen(o){t3.classList.toggle('open',o);bar.textContent=(o?'▾ Hide':'▸ Show')+' 9 earlier prints — May-23 to May-25';}
  bar.addEventListener('click',function(){setOpen(!t3.classList.contains('open'));});
  t3.querySelectorAll('td.doc').forEach(function(td){td.addEventListener('click',function(){
-  var k=td.dataset.rowtype,clr=(tact===k);tact=clr?null:k;var hidHit=false;
-  t3.querySelectorAll('td.doc').forEach(function(c){var on=!clr&&c.dataset.rowtype===k;if(on&&c.parentElement.classList.contains('old'))hidHit=true;
+  var k=td.dataset.rowtype,clr=(tact===k);tact=clr?null:k;var hid=false;
+  t3.querySelectorAll('td.doc').forEach(function(c){var on=!clr&&c.dataset.rowtype===k;if(on&&c.parentElement.classList.contains('old'))hid=true;
    Array.prototype.forEach.call(c.parentElement.cells,function(x){x.classList.toggle('pink',on);});});
-  if(hidHit)setOpen(true);
+  if(hid)setOpen(true);
  });});
+ // §3 price overlay
+ try{ document.getElementById('ovlegend').innerHTML = DriftChart.legend('light'); DriftChart.mountFromPage(); }
+ catch(e){ var el=document.querySelector('[data-drift-chart]'); if(el) el.innerHTML='<div style="padding:10px;color:#6b6860">no price data</div>'; }
 })();
 </script>
 </body>

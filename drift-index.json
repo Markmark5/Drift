@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "tickers": [
     {
       "ticker": "STAF",
@@ -2963,37 +2963,19 @@
       "ticker": "CHRT",
       "company": "Cohort plc",
       "kind": "ticker",
-      "direction": "watch",
-      "headline": "AGM holds the FY27 guide with no first-half warning and a record ~£700m book — but strip out Saab and the refill still looks thin.",
-      "trigger": "1 of 3: Numbers & guide green (G RAISE May-26); Language and Disclosure unlit",
-      "alert": false,
-      "fired": 1,
+      "direction": "down",
+      "headline": "FY27 guide cut ten weeks after the AGM held it: £7.3m of legacy SEA sonar costs, £18.5m goodwill written off, EPS guided below last year.",
+      "trigger": "2 of 3 fired, deterioration: Numbers & guide red (G CUT Dec-26), Language red (🟢🟢 to 🔴🔴🔴); Disclosure unlit",
+      "alert": true,
+      "fired": 2,
       "fired_of": 3,
-      "lights": "g--",
-      "rns_type": "AGM",
-      "rns_date": "2026-09-24",
-      "build_date": "2026-09-24",
-      "spec_version": "5.6",
-      "next_test": "H1 FY27 results, Dec-26: intake ex-Saab vs H1 revenue, S&E margin/Chess, net funds",
+      "lights": "rr-",
+      "rns_type": "H1 R",
+      "rns_date": "2026-12-09",
+      "build_date": "2026-12-09",
+      "spec_version": "5.8",
+      "next_test": "YE-TU ~May-27: delivery of c.£38m/£325m/60p, FY28/29 'unchanged' surviving, H2 intake ex-ORKA above revenue",
       "url": "CHRT.html",
-      "trend": {
-        "mode": "growth",
-        "cells": "g-g",
-        "rows": [
-          {
-            "m": "REV",
-            "gap": 10.6
-          },
-          {
-            "m": "EBITDA",
-            "gap": null
-          },
-          {
-            "m": "PBT",
-            "gap": 25.4
-          }
-        ]
-      },
       "grid": {
         "labels": [
           "R1",
@@ -3003,7 +2985,6 @@
           "R5"
         ],
         "periods": [
-          "",
           "H1 23",
           "FY 23",
           "H1 24",
@@ -3011,24 +2992,44 @@
           "H1 25",
           "FY 25",
           "H1 26",
-          "FY 26"
+          "FY 26",
+          "H1 27"
         ],
         "rows": [
-          "--rggrrra",
-          "---grgrgr",
-          "--aaagrra",
-          "----rggrr",
-          "--aaagaaa"
+          "-rggrrrag",
+          "--grgrgrg",
+          "-aaagrrar",
+          "---rggrrr",
+          "--aagaaar"
         ],
-        "note": "Ranks 1-5, H1/FY reduced-grain columns FY23-FY26, right-anchored on FY26 Final; cell 1 pads blank"
+        "note": "Ranks 1-5, H1/FY reduced-grain columns FY23-H1 FY27, right-anchored on the H1 FY27 results"
       },
       "prev": {
         "direction": "watch",
         "fired": 1,
-        "lights": "ga-",
-        "rns_date": "2026-07-15",
-        "rns_type": "FY R"
-      }
+        "lights": "g--",
+        "rns_date": "2026-09-24",
+        "rns_type": "AGM"
+      },
+      "trend": {
+        "mode": "share",
+        "cells": "r-r",
+        "rows": [
+          {
+            "m": "REV",
+            "gap": -2.2
+          },
+          {
+            "m": "EBITDA",
+            "gap": null
+          },
+          {
+            "m": "PBT",
+            "gap": -68.4
+          }
+        ]
+      },
+      "chart": "charts/CHRT.json?v=2026-12-09.21b2"
     },
     {
       "ticker": "SOM",
