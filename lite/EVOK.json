@@ -1,38 +1,10 @@
 {
  "ticker": "EVOK",
- "v": "2026-10-23.309d",
+ "v": "2026-12-10.f3ad",
  "ccy": "GBX",
- "src": "Yahoo EVOK.L weekly",
+ "src": "Yahoo EVOK.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   387.6
-  ],
-  [
-   "2021-10-29",
-   382.8
-  ],
-  [
-   "2021-11-05",
-   376.0
-  ],
-  [
-   "2021-11-12",
-   357.6
-  ],
-  [
-   "2021-11-19",
-   351.8
-  ],
-  [
-   "2021-11-26",
-   321.8
-  ],
-  [
-   "2021-12-03",
-   302.8
-  ],
   [
    "2021-12-10",
    301.4
@@ -1052,18 +1024,37 @@
   [
    "2026-10-21",
    42.1
+  ],
+  [
+   "2026-10-23",
+   42.1
+  ],
+  [
+   "2026-10-30",
+   45.8
+  ],
+  [
+   "2026-11-06",
+   45.75
+  ],
+  [
+   "2026-11-13",
+   45.85
+  ],
+  [
+   "2026-11-20",
+   46.5
+  ],
+  [
+   "2026-11-28",
+   47.15
+  ],
+  [
+   "2026-12-04",
+   48.5
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-30",
-   "doc": "OPS",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "Continued focus on execution in existing 888 business, with current trading in line with Board expectations",
-   "file": "20211130_EVOK_William-Hill-International-Acquisition-Update.md"
-  },
   {
    "d": "2022-01-18",
    "doc": "YE-TU",
@@ -1352,28 +1343,16 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-23",
-  "doc": "Q3 TU",
-  "file": "20261023_EVOK_Q3-2026-trading-update.md",
-  "vs": "Q3 TU Oct-25 · H1 R Aug-26 · back to Q3 TU Oct-24",
+  "rns": "2026-12-02",
+  "doc": "OPS",
+  "file": "20261202_EVOK_Regulatory-and-Antitrust-Conditions-and-Timetable.md",
+  "vs": "Offer announcement Jun-26 · Intralot GM results Sep-26 · prev RNS Q3 TU Oct-26 · no same-type document a year earlier",
   "lines": [
    {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Q3-25: “Adjusted EBITDA ahead of current market expectations” (consensus £362m footnote); H1-26: “Trading since the period end has remained in line with management expectations” → Q3-26 no expectations anchor of any kind",
-    "span": "Anchor in Q3 TU Oct-24, Oct-25 and H1 R Aug-26 → first quarterly update without one (offer period)"
-   },
-   {
-    "sev": "amber",
-    "type": "Split withheld",
-    "text": "Q3-25: “Further detail on the financial results by division is included as an appendix to this announcement” (UK&I Online, Retail, International; actives, stakes, sportsbook net revenue margin) → Q3-26 Group revenue only, no divisional split or KPI appendix",
-    "span": "Appendix in Q3 TU Oct-24, Q1 TU Apr-25, Q3 TU Oct-25 → gone"
-   },
-   {
-    "sev": "grey",
-    "type": "Wording vs number",
-    "text": "Q3-25: “Revenue of £435m, 5% ahead of Q3 2024” → Q3-26 £406m, “a decrease of 7% on a reported basis”, described as “On an underlying basis the business continues to show resilience”",
-    "span": "Q3-25 → Q3-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Completion timing: Oct-26 “late in the fourth quarter of 2026 or early in the first quarter of 2027” → now “expected to become Effective at 12.01 a.m. on 1 January 2027”, with all regulatory and antitrust conditions “satisfied or waived”",
+    "span": "Jun-26 and Sep-26 gave a Q4 2026 or Q1 2027 window → firm date; still needs Court sanction (hearing 14 Dec 2026)"
    }
   ]
  }

@@ -1,8 +1,8 @@
 {
  "ticker": "APTA",
- "v": "2026-10-23.2f17",
+ "v": "2026-12-10.d24d",
  "ccy": "GBX",
- "src": "Yahoo APTA.L weekly",
+ "src": "Yahoo APTA.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1012,6 +1012,34 @@
   [
    "2026-10-16",
    0.31
+  ],
+  [
+   "2026-10-23",
+   0.315
+  ],
+  [
+   "2026-10-30",
+   0.295
+  ],
+  [
+   "2026-11-06",
+   0.285
+  ],
+  [
+   "2026-11-13",
+   0.375
+  ],
+  [
+   "2026-11-20",
+   0.3
+  ],
+  [
+   "2026-11-28",
+   0.315
+  ],
+  [
+   "2026-12-04",
+   0.31
   ]
  ],
  "marks": [
@@ -1290,34 +1318,16 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "FY R",
-  "file": "20261013_APTA_Full-Year-Results-for-the-12mths-to-30-June-2026.md",
-  "vs": "FY R Oct-25 · back to Oct-24 · TU Jul-26 · H1 R Mar-26 · H1 TU Jan-26",
+  "rns": "2026-10-26",
+  "doc": "OPS",
+  "file": "20261026_APTA_Optimer-partnership-target-heart-&-skeletal-muscle.md",
+  "vs": "Invizius agreement Sep-25 · prev RNS FY R 13-Oct-26 · Radiopharmium programme Mar-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Next-year contracted visibility: Oct-24 “£0.9 million of revenue visibility so far in the June 2025 financial year”, Oct-25 “This provides £1.03 million in contract visibility for FY26” → Oct-26 gives only the £7.0m sales pipeline, no FY27 contracted figure",
-    "span": "Given at Oct-24 and Oct-25 FY R → first gap"
-   },
-   {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Liver fibrosis delivery vehicle: Jan-26 “Commencement of animal studies is anticipated this financial year” → Oct-26 “Post-period, the plans to progress this molecule through in vivo animal studies for siRNA delivery have been finalised”",
-    "span": "Jan-26, Mar-26 → Oct-26: FY26 start not met"
-   },
-   {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Optimer®-Fc IHC kit: Oct-25 “with a product launch expected within the current calendar year” → Oct-26 “Subject to that successful validation, the Optimer® will be integrated into commercial assay kits under an agreed royalty of 2% of net sales”, no launch date",
-    "span": "Oct-25 → Oct-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Wording vs number",
-    "text": "“supporting revenue growth well beyond the level required for breakeven” beside “Adjusted EBITDA loss of £2.3 million (2025: £2.2 million)”, loss widened despite 28% revenue growth",
-    "span": "FY R Oct-26 vs Oct-25"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Delivery pipeline: 13-Oct FY R “a therapeutic pipeline spanning fibrotic disease, kidney and brain delivery, and radiopharmaceuticals” → now “another two assets targeting heart and skeletal muscle”, with the partner funding animal studies that “would typically cost in the range of £300,000 to £500,000”",
+    "span": "Research collaboration, no revenue figure or trading statement; Aptamer would own 50% of the combined therapeutic"
    }
   ]
  }
