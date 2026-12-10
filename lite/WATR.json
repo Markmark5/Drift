@@ -1,6 +1,6 @@
 {
  "ticker": "WATR",
- "v": "2026-11-03.f3b2",
+ "v": "2026-12-10.b48d",
  "ccy": "GBX",
  "src": "Yahoo WATR.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,26 @@
   [
    "2026-10-30",
    280.0
+  ],
+  [
+   "2026-11-06",
+   297.5
+  ],
+  [
+   "2026-11-13",
+   282.5
+  ],
+  [
+   "2026-11-20",
+   272.5
+  ],
+  [
+   "2026-11-28",
+   270.0
+  ],
+  [
+   "2026-12-04",
+   260.0
   ]
  ],
  "marks": [
@@ -1276,38 +1296,47 @@
    "s": -2,
    "q": "EBITDA Adjusted increased by 6% to $9.8 million (1H 2025: $9.3 million) with margins decreasing slightly to 20% (1H 2025: 21%) reflecting higher materials costs and gasoline prices especially due to the Iranian conflict.",
    "file": "20260930_WATR_Interim-Results.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "Group reaffirms FY 2026 guidance Q3 performance reinforces 1H; Q4 off to a strong start led by corporate store growth and sales of monitoring devices that is expected to continue into 2027",
+   "file": "20261210_WATR_Q3-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "H1 R",
-  "file": "20260930_WATR_Interim-Results.md",
-  "vs": "H1 R Sep-25 · back to Sep-22 · Q1 TU May-26 · FY R Jun-26",
+  "rns": "2026-12-10",
+  "doc": "Q3 TU",
+  "file": "20261210_WATR_Q3-Trading-Update.md",
+  "vs": "Q3 TU Nov-25 · back to Nov-22 · H1 R Sep-26",
   "lines": [
    {
     "sev": "red",
     "type": "Anchor softened",
-    "text": "Last year: “Results are in-line with market expectations with continued revenue and EBITDA growth with momentum for 2H from a strong 2Q.” and Jun-26 “we remain on track to meet full year expectations” → now “1H Results delivered continued revenue and EBITDA adjusted growth with momentum for 2H based on paid pilots for its preventive maintenance growth plan.”, no expectations reference anywhere",
-    "span": "In-line with market expectations at every interim Sep-22, Sep-23, Sep-24, Sep-25 → first gap in 4 years"
+    "text": "Last year: “The Group continues to be in-line with market expectations for 2025 and is increasingly confident about expectations for 2026” → now “Group reaffirms FY 2026 guidance”, with no figure and no market expectations reference; next year is only “well-positioned for significant 2027 growth”",
+    "span": "Expectations cited at the Nov-22, Dec-24 and Nov-25 Q3 updates (not Dec-23); Sep-26 interims had no anchor at all"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Sep-25 focus on “further competitive differentiation and margin improvement driven by its technology-enabled services platform” with “a target level of 22% during 2026” for corporate store margins → now “further competitive differentiation driven by its technology-enabled services platform”, no margin target, as adjusted EBITDA margin fell to 20% (1H25: 21%)",
-    "span": "Sep-25 → Sep-26"
+    "type": "Went quiet",
+    "text": "Statutory profit: Nov-25 gave “Group Statutory PBT grew by 4% to $6.5 million” and “Group Statutory EBITDA rose by 14% to $12.7 million” → now adjusted PBT and adjusted EBITDA only. At the Sep-26 interims “Statutory Profit Before Tax decreased by 22% to $3.3 million”",
+    "span": "Given at Dec-23, Dec-24, Nov-25 → first gap in 3 years"
    },
    {
     "sev": "amber",
-    "type": "Pushed out",
-    "text": "Jun-26: “We expect that product sales will begin to ramp in 2H 2026 to supplement organic services business.” → now “start scaling up in Q4 with financial milestones around which we can forecast”, device KPIs only “for 2027”",
-    "span": "Jun-26 → Sep-26"
+    "type": "Wording vs number",
+    "text": "“Q4 off to a strong start led by corporate store growth” sits beside “US Corporate locations were flat at $46.3 million”; Nov-25 had “US Corporate sales increased by 8.2% to $46.2 million”",
+    "span": "US corporate growth, nine months: +13% Dec-24 → +8.2% Nov-25 → flat"
    },
    {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "1H25 adjusted EBITDA $9.2m as reported Sep-25 → $9.3m now; comparatives “updated to reflect adjustments identified during the audit of the year ended 31 December 2025”",
-    "span": "Sep-25 → Sep-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Equipment sales growth: Sep-26 and Nov-25 gave only the combined franchise-related line → now split out, with B2B up 11% and “equipment sales including monitoring equipment growing fast by 34%”",
+    "span": "Sep-26 → Dec-26"
    }
   ]
  }

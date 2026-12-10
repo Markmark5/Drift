@@ -1,6 +1,6 @@
 {
  "ticker": "ONDO",
- "v": "2026-11-06.d0b3",
+ "v": "2026-12-10.05af",
  "ccy": "GBX",
  "src": "Yahoo ONDO.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,26 @@
   [
    "2026-10-30",
    7.2
+  ],
+  [
+   "2026-11-06",
+   7.15
+  ],
+  [
+   "2026-11-13",
+   7.02
+  ],
+  [
+   "2026-11-20",
+   6.55
+  ],
+  [
+   "2026-11-28",
+   5.65
+  ],
+  [
+   "2026-12-04",
+   5.65
   ]
  ],
  "marks": [
@@ -1200,37 +1220,47 @@
    "s": 0,
    "q": "Looking ahead, we are focused on converting commercial momentum into growth in recurring revenue, deepening our existing insurer relationships and adding new carriers.",
    "file": "20260925_ONDO_AGM-Statement.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "With a continuation of the strong first half performance, the Group is on track to meet market expectations for the full year.",
+   "file": "20261210_ONDO_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-25",
-  "doc": "AGM",
-  "file": "20260925_ONDO_AGM-Statement.md",
-  "vs": "AGM Sep-25 · FY R Jul-26 · back to AGM Sep-24, H1 Dec-25",
+  "rns": "2026-12-10",
+  "doc": "H1 R",
+  "file": "20261210_ONDO_Half-year-Financial-Report.md",
+  "vs": "H1 R Dec-25 · AGM Sep-26 · back to FY R Jul-26, Jun-26 fundraise",
   "lines": [
    {
     "sev": "red",
-    "type": "Next-year view dropped",
-    "text": "Dec-25: “The Board now anticipates that revenues in the current year will be in the range of £4.5 to £5.0 million and that EBITDA loss will be approximately £5.0 to £5.5 million” → Apr-26 TU, Jul-26 results and this AGM give no FY27 revenue or EBITDA figure; outlook is “converting commercial momentum into growth in recurring revenue”",
-    "span": "Forward EBITDA view given Nov-24, Dec-24, Feb-25, Apr-25, Dec-25 → none since"
+    "type": "New caution",
+    "text": "Funding: Jul-26 “the Directors have a reasonable expectation that the Group has adequate resources” → now “it is likely that the Company will need to raise capital within the forecast period”, with a “material uncertainty that may cast significant doubt”",
+    "span": "Uncertainty flagged Dec-25, absent Jul-26 after the refinancing, back Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "LeakBot Edge: Dec-25 “with an aim to launch LeakBot Edge in early 2027” → now a larger US trial aimed for spring and “Launch timing will be confirmed once the larger trial is complete”",
+    "span": "Dec-25 H1 → Dec-26 H1: launch date removed"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Full-year guide: Dec-25 “revenues in the current year will be in the range of £4.5 to £5.0 million and that EBITDA loss will be approximately £5.0 to £5.5 million” → now “on track to meet market expectations for the full year”, with no figures or consensus footnote",
+    "span": "No FY27 figure yet; but a market-expectations anchor returns after none at Jul-26 or Sep-26"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Headline customer KPI redefined: AGM Sep-25 “Registered customers are now approximately 185,000” → AGM Sep-26 “Active LeakBots reached 172,862 at the end of August 2026”; registered customers (209,812 at Mar-26) no longer reported",
-    "span": "Registered customers given at AGM Sep-24 (114,000) and Sep-25"
-   },
-   {
-    "sev": "amber",
-    "type": "Split withheld",
-    "text": "NPS by country: Sep-25 “Our Net Promoter Score is now +86 across all regions (UK: 88; USA: 87; Denmark: 79)” → Sep-26 “Our post-visit Net Promoter Score stands at a world class +84 average across all regions”, no country split and a new post-visit basis",
-    "span": "Split given at AGM Sep-24 and Sep-25"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "US order confirmed and quantified: Jul-26 “Nationwide has confirmed its intention to order a further 35,000 LeakBots in the second half of 2026” → now “the Company is pleased to confirm an order for the 35,000 units has been executed”; USA “rising 65.8% to 70,748 Active LeakBots”"
+    "text": "US unit economics: Dec-25 “$54 Customer Acquisition Costs (CAC) and expected $180 Lifetime value (LTV)”, Jul-26 “approximately $197 of lifetime value” → now no LTV, per-customer CAC or churn figure, only glossary definitions",
+    "span": "Given Dec-25, Jun-26 and Jul-26 → absent Dec-26"
    }
   ]
  }

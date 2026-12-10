@@ -1,6 +1,6 @@
 {
  "ticker": "SRP",
- "v": "2026-11-30.dbc0",
+ "v": "2026-12-10.ff72",
  "ccy": "GBX",
  "src": "Yahoo SRP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-28",
    271.2
+  ],
+  [
+   "2026-12-04",
+   288.6
   ]
  ],
  "marks": [
@@ -1283,38 +1287,47 @@
    "s": 0,
    "q": "The acquisition does not change our 2026 guidance, as set out at our half-year results on 6 August 2026. The next trading update is scheduled for 10 December 2026.",
    "file": "20261112_SRP_Serco-acquires-QinetiQ's-US-business.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 1,
+   "q": "underlying operating profit is expected to be at least £305m (2025: £271.6m), ahead of prior guidance of approximately £300m due to good trading in defence and immigration sectors.",
+   "file": "20261210_SRP_Serco-pre-close-trading-update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-12",
-  "doc": "OPS",
-  "file": "20261112_SRP_Serco-acquires-QinetiQ's-US-business.md",
-  "vs": "Acquisition RNS Jan-25 (MT&S) · back to Dec-23 (EHC), Sep-22 (ORS) · H1 R Aug-26",
+  "rns": "2026-12-10",
+  "doc": "YE-TU",
+  "file": "20261210_SRP_Serco-pre-close-trading-update.md",
+  "vs": "YE-TU Dec-25 · back to Dec-22 · H1 R Aug-26, acquisition RNS Nov-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "EPS accretion: MT&S (Jan-25) “Mid-single digit accretive to underlying EPS in 2026, the first full year of ownership.” → QQUS “Accretive to underlying earnings per share in the first full year of ownership, 2028.”, no size given",
-    "span": "Jan-25 → Nov-26"
+    "type": "Went quiet",
+    "text": "Group order intake and book-to-bill: Dec-25 headline “strong with c.£5.5bn of contract awards, and book-to-bill of at least 110%” → Dec-26 no Group figure, only North America: “book-to-bill is anticipated to be around 100% in the region”",
+    "span": "Group figure given in YE-TUs Dec-22, Dec-24, Dec-25; H1 Aug-26 was £2.5bn, 100%"
    },
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "ROIC vs WACC: MT&S “expected to meet our weighted average cost of capital in the second full year of ownership” → QQUS “expected to meet the Group’s weighted average cost of capital in the third full year of ownership”",
-    "span": "Jan-25 → Nov-26: one year later"
+    "text": "US procurement recovery: Aug-26 expected in H2, “an expected improvement in the procurement environment in North America” → Dec-26 open-ended, “as and when the US procurement environment improves”",
+    "span": "Jun-26 and Aug-26 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Acquired-business margin: MT&S headline gave “an underlying operating profit margin of approximately 11%” → QQUS gives “revenue of approximately $370m (£276m) and underlying operating profit of $21m (£16m)” with no margin stated (implied c.5.7%)",
-    "span": "Headline figure Jan-25 → absent Nov-26"
+    "type": "Wording vs number",
+    "text": "2027 revenue: “strong organic growth of 5-6%” is before the immigration hotel exit; the actual guide is “around £5.1bn with organic growth of c.1-2%”, below the company's own cited consensus of £5,223m. Last year's guide was “improved organic growth of c.3%”",
+    "span": "Next-year organic guide: c.3% (Dec-25) → c.1-2% (Dec-26)"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "New figure: “Run-rate cost synergies of at least $3m are expected by 2028.” (none given for MT&S), and Group guide confirmed: “The acquisition does not change our 2026 guidance”",
-    "span": "MT&S Jan-25 RNS gave no synergy figure or Group guide reference"
+    "sev": "grey",
+    "type": "Restated",
+    "text": "2025 actual free cash flow in the guidance table: £219m (Mar, Jun and Aug-26) → £170m (Dec-26), with no explanation. £170m matches the old Dec-25 guide, so it may be a table error",
+    "span": "Aug-26 → Dec-26"
    }
   ]
  }

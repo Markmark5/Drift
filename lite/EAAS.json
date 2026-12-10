@@ -1,6 +1,6 @@
 {
  "ticker": "EAAS",
- "v": "2026-11-30.6313",
+ "v": "2026-12-10.57aa",
  "ccy": "GBX",
  "src": "Yahoo EAAS.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-11-28",
    0.28
+  ],
+  [
+   "2026-12-04",
+   0.275
   ]
  ],
  "marks": [
@@ -1306,38 +1310,47 @@
    "s": 0,
    "q": "The Board expects FY27 revenue to be in excess of £25.0 million and Adjusted EBITDA of at least £2.5 million.",
    "file": "20261002_EAAS_Placing-and-Subscription-to-raise-£6.3-million.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "As a result, the Board now expects FY26 Revenue of approximately £26.0 million (FY25: £19.0 million) and Adjusted EBITDA of approximately £1.0 million (FY25: £2.2 million), below prior market expectations.",
+   "file": "20261210_EAAS_Trading-update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-02",
-  "doc": "Q3 TU",
-  "file": "20261002_EAAS_Placing-and-Subscription-to-raise-£6.3-million.md",
-  "vs": "H1 R Aug-26 · Proposed Fundraising Sep-26 · AGM TU Jun-26",
+  "rns": "2026-12-10",
+  "doc": "YE-TU",
+  "file": "20261210_EAAS_Trading-update.md",
+  "vs": "YE-TU Dec-25 · Placing Oct-26 · back to Jan-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Pushed out",
-    "text": "Cash: Aug-26 “eEnergy expects to be cash generative in H2-26 as the NWC built up as at 30 June 2026 unwinds into cash in the second half of the year” → now solar/battery “cash collection may take up to six months to be completed” and a £6.3m placing at a c.79% discount",
-    "span": "H1 R Aug-26 → Placing Oct-26"
+    "type": "Next-year view dropped",
+    "text": "Oct-26: “The Board expects FY27 revenue to be in excess of £25.0 million and Adjusted EBITDA of at least £2.5 million”, plus c.30% gross margin and c.£2.0m operational net cash flow → now no FY27 guide, neither confirmed nor withdrawn; FY27 appears only for deferred projects and Mace cash",
+    "span": "Dec-25 TU gave next-year revenue and EBITDA (£34m / £4.5m); FY27 guide given at the Oct-26 fundraise → silent 10 weeks later"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "FY26 held “in line with FY26 market expectations” beside “approximately £6.4 million of revenue has been contracted for H2-26, against the £10.2 million balance required” (c.63% covered)",
-    "span": "First H2 coverage figure given"
+    "text": "Order book: Dec-25 “record contracted FY26 order book of £10.5m (January 2025: £7.0m)”, £14.0m by year-end → now “expected to be approximately £3.4 million” with no prior-year comparative, beside a pipeline called “broadly unchanged at approximately £64 million”",
+    "span": "Order book down c.76% on the Dec-25 year-end figure; pipeline was £127m before the Jun-26 review"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Update leads with “certain projects being pushed into FY27”, but deferral is only “approximately £0.6 million of revenue” and the accounting error £0.5m, out of a £6.0m revenue cut (£32.0m → £26.0m); the remaining c.£4.9m is left to “weaker order intake”, with no intake figure",
+    "span": "Aug-26 gave “a further £2.5m of new orders”; Oct-26 gave £6.4m contracted for H2-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "First admission of a delivery-control failure: “the project documentation, including obtaining planning permission where required, mainly for the solar PV and battery storage has not been properly prepared and maintained by eEnergy”; “The delays in the timing of these cash receipts has placed pressure on the Group’s ability to pay trade creditors within normal terms”",
-    "span": "Not in H1 R Aug-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "First FY27 guide: “The Board expects FY27 revenue to be in excess of £25.0 million and Adjusted EBITDA of at least £2.5 million”, plus c.30% gross margin and c.£2.0m operational net cash flow; elsewhere the same RNS says “Adjusted EBITDA of approximately £2.5 million”",
-    "span": "No FY27 view at Aug-26"
+    "text": "Oct-26 “in line with existing market expectations” → now “we identified an error in the project accounting that arose in H2-26”, costing £0.5m of revenue and £0.5m of profit, most of the £0.7m Adjusted EBITDA cut",
+    "span": "New H2-26 error; historic project accounting errors were already corrected in the Jun-25 and Apr-26 results"
    }
   ]
  }

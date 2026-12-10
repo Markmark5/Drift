@@ -1,6 +1,6 @@
 {
  "ticker": "NCC",
- "v": "2026-10-27.2d3a",
+ "v": "2026-12-10.530b",
  "ccy": "GBX",
  "src": "Yahoo NCC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    157.0
+  ],
+  [
+   "2026-10-30",
+   168.6
+  ],
+  [
+   "2026-11-06",
+   163.8
+  ],
+  [
+   "2026-11-13",
+   159.8
+  ],
+  [
+   "2026-11-20",
+   150.2
+  ],
+  [
+   "2026-11-28",
+   152.2
+  ],
+  [
+   "2026-12-04",
+   171.8
   ]
  ],
  "marks": [
@@ -1121,26 +1145,47 @@
    "s": 2,
    "q": "The Group expects to report FY26 audited results on 10 December 2026 in line with market expectations for revenue and ahead of market expectations for Adjusted EBITDA2.",
    "file": "20261027_NCC_FY26-trading-update-and-new-CEO-appointed.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "FY27 Group Adjusted EBITDA ¹ is expected to be in line with the Board's expectations. The Board remains confident in the Group’s strategic direction, underpinned by strong structural demand for cyber security services, a clear strategy and continued progress in operational and commercial execution.",
+   "file": "20261210_NCC_Audited-results-for-the-year-ended-30092026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "YE-TU",
-  "file": "20261027_NCC_FY26-trading-update-and-new-CEO-appointed.md",
-  "vs": "YE-TU Oct-25 · H1 R Jun-26 (previous outlook RNS) · AGM Mar-26, H1 TU Apr-26",
+  "rns": "2026-12-10",
+  "doc": "FY R",
+  "file": "20261210_NCC_Audited-results-for-the-year-ended-30092026.md",
+  "vs": "FY R Dec-25 · H1 R Jun-26 · YE-TU Oct-26 (previous RNS)",
   "lines": [
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Medium-term targets: Jun-26 “Cyber Security revenue growth of mid-single digit in FY27 and FY28.” and “Generating, mid-teens Adjusted EBITDA margins for Cyber (including Central and Head Office costs) by the end of FY28.” → Oct-26 FY27 “financial expectations for the full year ending 30 September 2027, which remain unchanged”, savings only “Our planned cost and efficiency programme is on track” and margins “a plan to get to mid teen EBITDA margins” with no FY28 date",
-    "span": "Quantified Jun-26 → words Oct-26; detail promised at FY R 10 Dec 2026"
+    "sev": "red",
+    "type": "Next-year view dropped",
+    "text": "Revenue growth guide: Dec-25 gave FY26 “low single-digit growth”, Jun-26 gave “Cyber Security revenue growth of mid-single digit in FY27 and FY28.” → Dec-26 no FY27 growth figure, only “delivering sustainable organic revenue growth in FY27”",
+    "span": "Growth range given Dec-25, Jan-26, Mar-26, Jun-26 → absent Dec-26; H2 Cyber growth slowed to 1.6% from 5.9% in H1"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Market anchor back: Oct-25 YE-TU “Adjusted EBITDA1 expected to be in line with the Board's expectations” → Oct-26 “in line with market expectations for revenue and ahead of market expectations for Adjusted EBITDA2”",
-    "span": "Board's expectations at Oct-25, Dec-25, Mar-26, Apr-26, Jun-26 → market anchor Oct-26"
+    "sev": "amber",
+    "type": "Restated",
+    "text": "FY25 cash conversion: Dec-25 “FY25 cash conversion of 91.3%” → Dec-26 “109.9% (FY25: 110.5% on a restated basis)”, now excluding cash spent on one-off items. On the old basis FY26 works out at about 59% (£21.5m / £36.5m)",
+    "span": "Method changed Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Margin target date: Jun-26 “mid-teens Adjusted EBITDA margins for Cyber (including Central and Head Office costs) by the end of FY28” → Dec-26 “our medium-term ambition of delivering mid-teens Adjusted EBITDA margins”, no date",
+    "span": "Dated Jun-26 → undated Oct-26 and Dec-26; the £25m savings target keeps its FY28 date"
+   },
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Utilisation: Dec-25 FY26 goal “Increase Cyber utilisation from 70% to 75%” → Dec-26 reports “increased to 73.3% in FY26”, without mentioning the 75% goal; FY27 is just “Continuing gross margin and utilisation improvements”",
+    "span": "70.4% FY25 → 76.0% H1 → 73.3% FY26"
    }
   ]
  }

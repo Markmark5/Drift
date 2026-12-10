@@ -1,6 +1,6 @@
 {
  "ticker": "TSTL",
- "v": "2026-10-26.0b3a",
+ "v": "2026-12-10.4489",
  "ccy": "GBX",
  "src": "Yahoo TSTL.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,30 @@
   [
    "2026-10-23",
    390.0
+  ],
+  [
+   "2026-10-30",
+   405.0
+  ],
+  [
+   "2026-11-06",
+   392.5
+  ],
+  [
+   "2026-11-13",
+   392.5
+  ],
+  [
+   "2026-11-20",
+   385.0
+  ],
+  [
+   "2026-11-28",
+   385.0
+  ],
+  [
+   "2026-12-04",
+   382.5
   ]
  ],
  "marks": [
@@ -1229,32 +1253,41 @@
    "s": 0,
    "q": "The Board remains confident that the Group’s differentiated technology, predominantly consumables based revenue model and significant geographic opportunity provide a strong platform for sustained profitable growth.",
    "file": "20261019_TSTL_Final-Results.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "the Board remains confident that the Company will achieve its target of double-digit revenue growth, with full year results expected to be in line with market consensus",
+   "file": "20261210_TSTL_AGM-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-19",
-  "doc": "FY R",
-  "file": "20261019_TSTL_Final-Results.md",
-  "vs": "FY R Oct-25 · back to Oct-22 · YE-TU Jul-26",
+  "rns": "2026-12-10",
+  "doc": "AGM",
+  "file": "20261210_TSTL_AGM-Statement.md",
+  "vs": "AGM Dec-25 · back to Dec-22 · FY R Oct-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "First mention of competition as a risk to the targets: “despite the increasing competitive activity in the segment, I retain their confidence that we can achieve them”, with the FY2030 objectives now described as “defined by the previous management team”",
-    "span": "Oct-24 and Oct-25 only contrasted Tristel's manual method with competitors → first flagged Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Current-year trading figure in the results: Oct-22 “first quarter sales up 20% on the prior year”, Oct-25 “Q1 sales of DUO ULT more than double H1 2024” → Oct-26 post-period section gives the CEO appointment and 3T Pro launch, no FY27 trading figure",
-    "span": "Oct-22, Oct-25 → none Oct-26"
+    "type": "Number to words",
+    "text": "US growth: Dec-25 AGM “510% increase in total US revenue versus the prior year-to-date” → now “growing adoption of Tristel ULT™ and Tristel OPH™ in the US”, no US figure",
+    "span": "Also quantified at Mar-26 H1 (+542%) and Oct-26 FY (Americas £0.3m to £0.8m)"
    },
    {
     "sev": "grey",
     "type": "Wording vs number",
-    "text": "Headline “15% growth in adj. pre-tax profits” while “Adjusted EPS* up 6% to 18.19p”; adjusted profit is now stated “before Research and Development Expenditure Credit (RDEC), share-based payments and exceptional items” (FY25: “before share-based payments and exceptional items”)",
-    "span": "Definition widened from Jul-26 TU; FY25 comparative still £10.1m"
+    "text": "Confident of “its target of double-digit revenue growth” and in line with consensus, but the consensus quoted, “revenues of £56.1m”, is c.9.8% above FY26's £51.1m, just under double digits",
+    "span": "Dec-25 AGM: “revenue growth of at least 10% year-on-year”"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Expectations now have numbers: Dec-25 AGM “Trading is in line with expectations”, no figures → now “Management understands consensus forecasts for FY 2027 to be revenues of £56.1m and adjusted PBT of £12.8m”",
+    "span": "First AGM statement since Dec-22 to state consensus; Oct-26 results gave no FY27 expectations anchor"
    }
   ]
  }

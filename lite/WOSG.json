@@ -1,6 +1,6 @@
 {
  "ticker": "WOSG",
- "v": "2026-11-10.444d",
+ "v": "2026-12-10.720c",
  "ccy": "GBX",
  "src": "AlphaVantage WOSG.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1072,6 +1072,22 @@
   [
    "2026-11-06",
    759.0
+  ],
+  [
+   "2026-11-13",
+   785.0
+  ],
+  [
+   "2026-11-20",
+   785.0
+  ],
+  [
+   "2026-11-28",
+   749.0
+  ],
+  [
+   "2026-12-04",
+   741.5
   ]
  ],
  "marks": [
@@ -1373,38 +1389,47 @@
    "s": 1,
    "q": "We now expect to deliver FY27 constant currency revenue growth of +7-10%, increased from 5-10%, and to deliver +60-80bps of EBIT margin expansion, increased from +40-80bps.",
    "file": "20261110_WOSG_H1-FY27-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "While mindful of ongoing macroeconomic uncertainty, our performance year to date gives us confidence in reiterating our recently increased FY27 guidance.",
+   "file": "20261210_WOSG_H1-FY27-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-10",
-  "doc": "H1 TU",
-  "file": "20261110_WOSG_H1-FY27-Trading-Update.md",
-  "vs": "H1 TU Nov-25 · AGM TU Sep-26 · FY TU May-26",
+  "rns": "2026-12-10",
+  "doc": "H1 R",
+  "file": "20261210_WOSG_H1-FY27-Results.md",
+  "vs": "H1 R Dec-25 · back to Dec-22 · H1 TU Nov-26 · FY R Jul-26",
   "lines": [
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "H1 TU Nov-25 gave no H2 split → now “we would expect a lower level of revenue growth in the second half than in the first half, alongside more moderate EBIT margin expansion” (H1 revenue +15% vs FY guide +7-10%)",
-    "span": "First explicit H2 slowdown flag"
+    "text": "Nov-26 gave two reasons for slower H2 growth: “one fewer trading week year on year” and that the Group “will annualise the acquisition of Deutsch & Deutsch in January” → now a third is added, “a lower contribution from pricing”, though introduced with “As previously outlined”",
+    "span": "Pricing drag not in the Nov-26 or Sep-26 updates"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Certified Pre-Owned: Jul-26 “sales growth of 22% on the prior year”, with pre-owned among categories expected “to continue to outpace overall Group growth” → now “solid growth in the first half, slightly below the rate for our overall luxury watch category”, no figure",
+    "span": "Jul-26 → Dec-26"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Ecommerce growth: Nov-25 “Group ecommerce revenue is also showing good growth at +16% vs prior year”, May-26 “Group ecommerce revenue +21% vs prior year in constant currency” → no ecommerce figure this H1, only the definition footnote",
-    "span": "Given in every TU since 2022 → first gap"
+    "text": "Client waiting lists: Dec-25 “Luxury watch demand remained strong, with continued growth in client Registration of Interest lists” → no mention of registration lists or of demand exceeding supply",
+    "span": "Cited at every interim Dec-22, Dec-23, Dec-24, Dec-25 → first gap in 4 years"
    },
    {
     "sev": "grey",
-    "type": "Restated",
-    "text": "Category split re-defined: H1 FY26 luxury watches £708m, jewellery £102m (Nov-25) → re-presented as £706m and £103m; “In FY27 the Group updated its Category definitions”",
-    "span": "H1 FY26 comparatives"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "AGM Sep-26 guide “5 - 10% at constant currency” revenue, 40-80bps margin → now “FY27 guidance narrowed to +7-10% ccy revenue growth (from +5-10%) and +60-80bps EBIT margin expansion (from +40-80bps)”",
-    "span": "Floor raised on both lines"
+    "type": "Demoted",
+    "text": "Ecommerce growth: a highlights bullet in Dec-25, “Group ecommerce3 revenue increased +17% on last year in constant currency” → now only in the Financial Review, at 14%",
+    "span": "In the highlights at Dec-22, Dec-23, Dec-24, Dec-25"
    }
   ]
  }

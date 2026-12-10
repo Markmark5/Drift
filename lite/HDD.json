@@ -1,6 +1,6 @@
 {
  "ticker": "HDD",
- "v": "2026-11-19.49da",
+ "v": "2026-12-10.2d7b",
  "ccy": "GBX",
  "src": "AlphaVantage HDD.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,18 @@
   [
    "2026-11-13",
    121.5
+  ],
+  [
+   "2026-11-20",
+   128.5
+  ],
+  [
+   "2026-11-28",
+   122.5
+  ],
+  [
+   "2026-12-04",
+   125.0
   ]
  ],
  "marks": [
@@ -1329,38 +1341,47 @@
    "s": 1,
    "q": "EBITDA is expected to be £5.8m (FY25: £1.0m) and profit before tax £4.9m (FY25: £0.2m), both ahead of market expectations*, as a result of improved cost management and continuous improvement initiatives.",
    "file": "20261021_HDD_Year-End-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-10",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "This helps underpin the Board’s expectations for current financial year performance, and is consistent with the Group’s strategic objective of doubling revenues again over the next two years.",
+   "file": "20261210_HDD_Annual-results-to-30-September-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-21",
-  "doc": "YE-TU",
-  "file": "20261021_HDD_Year-End-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · prev Jul-26 TU / Sep-26 order · back to Oct-23, Oct-24, Jan-26 FY R, May-26 H1",
+  "rns": "2026-12-10",
+  "doc": "FY R",
+  "file": "20261210_HDD_Annual-results-to-30-September-2026.md",
+  "vs": "FY R Jan-26 · YE-TU Oct-26 · back to H1 May-26, Q3 TU Jul-26",
   "lines": [
    {
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "FY27: Oct-26 “underpins market expectations”, with a footnote “Market expectations for FY27 are for revenue of £18.8m, EBITDA of £8.0m” → now “helps underpin the Board’s expectations for current financial year performance”, no figures or footnote",
+    "span": "Oct-26 YE-TU → Dec-26; earlier FY results (Jan-25, Jan-26) also gave no market figures"
+   },
+   {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Net debt: Oct-25 “The Group's net debt (including leases) at 30 September 2025 was £1.6m” → Oct-26 gives only “Gross cash at 30 September 2026 was £3.2m”, no net debt figure",
-    "span": "Net debt given Oct-25 YE-TU and Jan-26 FY results; absent May-26 H1 and Oct-26"
+    "type": "New caution",
+    "text": "Customer concentration: Jan-26 new customers “enabled us to reduce overall customer concentration” → now “Customer concentration increased during the year” and “One customer contributed 55% of the Group’s continuing external sales”",
+    "span": "Largest customer 29% in FY25 → 55% in FY26"
    },
    {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "Cash at 30 Sep 2025: Oct-25 “the cash balance was £0.8m” → Oct-26 “(30 September 2025: £0.7m)”",
-    "span": "£0.8m also stated in Jan-26 FY results and May-26 H1"
-   },
-   {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "Capacity capex: Jul-26 “three new coating reactors and associated infrastructure at a total cost of £4.5m” → Oct-26 “coating reactors with a total expected cost of £3.5m”",
-    "span": "Jul-26 TU → Oct-26 YE-TU; scope wording differs"
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Middle East energy customer: May-26 “we anticipate a 3 - 6 months delay” → now conflict “has delayed progress”, with production revenue expected “over the medium to longer term”",
+    "span": "Mar-26 AGM had said initial production orders were possible later in the year"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Next-year view quantified: Oct-25 FY26 view only “the Board remains confident in the Group's prospects” → Oct-26 “Market expectations for FY27 are for revenue of £18.8m, EBITDA of £8.0m”",
-    "span": "First numeric next-year anchor in a YE-TU (Oct-23, Oct-24, Oct-25 none)"
+    "text": "Growth target brought forward: Oct-26 “more than doubling revenues again over the next two to three years” → now “doubling revenues again over the next two years”",
+    "span": "Jul-26 and Oct-26 both said 2-3 years; “more than” has gone"
    }
   ]
  }
