@@ -1,6 +1,6 @@
 {
  "ticker": "WINE",
- "v": "2026-11-06.36a8",
+ "v": "2026-12-11.0efe",
  "ccy": "GBX",
  "src": "Yahoo WINE.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,26 @@
   [
    "2026-10-30",
    59.0
+  ],
+  [
+   "2026-11-06",
+   63.0
+  ],
+  [
+   "2026-11-13",
+   69.0
+  ],
+  [
+   "2026-11-20",
+   69.6
+  ],
+  [
+   "2026-11-28",
+   67.0
+  ],
+  [
+   "2026-12-04",
+   70.0
   ]
  ],
  "marks": [
@@ -1315,38 +1335,46 @@
    "s": 0,
    "q": "For the financial year to date, trading has been in line with the Company’s communicated FY27 guidance (reiterated below), which indicates progressive growth in Adjusted EBITDAeilac1 and continued cash generation despite the expected reduction in revenue.",
    "file": "20261106_WINE_Tender-Offer,-Trading-Update,-Notice-of-HY-Results.md"
+  },
+  {
+   "d": "2026-12-11",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "As is normal for our business, profit and cash are weighted to the second half, and we remain on track to deliver progressive growth in adjusted EBITDAeilac, within our guided FY27 range of £7.6m to £9.0m.",
+   "file": "20261211_WINE_Half-year-results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-06",
-  "doc": "H1 TU",
-  "file": "20261106_WINE_Tender-Offer,-Trading-Update,-Notice-of-HY-Results.md",
-  "vs": "H1 TU Nov-25 · FY R Jul-26 · back to H1 R Dec-25",
+  "rns": "2026-12-11",
+  "doc": "H1 R",
+  "file": "20261211_WINE_Half-year-results.md",
+  "vs": "H1 R Dec-25 · TU Nov-26 · FY R Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Acquisition break-even: Jul-26 “We expect to reach our target of 24 months in Q1 FY27.” → now “tracking in line with our 24-month target (HY26: 44 months; FY26: 42 months)”, no HY27 month figure",
-    "span": "Month figure printed Dec-25 (44) and Jul-26 (42); the comparatives are given here but the current number is not"
+    "type": "New caution",
+    "text": "Dec-25 interim: “Adjusted EBITDAeil&ac of £3.6m up 112% on prior year (HY25: £1.7m), comfortably within guidance for the full year” → Dec-26: “As is normal for our business, profit and cash are weighted to the second half”; H1 adj. EBITDAeilac £2.6m vs FY27 guide £7.6m–£9.0m",
+    "span": "First second-half weighting wording in the 5-year RNS record"
    },
    {
     "sev": "amber",
-    "type": "Restated",
-    "text": "Net cash guide basis: Nov-25 “Net cash guidance includes the £2m distribution via the share buyback programme in calendar year 2025” → now “FY27 net cash guidance is stated before the proposed tender offer and will be adjusted for it once completed.”",
-    "span": "£34m to £42m range unchanged but up to £5.7m now sits outside it; HY27 net cash £34.0m is at the bottom of the range"
+    "type": "Wording vs number",
+    "text": "“We delivered a first-half financial performance in line with expectations” next to adj. EBITDAeilac £2.6m (HY26: £3.6m, −28%) and Free Cash Flow £2.5m (HY26: £4.7m); the highlights give no prior-year comparator for adj. EBITDAeilac",
+    "span": "Dec-25 highlights led with “up 112% on prior year”"
    },
    {
     "sev": "grey",
-    "type": "New caution",
-    "text": "Capital return tied to peak: Jul-26 “Continued commitment to ongoing shareholder distributions, including ad hoc / significant distributions” → now £5.7m only “if trading is in line with or above the midpoint of the Net Cash expectation range”, about £4m “if trading is within the lower half of that Net Cash expectation range.”",
-    "span": "Tender minimum is £2m, with no trigger stated for that level; final size due 8 Dec 2026"
+    "type": "Demoted",
+    "text": "Dec-25 highlights: “Return On Equity and Cash of 11% versus 5% in HY25” → Dec-26 only in the KPI table, at 9% (HY26: 11%, −2pp)",
+    "span": "In the highlights at Dec-25 and Jul-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "KPIs added to the post-close update: Nov-25 gave “improvements in Adjusted EBITDA and margin”, no KPI figures → now “member retention3, which improved to 79% (HY26: 76%), and gross margin4, which increased by c.220bps to 21.7% (HY26: 19.5%)”",
-    "span": "Retention is now defined over “the 12 months to the period end”; Dec-25 defined it by financial year, so the 76% comparative may not be like for like"
+    "text": "Acquisition Break-even inside target: “New Angels acquired in HY27 are expected to break even in 18 months, within our 24-month target (HY26: 44 months; HY25: 75)”; CAC £51 (HY26: £69)"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "TMIP",
- "v": "2026-12-10.3a63",
+ "v": "2026-12-11.9490",
  "ccy": "GBX",
  "src": "AlphaVantage TMIP.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1377,38 +1377,41 @@
    "s": 0,
    "q": "A further compulsory redemption is expected to be announced in December 2026, pending completion of the final vessel sale, following which substantially all capital will have been returned to shareholders, and the Board intends to present plans for a cancellation of the listing of the Company's ordinary shares",
    "file": "20261023_TMIP_Trading-Update-&-Quarterly-Results.md"
+  },
+  {
+   "d": "2026-12-11",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board expects to announce a further compulsory partial redemption in December 2026, following which substantially all of the Company’s capital will have been returned",
+   "file": "20261211_TMIP_Half-Year-Results-for-the-Period-Ended-30-Sep-2026.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-23",
-  "doc": "H1 TU",
-  "file": "20261023_TMIP_Trading-Update-&-Quarterly-Results.md",
-  "vs": "H1 TU Oct-25 · Q1 TU Jul-26 · back to Jul-25 · Oct-26 vessel sales",
+  "rns": "2026-12-11",
+  "doc": "H1 R",
+  "file": "20261211_TMIP_Half-Year-Results-for-the-Period-Ended-30-Sep-2026.md",
+  "vs": "H1 R Dec-25 · Q2 TU Oct-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Market outlook: Jul-26 “Dry bulk market review and outlook” section (“longer-term risks remain should energy costs remain elevated, generating headwinds for minor bulk demand”) → Oct-26 no market review or outlook section at all",
-    "span": "Section in every quarterly update Jul-25, Oct-25, Jan-26, Apr-26, Jul-26 → first gap"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Fleet value change: Jul-26 “The Fair Market Value of the fleet decreased quarter-on-quarter by c.5.5% on a like-for-like basis to c.$88.9 million” → Oct-26 only a footnote FMV of $74.3 million, no like-for-like change",
-    "span": "Like-for-like FMV change given Jul-25 (+6.6%), Oct-25 (+3.6%), Jan-26, Apr-26, Jul-26 (-5.5%) → first gap"
+    "text": "Post-period cash: Dec-25 interims gave “Increasing to $186.9 million by 30 November 2025” → this year the footnote reads “$[XX.X] million at 30 November 2026”, figure left blank",
+    "span": "Cash at 30 Nov given in H1 R Dec-25 → placeholder unfilled Dec-26"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Benchmark performance: Jul-26 “The Handysize and the Supra/Ultramax fleets underperformed their respective benchmark indices” (BHSI/BSI) → Oct-26 TCE of $13,450 per day given with no index comparison and no operating results section",
-    "span": "Index comparison given every quarter Jul-25 to Jul-26"
+    "type": "Restated",
+    "text": "Other Debt at 30 Sep 2026: Oct-26 TU $21.2m, “Financial liabilities (excluding accrued interest) relating to a sale-leaseback transaction” → H1 R $22.9m “including accrued interest of $1.7 million”; other net liabilities $3.5m → $1.7m (reclassification, NAV unchanged at $73.8m)",
+    "span": "Oct-26 TU → Dec-26 H1 R"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Final vessel: Oct-26 (6th) “The Company is in the process of disposing of the last vessel in the fleet” → now “The Company has agreed terms for the sale of the final owned vessel in the fleet due to complete in December 2026 for gross proceeds of $15.1 million”",
-    "span": "Plus a further redemption expected to be announced in December 2026 and delisting plans"
+    "text": "Wind-down timetable dated: Oct-26 “the Board intends to present plans for a cancellation of the listing of the Company's ordinary shares” → now delisting “before 31 March 2027” and liquidation “by 30 June 2027”, conditional on subsidiary closures",
+    "span": "First dated delisting/liquidation timetable"
    }
   ]
  }
