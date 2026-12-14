@@ -1,38 +1,10 @@
 {
  "ticker": "IHC",
- "v": "2026-10-27.3b96",
+ "v": "2026-12-14.1648",
  "ccy": "GBX",
  "src": "Yahoo IHC.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   139.0
-  ],
-  [
-   "2021-10-29",
-   130.5
-  ],
-  [
-   "2021-11-05",
-   128.5
-  ],
-  [
-   "2021-11-12",
-   131.0
-  ],
-  [
-   "2021-11-19",
-   123.5
-  ],
-  [
-   "2021-11-26",
-   110.0
-  ],
-  [
-   "2021-12-03",
-   109.5
-  ],
   [
    "2021-12-10",
    117.0
@@ -1056,6 +1028,34 @@
   [
    "2026-10-23",
    18.5
+  ],
+  [
+   "2026-10-30",
+   18.5
+  ],
+  [
+   "2026-11-06",
+   17.5
+  ],
+  [
+   "2026-11-13",
+   17.75
+  ],
+  [
+   "2026-11-20",
+   17.5
+  ],
+  [
+   "2026-11-28",
+   16.25
+  ],
+  [
+   "2026-12-04",
+   16.25
+  ],
+  [
+   "2026-12-11",
+   14.5
   ]
  ],
  "marks": [
@@ -1321,38 +1321,35 @@
    "s": 1,
    "q": "As a result, we now expect revenues for FY27 to be at least £43 million and for momentum to continue into FY28 and beyond.",
    "file": "20261027_IHC_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-12-02",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Our order book and pipeline of opportunities continue to grow, and we remain confident in our outlook for the remainder of FY27 and into FY28.",
+   "file": "20261202_IHC_Renewal-of-revolving-credit-facility.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "H1 R",
-  "file": "20261027_IHC_Half-year-Financial-Report.md",
-  "vs": "H1 R Oct-25 · H1 TU Sep-26 · FY R Jun-26",
+  "rns": "2026-12-02",
+  "doc": "OPS",
+  "file": "20261202_IHC_Renewal-of-revolving-credit-facility.md",
+  "vs": "H1 R Oct-26 (previous RNS) · no RCF/financing RNS a year earlier",
   "lines": [
    {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Oct-25: “underlines our confidence in meeting market expectations for the full year”; Sep-26: “expect to close the financial year slightly ahead of market expectations” → now revenue only, “we now expect revenues for FY27 to be at least £43 million”, no market-expectations or profit anchor for FY27",
-    "span": "Full-year market anchor at H1 R Oct-25, FY R Jun-26, H1 TU Sep-26 → first gap"
+    "sev": "grey",
+    "type": "Number to words",
+    "text": "H1 R Oct-26: “FY27 revenue expectation upgraded to at least £43 million” → now “we remain confident in our outlook for the remainder of FY27 and into FY28”, no figure (financing RNS, guide not withdrawn)",
+    "span": "Next update flagged: trading statement in February"
    },
    {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Outlook claims “improving profitability and cash generation” beside “Gross margin of 41.9% (H1 FY26: 46.2%)” and “Adjusted EBITDA1 of £1.2 million (H1 FY26: £1.3 million)”",
-    "span": "Underlying H1 FY26 margin was 45.2% (Oct-25) → still lower"
-   },
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Jun-26: savings and compensation to “contribute to reducing net debt by approximately 20% during FY27” → Oct-26 net debt £5.2m “largely unchanged from £5.1 million”, 20% target not mentioned",
-    "span": "Jun-26 → Sep-26 → Oct-26, second print without it"
-   },
-   {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Oct-25: “completing testing for FDA submission in H2 2026 and preparing for H1 2027 launch” → Oct-26: “FDA filing in the late 2027, with clearance in H1 of 2028”",
-    "span": "Moved at FY R Jun-26; held at Oct-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "H1 R Oct-26: “Secured credit approval for the renewal of the Group’s £5.0 million revolving credit facility” → now completed: “The RCF has been renewed for a further three-year period, with an option to extend, with no change to the interest rate or covenants.”",
+    "span": "Oct-26 approval → Dec-26 completion"
    }
   ]
  }

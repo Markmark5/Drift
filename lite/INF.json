@@ -1,42 +1,10 @@
 {
  "ticker": "INF",
- "v": "2026-10-27.cac6",
+ "v": "2026-12-14.9128",
  "ccy": "GBX",
  "src": "AlphaVantage INF.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-15",
-   549.4
-  ],
-  [
-   "2021-10-22",
-   518.8
-  ],
-  [
-   "2021-10-29",
-   519.4
-  ],
-  [
-   "2021-11-05",
-   548.4
-  ],
-  [
-   "2021-11-12",
-   537.0
-  ],
-  [
-   "2021-11-19",
-   514.2
-  ],
-  [
-   "2021-11-26",
-   465.9
-  ],
-  [
-   "2021-12-03",
-   464.4
-  ],
   [
    "2021-12-10",
    502.4
@@ -1060,18 +1028,37 @@
   [
    "2026-10-23",
    849.4
+  ],
+  [
+   "2026-10-30",
+   829.6
+  ],
+  [
+   "2026-11-06",
+   853.6
+  ],
+  [
+   "2026-11-13",
+   882.6
+  ],
+  [
+   "2026-11-20",
+   843.8
+  ],
+  [
+   "2026-11-28",
+   857.0
+  ],
+  [
+   "2026-12-04",
+   890.2
+  ],
+  [
+   "2026-12-11",
+   889.6
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-17",
-   "doc": "Q3 TU",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "Group guidance for the full year remains unchanged at Group Revenue of £1,800m ± and adjusted Operating Profit of £375m ± .",
-   "file": "20211117_INF_Trading-Statement-&-Board-Update.md"
-  },
   {
    "d": "2022-02-10",
    "doc": "YE-TU",
@@ -1359,38 +1346,47 @@
    "s": -2,
    "q": "Absent KSA, this would remain the case but, in light of the latest force majeure activity, assuming no further contribution from KSA in 2026, we continue to track to double-digit growth in underlying earnings (excluding the in-year dilution from the share issuance relating to the Clarion acquisition) but with Group underlying revenue growth now tracking to 3%±;",
    "file": "20261027_INF_Nine-Month-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-03",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "We remain on track to deliver full year guidance for 6%± underlying revenue growth, excluding KSA (3%± including KSA) and double-digit underlying earnings growth1 before the in-year dilution from share issuance relating to the Clarion acquisition.",
+   "file": "20261203_INF_Completion-of-Clarion-Acquisition.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "Q3 TU",
-  "file": "20261027_INF_Nine-Month-Trading-Update.md",
-  "vs": "Q3 TU Nov-25 · Company Update Oct-26 (previous RNS) · H1 R Jul-26 · back to Nov-24",
+  "rns": "2026-12-03",
+  "doc": "OPS",
+  "file": "20261203_INF_Completion-of-Clarion-Acquisition.md",
+  "vs": "Q3 TU Oct-26 · Co. update Oct-26 · FY R Mar-26 / H1 R Jul-26",
   "lines": [
    {
-    "sev": "red",
+    "sev": "amber",
     "type": "Anchor softened",
-    "text": "EPS guide redefined: Jul-26 “Earnings guidance (double-digit underlying growth in adjusted diluted EPS2)” → Oct-26 “double-digit growth in underlying earnings (excluding the in-year dilution from the share issuance relating to the Clarion acquisition)”",
-    "span": "Unqualified Mar-26, Jun-26, Jul-26, Oct-06 → carve-out Oct-27"
+    "text": "Q3 TU: “with Group underlying revenue growth now tracking to 3%±” → now headlined “Full year guidance maintained” as “6%± underlying revenue growth, excluding KSA (3%± including KSA)”",
+    "span": "Oct-26 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Headline “reaffirming full year guidance for double-digit underlying earnings growth2” while the revenue guide falls from “full year guidance for 6%± underlying revenue growth” (Oct-06) to “Group underlying revenue growth now tracking to 3%±”",
-    "span": "Revenue cut sits in the body, not the headline"
-   },
-   {
-    "sev": "amber",
-    "type": "Next-year view dropped",
-    "text": "Q3 TU Nov-25 “Recurring visibility into 2026 through subscriptions, pre-booked exhibitor revenues and forward booked contracts, with £1bn+ booked /committed”; Jul-26 “Forward booked revenues for H1 2027 are currently at $0.8bn+” → Oct-26 no forward bookings figure or underlying 2027 view, only Clarion joining for 2027",
-    "span": "Next-year momentum given at Q3 TU Nov-24 and Nov-25 → first Q3 TU without it"
+    "type": "New caution",
+    "text": "Last major IMEA event of 2026 flagged: “Gitex in December) is tracking broadly in line with its original budget”",
+    "span": "first mention of an event tracking only broadly to budget"
    },
    {
     "sev": "grey",
-    "type": "New caution",
-    "text": "KSA force majeure named: “Recent escalation in KSA has led to further rescheduling”, with Cityscape Global moved to January 2027",
-    "span": "Middle East disruption flagged Jul-26; KSA force majeure first Oct-26"
+    "type": "Went quiet",
+    "text": "Informa TechTarget: Q3 TU “Underlying revenues 1.6% lower year-on-year” → not mentioned; nine-month Group figure (“Group underlying revenue growth of 6.5%”) also not updated",
+    "span": "TechTarget reported at Mar-26, Jul-26, Oct-26 → absent Dec-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "First 2027 view: “Momentum into 2027 is strong, with over $2.3bn of revenue now booked and visible.” and “We are targeting another year of strong double-digit growth in adjusted diluted EPS.”",
+    "span": "new vs Oct-26 (Clarion EPS enhancement only)"
    }
   ]
  }
