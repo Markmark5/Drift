@@ -1,6 +1,6 @@
 {
  "ticker": "OMG",
- "v": "2026-10-28.218c",
+ "v": "2026-12-15.8a8e",
  "ccy": "GBX",
  "src": "Yahoo OMG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,34 @@
   [
    "2026-10-23",
    34.4
+  ],
+  [
+   "2026-10-30",
+   36.0
+  ],
+  [
+   "2026-11-06",
+   38.0
+  ],
+  [
+   "2026-11-13",
+   37.0
+  ],
+  [
+   "2026-11-20",
+   37.0
+  ],
+  [
+   "2026-11-28",
+   35.0
+  ],
+  [
+   "2026-12-04",
+   36.0
+  ],
+  [
+   "2026-12-11",
+   35.1
   ]
  ],
  "marks": [
@@ -1266,38 +1294,47 @@
    "s": -3,
    "q": "The Board now expects FY26 revenue (being the 15 months to 31 December 2026) of £47.0m to £51.0m and Adjusted EBIT loss of -£0.5m to -£3.9m, which is below current market expectations**.",
    "file": "20261009_OMG_Trading-Update-and-Strategic-Update.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "H1 R",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -2,
+   "q": "As we approach the year end, the Board expects revenue of approximately £47.5m and Adjusted EBIT loss of £3.8m for FY26, reflecting the ongoing delay in converting a few large, near-term customer opportunities.",
+   "file": "20261215_OMG_Unaudited-Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-09",
-  "doc": "YE-TU",
-  "file": "20261009_OMG_Trading-Update-and-Strategic-Update.md",
-  "vs": "YE-TU Oct-25 · Sep-24 · H1 R Jun-26",
+  "rns": "2026-12-15",
+  "doc": "H1 R",
+  "file": "20261215_OMG_Unaudited-Interim-Results.md",
+  "vs": "FY R Dec-25 · H1 R Jun-26 · TU Oct-26",
   "lines": [
    {
     "sev": "red",
+    "type": "Anchor softened",
+    "text": "FY27 Adjusted EBIT: Oct-26 “at or above the current market expectations of £3.5m” → Dec-26 “approx. £3.5m, in line with the guidance issued on 9 October 2026”. The “at or above” and the market-expectations footnote are both gone",
+    "span": "Oct-26 TU → Dec-26, two months"
+   },
+   {
+    "sev": "red",
+    "type": "Wording vs number",
+    "text": "FY26: described as “within the guidance ranges set out in the trading update”, but the £3.8m loss is £0.1m from the bottom of October's range (“Adjusted EBIT loss of -£0.5m to -£3.9m”) and £47.5m revenue is near the low end of “£47.0m to £51.0m”",
+    "span": "Oct-26 TU → Dec-26"
+   },
+   {
+    "sev": "amber",
     "type": "Pushed out",
-    "text": "IVMS customer project: Jun-26 “now expected to move a small portion of revenue previously expected in the period to 30 September 2026 into the three months to 31 December 2026” → Oct-26 “now expected in Q1 2027”, out of FY26 entirely",
-    "span": "Jun-26 H1 R → Oct-26 TU"
+    "text": "Next phase of the IVMS contact lens programme: Oct-26 “now expected in Q1 2027” → Dec-26 “expected in H1 2027, subject to customer timing”",
+    "span": "Already moved out of FY26 in Oct-26"
    },
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Entertainment: Jun-26 “supported by good growth in Entertainment and Engineering and significant international contract wins” → Oct-26 “reduced investment across film, television and games, including studio consolidation and lower demand for new virtual-production stages”",
-    "span": "First flag of structural Entertainment weakness"
-   },
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Medium-term ambitions set in Jun-26 (“Doubling Group revenue through a mix of organic and inorganic activities”, “Increasing Adjusted EBIT* margin to mid-teens”) not restated in Oct-26 TU",
-    "span": "Headline in Jun-26 outlook; absent Oct-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "First numeric next-year view in an October TU: “FY27 Adjusted EBIT is expected to be at or above the current market expectations of £3.5m with revenue below current market expectations**”",
-    "span": "Sep-24 and Oct-25 TUs gave no next-year figure"
+    "type": "Demoted",
+    "text": "Motion Capture order intake: a Dec-25 headline when rising (“In-year Motion Capture order intake up 21% to £34.8m”) → Dec-26 missing from the highlights, given only in the body as “£30.0m (FY25: £34.8m)”, a 14% fall",
+    "span": "Dec-25 FY R → Dec-26"
    }
   ]
  }

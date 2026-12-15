@@ -1,6 +1,6 @@
 {
  "ticker": "RCFX",
- "v": "2026-11-16.bc71",
+ "v": "2026-12-15.83a5",
  "ccy": "GBX",
  "src": "Yahoo RCFX.L weekly + ShareScope snapshots",
  "adj": [],
@@ -380,6 +380,22 @@
   [
    "2026-11-13",
    4.3
+  ],
+  [
+   "2026-11-20",
+   3.95
+  ],
+  [
+   "2026-11-28",
+   3.8
+  ],
+  [
+   "2026-12-04",
+   3.85
+  ],
+  [
+   "2026-12-11",
+   3.6
   ]
  ],
  "marks": [
@@ -491,38 +507,50 @@
    "s": 0,
    "q": "Notwithstanding this progress, some further contract delays related to the uncertainty surrounding the UK’s overall defence strategy and capital allocation have meant that performance is expected to be marginally below current market expectations.",
    "file": "20260918_RCFX_Replacement-Government-Contract-&-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-09",
+   "doc": "Q1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Supported by its existing order book and pipeline of additional commercial opportunities, the Board expects FY27 financial performance to be in line with current market expectations",
+   "file": "20261209_RCFX_Q1-Trading-Update-and-Strategic-Progress.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board continues to expect FY27 financial performance to be in line with current market expectations.",
+   "file": "20261215_RCFX_£500k-Government-Contract-Award.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-18",
-  "doc": "YE-TU",
-  "file": "20260918_RCFX_Replacement-Government-Contract-&-Trading-Update.md",
-  "vs": "YE-TU Oct-25 · H1 R May-26 · 07:00 original Sep-26",
+  "rns": "2026-12-15",
+  "doc": "OPS",
+  "file": "20261215_RCFX_£500k-Government-Contract-Award.md",
+  "vs": "Q1 TU 9-Dec-26 · contract RNS 24-Sep-26 and 17-Dec-25 · visibility figures back to Feb-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Restated",
-    "text": "Profit line relabelled the same morning: 07:00 “anticipated operating loss of £1.6 million (FY25: £1.1 million)” → 07:49 replacement “adjusted EBITDA loss of £1.6 million (FY25: £1.1 million)”; FY25 was reported in Oct-25 as “a reported loss before tax of £1.5 million”",
-    "span": "Oct-25 YE-TU → Sep-26 original → Sep-26 replacement"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "May-26: “firm visibility of c.£5.7m in FY26 sales” → now FY26 revenue “approximately £5.2 million”, described as “strong growth on the prior”",
-    "span": "H1 R May-26 → YE-TU Sep-26"
+    "type": "Went quiet",
+    "text": "FY27 revenue visibility: 24 Sep “revenue visibility over £9.1 million of secured, anticipated and selected revenue for FY27” → 15 Dec adds about £625k of FY27 revenue but gives no updated visibility total",
+    "span": "Given Feb, Mar, May-26 (for FY26) and twice in Sep-26 (for FY27) → also missing from the 9 Dec Q1 update"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Gross margin: Oct-25 “gross profit of £1.0 million”, May-26 “gross margin of 31%” → no gross profit or margin given for FY26",
-    "span": "Given at Mar-25, Apr-25, Oct-25, May-26 → first gap"
+    "type": "Target dropped",
+    "text": "Cash flow date: 9 Dec “positive monthly operating cash flow around March 2027” → 15 Dec only “sustainable cash generation”, no date",
+    "span": "Not repeated six days later; not withdrawn"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New FY27 figure: “approximately £8.4 million of secured, anticipated and selected revenue” entering the year",
-    "span": "First next-year revenue visibility number"
+    "text": "FY27 revenue split for a contract win: 24 Sep gave only “a total value of approximately £350,000” → 15 Dec “approximately £625k expected to be recognised as revenue in the financial year ending 31 August 2027” out of about £700k",
+    "span": "The 17 Dec-25 extension gave contract value only"
    }
   ]
  }

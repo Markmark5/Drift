@@ -1,6 +1,6 @@
 {
  "ticker": "GTLY",
- "v": "2026-12-01.42e2",
+ "v": "2026-12-15.4627",
  "ccy": "GBX",
  "src": "Yahoo GTLY.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,14 @@
   [
    "2026-11-28",
    70.5
+  ],
+  [
+   "2026-12-04",
+   70.5
+  ],
+  [
+   "2026-12-11",
+   68.0
   ]
  ],
  "marks": [
@@ -1267,20 +1275,47 @@
    "q": "It is anticipated that this settlement will result in a significantly improved contribution from Austen Hays and a cash benefit to the Group's net debt position this financial year.",
    "file": "20260907_GTLY_Class-Action-Update.md",
    "gnote": "early signal: first step up in tone"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "This good start to H2, together with the clear strengths of the Group’s diversified business model, gives us confidence in the outlook and, accordingly, the Board continues to expect to deliver full year results in line with current market expectations.",
+   "file": "20261215_GTLY_Pre-close-trading-update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-07",
-  "doc": "OPS",
-  "file": "20260907_GTLY_Class-Action-Update.md",
-  "vs": "FY R Jul-26 · FY TU Jun-26 · no class action update a year earlier",
+  "rns": "2026-12-15",
+  "doc": "H1 TU",
+  "file": "20261215_GTLY_Pre-close-trading-update.md",
+  "vs": "H1 TU Nov-24 (none issued Nov-25) · back to Nov-21 · H1 R Dec-25 · FY R Jul-26",
   "lines": [
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Half-year underlying PBT: Nov-24 “expected to be not less than £10.5m” → Dec-26 no PBT figure, only “adjusted operating profit margin increasing to over 10%”",
+    "span": "Floor given in the H1 TUs of Nov-21, Nov-22, Nov-23 and Nov-24 → first gap"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Underlying growth: Dec-25 “organic revenue growth of 8.6%” → Dec-26 c. 12% growth includes the Austen Hays settlement, whose size isn't given; without it and Dubai, only “first half revenue increased”",
+    "span": "Profit and margin excluding the two are also just “ahead of the comparative period”"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "13.5% operating margin target: Dec-25 “not less than 13.5% in the near term” → Dec-26 “at least 13.5% over the medium-term”",
+    "span": "Near term in Jul-25 and Dec-25; first moved to medium-term in the Jul-26 results"
+   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Austen Hays timing: Jul-26 “expected to positively contribute to the Group in future periods” → Sep-26 “significantly improved contribution from Austen Hays and a cash benefit to the Group's net debt position this financial year”, no settlement value given",
-    "span": "Jun-26 TU had flagged contingent unbilled time “dependent on successful outcomes for revenue and profit recognition”"
+    "text": "Market anchor returns: Jul-26 “in line with the Board's expectations” → Dec-26 “in line with current market expectations”, but with no consensus figure beside it",
+    "span": "Consensus figures were footnoted in Nov-24, Jun-25, Jul-25 and Dec-25"
    }
   ]
  }

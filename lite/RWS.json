@@ -1,6 +1,6 @@
 {
  "ticker": "RWS",
- "v": "2026-10-27.6411",
+ "v": "2026-12-15.3b0d",
  "ccy": "GBX",
  "src": "Yahoo RWS.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,34 @@
   [
    "2026-10-23",
    142.4
+  ],
+  [
+   "2026-10-30",
+   144.1
+  ],
+  [
+   "2026-11-06",
+   139.4
+  ],
+  [
+   "2026-11-13",
+   142.3
+  ],
+  [
+   "2026-11-20",
+   136.3
+  ],
+  [
+   "2026-11-28",
+   132.4
+  ],
+  [
+   "2026-12-04",
+   136.1
+  ],
+  [
+   "2026-12-11",
+   138.1
   ]
  ],
  "marks": [
@@ -1295,38 +1323,47 @@
    "s": 0,
    "q": "The Group expects to deliver adjusted Profit before Tax (“PBT”)² in line with market expectations, c.9% ahead of prior year (even with the impact of the £1m loss from Obviously Group in the period) and an adjusted PBT margin² of c.9.4% (FY25: 8.8%).",
    "file": "20261027_RWS_Trading-Statement.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "With a good start to the year and the integration on track, the Board remains confident of delivering a performance for FY27 in line with its expectations.",
+   "file": "20261215_RWS_Final-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "YE-TU",
-  "file": "20261027_RWS_Trading-Statement.md",
-  "vs": "YE-TU Oct-25 · H1 R Jun-26 · FY R Dec-25 (FY26 guide)",
+  "rns": "2026-12-15",
+  "doc": "FY R",
+  "file": "20261215_RWS_Final-Results.md",
+  "vs": "FY R Dec-25 · back to FY R Dec-22 · YE-TU Oct-26 · H1 R Jun-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "FY26 guide Dec-25: “gross margin expected to expand by c.150bps”; H1 “The gross margin of 41.6% was 1.7 percentage points lower than the prior year” → year-end update gives no gross margin, only “an adjusted PBT margin² of c.9.4% (FY25: 8.8%)”",
-    "span": "Guided Dec-25 → silent at year end"
+    "sev": "red",
+    "type": "Number to words",
+    "text": "Next-year guide. Dec-25 for FY26: “low single digit OCC³ revenue growth in FY26, moderate margin expansion”, with “adjusted operating margin expected to expand by c..100 bps” and growth ranges by segment → Dec-26 for FY27: only “in line with its expectations”; no growth or margin figure, no market consensus and no medium-term guidance",
+    "span": "Dec-22 gave a consensus range, Dec-24 a consensus link and growth guide, Dec-25 figures → none for FY27"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "“all three segments delivered revenues in line with our expectations” beside “Transform: mid-single digit OCC¹ revenue decline”, the weak end of the Dec-25 guide “Transform expected to deliver a low to mid-single digit decline”, with parts of the client portfolio rationalised",
-    "span": "Dec-25 guide → Oct-26 outturn"
+    "text": "Gross margin. Dec-25 guide: “gross margin expected to expand by c.150bps” → Dec-26: “Gross margin for the year contracted by 120 basis points”, given only in the CFO review with no mention of the missed guide, while the CEO says the Group “delivered against our financial guidance”. Adjusted operating margin rose 60bps against the c.100bps guided",
+    "span": "In the highlights at Dec-24 and Dec-25 → CFO review only"
    },
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Oct-25 YE-TU gave a figure: “adjusted PBT² of c.£60m” → Oct-26 gives no £ figure, only “c.9% ahead of prior year” and a margin",
-    "span": "YE-TU Oct-25 → YE-TU Oct-26"
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Transform technology shift. Jun-26: “positioned well for the second half with a strong sales pipeline” → Dec-26: “the transition towards higher-margin, technology-led revenues is taking longer than planned”",
+    "span": "H1 R Jun-26 → FY R Dec-26; not flagged in the Oct-26 update"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Market anchor restored: Jun-26 “continues to trade in line with expectations for the full year” → Oct-26 “in line with market expectations, c.9% ahead of prior year”",
-    "span": "H1 R Jun-26 → YE-TU Oct-26"
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "SaaS share and repeat revenue. Dec-25: SaaS “a core KPI, now representing 46% of licence revenues (FY24: 39%)” and “95% repeat services revenue (FY24: 95%)” → Dec-26 gives neither figure",
+    "span": "Both given at Dec-24 and Dec-25 → missing Dec-26"
    }
   ]
  }
