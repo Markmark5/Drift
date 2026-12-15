@@ -1,38 +1,10 @@
 {
  "ticker": "ITRK",
- "v": "2026-10-28.7823",
+ "v": "2026-12-15.2277",
  "ccy": "GBX",
  "src": "Yahoo ITRK.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   4993.0
-  ],
-  [
-   "2021-10-29",
-   4895.0
-  ],
-  [
-   "2021-11-05",
-   5082.0
-  ],
-  [
-   "2021-11-12",
-   5122.0
-  ],
-  [
-   "2021-11-19",
-   5246.0
-  ],
-  [
-   "2021-11-26",
-   5452.0
-  ],
-  [
-   "2021-12-03",
-   5460.0
-  ],
   [
    "2021-12-10",
    5712.0
@@ -1056,6 +1028,34 @@
   [
    "2026-10-23",
    5920.0
+  ],
+  [
+   "2026-10-30",
+   5925.0
+  ],
+  [
+   "2026-11-06",
+   5965.0
+  ],
+  [
+   "2026-11-13",
+   5940.0
+  ],
+  [
+   "2026-11-20",
+   5945.0
+  ],
+  [
+   "2026-11-28",
+   5900.0
+  ],
+  [
+   "2026-12-04",
+   5910.0
+  ],
+  [
+   "2026-12-11",
+   5895.0
   ]
  ],
  "marks": [
@@ -1080,10 +1080,17 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-28",
-  "doc": "Q3 TU",
-  "file": "20261028_ITRK_Trading-Statement.md",
-  "vs": "H1 R Jul-26 (no Q3 TS Oct-25 in folder)",
-  "lines": []
+  "rns": "2026-11-25",
+  "doc": "OPS",
+  "file": "20261125_ITRK_Interim-Update-on-Conditions-and-Scheme-Timetable.md",
+  "vs": "offer announcement Jun-26 · Q3 TU Oct-26 · co-investor update 20 Nov-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "EQT deal completion: Oct-26 “on track to complete in either Q4 2026 or Q1 2027” → now “confident that completion of the Acquisition will occur in Q1 2027”, so Q4 2026 is ruled out",
+    "span": "Q4 2026 or Q1 2027 given at Jun-26 and Oct-26 → narrowed to the later end, still inside the original range"
+   }
+  ]
  }
 }

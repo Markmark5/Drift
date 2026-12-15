@@ -1,42 +1,10 @@
 {
  "ticker": "CNC",
- "v": "2026-10-28.71e8",
+ "v": "2026-12-15.e48f",
  "ccy": "GBX",
  "src": "AlphaVantage CNC.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-15",
-   85.0
-  ],
-  [
-   "2021-10-22",
-   83.0
-  ],
-  [
-   "2021-10-29",
-   80.5
-  ],
-  [
-   "2021-11-05",
-   80.5
-  ],
-  [
-   "2021-11-12",
-   85.0
-  ],
-  [
-   "2021-11-19",
-   80.0
-  ],
-  [
-   "2021-11-26",
-   76.0
-  ],
-  [
-   "2021-12-03",
-   83.0
-  ],
   [
    "2021-12-10",
    77.0
@@ -1064,6 +1032,34 @@
   [
    "2026-10-23",
    270.0
+  ],
+  [
+   "2026-10-30",
+   280.0
+  ],
+  [
+   "2026-11-06",
+   277.5
+  ],
+  [
+   "2026-11-13",
+   275.0
+  ],
+  [
+   "2026-11-20",
+   267.5
+  ],
+  [
+   "2026-11-28",
+   280.0
+  ],
+  [
+   "2026-12-04",
+   267.5
+  ],
+  [
+   "2026-12-11",
+   272.5
   ]
  ],
  "marks": [
@@ -1257,20 +1253,47 @@
    "s": 2,
    "q": "Against this backdrop, the Board is confident in delivering a financial performance ahead of FY26 market expectations, with revenue materially ahead and profit ahead, principally reflecting the phasing of profit recognition on a record contract win, as described further in the CFO Statement.",
    "file": "20260907_CNC_Interim-Results.md"
+  },
+  {
+   "d": "2026-11-18",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "While cognisant of the macro-economic environment and challenging industry-wide supply chain conditions, the Board believes that the Company is well positioned to deliver full year results for 2026 in line with current market expectations.",
+   "file": "20261118_CNC_Proposed-Acquisition-of-VersaLogic-and-Fundraising.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-28",
-  "doc": "OPS",
-  "file": "20261028_CNC_$7m-Production-Orders-from-US-Defence-Prime.md",
-  "vs": "Contract RNS Jul-26 ($9.4m) · Jun-26 (£17m) · Sep-25 ($5.25m design) · prev RNS H1 R Sep-26",
+  "rns": "2026-11-18",
+  "doc": "Q3 TU",
+  "file": "20261118_CNC_Proposed-Acquisition-of-VersaLogic-and-Fundraising.md",
+  "vs": "H1 R Sep-26 · H1 TU Jul-26 · YE-TU Jan-26 · last November update Nov-23 (none in Nov-24 or Nov-25) · prev RNS Oct-26 contract",
   "lines": [
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Order intake: Sep-26 “Year to date, order intake has exceeded £68m” → now no order intake figure; an order book instead, “a record £83.5m as at 30 October 2026 (31 December 2025: £47.0m)”",
+    "span": "The £47.0m comparative is the same figure as FY25 order intake (“approximately £47 million”, Jan-26), and Sep-26 also called the £68m an order book, so it is unclear whether £83.5m is unfilled orders or orders taken. Intake was given in Jan, Apr, Jul and Sep-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Concurrent's design-win lifetime value: Jul-26 and Sep-26 “approximately £129m” → now “a growing pipeline of design wins”, no value",
+    "span": "Also given at Sep-25 (£90m) and Apr-26 (£145m)"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Group cash: Sep-26 “with cash of £9.7m” → now no Concurrent cash figure, in the RNS raising about £35m",
+    "span": "Given at Jan-26, Apr-26 and Sep-26; the Jul-26 trading update also left it out"
+   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Design-services customer moves into production: Jan-26 “A subsequent $1.0 million contract expansion has increased the total value to $6.2 million” → now “The total value of the programme with this customer is now $13.2m.”",
-    "span": "Sep-25 design contract → Jan-26 upsize → Oct-26 production orders; no trading statement (none in Sep-25 or Jul-26 contract RNS either)"
+    "text": "FY26 consensus footnote moved up after September's upgrade: Sep-26 “revenues of £52m and profit before tax of £8m” → now “revenues of c.£56.6m and profit before tax of c.£8.4m”",
+    "span": "Revenue about +9%, PBT about +5%; guidance is in line with the higher figures"
    }
   ]
  }
