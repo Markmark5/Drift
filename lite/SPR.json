@@ -1,6 +1,6 @@
 {
  "ticker": "SPR",
- "v": "2026-12-10.3a8a",
+ "v": "2026-12-15.14ff",
  "ccy": "GBX",
  "src": "AlphaVantage SPR.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-12-04",
    105.25
+  ],
+  [
+   "2026-12-11",
+   99.5
   ]
  ],
  "marks": [
@@ -1239,32 +1243,46 @@
    "s": -2,
    "q": "Since year end, while consumer sentiment has remained cautious, the private housing reservation rate has remained stable and in line with management's expectations.",
    "file": "20260915_SPR_Final-Results-and-Publication-of-Annual-Report.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -2,
+   "q": "The Group expects revenue and adjusted profit before tax for the first half of the year to be in line with management’s expectations, with total revenue for H1 2027 of c. £87m (H1 2026: £108.0m).",
+   "file": "20261215_SPR_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-15",
-  "doc": "FY R",
-  "file": "20260915_SPR_Final-Results-and-Publication-of-Annual-Report.md",
-  "vs": "FY R Sep-25 · back to Sep-22 · Jun-26 TU, Aug-26",
+  "rns": "2026-12-15",
+  "doc": "H1 TU",
+  "file": "20261215_SPR_Trading-Update.md",
+  "vs": "H1 TU Dec-25 · back to Dec-22 · FY R Sep-26, Sep-26 agreement",
   "lines": [
    {
     "sev": "red",
-    "type": "Next-year view dropped",
-    "text": "Last year: “On an underlying basis, to exclude the exceptional contribution to 2025 revenue from the land sales to Barratt, the Group expects to deliver revenue growth for 2026.” → this year no FY27 revenue or profit guide; outlook says only “The Group's private housing reservation rate has been steady and in line with management's expectations.”",
-    "span": "Next-year guide given at Sep-22, Sep-23, Sep-24, Sep-25 → first gap in 4 years"
+    "type": "Anchor softened",
+    "text": "Dec-25: “we remain on track to deliver results for the full year in line with market expectations” → now only the first half is guided, “in line with management’s expectations”; nothing on the FY27 outcome",
+    "span": "Full-year view given in the Dec-22, Dec-23, Dec-24 and Dec-25 updates → first gap in 5 years"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Affordable contracted cover: Sep-25 “over 80% of forecast 2026 revenue already contracted”, Feb-26 “almost all of forecast FY 2026 revenue is already delivered or contracted” → now “the Group has continued to secure new contracts on favourable terms”, no FY27 cover figure",
-    "span": "Cover given at Sep-24, Sep-25, Dec-25, Feb-26"
+    "type": "Went quiet",
+    "text": "Affordable contracted cover: Dec-25 “almost all of forecast FY 2026 revenue for its affordable housing activity delivered or contracted” → now no cover figure and no mention of new contracts, only “an improvement in gross margin is anticipated to offset lower completions”",
+    "span": "Cover given at Sep-25, Dec-25, Feb-26; new contracts still mentioned at Jun-26 and Sep-26"
    },
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Sep-25: Central Scotland sites to be built out and sold, “expected to complete in c. 2-3 years” → now sites retained and “overheads being higher than previously anticipated is expected to be offset by increased revenue resulting in greater profit in the medium term.”",
-    "span": "First mention, Sep-26"
+    "type": "Wording vs number",
+    "text": "“a solid first half performance across private and affordable housing” sits beside H1 revenue of “c. £87m (H1 2026: £108.0m)”, down about 19%, with completions lower in both divisions. Dec-25: revenue “c. £106.0m (H1 2025: £105.6m)”"
+   },
+   {
+    "sev": "grey",
+    "type": "Split withheld",
+    "text": "Dec-23 named the items behind the half-year debt rise, including “£11.0m in scheduled deferred payments” → now the move from £1.2m net cash to c. £21m net debt is put down to “the Group’s usual working capital cycle”, without naming the £20.7m final deferred consideration paid since year end or the £12.0m land sale",
+    "span": "Both payments disclosed in Sep-26 results"
    }
   ]
  }

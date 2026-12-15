@@ -1,6 +1,6 @@
 {
  "ticker": "TIG",
- "v": "2026-12-03.e41b",
+ "v": "2026-12-15.d84c",
  "ccy": "GBX",
  "src": "Yahoo TIG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-28",
    32.6
+  ],
+  [
+   "2026-12-04",
+   35.5
+  ],
+  [
+   "2026-12-11",
+   35.0
   ]
  ],
  "marks": [
@@ -1375,38 +1383,48 @@
    "q": "Trading since the period end has been in line with the Board's expectations.",
    "file": "20260907_TIG_Unaudited-Interim-Results.md",
    "gnote": "discounted: strategic review (disposal)"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "Q3 TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -2,
+   "q": "DIS has also traded in line with the Board’s expectations. The Search segment as a whole has traded below the Board's expectations.",
+   "gnote": "discounted: disposal",
+   "file": "20261215_TIG_Proposed-sale-of-Domains-Business.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-07",
-  "doc": "H1 R",
-  "file": "20260907_TIG_Unaudited-Interim-Results.md",
-  "vs": "H1 R Sep-25 · back to Aug-24 · H1 TU Jul-26",
+  "rns": "2026-12-15",
+  "doc": "Q3 TU",
+  "file": "20261215_TIG_Proposed-sale-of-Domains-Business.md",
+  "vs": "Q3 TU Nov-25 · H1 R Sep-26 · H1 TU Jul-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Anchor softened",
-    "text": "FY26 earnings: Mar-26 “The Board reiterates that the Group continues to trade in line with market expectations in FY26.” → now “Trading since the period end has been in line with the Board's expectations.”, with no full-year earnings view (H1 R Aug-24 had “the Group will meet market expectations for the full year”)",
-    "span": "Market anchor Mar-26 → Board's at Sep-26; no FY earnings anchor since Jun-26"
+    "type": "Went quiet",
+    "text": "FY26 second-half earnings view: Sep-26 “the Board is confident of a stronger second half and a return to year-on-year earnings growth in H2 2026” → now not repeated; instead “The Search segment as a whole has traded below the Board's expectations.” FY27 is only “to grow profitably in 2027”, no number",
+    "span": "Given at Jul-26 and Sep-26 → gone at Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Anchor softened",
-    "text": "Year-end net debt: Jul-26 “to be in line with market expectations at 31 December 2026” → now “to be broadly in line with market consensus at the year end”",
-    "span": "H1 TU Jul-26 → H1 R Sep-26"
+    "type": "Went quiet",
+    "text": "Year-end net debt: Sep-26 “to be broadly in line with market consensus at the year end” → now no year-end net debt guide, only gross bank borrowings “expected to be approximately USD 171 million at Completion”",
+    "span": "Guided at Jul-26 and Sep-26 → missing at Dec-26"
    },
    {
     "sev": "amber",
     "type": "Wording vs number",
-    "text": "“We also strengthened the balance sheet” beside net debt up to USD 117.6 million (31 December 2025: USD 87.6 million), leverage 3.9x (TTM 30 June 2025: 1.7x) and adjusted operating cash conversion of 18% (H1 2025: 109%)",
-    "span": "H1 R Sep-25 → H1 R Sep-26"
+    "text": "Search Feed Businesses “returned to profit in 2026, as the Board had indicated” beside H1 2026 adjusted EBITDA of USD (2.9) million and trading “at around break-even since September”",
+    "span": "Sep-26 guide for Search: “The Board continues to expect a profitable second half for the segment.”"
    },
    {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "H2 2025 adjusted EBITDA “USD 18.0 million” and net debt “USD 117.5 million” in the Jul-26 trading update → “USD 18.1 million” and “USD 117.6 million” in the interim report",
-    "span": "H1 TU Jul-26 → H1 R Sep-26"
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "DIS sale completion: Jul-26 “to complete during 2026” → Sep-26 “expected to complete around the year end” → now “expected in the first half of 2027”",
+    "span": "Jun-26 → Dec-26, moved later twice"
    }
   ]
  }
