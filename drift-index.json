@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-16",
  "tickers": [
   {
    "ticker": "STAF",
@@ -3806,17 +3806,17 @@
    "company": "Renishaw plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Record Q1 at \u00a3251.8m, up 47%; but profit drops out of the FY27 outlook sentence for the first time.",
-   "trigger": "1 of 3: numbers still rising; language amber after two falls; disclosure amber (policy)",
+   "headline": "First numeric FY27 guide: revenue growth over 30% and margins in the mid-20%s \u2014 about 6% above the \u00a31.0bn consensus.",
+   "trigger": "1 of 3: G RAISE on first numeric FY27 guide; language cleared; disclosure amber (policy)",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
-   "lights": "gaa",
-   "rns_type": "Q1 TU",
-   "rns_date": "2026-10-22",
-   "build_date": "2026-10-22",
+   "lights": "g-a",
+   "rns_type": "Guide TU",
+   "rns_date": "2026-12-16",
+   "build_date": "2026-12-16",
    "spec_version": "5.8",
-   "next_test": "Feb-27 H1 FY27 results: first numeric FY27 guide vs \u00a3934m / \u00a3208m consensus, and whether profit returns to the outlook.",
+   "next_test": "Feb-27 H1 FY27 results: first hard profit print against the mid-20%s margin guide and the \u00a31,003m / \u00a3227m consensus.",
    "url": "RSW.html",
    "grid": {
     "labels": [
@@ -3827,7 +3827,6 @@
      "R5"
     ],
     "periods": [
-     "Q1 25",
      "Q2 25",
      "Q3 25",
      "Q4 25",
@@ -3835,23 +3834,24 @@
      "Q2 26",
      "Q3 26",
      "Q4 26",
-     "Q1 27"
+     "Q1 27",
+     "Q2 27"
     ],
     "rows": [
-     "aggaggggg",
-     "raggrggga",
-     "-a-a-a-g-",
-     "rrgg-g-g-",
-     "-----a-g-"
+     "ggaggggga",
+     "aggrggga-",
+     "a-a-a-g--",
+     "rgg-g-g--",
+     "----a-g--"
     ],
-    "note": "Ranks 1-5 at quarter grain, right-anchored on the 22 Oct 2026 Q1 FY27 TU."
+    "note": "Ranks 1-5 at quarter grain, right-anchored on the 16 Dec 2026 FY27 Guide TU."
    },
    "prev": {
     "direction": "up",
-    "fired": 2,
-    "lights": "gga",
-    "rns_date": "2026-09-23",
-    "rns_type": "FY R"
+    "fired": 1,
+    "lights": "gaa",
+    "rns_date": "2026-10-22",
+    "rns_type": "Q1 TU"
    },
    "trend": {
     "mode": "share",
@@ -3859,7 +3859,7 @@
     "rows": [
      {
       "m": "REV",
-      "gap": 3.9
+      "gap": 2.1
      },
      {
       "m": "EBITDA",
@@ -3871,7 +3871,7 @@
      }
     ]
    },
-   "chart": "charts/RSW.json?v=2026-10-22.d060"
+   "chart": "charts/RSW.json?v=2026-12-16.b707"
   },
   {
    "ticker": "RPI",
