@@ -1,38 +1,10 @@
 {
  "ticker": "PULS",
- "v": "2026-10-28.f55f",
+ "v": "2026-12-16.65b1",
  "ccy": "GBX",
  "src": "Yahoo PULS.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   145.0
-  ],
-  [
-   "2021-10-29",
-   145.5
-  ],
-  [
-   "2021-11-05",
-   148.5
-  ],
-  [
-   "2021-11-12",
-   148.5
-  ],
-  [
-   "2021-11-19",
-   148.5
-  ],
-  [
-   "2021-11-26",
-   146.5
-  ],
-  [
-   "2021-12-03",
-   146.5
-  ],
   [
    "2021-12-10",
    146.5
@@ -1056,6 +1028,34 @@
   [
    "2026-10-23",
    15.0
+  ],
+  [
+   "2026-10-30",
+   14.75
+  ],
+  [
+   "2026-11-06",
+   14.75
+  ],
+  [
+   "2026-11-13",
+   14.75
+  ],
+  [
+   "2026-11-20",
+   10.5
+  ],
+  [
+   "2026-11-28",
+   10.25
+  ],
+  [
+   "2026-12-04",
+   11.0
+  ],
+  [
+   "2026-12-11",
+   10.75
   ]
  ],
  "marks": [
@@ -1247,38 +1247,47 @@
    "s": -3,
    "q": "Financial performance: the Board estimates FY26 revenue of approximately £65m (FY25: £61.2m) and Adjusted EBITDA of approximately £10m (FY25: £10.4m).",
    "file": "20261028_PULS_Trading-Update,-Fundraise-&-Capital-Access-Window.md"
+  },
+  {
+   "d": "2026-11-17",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board estimates FY26 revenue of approximately £65 million and Adjusted EBITDA of approximately £10 million.",
+   "file": "20261117_PULS_Update-on-Proposed-Fundraising.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-28",
-  "doc": "YE-TU",
-  "file": "20261028_PULS_Trading-Update,-Fundraise-&-Capital-Access-Window.md",
-  "vs": "H1 R Jul-26 · YE-TU Feb-26 · FY R May-26 · back to Jan-24/Jan-25",
+  "rns": "2026-11-17",
+  "doc": "OPS",
+  "file": "20261117_PULS_Update-on-Proposed-Fundraising.md",
+  "vs": "Trading update & fundraise 28-Oct-26 · Placing 7-May-25 · H1 R Jul-26",
   "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "H1 R Jul-26: “Given the momentum across the business, the Group continues to trade in line with the Board's expectations.” → now no expectations anchor at all; FY26 Adjusted EBITDA “approximately £10m (FY25: £10.4m)”, a down year after H1 +39%",
-    "span": "Expectations anchor in every TU/results since Jan-22 (YE-TU Jan-24, Jan-25, Feb-26) → first gap"
-   },
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "H1 R Jul-26: “The Board expects the Group's strengthening cash generation to support a reduction in net debt over the second half.” → now net debt £6.4m (31 May: £6.0m) and “overall cash generation has been lower than anticipated”; £5.0m fundraise proposed",
-    "span": "Jul-26 → Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "Gross margin: H1 R Jul-26 “The Group delivered a gross margin of 65% (H1 2025: 69%).” → now “Gross margin is lower year on year”, no figure",
-    "span": "Given at FY R May-26 (KPI table) and H1 R Jul-26"
-   },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "First mention of “higher third-party data costs” weighing on gross margin, alongside a billing-mix shift and “slower collections increasing debtor days”",
-    "span": "Not in any earlier PULS RNS"
+    "text": "Oct-26: “slower collections increasing debtor days (which the Board expects to recover)” → now working capital needs have “contributed to stretched supplier terms”, and loan proceeds will go to “reduce the current stretched creditor levels”",
+    "span": "First mention of supplier strain in the 2025–26 RNS"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Cost savings. Jul-26: “the overall cost base is expected to reduce further by the end of the FY26 financial year” (Nov-26) → now £3.1m annualised by end Dec-26 and £5.8m by Sep-27; the cash constraint “deferred certain planned additional cost reductions”",
+    "span": "H1 R Jul-26 → Nov-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Prior-year comparatives. Oct-26: “Adjusted EBITDA of approximately £10m (FY25: £10.4m)” and net debt £6.4m against £6.0m in May and £5.6m last November → now the same £10m and £6.4m with no comparatives, so neither the EBITDA fall nor the debt rise is shown",
+    "span": "Headline figures in Oct-26; gone three weeks later"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Oct-26: “ongoing cost reduction programme will help to offset”, no savings figure → now “approximately £5.8 million of annualised savings by September 2027”, about 11% of the FY25 adjusted cost base",
+    "span": "First figure for the new programme"
    }
   ]
  }

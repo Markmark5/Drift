@@ -1,34 +1,10 @@
 {
  "ticker": "NFG",
- "v": "2026-10-29.30d7",
+ "v": "2026-12-16.e92d",
  "ccy": "GBX",
  "src": "AlphaVantage NFG.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-29",
-   1235.0
-  ],
-  [
-   "2021-11-05",
-   1220.0
-  ],
-  [
-   "2021-11-12",
-   1210.0
-  ],
-  [
-   "2021-11-19",
-   1190.0
-  ],
-  [
-   "2021-11-26",
-   1110.0
-  ],
-  [
-   "2021-12-03",
-   1085.0
-  ],
   [
    "2021-12-10",
    1120.0
@@ -1052,6 +1028,34 @@
   [
    "2026-10-23",
    323.0
+  ],
+  [
+   "2026-10-30",
+   330.0
+  ],
+  [
+   "2026-11-06",
+   346.5
+  ],
+  [
+   "2026-11-13",
+   333.5
+  ],
+  [
+   "2026-11-20",
+   313.0
+  ],
+  [
+   "2026-11-28",
+   321.5
+  ],
+  [
+   "2026-12-04",
+   307.0
+  ],
+  [
+   "2026-12-11",
+   307.5
   ]
  ],
  "marks": [
@@ -1226,38 +1230,47 @@
    "s": -1,
    "q": "On this basis, the Board expects the Group to deliver LFL revenue growth for the full year, with revenue and adjusted operating profit in line with market expectations.",
    "file": "20261008_NFG_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-11-05",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "FY27 guidance for the continuing Group is unchanged.",
+   "file": "20261105_NFG_Disposal.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-08",
-  "doc": "H1 R",
-  "file": "20261008_NFG_Half-year-Financial-Report.md",
-  "vs": "H1 R Sep-25 · AGM Jul-26 · FY R May-26",
+  "rns": "2026-11-05",
+  "doc": "OPS",
+  "file": "20261105_NFG_Disposal.md",
+  "vs": "H1 R 8-Oct-26 · FY R May-26 · Press statement 5-Nov-25",
   "lines": [
    {
-    "sev": "red",
-    "type": "Target dropped",
-    "text": "LFL profit growth no longer promised: May-26 “the Board expects to deliver like-for-like growth in revenue and operating profit” and Jul-26 “continues to forecast like-for-like revenue and profit growth in the year” → now “the Board expects the Group to deliver LFL revenue growth for the full year, with revenue and adjusted operating profit in line with market expectations” (H1 adjusted operating profit down 1.8%)",
-    "span": "Profit growth stated May-26, Jul-26 → dropped Oct-26"
+    "sev": "amber",
+    "type": "Restated",
+    "text": "FY27 guide basis. Oct-26: the Board expects “the Group to deliver LFL revenue growth for the full year, with revenue and adjusted operating profit in line with market expectations” → now “FY27 guidance for the continuing Group is unchanged”; Marker, being sold, made £9.8m adjusted operating profit in FY26",
+    "span": "Same guide, narrower “continuing Group” basis"
    },
    {
-    "sev": "amber",
-    "type": "Demoted",
-    "text": "Going-concern material uncertainty (Mach49 arbitration) sat in the main review at FY R May-26; now only in the notes: “the directors have concluded that there is a material uncertainty related to events or conditions that may cast significant doubt on the group’s and company’s ability to continue as a going concern”",
-    "span": "Absent at H1 Sep-25; front section May-26 → notes Oct-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Shareholder returns. Oct-26: surplus capital “may be deployed through targeted bolt-on acquisitions” or “additional returns to shareholders” → now £5 million of proceeds for “an on-market share buyback programme”",
+    "span": "H1 R Oct-26 → Nov-26"
    },
    {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "First flag that the mix behind the guide will differ from consensus: “The segmental mix is expected to differ from current market expectations” with “a more gradual recovery than expected in some of the other segments”",
-    "span": "Not in Sep-25, May-26 or Jul-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Balance sheet. Oct-26: net debt of £57.3m at 31 July 2026 → now “pro forma net cash position of approximately £5.6 million at 31 July 2026” after the disposal and buyback",
+    "span": "H1 R Oct-26 → Nov-26"
    },
    {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Mach49 arbitration outcome: Sep-25 “An outcome is expected within the next 12 months.” → now “expected to be known within the financial year ending 31 January 2027”",
-    "span": "By Sep-26 → by Jan-27"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Marker profit. May-26 and Oct-26: only inside the Track 2 total (FY26 “adjusted operating profit of £32.4m”) → now “Marker generated an adjusted operating profit of £9.8 million” for FY26",
+    "span": "First standalone figure"
    }
   ]
  }
