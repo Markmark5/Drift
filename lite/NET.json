@@ -1,6 +1,6 @@
 {
  "ticker": "NET",
- "v": "2026-10-29.474a",
+ "v": "2026-12-16.9233",
  "ccy": "GBX",
  "src": "AlphaVantage NET.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,34 @@
   [
    "2026-10-23",
    127.5
+  ],
+  [
+   "2026-10-30",
+   128.5
+  ],
+  [
+   "2026-11-06",
+   132.5
+  ],
+  [
+   "2026-11-13",
+   140.0
+  ],
+  [
+   "2026-11-20",
+   141.5
+  ],
+  [
+   "2026-11-28",
+   135.0
+  ],
+  [
+   "2026-12-04",
+   137.0
+  ],
+  [
+   "2026-12-11",
+   134.0
   ]
  ],
  "marks": [
@@ -1279,32 +1307,47 @@
    "s": 0,
    "q": "Netcall has started FY27 well, with trading since the financial year end in line with management expectations.",
    "file": "20261007_NET_Final-Results-for-the-Year-Ended-30-June-2026.md"
+  },
+  {
+   "d": "2026-12-16",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Trading so far in the first half of FY27 is in line with Board’s expectations(1). Revenue, recurring revenue and profit have all grown, mainly reflecting continued strong demand for Cloud, automation and AI, with a further contribution from prior acquisitions.",
+   "file": "20261216_NET_AGM-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-07",
-  "doc": "FY R",
-  "file": "20261007_NET_Final-Results-for-the-Year-Ended-30-June-2026.md",
-  "vs": "FY R Oct-25 · YE-TU Jul-26 · back to FY R Oct-24",
+  "rns": "2026-12-16",
+  "doc": "AGM",
+  "file": "20261216_NET_AGM-Statement.md",
+  "vs": "AGM Dec-25 · FY R Oct-26 · back to AGM Dec-21",
   "lines": [
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Cloud share of new bookings — was “Cloud comprised 94% of new bookings” (FY25 highlights) → no new-bookings mix given in FY26 results",
-    "span": "Given Oct-24 (90%), Oct-25 (94%) → first gap"
+    "text": "Annual contract value (ACV): AGM Dec-24 “driving double-digit organic growth in Annual Contract Value”, AGM Dec-25 “This is driving ACV growth and supporting recurring revenue visibility” → ACV not mentioned",
+    "span": "In every AGM statement Dec-21 to Dec-25 → first gap in 5 years"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Highlights say “Cloud net retention(4) remained strong at 115%” with no comparative; body shows a fall from 118% (FY25), the first decline after 117% → 118%",
-    "span": "FY25 highlight: “Cloud net retention rate(3) maintained at 118% (FY24: 117%)”"
+    "type": "Went quiet",
+    "text": "Sales pipeline: AGM Dec-25 “With a strong pipeline, robust balance sheet” and FY R Oct-26 “another record sales pipeline” → pipeline not mentioned; confidence now rests on recurring revenue and the contracted order book",
+    "span": "In every AGM statement Dec-21 to Dec-25 → first gap in 5 years"
    },
    {
     "sev": "grey",
-    "type": "Went quiet",
-    "text": "Cloud contact centre (ConverseCX) revenue growth — was “Cloud contact centre revenue rose 34% year-on-year” (FY25) → not reported in FY26",
-    "span": "Given Oct-24 (51%), Oct-25 (34%) → first gap"
+    "type": "Number to words",
+    "text": "AI share of orders: FY R Oct-26 “included in more than 40% of new Cloud sales orders” → now “features in a growing share of new Cloud orders”, no figure",
+    "span": "Headline figure in Oct-26 results"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Consensus now quoted: AGM Dec-25 “trading is in line with management's expectations”, no figures → now in line with the Board's expectations, footnoted to FY27 market consensus “revenue of £67.3m and Adjusted EBITDA of £14.8m”",
+    "span": "First AGM statement since at least Dec-21 to give consensus figures"
    }
   ]
  }

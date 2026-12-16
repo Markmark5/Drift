@@ -1,6 +1,6 @@
 {
  "ticker": "PRV",
- "v": "2026-12-08.cbb9",
+ "v": "2026-12-16.28a9",
  "ccy": "GBX",
  "src": "Yahoo PRV.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,10 @@
   [
    "2026-12-04",
    832.0
+  ],
+  [
+   "2026-12-11",
+   836.0
   ]
  ],
  "marks": [
@@ -1262,38 +1266,47 @@
    "s": 1,
    "q": "The Board expects trading to be slightly ahead of full-year market expectations, supported by a diversified customer base, strong recurring revenue streams and disciplined operational management.",
    "file": "20261014_PRV_CME,-new-financial-framework-and-trading-update.md"
+  },
+  {
+   "d": "2026-12-16",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "Organic constant currency revenue growth is expected to be approximately 6%, with organic growth delivered across all three divisions. Adjusted operating profit is expected to be moderately ahead of market expectations.",
+   "file": "20261216_PRV_Year-end-trading-update-and-notice-of-results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-14",
+  "rns": "2026-12-16",
   "doc": "YE-TU",
-  "file": "20261014_PRV_CME,-new-financial-framework-and-trading-update.md",
-  "vs": "9M TU Sep-26 · H1 R Jun-26 · 9M TU Sep-25",
+  "file": "20261216_PRV_Year-end-trading-update-and-notice-of-results.md",
+  "vs": "YE-TU Dec-25 · back to Dec-23 · 10-month TU Oct-26 · 9M TU Sep-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Sep-26: “delivering constant currency revenue growth of 14%, 5% organic constant currency” → Oct-26: “All three divisions are showing organic revenue growth”, no growth figure",
-    "span": "9M TU Sep-26 → 10-month TU Oct-26"
-   },
-   {
-    "sev": "amber",
-    "type": "Split withheld",
-    "text": "Sep-26 gave a division-by-division review, incl. petrochemical “market conditions in Europe are expected to remain challenging for the balance of 2026 and into 2027” → Oct-26 gives no divisional commentary and does not revisit the petrochemical caution",
-    "span": "9M TU Sep-26 → Oct-26"
+    "type": "Went quiet",
+    "text": "Operating margin: Dec-25 “both operating profit and margin ahead of the prior year”; Oct-26 “adjusted operating profit margin being slightly ahead of the prior ten-month period” → now no margin comment",
+    "span": "Margin also covered at Dec-23 → absent at Dec-26"
    },
    {
     "sev": "grey",
-    "type": "Number to words",
-    "text": "H1 Jun-26: “Closing net cash £7.1m” → Oct-26: “The Group remains in a modest net cash position, excluding lease liabilities”, no figure, after three acquisitions",
-    "span": "H1 R Jun-26 → Oct-26"
+    "type": "Went quiet",
+    "text": "Adjusted EPS: Dec-25 “adjusted earnings per share marginally ahead of market expectations” → now the beat is stated on adjusted operating profit only, with no EPS comment",
+    "span": "Dec-23 also guided on “earnings ahead of market expectations”"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New medium-term financial framework: “Total revenue growth of 10%+”, “Mid-single-digit organic constant currency revenue growth”, “Adjusted operating profit margins to reach 16 – 18%” (FY31 range), “Return on Invested Capital of 18%+”",
-    "span": "First financial framework in the 5-year record"
+    "text": "Profit guide: Oct-26 “slightly ahead of full-year market expectations” → now “moderately ahead of market expectations”",
+    "span": "Second step up for FY26 since Sep-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Oct-26: “modest net cash position” and “All three divisions are showing organic revenue growth”, no figures → now net cash “approximately £16m” and organic growth “approximately 6%”; the divisional review also returns",
+    "span": "10-month TU Oct-26 → YE-TU Dec-26"
    }
   ]
  }

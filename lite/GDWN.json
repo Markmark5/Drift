@@ -1,6 +1,6 @@
 {
  "ticker": "GDWN",
- "v": "2026-11-23.d6fa",
+ "v": "2026-12-16.eea2",
  "ccy": "GBX",
  "src": "Yahoo GDWN.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,18 @@
   [
    "2026-11-20",
    14160.0
+  ],
+  [
+   "2026-11-28",
+   14720.0
+  ],
+  [
+   "2026-12-04",
+   15180.0
+  ],
+  [
+   "2026-12-11",
+   14880.0
   ]
  ],
  "marks": [
@@ -1223,38 +1235,47 @@
    "q": "The final drying stage, which represents less than 12% of the overall manufacturing process is currently constraining throughput and limiting production to approximately 20% of the plant's designed manufacturing capacity.",
    "file": "20260930_GDWN_September-2026-Trading-Update.md",
    "gnote": "discounted: disposal of Mechanical Engineering Division"
+  },
+  {
+   "d": "2026-12-16",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Board expects the trading performance of the continuing Group in the second half of the financial year to be broadly in line with that of the first half, with the exception of the UK powder operations, where an improved performance is anticipated",
+   "file": "20261216_GDWN_Half-year-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "Q1 TU",
-  "file": "20260930_GDWN_September-2026-Trading-Update.md",
-  "vs": "Sep-25 TU · back to Sep-24 TU · FY R Aug-26 · Sale RNS Sep-26",
+  "rns": "2026-12-16",
+  "doc": "H1 R",
+  "file": "20261216_GDWN_Half-year-Financial-Report.md",
+  "vs": "H1 R Dec-25 · back to Dec-21 · Q1 TU Sep-26 · Q3 TU Mar-26",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "Duvelco: Aug-26 prelims said “The outstanding items are mechanical rather than fundamental in nature and are not considered to represent a long-term risk” → Sep-26 “limiting production to approximately 20% of the plant's designed manufacturing capacity”, dryer fix lead time “approximately ten months”, no timetable",
-    "span": "Commercial operation once expected “prior to June 2024” (Aug-23); “a couple of months behind the internal schedule” (Sep-24)"
+    "sev": "red",
+    "type": "Number to words",
+    "text": "Full-year profit guide: Dec-25 “The Board continues to expect full-year profitability to be above £71 million” → Dec-26 H2 “broadly in line with that of the first half” apart from better UK powder, no FY27 profit figure",
+    "span": "Dec-25 figure covered the whole Group, now guided on continuing businesses only; earlier interims (Dec-21 to Dec-24) also guided H2 against H1 without a figure"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Group workload: Sep-25 “The workload was £357 million as at 31st August 2025”, Sep-24 “£298 million” → Sep-26 no workload or order book figure and no Group-level trading comment, continuing businesses only",
-    "span": "Given at Sep-24, Sep-25 and in prelims Aug-23, Aug-24, Jul-25 → absent Aug-26 and Sep-26 (Mechanical Engineering being sold)"
+    "text": "Workload / order book: Dec-25 “The workload as at the time of writing stands at £330 million”, Mar-26 “£288 million” → Dec-26 no figure, including for the Mechanical Engineering businesses still owned until completion",
+    "span": "Given in every interim Dec-21 to Dec-25 → first interim without it; also absent Aug-26 and Sep-26"
    },
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Refractory division: Sep-25 division-wide “current trading profitability significantly ahead of the prior year” → Sep-26 only overseas refractory (+19%, £3.1m) and AVD/Dupré (+30%, £1.0m) quantified; UK powder operations hit by Hoben calciner outage and gold/silver prices, which “adversely impacted Goodwin Refractory Services during the period”, no figure",
-    "span": "Aug-26 prelims gave divisional trading profits up 15%"
+    "type": "Pushed out",
+    "text": "Duvelco sales: Mar-26 “initial contributions to Group sales in the financial year ending 2027” → Dec-26 year to April 2028 “will be the first year of commercial-scale trading”. Dryer itself has moved earlier: Sep-26 lead time “approximately ten months” → “commissioning now anticipated to be completed by the end of April 2027”",
+    "span": "Oct-25 also said polyimide “should start contributing in the next financial year” (FY27)"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Duvelco loss quantified for the first time: “Duvelco recorded a loss of £1.7 million in the period, compared with £592,000 in the corresponding period last year.”",
-    "span": "No Duvelco loss figure in any earlier RNS"
+    "sev": "grey",
+    "type": "Demoted",
+    "text": "Gearing: in the Dec-25 KPI table at 5.8% → Dec-26 dropped from the KPI table, now only in the Chairman's statement (“equating to a gearing ratio of 27%”) and note 16",
+    "span": "In the interim KPI table every year Dec-21 to Dec-25; net debt £5.8m → £35.1m after the special dividend"
    }
   ]
  }

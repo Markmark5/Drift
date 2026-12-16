@@ -1,6 +1,6 @@
 {
  "ticker": "APTA",
- "v": "2026-12-10.d24d",
+ "v": "2026-12-16.d4d8",
  "ccy": "GBX",
  "src": "Yahoo APTA.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1040,6 +1040,10 @@
   [
    "2026-12-04",
    0.31
+  ],
+  [
+   "2026-12-11",
+   0.325
   ]
  ],
  "marks": [
@@ -1314,20 +1318,47 @@
    "s": 0,
    "q": "We look forward to another year of growth as interest in the Optimer® platform continues to gather pace. The prospects for Aptamer in 2027 and beyond remain very encouraging.",
    "file": "20261013_APTA_Full-Year-Results-for-the-12mths-to-30-June-2026.md"
+  },
+  {
+   "d": "2026-12-16",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Therapeutic development is a long-term undertaking, and key milestones are still ahead. However, we believe our technology, growing IP portfolio and capital-efficient strategy give us a compelling opportunity to create shareholder value.",
+   "file": "20261216_APTA_Annual-General-Meeting-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-26",
-  "doc": "OPS",
-  "file": "20261026_APTA_Optimer-partnership-target-heart-&-skeletal-muscle.md",
-  "vs": "Invizius agreement Sep-25 · prev RNS FY R 13-Oct-26 · Radiopharmium programme Mar-26",
+  "rns": "2026-12-16",
+  "doc": "AGM",
+  "file": "20261216_APTA_Annual-General-Meeting-Statement.md",
+  "vs": "AGM Nov-25 · back to AGM Nov-24 · FY R 13-Oct-26 · prev RNS 26-Oct-26",
   "lines": [
+   {
+    "sev": "red",
+    "type": "Went quiet",
+    "text": "Order book and current-year revenue view: Nov-25 “an order book of signed contracts for FY26 of £1.95 million” and “great confidence that revenue will materially exceed the prior year's performance” → now no order book, contract value or FY27 revenue comment",
+    "span": "Signed-contract value given at AGM Nov-24 (£471,000) and Nov-25; last order book £0.6m for FY27 (YE-TU Jul-26)"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Sales pipeline and master service agreements: 13-Oct FY R “Increase in sales pipeline from £4.8 million at 30 June 2026 to £7.0 million at 21 September 2026” with “several in advanced negotiation” → now no sales pipeline figure and no mention of the agreements or EBITDA break-even",
+    "span": "FY R called the agreements central to the path to EBITDA break-even"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Fibrotic liver delivery vehicle: 13-Oct FY R “plans finalised to progress the fibrotic liver delivery vehicle into in vivo animal studies” → now not named; the statement cites “delivery vehicles for the kidney that are undergoing further optimisation”",
+    "span": "Named in FY R Oct-25, Mar-26 fundraise, Jun-26 update and FY R Oct-26"
+   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Delivery pipeline: 13-Oct FY R “a therapeutic pipeline spanning fibrotic disease, kidney and brain delivery, and radiopharmaceuticals” → now “another two assets targeting heart and skeletal muscle”, with the partner funding animal studies that “would typically cost in the range of £300,000 to £500,000”",
-    "span": "Research collaboration, no revenue figure or trading statement; Aptamer would own 50% of the combined therapeutic"
+    "text": "AI programme timing: 13-Oct FY R “initial Optimer® candidates currently being validated” → now “We completed the working model in October 2026, six months ahead of schedule, and it is now undergoing validation.”",
+    "span": "First statement of delivery against schedule"
    }
   ]
  }

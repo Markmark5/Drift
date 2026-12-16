@@ -1,6 +1,6 @@
 {
  "ticker": "RSW",
- "v": "2026-12-08.8ad0",
+ "v": "2026-12-16.70db",
  "ccy": "GBX",
  "src": "Yahoo RSW.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1056,6 +1056,10 @@
   [
    "2026-12-04",
    4748.0
+  ],
+  [
+   "2026-12-11",
+   4824.0
   ]
  ],
  "marks": [
@@ -1266,32 +1270,47 @@
    "s": 0,
    "q": "We continue to expect strong progress on revenue and operating margin for FY2027 as a whole.",
    "file": "20261022_RSW_Trading-Statement.md"
+  },
+  {
+   "d": "2026-12-16",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 2,
+   "q": "At this early stage, we expect FY2027 revenue growth of over 30% (FY2026: £816m) with adjusted operating profit margin in the mid-20%s (FY2026: 19%).",
+   "file": "20261216_RSW_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-22",
-  "doc": "Q1 TU",
-  "file": "20261022_RSW_Trading-Statement.md",
-  "vs": "Q1 TU Oct-25 · FY R Sep-26 · Q3 TU May-26",
+  "rns": "2026-12-16",
+  "doc": "OPS",
+  "file": "20261216_RSW_Trading-Statement.md",
+  "vs": "Q1 TU Oct-26 · guidance TS Apr-26 · H1 R Feb-22 to Feb-26 (no Dec-25 statement)",
   "lines": [
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Regional revenue: Q1 TU Oct-25 and Q3 TU May-26 printed a “Regional revenue (£m)” table (APAC / EMEA / Americas) → Q1 FY27 says only “Strong year-on-year growth in all three business segments and all three regions”, no regional figures",
-    "span": "Given Oct-25, May-26 → dropped Oct-26"
+    "type": "New caution",
+    "text": "Production limits: Q1 TU Oct-26 “We are working hard to scale our supply chain and production capacity” → now “We continue to work hard to manage production constraints and supply chain challenges”",
+    "span": "First time “production constraints” are named"
    },
    {
     "sev": "grey",
-    "type": "New caution",
-    "text": "FY R Sep-26: “We expect further strong progress on revenue and profit in the year ahead.” → Q1 TU adds “whilst remaining mindful of the cyclical nature of demand over the medium term”",
-    "span": "First cyclical caveat in a quarterly trading statement outlook"
+    "type": "Went quiet",
+    "text": "Profit before tax guide in £m: was “Adjusted profit before tax is expected to be in the range of £105m to £135m” (Feb-25) and £145m to £165m (Apr-26) → now an operating margin only, no profit before tax figure",
+    "span": "Every numeric full-year guide Feb-22 to Jul-26 gave adjusted PBT"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Order book: Apr-26 guidance statement “a further substantial expansion of our order book” and Q1 TU “further expansion of our order book during Q1” → now “continued strong order intake”, order book not mentioned",
+    "span": "Mentioned Oct-25, Feb-26, Apr-26, May-26, Sep-26, Oct-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "New sequential comparison: segment table now adds an FY2026 Q4 column, with Q1 “a record quarter that was 3% above FY2026 Q4”",
-    "span": "Oct-25 Q1 TU compared with prior-year Q1 only"
+    "text": "FY27 guide put into numbers: Q1 TU Oct-26 “We continue to expect strong progress on revenue and operating margin for FY2027 as a whole” → now “we expect FY2027 revenue growth of over 30% (FY2026: £816m) with adjusted operating profit margin in the mid-20%s (FY2026: 19%)”",
+    "span": "First numeric guide came with the February half-year results in each of 2022–2026; this is two months earlier"
    }
   ]
  }
