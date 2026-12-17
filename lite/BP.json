@@ -1,42 +1,10 @@
 {
  "ticker": "BP.",
- "v": "2026-10-30.34e3",
+ "v": "2026-12-17.0687",
  "ccy": "GBX",
  "src": "Yahoo BP.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   355.0
-  ],
-  [
-   "2021-10-29",
-   350.2
-  ],
-  [
-   "2021-11-05",
-   345.4
-  ],
-  [
-   "2021-11-12",
-   340.9
-  ],
-  [
-   "2021-11-19",
-   326.55
-  ],
-  [
-   "2021-11-26",
-   317.65
-  ],
-  [
-   "2021-12-03",
-   340.85
-  ],
-  [
-   "2021-12-10",
-   342.6
-  ],
   [
    "2021-12-17",
    333.75
@@ -1052,18 +1020,37 @@
   [
    "2026-10-23",
    611.9
+  ],
+  [
+   "2026-10-30",
+   624.3
+  ],
+  [
+   "2026-11-06",
+   567.4
+  ],
+  [
+   "2026-11-13",
+   567.0
+  ],
+  [
+   "2026-11-20",
+   550.5
+  ],
+  [
+   "2026-11-28",
+   551.6
+  ],
+  [
+   "2026-12-04",
+   566.5
+  ],
+  [
+   "2026-12-11",
+   570.1
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-02",
-   "doc": "Q3 R",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "On average, based on bp's current forecasts, at around $60 per barrel Brent and subject to the board's discretion each quarter, bp continues to expect to be able to deliver buybacks of around $1.0 billion per quarter and have capacity for an annual increase in the dividend per ordinary share of around 4% through 2025.",
-   "file": "20211102_BP_3Q21-SEA-Part-1-of-1.md"
-  },
   {
    "d": "2022-02-08",
    "doc": "FY R",
@@ -1280,26 +1267,57 @@
    "s": 0,
    "q": "Also refer to bp's second quarter 2026 group results announcement on 4 August 2026 for third quarter and full year 2026 guidance items which continue to apply unless explicitly stated.",
    "file": "20261013_BP_3Q26-bp-Trading-Statement-Part-1-of-1.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "OPS",
+   "fy": "FY30",
+   "g": "flat",
+   "s": 1,
+   "q": "Increased performance, cost and investment discipline will support expected compound annual growth in earnings per share of greater than 10% from 2025 to 2030 at BP’s price assumptions, alongside growing cash flow, returns and distributions to shareholders.",
+   "gnote": "early signal: first step up in tone",
+   "file": "20261215_BP_BP-Strategy-and-Outlook-Update-2026.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -1,
+   "q": "Reported upstream production is expected to be 2,210–2,240mboe/d (2025: 2,312mboe/d; previous guidance: 2,210–2,250mboe/d).",
+   "file": "20261215_BP_BP-outlook-and-guidance---2026-and-2027.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-13",
-  "doc": "Q3 TU",
-  "file": "20261013_BP_3Q26-bp-Trading-Statement-Part-1-of-1.md",
-  "vs": "Q3 TS Oct-25 · H1 R Aug-26 · TS Jul-26",
+  "rns": "2026-12-15",
+  "doc": "OPS",
+  "file": "20261215_BP_BP-Strategy-and-Outlook-Update-2026.md",
+  "vs": "Strategy reset Feb-25 · Q3 R Oct-26 · FY R Feb-26",
   "lines": [
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Production re-quantified: Q3-25 “Reported upstream productionb in the third quarter is now expected to be higher compared to the prior quarter” → Q3-26 “Reported upstream production in the third quarter is expected to be 2,190 to 2,240mboe/d”",
-    "span": "Ranges given since 2Q26 TS; words only in 3Q24/3Q25 TS"
+    "sev": "red",
+    "type": "Target dropped",
+    "text": "2030 production volume: Feb-25 “growing production to 2.3-2.5mmboed in 2030” → Dec-26 only a growth rate, “growth of 2% a year, 2027–2030”, with no 2030 volume",
+    "span": "Volume given Feb-25 and Aug-25; absent from both 15 Dec RNS"
+   },
+   {
+    "sev": "red",
+    "type": "Restated",
+    "text": "ROACE redefined to include leases and goodwill: 2025 was 13.9% in the Feb-26 results → now 11%. Target: Feb-25 “above 16% in 2027” → Dec-26 “above 15% by 2030, compared with 11% in 2025”",
+    "span": "BP says the new measure is not comparable with the 2027 target; adjusted free cash flow also redefined, growth target >20% a year (2024-27) → around 10% (2025-30)"
+   },
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Net debt: Apr-26 “We reiterate our primary target of $14 to 18 billion of net debt by end 2027” → Dec-26 retired for adjusted gearing “15–25% through the cycle, compared with 50% at the end of 2025”",
+    "span": "Met early ($13.9bn at Q3-26), but no replacement net debt figure; new range expected by end-2027 at BP's price assumptions"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Net debt: Apr-26 target “We reiterate our primary target of $14 to 18 billion of net debt by end 2027” → Q3-26 “Net debt at the end of the third quarter is expected to be in the range of $13.5 to 14.5 billion”",
-    "span": "Inside the end-2027 range five quarters early"
+    "text": "Buybacks: Feb-26 “The board has decided to suspend the share buyback” → Dec-26 “restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%”",
+    "span": "First buyback figure since the Feb-26 suspension; conditional on gearing"
    }
   ]
  }

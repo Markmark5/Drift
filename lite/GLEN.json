@@ -1,42 +1,10 @@
 {
  "ticker": "GLEN",
- "v": "2026-10-29.33e1",
+ "v": "2026-12-17.1571",
  "ccy": "GBX",
  "src": "Yahoo GLEN.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   367.0
-  ],
-  [
-   "2021-10-29",
-   365.25
-  ],
-  [
-   "2021-11-05",
-   353.4
-  ],
-  [
-   "2021-11-12",
-   367.9
-  ],
-  [
-   "2021-11-19",
-   369.45
-  ],
-  [
-   "2021-11-26",
-   352.0
-  ],
-  [
-   "2021-12-03",
-   351.9
-  ],
-  [
-   "2021-12-10",
-   367.9
-  ],
   [
    "2021-12-17",
    368.35
@@ -1056,18 +1024,37 @@
   [
    "2026-10-23",
    536.5
+  ],
+  [
+   "2026-10-30",
+   533.8
+  ],
+  [
+   "2026-11-06",
+   496.9
+  ],
+  [
+   "2026-11-13",
+   515.7
+  ],
+  [
+   "2026-11-20",
+   462.9
+  ],
+  [
+   "2026-11-28",
+   465.85
+  ],
+  [
+   "2026-12-04",
+   485.4
+  ],
+  [
+   "2026-12-11",
+   478.5
   ]
  ],
  "marks": [
-  {
-   "d": "2021-10-29",
-   "doc": "OPS",
-   "fy": "FY21",
-   "g": "RAISE",
-   "s": 2,
-   "q": "Basis Marketing's continued strong performance, we now expect full year 2021 Adjusted EBIT to exceed the top end of our $2.2-3.2 billion per annum long-term guidance range.",
-   "file": "20211029_GLEN_Third-Quarter-2021-Production-Report.md"
-  },
   {
    "d": "2022-02-02",
    "doc": "OPS",
@@ -1365,32 +1352,47 @@
    "s": 0,
    "q": "As communicated in our recent (October 2nd) Marketing guidance methodology update, we expect 2026 full-year Marketing Adjusted EBIT to exceed $5bn.",
    "file": "20261029_GLEN_Third-Quarter-2026-Production-Report.md"
+  },
+  {
+   "d": "2026-12-07",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 2,
+   "q": "Marketing: 2026f Marketing Adj. EBIT further upgraded; now expected to exceed $5.5bn, an exceptionally strong year",
+   "file": "20261207_GLEN_December-2026-Investor-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-29",
-  "doc": "OPS",
-  "file": "20261029_GLEN_Third-Quarter-2026-Production-Report.md",
-  "vs": "Q3 OPS Oct-25 · back to Oct-24 · H1 OPS Jul-26, Oct-26 Marketing update",
+  "rns": "2026-12-07",
+  "doc": "YE-TU",
+  "file": "20261207_GLEN_December-2026-Investor-Update.md",
+  "vs": "Capital Markets Day Dec-25 · Q3 OPS Oct-26 · also H1 R Aug-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Copper: Jul-26 holding the 810-870kt range despite Kidd “implies a like-for-like upgrade in the guidance mid-points for these two commodities” → Oct-26 Kidd now “contributing to the expected copper outcome towards the lower end of its range”; steelmaking coal (range already cut to 30-32mt in Jul-26) also guided to the lower end",
-    "span": "Range unchanged; position within range walked down for the growth line"
+    "type": "Went quiet",
+    "text": "Copper growth rate: Dec-25 headline had “copper production itself expected to grow at 9.4% over this period” (2026 to 2029) → Dec-26 gives no copper growth rate, only “c.6% CAGR Cu eq growth to 2030” for the group and c.265ktpa of copper project additions by 2030",
+    "span": "One-off, but a headline figure at Dec-25; the c.1Mt 2028 and c.1.6Mt 2035 copper targets are kept"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Cobalt: Q3 OPS Oct-25 carried FY cobalt guidance (41-43kt, from 42-45kt) → no cobalt guide in the Oct-26 table; withdrawn in Jan-26 as “there is currently too much uncertainty to provide reliable 2026 FY cobalt production guidance”",
-    "span": "Guided at Oct-24 and Oct-25 Q3 reports → absent all 2026"
+    "type": "New caution",
+    "text": "Commodity outlook: Dec-25 “expected to underpin a favourable outlook for our commodity portfolio” → Dec-26 “expected to underpin a broadly favourable outlook for our commodity portfolio”",
+    "span": "Same CEO sentence a year apart, “broadly” added"
    },
    {
     "sev": "grey",
     "type": "Number to words",
-    "text": "Ferrochrome: Q3 OPS Oct-25 “Attributable ferrochrome production of 436,000 tonnes” (894kt at Oct-24) → Oct-26 only “attributable ferrochrome production increased 29% quarter on quarter”, no tonnage; summary table now shows chrome ore instead",
-    "span": "Ferrochrome kt in Q3 totals Oct-24, Oct-25 → replaced by chrome ore since Q1 2026"
+    "text": "2026 production: Oct-26 placed each commodity in its range, with “copper and steelmaking coal towards the lower end” → Dec-26 only “on track to deliver within initial guidance for the 3rd successive year”, no lower-end mention",
+    "span": "Previous RNS vs this one; steelmaking coal range was cut from 30-34mt to 30-32mt in Jul-26"
+   },
+   {
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Group growth guide: “Expected 4% overall annual compound growth rate” to 2029 at Dec-25 → c.6% to 2030. New in the RNS text: 2027-2030 capex of c.$6.2bn p.a. base plus c.$2.0bn p.a. major projects, and 2027f spot illustrative EBITDA of c.$18.6bn (Aug-26 gave c.$19.7bn for 2026)",
+    "span": "Coroccohuayco pulled forward from H2 2029 to 2028, Mutanda sulphides from 2031 to 2030"
    }
   ]
  }
