@@ -1,6 +1,6 @@
 {
  "ticker": "CURY",
- "v": "2026-12-03.6c78",
+ "v": "2026-12-17.b057",
  "ccy": "GBX",
  "src": "Yahoo CURY.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,14 @@
   [
    "2026-11-28",
    140.0
+  ],
+  [
+   "2026-12-04",
+   139.5
+  ],
+  [
+   "2026-12-11",
+   140.8
   ]
  ],
  "marks": [
@@ -1297,32 +1305,47 @@
    "s": 0,
    "q": "Planning confidently for the remainder of the year. All guidance for the year remains unchanged and we are comfortable with market consensus1",
    "file": "20260910_CURY_Strong-start-to-the-year-in-UK&I-and-Nordics.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Sales growth has moderated slightly since the period end, with the impact offset by good margin performance. Our full-year profit outlook remains unchanged, and we are comfortable with market consensus",
+   "file": "20261217_CURY_Higher-profits-and-stronger-cash-flow.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-10",
-  "doc": "AGM",
-  "file": "20260910_CURY_Strong-start-to-the-year-in-UK&I-and-Nordics.md",
-  "vs": "AGM TU Sep-24 (no AGM trading statement Sep-25) · FY R Jul-26",
+  "rns": "2026-12-17",
+  "doc": "H1 R",
+  "file": "20261217_CURY_Higher-profits-and-stronger-cash-flow.md",
+  "vs": "H1 R Dec-25 · back to Dec-22 · FY R Jul-26 · AGM TU Sep-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Gross margin: Jul-26 “Sales growth in both channels and gross margin expansion more than offset cost increases” → now “Gross margin stable with tight cost control” in both UK&I and Nordics, under a “Strong start to the year” headline",
-    "span": "Sep-24 AGM TU: “Gross margin improvements driven by continued positive momentum in Services”"
+    "type": "New caution",
+    "text": "Post-period trading: Dec-25 “Group trading during the six weeks since the period end has been in line with the Board's expectations” → now “Sales growth has moderated slightly since the period end”, citing console shortages and “lower laptop demand”; profit outlook held at £202m consensus",
+    "span": "In-line wording at Dec-23, Dec-24, Dec-25 interims → first gap"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "AGM TU anchor: Sep-24 “All guidance for the year remains unchanged” only → now “we are comfortable with market consensus1” with a £199m PBT consensus footnote",
-    "span": "Consensus footnote at FY R Jul-25 and Jul-26; first time in an AGM TU"
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "Exceptional cash costs: Dec-25 “to be below £10m by 2026/27” → now “Exceptional cash outflow of around £15m” this year and only “exceptional cash costs to reduce over time”",
+    "span": "Target given Dec-24, Jul-25, Dec-25; number gone since Jul-26"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Net cash: Sep-24 “Balance sheet to remain in healthy net cash position” → now “Expect year end net cash to finish well above our £100m target”",
-    "span": "Sep-24 → Sep-26"
+    "sev": "amber",
+    "type": "Restated",
+    "text": "Nordic Customer Club: last RNS figure Jul-25 “now up to 9.6m members” → now the 2025/26 year-end base is “restated from 10.6m to 4.3m”, and 6.5m at H1",
+    "span": "Explained only in the CEO review, not the highlights"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Nordic market share and market growth: Dec-25 “Our market share was 27.4%, down (60)bps compared to last year”, market about +6% → now “Overall market share (excluding Eplehuset) was stable YoY” and “The market was in growth in the period”, no figures",
+    "span": "Both figures given at every interim Dec-22 to Dec-25 → first gap"
    }
   ]
  }

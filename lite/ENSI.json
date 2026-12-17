@@ -1,6 +1,6 @@
 {
  "ticker": "ENSI",
- "v": "2026-11-23.33d5",
+ "v": "2026-12-17.f40c",
  "ccy": "GBX",
  "src": "AlphaVantage ENSI.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -952,6 +952,18 @@
   [
    "2026-11-20",
    71.0
+  ],
+  [
+   "2026-11-28",
+   79.5
+  ],
+  [
+   "2026-12-04",
+   79.5
+  ],
+  [
+   "2026-12-11",
+   92.0
   ]
  ],
  "marks": [
@@ -1278,26 +1290,47 @@
    "s": 0,
    "q": "In addition to the initial purchase order, the Contract would be expected to generate further significant NRE revenues from the second half of FY27 through FY28. FY27 revenue guidance of £32m to £34m remains unchanged.",
    "file": "20261123_ENSI_US$80-Million-Design-&-Supply-Agreement.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "anticipated revenue for FY27 already 90% covered underpinning the Board’s confidence that it can deliver in line with market expectations*;",
+   "file": "20261217_ENSI_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-23",
-  "doc": "OPS",
-  "file": "20261123_ENSI_US$80-Million-Design-&-Supply-Agreement.md",
-  "vs": "Contract RNS Nov-25 · FY R Oct-26 · contract RNS Oct-26 · Mar-26",
+  "rns": "2026-12-17",
+  "doc": "H1 TU",
+  "file": "20261217_ENSI_Trading-Statement.md",
+  "vs": "H1 TU Jan-26 · OPS Nov-26 · FY R Oct-26 · YE-TU Jun-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "FY R Oct-26: “re-confirm market guidance of £32 million to £34 million in revenues and EBITDA of £5.5 million to £6.5 million” → now “FY27 revenue guidance of £32m to £34m remains unchanged”, EBITDA guide not restated",
-    "span": "EBITDA range restated alongside revenue Jan-26, Mar-26 (contract RNS), Jun-26, Oct-26"
+    "type": "Wording vs number",
+    "text": "Lifetime supply revenues: Oct-26 $375m, described as “already secured under customer contracts” → now “a 21% increase in expected lifetime supply revenues since the year end to $455 million”, but the footnote says it “Includes $80 million based on agreed Heads of Terms”. The whole $80m rise is a contract not yet signed",
+    "span": "FY R Oct-26 → Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Cash: Jan-26 “cash balance at 30 November 2025 was £2.0 million”, Jun-26 “Cash at year end was £7.5m” → now no cash figure, only “successful equity fundraises”. The monthly cash-generation target (Jan-26 “by the end of calendar year 2026”, Jun-26 “now expected by the end of FY27”) isn’t mentioned either",
+    "span": "Cash figure given Jan-26, Feb-26, Jun-26, Oct-26 → missing Dec-26"
+   },
+   {
+    "sev": "grey",
+    "type": "Skipped update",
+    "text": "AGM trading statement: issued Nov-22, Nov-23, Nov-24 and Nov-25 → none on file for the 30 October 2026 AGM",
+    "span": "First gap in the record since listing"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Revenue cover: Oct-26 “around 80% of anticipated revenue already covered” → now “approximately 90% of anticipated FY27 revenues are covered by existing contracts, supply agreements and customer orders”",
-    "span": "Oct-26 FY R → Nov-26"
+    "text": "EBITDA guide restated: Nov-26 gave revenue only, “FY27 revenue guidance of £32m to £34m remains unchanged” → now “FY27 market guidance remains revenues of £32m to £34m and £5.5m to £6.5m EBITDA”",
+    "span": "Dropped Nov-26 → back Dec-26"
    }
   ]
  }

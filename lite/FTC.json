@@ -1,6 +1,6 @@
 {
  "ticker": "FTC",
- "v": "2026-11-10.da1a",
+ "v": "2026-12-17.cc38",
  "ccy": "GBX",
  "src": "Yahoo FTC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1064,6 +1064,26 @@
   [
    "2026-11-06",
    220.0
+  ],
+  [
+   "2026-11-13",
+   223.0
+  ],
+  [
+   "2026-11-20",
+   220.0
+  ],
+  [
+   "2026-11-28",
+   225.0
+  ],
+  [
+   "2026-12-04",
+   235.0
+  ],
+  [
+   "2026-12-11",
+   233.0
   ]
  ],
  "marks": [
@@ -1328,20 +1348,47 @@
    "s": 0,
    "q": "The contracted order book gives significant revenue cover for the current financial year, as well as increased visibility for outer years. This provides the Board with confidence in delivering in line with market expectations.",
    "file": "20261030_FTC_AGM-Trading-Update-and-GEO-constellation-contract.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "Consequently, and as previously communicated, revenue will be H2 weighted with revenue in H1 of £20.2m. Margins will also be expected to increase in H2 reflecting an element of lower margin revenue in H1 due to contract phasing.",
+   "file": "20261217_FTC_Contract-win-and-half-year-trading-update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-10",
-  "doc": "OPS",
-  "file": "20261110_FTC_$3m-follow-on-pre-production-order-with-US-Company.md",
-  "vs": "Contract award Sep-26 · back to Mar-26 · AGM TU Oct-26",
+  "rns": "2026-12-17",
+  "doc": "H1 TU",
+  "file": "20261217_FTC_Contract-win-and-half-year-trading-update.md",
+  "vs": "H1 TU Dec-25 · AGM TU Oct-26 · back to Jun-23",
   "lines": [
    {
-    "sev": "grey",
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Consensus footnote missing: Dec-25 said market expectations “are for revenue of £55.5m, within a range of £54m to £56.9m and EBITDA of £10.9m” → Dec-26 “in line with market expectations”, with no figures",
+    "span": "Given at Dec-25 and Feb-26; no FY27 consensus figures published by the company so far"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“another considerable stride forwards” sits beside “revenue in H1 of £20.2m”, about 20% below last year's H1 (£25.3m). The update does not give the comparison, and says H1 carried lower-margin revenue",
+    "span": "H1 revenue: £25.6m (FY25) → £25.3m (FY26) → £20.2m (FY27)"
+   },
+   {
+    "sev": "amber",
     "type": "Went quiet",
-    "text": "Earlier awards gave delivery and revenue timing: Sep-26 “The contract is expected to be completed in H1 FY2028, with revenue expected to be recognised across FY2027 and FY2028”, Mar-26 “The contract commences in March 2026 and is expected to complete in 2027” → this $3m order gives no completion or revenue-recognition timing",
-    "span": "Given in Mar-26 and Sep-26 awards → first award without it"
+    "text": "Cash not given: Dec-25 “£10.5 million of cash at bank” and £8.5m net cash → Dec-26 gives no cash or net cash figure, while saying investment continues ahead of demand",
+    "span": "Given in the Jun-23, Jun-24, Jun-25, Dec-25 and Jun-26 trading updates"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Order cover: Aug-26 “approximately 90% coverage of current market expectations for FY2027 revenue” → Dec-26 “substantial order book coverage level for the next two financial years”",
+    "span": "90% given at Feb-26, Jun-26 and Aug-26; words since Oct-26"
    }
   ]
  }

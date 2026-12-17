@@ -1,6 +1,6 @@
 {
  "ticker": "BNZL",
- "v": "2026-11-09.4dc7",
+ "v": "2026-12-17.084e",
  "ccy": "GBX",
  "src": "AlphaVantage BNZL.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,26 @@
   [
    "2026-11-06",
    2924.0
+  ],
+  [
+   "2026-11-13",
+   2900.0
+  ],
+  [
+   "2026-11-20",
+   2876.0
+  ],
+  [
+   "2026-11-28",
+   2958.0
+  ],
+  [
+   "2026-12-04",
+   3014.0
+  ],
+  [
+   "2026-12-11",
+   2960.0
   ]
  ],
  "marks": [
@@ -1323,31 +1343,47 @@
    "s": 0,
    "q": "Following the upgraded guidance2 provided at the half year, the Group continues to perform in line with expectations and reiterates its full year outlook.",
    "file": "20261020_BNZL_Trading-Statement.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "I am very pleased with the performance of the Group in 2026. We expect to deliver a strong financial result in-line with the upgraded expectations we set out in September.",
+   "file": "20261217_BNZL_Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-20",
-  "doc": "Q3 TU",
-  "file": "20261020_BNZL_Trading-Statement.md",
-  "vs": "Q3 TU Oct-25 · H1 R Sep-26 · back to Oct-23/Oct-24",
+  "rns": "2026-12-17",
+  "doc": "YE-TU",
+  "file": "20261217_BNZL_Trading-Statement.md",
+  "vs": "YE-TU Dec-25 · Q3 TU Oct-26 · H1 R Sep-26 · back to Dec-22",
   "lines": [
    {
     "sev": "amber",
+    "type": "Pushed out",
+    "text": "Acquisition pick-up: Dec-25 “we look forward to an improved year for acquisitions in 2026” → Dec-26 “recent levels of acquisition spend have been lower than usual” and “we expect a step up in acquisition activity in 2027”",
+    "span": "2026 pick-up repeated at Apr-26, Jun-26 and Sep-26"
+   },
+   {
+    "sev": "amber",
     "type": "Went quiet",
-    "text": "Profit-growth guide: H1 Sep-26 “expect modest adjusted operating profit growth year-on-year, at constant exchange rates” → Q3 restates only the margin line and “reiterates its full year outlook”, no adjusted operating profit line",
-    "span": "Profit line restated in Q3 at Oct-23 and Oct-24; not at Oct-25"
+    "text": "Current-year adjusted operating profit guide: Sep-26 “expect modest adjusted operating profit growth year-on-year, at constant exchange rates” → Dec-26 gives 2026 revenue and margin only, with “good underlying revenue and profit growth” in the CEO quote",
+    "span": "Current-year profit line given at YE-TU Dec-23, Dec-24, Dec-25; also missing at Q3 Oct-26"
    },
    {
     "sev": "grey",
     "type": "Went quiet",
-    "text": "Year-end leverage view: Oct-25 “The Group continues to expect leverage to be just over, and towards, 2.0 times at the end of 2025” → Oct-26 no leverage figure or year-end view (H1 Sep-26 gave 1.8 times)",
-    "span": "Leverage referenced in Q3 at Oct-24, Oct-25"
+    "text": "Leverage: Dec-25 “continue to expect leverage to be just over, and towards, 2.0 times at the end of 2025” → Dec-26 no leverage figure or target, only “appropriate balance sheet headroom”",
+    "span": "Leverage referenced at YE-TU Dec-24 and Dec-25; last figure 1.8 times at Sep-26"
    },
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Quarter margin direction: Oct-25 “the year-on-year operating margin decline over the quarter moderated compared to the first half of the year” → Oct-26 “Operating margin was in line with our expectations for the period”, no year-on-year direction"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "Next-year profit direction: Dec-25 gave 2026 margin only, “Group operating margin is expected to be slightly down year-on-year” → Dec-26 for 2027 “The Group expects adjusted operating profit to grow in line with revenue”",
+    "span": "First next-year adjusted operating profit line in a YE-TU since Dec-22"
    }
   ]
  }

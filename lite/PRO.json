@@ -1,6 +1,6 @@
 {
  "ticker": "PRO",
- "v": "2026-11-28.fbcc",
+ "v": "2026-12-17.badc",
  "ccy": "GBX",
  "src": "Yahoo PRO.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1072,6 +1072,18 @@
   [
    "2026-11-20",
    3.85
+  ],
+  [
+   "2026-11-28",
+   2.79
+  ],
+  [
+   "2026-12-04",
+   2.69
+  ],
+  [
+   "2026-12-11",
+   2.235
   ]
  ],
  "marks": [
@@ -1258,32 +1270,47 @@
    "s": -1,
    "q": "With this anticipated performance we believe it prudent to narrow our guidance range for FY27 underlying EBITDA year to between £9.0 million and £10.5 million.",
    "file": "20261126_PRO_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "We remain on track to meet market expectations for FY27, with revenue and profit weighted to the second half, and particularly the final quarter, as the Speedy Hire agreements move towards full run rate",
+   "file": "20261217_PRO_Half-year-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-26",
-  "doc": "H1 TU",
-  "file": "20261126_PRO_Trading-Update.md",
-  "vs": "FY R Sep-26 · H1 R Dec-25 (no H1 TU a year earlier) · YE-TU May-26",
+  "rns": "2026-12-17",
+  "doc": "H1 R",
+  "file": "20261217_PRO_Half-year-Report.md",
+  "vs": "H1 R Dec-25 · H1 TU Nov-26 · FY R Sep-26 · YE-TU May-26",
   "lines": [
    {
     "sev": "red",
     "type": "Anchor softened",
-    "text": "Sep-26: “the Group is performing ahead of management expectations” → Nov-26: “Trading for H1 27 was in line with management expectations”, and the £9m–£12m range narrowed to “between £9.0 million and £10.5 million”",
-    "span": "Range midpoint £10.5m → £9.75m"
+    "text": "“on track to meet market expectations” is repeated, but the consensus behind it fell: Nov-26 “revenue of £298.5m and underlying EBITDA of £9.5m” → Dec-26 “revenue of £294.1m and Underlying EBITDA of £9.0m”, the bottom of the £9.0m–£10.5m guide",
+    "span": "FY27 EBITDA consensus: £19.6m (May-26) → £9.5m (Nov-26) → £9.0m"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "First H2 weighting: Nov-26 “with the Board expecting a second half weighting to revenue and profits”, beside “While we expect current market conditions to persist”",
-    "span": "Not in Dec-25, May-26 or Sep-26"
+    "text": "Lender's minimum liquidity of £3.7m was missed at the half-year: “At 30 September 2026 liquidity was £2.3m”, and “it was agreed by Leumi that compliance would not be tested in September”. Nov-26 update did not mention it",
+    "span": "Met again at 31 October and 30 November 2026"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Consensus footnote back: Sep-26 FY R gave none → Nov-26 “current market consensus for the year ending 31 March 2027 to be revenue of £298.5m and underlying EBITDA of £9.5m”",
-    "span": "Last FY27 consensus May-26: “revenues of £375.8m and underlying EBITDA of £19.6m”"
+    "sev": "amber",
+    "type": "Restated",
+    "text": "Headline net debt redefined: Sep-26 gave £30.5m including IFRS 16, Nov-26 “Pre-IFRS 16 Net Debt3 at 31 October 2026 was £41.6 million” → Dec-26 highlights exclude the convertible loan notes: £20.2m at September and £15.4m at end October",
+    "span": "On the Sep-26 basis: £30.5m (Mar-26) → £49.4m (Sep-26), in the CFO's review, not the highlights"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "H2 weighting moved later: Nov-26 “expecting a second half weighting to revenue and profits” → Dec-26 “weighted to the second half, and particularly the final quarter”",
+    "span": "H1 underlying EBITDA £2.3m, so £6.7m–£8.2m is needed in H2"
    }
   ]
  }

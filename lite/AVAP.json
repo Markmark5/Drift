@@ -1,6 +1,6 @@
 {
  "ticker": "AVAP",
- "v": "2026-12-10.5276",
+ "v": "2026-12-17.1adf",
  "ccy": "GBX",
  "src": "Yahoo AVAP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1080,6 +1080,10 @@
   [
    "2026-12-04",
    142.0
+  ],
+  [
+   "2026-12-11",
+   144.0
   ]
  ],
  "marks": [
@@ -1308,14 +1312,48 @@
    "s": 0,
    "q": "Avation will continue to focus on placing the remaining ATR 72-600 aircraft with new and existing airline customers and identifying opportunities to grow and diversify its customer base.",
    "file": "20260930_AVAP_UNAUDITED-RESULTS-FOR-YEAR-ENDED-30-JUNE-2026.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "AGM",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The Company remains optimistic about its prospects and is committed to prudent, growth-oriented fleet management, leveraging its orderbook, purchase rights and opportunities in the secondary market to support long-term growth.",
+   "file": "20261217_AVAP_AGM-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-12",
-  "doc": "OPS",
-  "file": "20261012_AVAP_GMTN-Programme-quarterly-update.md",
-  "vs": "GMTN update Jul-26 · Apr-26 · previous RNS Agreement Oct-26",
-  "lines": []
+  "rns": "2026-12-17",
+  "doc": "AGM",
+  "file": "20261217_AVAP_AGM-Statement.md",
+  "vs": "AGM Nov-25 · back to AGM Dec-21 · previous RNS Fleet Update 16-Dec-26",
+  "lines": [
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "airBaltic (four Airbus A220s): Sep-26 “does not expect any short-term material financial impact” → now “the situation with airBaltic is uncertain”, with “revised lease terms and extensions” or moving the aircraft to other airlines under consideration",
+    "span": "14-Sep-26 comment → AGM Dec-26; no-impact assurance not repeated"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "New ATR 72-600 deliveries: Jul-26 “expects to deliver a further three ATR 72-600 aircraft to customers before the end of calendar year 2026” → AGM names one (CVsky). The day before, the second Cambodia Airways aircraft “has been deferred to a future date” and another new ATR was “currently being marketed to prospective airlines”; the AGM mentions neither",
+    "span": "Trading Statement Jul-26 → Fleet Update 16-Dec-26 and AGM"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Average fleet age, average remaining lease term and lease-expiry timing: Nov-25 “average age of the fleet is 8.9 years, and the average remaining lease term is 4.1 years” → none of the three given now",
+    "span": "Given at all five AGMs Dec-21 to Nov-25 → first gap; last term figure 3.8 years at Jun-26 (FY R)"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Aircraft values and lease rates: Nov-25 “lease rates have seen meaningful uplifts” and market values “remain stable” → now only “attractive lease terms”, no comment on market values",
+    "span": "Market values covered at AGMs Nov-23, Dec-24, Nov-25 → absent Dec-26"
+   }
+  ]
  }
 }

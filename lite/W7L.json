@@ -1,6 +1,6 @@
 {
  "ticker": "W7L",
- "v": "2026-11-12.c113",
+ "v": "2026-12-17.4a0b",
  "ccy": "GBX",
  "src": "Yahoo W7L.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,26 @@
   [
    "2026-11-06",
    183.0
+  ],
+  [
+   "2026-11-13",
+   181.0
+  ],
+  [
+   "2026-11-20",
+   172.0
+  ],
+  [
+   "2026-11-28",
+   162.0
+  ],
+  [
+   "2026-12-04",
+   167.6
+  ],
+  [
+   "2026-12-11",
+   182.5
   ]
  ],
  "marks": [
@@ -1309,37 +1329,47 @@
    "s": -1,
    "q": "The Board currently expects revenue for the year ending 31 December 2026 to be towards the lower end of the range of current market expectations** and Adjusted EBITDA to be within the current range of analyst forecasts",
    "file": "20260923_W7L_Interim-Results.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "However, the improvement was less than expected and therefore for the year ending 31 December 2026, the board now expects the Company to deliver revenue of approximately £97 million (2025: £105.1 million) and Adjusted EBITDA of approximately £18 million (2025: £21.3 million), below current market expectations*.",
+   "file": "20261217_W7L_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-23",
-  "doc": "H1 R",
-  "file": "20260923_W7L_Interim-Results.md",
-  "vs": "H1 R Sep-25 · AGM Jun-26 · FY R Apr-26 · YE-TU Feb-26 · H1 R Sep-24",
+  "rns": "2026-12-17",
+  "doc": "YE-TU",
+  "file": "20261217_W7L_Trading-Update.md",
+  "vs": "YE-TU Feb-26 · H1 R Sep-26 · back to YE-TU Jan-23",
   "lines": [
+   {
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Next-year view: Feb-26 “we expect to see a return to organic growth across the Group” → now FY27 gets only “encouragement as the Group enters 2027”, with no growth expectation",
+    "span": "Growth or strong performance expected for the next year in YE-TU Jan-23, Feb-25 and Feb-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“a significant improvement in trading during the second half” → H2 sales “approximately £56.5 million (H2 2025: £55.8 million)”, up about 1% with Barry M added. Q3 was guided at £28.5m (+5%), so Q4 works out at about £28.0m against £28.7m, down about 2%",
+    "span": "Q4 derived from H1 R Sep-26 and this update"
+   },
+   {
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "Reasons for the shortfall: Feb-26 sized each one, “closure of Bodycare (-£3 million)”, consumer and customer environment -£4m, US -£2m → now only “the improvement was less than expected”, with no cause, customer or region named",
+    "span": "Causes also named at the Sep-25 cut"
+   },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Brand Architekts EBITDA contribution: H1-25 “they contributed £0.5 million to EBITDA in H1 2025”, FY25 “positive Adjusted EBITDA* contribution of £0.8 million” → H1-26 gives Brand Architekts sales only (£4.4m), no EBITDA or margin figure",
-    "span": "Given Sep-25, Feb-26, Apr-26 → first gap"
-   },
-   {
-    "sev": "amber",
-    "type": "Restated",
-    "text": "H1 2025 profit before tax: Sep-25 “Profit before tax was £6.4 million” → Sep-26 comparative “Profit before tax was £4.9 million (H1 2025: £7.3 million)”; adjusted EBITDA £10.8m → £10.7m, adjusted EPS 8.5p → 8.3p (Brand Architekts net assets finalised)"
-   },
-   {
-    "sev": "grey",
-    "type": "Demoted",
-    "text": "UK / International revenue split: highlights at Sep-24 and Sep-25 (“UK revenue was up by 15.9% to £18.0m”) → Sep-26 highlights drop it; UK now only in the body, “sales in the UK reduced by 15.8% to £15.2 million”",
-    "span": "In highlights Sep-24, Sep-25"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Consensus footnote added: Sep-25 gave the board's own range (“revenues of between £107 million and £112 million”) → Sep-26 quotes analyst ranges, “market expectations for the year ending 31 December 2026 were revenue of between £103.3 million and £112.6 million”, revenue guided “towards the lower end”",
-    "span": "First consensus footnote in the record"
+    "text": "Cash: Feb-26 “cash balances of £18 million as at 31 January 2026”, Jun-26 £20.6m, Sep-26 “Cash increased to £20.7 million as at 30 June 2026” → now no cash figure and no debt-free statement",
+    "span": "Given in every 2026 trading print until now"
    }
   ]
  }
