@@ -1,6 +1,6 @@
 {
  "ticker": "SNX",
- "v": "2026-11-16.80ee",
+ "v": "2026-12-18.6b83",
  "ccy": "GBX",
  "src": "AlphaVantage SNX.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1088,6 +1088,22 @@
   [
    "2026-11-13",
    185.0
+  ],
+  [
+   "2026-11-20",
+   195.0
+  ],
+  [
+   "2026-11-28",
+   195.0
+  ],
+  [
+   "2026-12-04",
+   190.0
+  ],
+  [
+   "2026-12-11",
+   185.0
   ]
  ],
  "marks": [
@@ -1335,38 +1351,47 @@
    "s": 1,
    "q": "The Board is pleased to report that FY26 revenue is expected to be in line with current market expectations, with adjusted EBITDA at the top end of the previously communicated range of £3.7 million to £4.1 million.",
    "file": "20261006_SNX_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-18",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "RAISE",
+   "s": 1,
+   "q": "The Board is pleased to report a strong finish to FY26, with adjusted EBITDA expected to be approximately £4.3 million, ahead of market expectations1.",
+   "file": "20261218_SNX_Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-06",
-  "doc": "Q3 TU",
-  "file": "20261006_SNX_Trading-Update.md",
-  "vs": "Oct TU Oct-25 · H1 R Aug-26 · AGM May-26 · FY R Mar-26",
+  "rns": "2026-12-18",
+  "doc": "YE-TU",
+  "file": "20261218_SNX_Trading-Update.md",
+  "vs": "YE-TU Dec-25 · Q3 TU Oct-26 · H1 R Aug-26 · back to Dec-24",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Number to words",
-    "text": "FY27 view: Mar-26 FY R “Double-digit revenue growth is expected in FY27” → Oct-26 “It remains confident in the Group’s growth opportunity as it enters FY27.”, no growth figure",
-    "span": "Headline figure Mar-26; words only since Aug-26 (“accelerated growth from FY27”)"
+    "sev": "red",
+    "type": "Wording vs number",
+    "text": "Revenue: Oct-26 “FY26 revenue is expected to be in line with current market expectations” → now “Revenue is expected to be approximately £54 million, below market expectations” (consensus £57.0m), beside “strong finish to FY26”",
+    "span": "Revenue slipped from in line to below within 10 weeks; EBITDA beat (£4.3m vs £4.1m) carries the headline"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "Revenue: Oct-25 TU “revenues of approximately £67m” → Oct-26 “FY26 revenue is expected to be in line with current market expectations”, with no figure and no consensus footnote (May-26 gave “revenue of £62.0m and adjusted EBITDA of £4.1m”)",
-    "span": "Oct-25 → Oct-26"
+    "type": "Wording vs number",
+    "text": "Order book: Aug-26 “stable order book of £26.4 million” (Dec-25 £26.5m) → now “order book of approximately £24.0 million”, framed by “significant increase in the breadth and scale of commercial opportunities”",
+    "span": "Dec-24 £37.8m → Dec-25 £26.5m → Dec-26 £24.0m"
    },
    {
     "sev": "amber",
-    "type": "Pushed out",
-    "text": "Aug-26 H1 R flagged “uncertainty over the timing and conversion of the Energy sales pipeline” → Oct-26: “some of the Energy opportunities we had expected to contribute in FY26 are now moving into the new financial year”",
-    "span": "FY26 → FY27"
-   },
-   {
-    "sev": "grey",
     "type": "Went quiet",
-    "text": "Order book: Aug-26 H1 R “stable order book as at 31 May 2026 of £26.4 million”; Oct-25 TU “continues to build a solid order book” → Oct-26 TU makes no mention of the order book",
-    "span": "Oct-25, Aug-26 → Oct-26"
+    "text": "Profit before tax: Dec-25 YE-TU gave “adjusted* PBT of no less than £6.0 million” → now no PBT figure, adjusted EBITDA only",
+    "span": "PBT anchored the Dec-24 and Dec-25 YE-TUs; EBITDA became the guided line from Mar-26"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Inventory: new £0.8m investment to offset longer supplier lead times and “rising IT hardware costs” → first mention of hardware cost inflation",
+    "span": "Not flagged in Dec-25, Mar-26, Aug-26 or Oct-26"
    }
   ]
  }

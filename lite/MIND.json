@@ -1,6 +1,6 @@
 {
  "ticker": "MIND",
- "v": "2026-11-19.4f9d",
+ "v": "2026-12-18.7f24",
  "ccy": "GBX",
  "src": "Yahoo MIND.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1219,34 +1219,34 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-19",
-  "doc": "H1 TU",
-  "file": "20261019_MIND_Half-Year-Trading-Update.md",
-  "vs": "H1 TU Oct-25 · FY R Jun-26 · YE-TU Apr-26 · H1 TU Oct-22",
+  "rns": "2026-12-18",
+  "doc": "H1 R",
+  "file": "20261218_MIND_Half-Year-Results.md",
+  "vs": "H1 R Dec-25 · back to Dec-24 · H1 TU Oct-26 · Corporate update Dec-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Anchor softened",
-    "text": "Oct-25: “The Group continues to trade in line with the Board's expectations” and Jun-26: “Overall, in FY27 we anticipate a return to modest revenue growth alongside positive EBITDA” → Oct-26: no expectations anchor; the FY27 view is now “an underlying EBITDA loss in the range of £1.2m to £1.5m”",
-    "span": "Board's expectations given at H1 TU Oct-22, Oct-25 and H1 R Dec-25 → first H1 update without it"
-   },
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "Jun-26: “current expectations are that by 31 March 2027, the Group will be in a net cash position” → Oct-26: net debt of £1.6m (30 September 2025: £1.0m) and only “retains adequate liquidity”; the net cash target is not mentioned",
-    "span": "FY R Jun-26 → H1 TU Oct-26"
+    "type": "Next-year view dropped",
+    "text": "Last year’s interim: “laying the foundation for a resumption of sustainable growth into H2 FY26 and into FY27” → this interim gives no FY28 view, only “confident that a more focused MindGym is well placed for the future”",
+    "span": "Next-year view given at H1 R Dec-24 (FY26) and Dec-25 (FY27) → first gap"
    },
    {
     "sev": "amber",
     "type": "Went quiet",
-    "text": "Membership revenue was quantified: “Overall membership revenue is anticipated to be around £2.9m” (Apr-26) and “some £3.5m in total” (Jun-26) → Oct-26 gives no membership revenue figure; “recurring license revenue is expected to be £2.1m” is given instead",
-    "span": "YE-TU Apr-26, FY R Jun-26 → H1 TU Oct-26"
+    "text": "Pipeline: Oct-26 TU “Pipeline generation has remained resilient with £47m of additions in H1” (Dec-25 interim: pipeline generation “15% up on the prior year”) → H1 R gives no pipeline figure, only “slower pipeline conversion”",
+    "span": "H1 R Dec-25, H1 TU Oct-26 → H1 R Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“Pipeline generation has remained resilient with £47m of additions in H1 (H1 FY26: £55m)”, which is a 15% fall in pipeline additions",
-    "span": "H1 TU Oct-26"
+    "type": "Restated",
+    "text": "H1 FY26 licence revenue: Dec-25 interim “Total Licence revenue was £1.0m in the period” → now “Total licenced revenue was £2.1m in the period, a 43% improvement on the prior year (H1 FY26: £1.5m)”; membership split (£0.7m last year) no longer given",
+    "span": "H1 R Dec-25 → H1 R Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Cash collections: Oct-26 TU “Cash collections in the period were around £16m” (FY R Jun-26: client cash receipts £37.5m; Dec-25 interim: cash receipts “only declined by 22%”) → H1 R gives no cash receipts figure",
+    "span": "Dec-25, Jun-26, Oct-26 → H1 R Dec-26"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "ticker": "XPP",
- "v": "2026-11-09.d8a4",
+ "v": "2026-12-18.9f47",
  "ccy": "GBX",
  "src": "AlphaVantage XPP.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,26 @@
   [
    "2026-11-06",
    1600.0
+  ],
+  [
+   "2026-11-13",
+   1676.0
+  ],
+  [
+   "2026-11-20",
+   1630.0
+  ],
+  [
+   "2026-11-28",
+   1562.0
+  ],
+  [
+   "2026-12-04",
+   1614.0
+  ],
+  [
+   "2026-12-11",
+   1608.0
   ]
  ],
  "marks": [
@@ -1335,38 +1355,47 @@
    "s": 1,
    "q": "We expect a combination of revenue growth and associated operational leverage to deliver a FY27 performance slightly ahead of current market expectations",
    "file": "20261020_XPP_Q3-Trading-Update.md"
+  },
+  {
+   "d": "2026-12-18",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "In Q4 we are seeing strong sequential revenue progression and order intake has also remained strong. The outlook for FY27 remains positive. The Group will provide a further trading update on Tuesday 19 January 2027.",
+   "file": "20261218_XPP_Conclusion-of-litigation-and-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-20",
-  "doc": "Q3 TU",
-  "file": "20261020_XPP_Q3-Trading-Update.md",
-  "vs": "Q3 TU Oct-25 · H1 R Aug-26 · back to Q3 TU Oct-24 / Q1 TU Apr-26",
+  "rns": "2026-12-18",
+  "doc": "OPS",
+  "file": "20261218_XPP_Conclusion-of-litigation-and-Trading-Update.md",
+  "vs": "Q3 TU Oct-26 · Comet update Jul-26 · Q3 TU Oct-25 / YE-TU Jan-26",
   "lines": [
    {
-    "sev": "amber",
+    "sev": "red",
     "type": "Anchor softened",
-    "text": "FY guide: Oct-25 “Our full year outlook is in line with current market expectations.” → now “Our FY26 expectations remain unchanged”; FY26 consensus (£26.4m) is printed but the market anchor is only attached to FY27",
-    "span": "Market anchor at Oct-25 and Jan-26; 2026 prints (Apr-26, Aug-26, Oct-26) say only “unchanged”"
+    "text": "Q3 TU Oct-26: FY27 “slightly ahead of current market expectations” with a consensus footnote (FY27 adj. op. profit £35.9m) → now “The outlook for FY27 remains positive.”, no market-expectations anchor or consensus",
+    "span": "Market anchor given at Oct-25, Jan-26, Oct-26; brief update, full trading update due 19 Jan 2027"
    },
    {
-    "sev": "grey",
+    "sev": "amber",
+    "type": "Went quiet",
+    "text": "Q3 TU Oct-26: “Our FY26 expectations remain unchanged” and £135m H2 revenue guide → now no FY26 profit statement; Q4 only “strong sequential revenue progression”",
+    "span": "Oct-26 → Dec-26"
+   },
+   {
+    "sev": "amber",
     "type": "New caution",
-    "text": "Order intake (record £106.8m, book-to-bill 1.67x): Apr-26 “may not reach the highs of Q1 2026” → now “Q3 order intake benefited from customers placing orders earlier than usual in response to extending industry lead times”, underlying demand “similar to Q2”",
-    "span": "First pull-forward caveat on 2026 intake"
+    "text": "Q3 TU Oct-26: net debt £4.5m, leverage 0.1x, “The Group expects to generate net cash in Q4” → now Comet settlement of $59m (c.£45m), “Post payment leverage will be c.1x”",
+    "span": "Payment expected January 2027"
    },
    {
     "sev": "grey",
-    "type": "Wording vs number",
-    "text": "H2 revenue: Aug-26 “£135m of firm orders scheduled for H2” → now Q3 reported £63.8m “in line with our expectations”, but only “Excluding this item, Q3 revenue was £67.5m, consistent with the £135m revenue guidance for H2” after a £3.7m one-off US tariff refund",
-    "span": "H1 R Aug-26 → Q3 TU Oct-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Next-year view: Oct-25 “increasing confidence going into 2026 in what we expect to remain cautious end-markets”, no number → now “a FY27 performance slightly ahead of current market expectations” with FY27 consensus £35.9m footnoted",
-    "span": "First next-year view tied to consensus in a Q3 TU"
+    "type": "Number to words",
+    "text": "Q3 TU Oct-26: order intake £106.8m, “Book-to-bill was 1.67x.” → now “order intake has also remained strong”, no figure",
+    "span": "Quarterly order intake and book-to-bill given in every trading update since Oct-25"
    }
   ]
  }
