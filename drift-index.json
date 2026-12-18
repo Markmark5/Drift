@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "tickers": [
   {
    "ticker": "STAF",
@@ -1249,17 +1249,17 @@
    "company": "Synectics plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Guide raised to the top of the range: FY26 EBITDA £4.1m, revenue in line. First non-cut in three, but Energy slips to FY27.",
-   "trigger": "1 of 3 — Disclosure (green-shoot mirror, Aug-26: order book re-quantified). Numbers & guide amber (RAISE to top of twice-cut range, equals consensus). Language amber (one rise from −2).",
-   "alert": false,
-   "fired": 1,
+   "headline": "FY26 EBITDA beats at £4.3m on margin; revenue misses at £54m. Order book falls to £24.0m, cash to £8.9m.",
+   "trigger": "2 of 3, green-shoot mirror — Numbers & guide (G RAISE, Dec-26: £4.3m beats range top and consensus) · Disclosure (order book re-quantified Aug-26, held since). Language amber (+1 then flat; mirror needs two rises). Direction held watch against the count.",
+   "alert": true,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "aag",
-   "rns_type": "Trading Update",
-   "rns_date": "2026-10-06",
-   "build_date": "2026-10-06",
-   "spec_version": "v5.5",
-   "next_test": "Dec 2026 — FY trading update: the order book figure against £26.5m, cash against £14.1m, and whether an FY27 guide appears or is deferred again.",
+   "lights": "gag",
+   "rns_type": "Full Year Trading Update",
+   "rns_date": "2026-12-18",
+   "build_date": "2026-12-18",
+   "spec_version": "v5.8",
+   "next_test": "FY results, Mar 2027 — the first FY27 guide since the cut cycle, audited margin, and whether “significant pipeline” becomes order book.",
    "url": "SNX.html",
    "grid": {
     "labels": [
@@ -1270,7 +1270,6 @@
      "R5"
     ],
     "periods": [
-     "-",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -1278,41 +1277,43 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "-gggggrra",
-     "--rggggar",
-     "----ggggr",
-     "-rrgggggr",
-     "------rrr"
+     "gggggrrar",
+     "-rggggarr",
+     "---ggggrr",
+     "rrgggggrr",
+     "-----rrr-"
     ],
-    "note": "Five ranked metrics, oldest left, latest scored print H1 FY26 rightmost; the Oct-26 trading update adds no column."
+    "note": "Five ranked metrics, oldest left, Buy/Sell H2 FY26† (YE-TU c. figures) rightmost."
    },
    "trend": {
-    "mode": "share",
-    "cells": "rrr",
+    "mode": "growth",
+    "cells": "rr-",
     "rows": [
      {
       "m": "REV",
-      "gap": -12.1
+      "gap": -31.2
      },
      {
       "m": "EBITDA",
-      "gap": -18.9
+      "gap": -86.1
      },
      {
       "m": "PBT",
-      "gap": -46.3
+      "gap": null
      }
     ]
    },
+   "chart": "charts/SNX.json?v=2026-12-18.c0a9",
    "prev": {
-    "direction": "down",
-    "fired": 3,
-    "lights": "rrg",
-    "rns_date": "2026-08-18",
-    "rns_type": "H1 Results"
+    "direction": "watch",
+    "fired": 1,
+    "lights": "aag",
+    "rns_date": "2026-10-06",
+    "rns_type": "Trading Update"
    }
   },
   {
