@@ -1,42 +1,10 @@
 {
  "ticker": "VCP",
- "v": "2026-11-02.1bf4",
+ "v": "2026-12-18.65a8",
  "ccy": "GBX",
  "src": "Yahoo VCP.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   1065.0
-  ],
-  [
-   "2021-10-29",
-   1080.0
-  ],
-  [
-   "2021-11-05",
-   1055.0
-  ],
-  [
-   "2021-11-12",
-   1055.0
-  ],
-  [
-   "2021-11-19",
-   1060.0
-  ],
-  [
-   "2021-11-26",
-   1085.0
-  ],
-  [
-   "2021-12-03",
-   1200.0
-  ],
-  [
-   "2021-12-10",
-   1170.0
-  ],
   [
    "2021-12-17",
    1210.0
@@ -1060,18 +1028,33 @@
   [
    "2026-10-30",
    38.45
+  ],
+  [
+   "2026-11-06",
+   37.55
+  ],
+  [
+   "2026-11-13",
+   32.0
+  ],
+  [
+   "2026-11-20",
+   30.9
+  ],
+  [
+   "2026-11-28",
+   32.0
+  ],
+  [
+   "2026-12-04",
+   31.0
+  ],
+  [
+   "2026-12-11",
+   27.95
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-23",
-   "doc": "H1 R",
-   "fy": "FY22",
-   "g": "flat",
-   "s": 0,
-   "q": "Consequently, the Board expects the next 12 months to be another period of positive wealth creation for Victoria's shareholders.",
-   "file": "20211123_VCP_Interim-Results.md"
-  },
   {
    "d": "2022-04-12",
    "doc": "YE-TU",
@@ -1335,36 +1318,47 @@
    "s": -2,
    "q": "Pricing and cost saving initiatives are mitigating the impact, but the Board notes the potential negative impact of higher input prices should they persist. Further guidance will be provided at the HY results.",
    "file": "20261102_VCP_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-18",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -3,
+   "q": "FY27 Underlying EBITDA is expected to be approximately £100 million after Balta’s manufacturing transition losses, subject to movements in input costs and the selling price increases achieved.",
+   "file": "20261218_VCP_Victoria-Secures-£50-million-Incremental-Funding.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-02",
+  "rns": "2026-12-18",
   "doc": "H1 TU",
-  "file": "20261102_VCP_Trading-Update.md",
-  "vs": "H1 TU Nov-25 · back to Oct-22, Oct-24 · Q1 TU Sep-26, FY R Jul-26",
+  "file": "20261218_VCP_Victoria-Secures-£50-million-Incremental-Funding.md",
+  "vs": "H1 TU Nov-25 · back to Oct-24 · TU Nov-26, Refi Update Nov-26, FY R Jul-26",
   "lines": [
    {
     "sev": "red",
+    "type": "Target dropped",
+    "text": "FY R Jul-26: “we currently expect to deliver at least £115m EBITDA in FY2027” → now “expected to be approximately £100 million”, with no mention of the earlier £115m floor",
+    "span": "Jul-26 floor → Nov-26 deferred to the HY results → now c.13% lower and “subject to movements in input costs”"
+   },
+   {
+    "sev": "red",
     "type": "Pushed out",
-    "text": "FY R Jul-26: “we currently expect to deliver at least £115m EBITDA in FY2027” → now no FY27 number, “Further guidance will be provided at the HY results.”",
-    "span": "£115m floor not repeated at AGM Sep-26 or TU Sep-26 either; now explicitly deferred"
+    "text": "Refinancing: 2 Nov-26 “expected to close on or around 10 December 2026” → now completion “would require the agreement of an extended timetable”, and a new recapitalisation structure is due “by 22 January 2027”",
+    "span": "Sep-26 and early Nov-26: 10 Dec 2026 → deferred 18 Nov-26 → now no completion date"
    },
    {
     "sev": "amber",
-    "type": "Number to words",
-    "text": "H1 EBITDA: Nov-25 “Underlying EBITDA improved to c.£53m for the half, compared to £50m in the prior year” → now no Group figure, only “EBITDA for H1 FY27 excluding Balta is expected to be slightly ahead of H1 FY26”",
-    "span": "Group H1 EBITDA figure given in H1 TU Oct-22, Oct-24, Nov-25 → first gap"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“The Group continues to take market share” beside Balta “divisional EBITDA being £3.8m behind the prior year” and input costs “masking much of the improvement”"
+    "type": "Went quiet",
+    "text": "Liquidity: Nov-25 “Cash at the period end was £86m” → now no cash or available-liquidity figure, beside £50m of new funding at “fifteen per cent. per annum, payable in kind”",
+    "span": "Given in H1 TU Oct-24 (“more than £200 million of available liquidity”) and Nov-25 → missing now"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Organic growth quantified for the half: “approximately +5% and was approximately +7% excluding Balta” (Sep-26: c.4% YTD); new Balta figure “supported by €34 million of backorders”"
+    "text": "Group H1 EBITDA is back: 2 Nov-26 gave only “EBITDA for H1 FY27 excluding Balta” in words → now “Underlying EBITDA was £50.2m (H1 FY26: £53.5m)”, and £55.7m excluding Balta (£55.4m)",
+    "span": "Given in H1 TU Oct-24 and Nov-25, missing 2 Nov-26 → restored"
    }
   ]
  }

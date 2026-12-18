@@ -1,38 +1,10 @@
 {
  "ticker": "CODE",
- "v": "2026-11-02.4d23",
+ "v": "2026-12-18.79c5",
  "ccy": "GBX",
  "src": "Yahoo CODE.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-29",
-   211.0
-  ],
-  [
-   "2021-11-05",
-   221.0
-  ],
-  [
-   "2021-11-12",
-   224.0
-  ],
-  [
-   "2021-11-19",
-   227.0
-  ],
-  [
-   "2021-11-26",
-   227.0
-  ],
-  [
-   "2021-12-03",
-   235.0
-  ],
-  [
-   "2021-12-10",
-   235.0
-  ],
   [
    "2021-12-17",
    235.0
@@ -1052,6 +1024,30 @@
   [
    "2026-10-30",
    21.0
+  ],
+  [
+   "2026-11-06",
+   21.0
+  ],
+  [
+   "2026-11-13",
+   21.0
+  ],
+  [
+   "2026-11-20",
+   21.0
+  ],
+  [
+   "2026-11-28",
+   19.0
+  ],
+  [
+   "2026-12-04",
+   19.0
+  ],
+  [
+   "2026-12-11",
+   19.0
   ]
  ],
  "marks": [
@@ -1246,26 +1242,47 @@
    "s": -1,
    "q": "H2 revenue is expected to be materially ahead of H1 and, based on current contracted revenues and the reduced cost base, the Board expects the adjusted EBITDA loss in H2 to be materially reduced compared with H1, with the final quarter of FY26 expected to be EBITDA positive.",
    "file": "20260930_CODE_Interim-Results.md"
+  },
+  {
+   "d": "2026-12-17",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "Since publication of the Interim Results on 30 September 2026, trading has remained in line with the Board’s expectations. The Board’s outlook for the 12-month period ending 31 December 2026 remains unchanged",
+   "file": "20261217_CODE_Proposed-Acquisition,-Placing-and-Retail-Offer.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-30",
-  "doc": "H1 R",
-  "file": "20260930_CODE_Interim-Results.md",
-  "vs": "H1 R Sep-25 · FY R Apr-26 · YE-TU Jan-26",
+  "rns": "2026-12-17",
+  "doc": "OPS",
+  "file": "20261217_CODE_Proposed-Acquisition,-Placing-and-Retail-Offer.md",
+  "vs": "H1 R Sep-26 · FY R Apr-26 · YE-TU Jan-26 (no earlier acquisition RNS of this type)",
   "lines": [
    {
     "sev": "amber",
-    "type": "Pushed out",
-    "text": "Profit target: “a return to profitability in 2026” (H1 R Sep-25) → now “the Board expects the adjusted EBITDA loss in H2 to be materially reduced compared with H1, with the final quarter of FY26 expected to be EBITDA positive”",
-    "span": "FY26 now loss-making in both halves; profitability only from Q4 FY26"
+    "type": "New caution",
+    "text": "Funding: “the directors do not believe that the outcomes of such testing gives rise to a material uncertainty around going concern” (H1 R Sep-26) → now, if the deal and fundraise fail, “the Northcoders Group would face increased working capital pressures”, with about £1.2m of deal costs, a substantial part payable either way",
+    "span": "First such warning in the results and updates since 2024"
    },
    {
     "sev": "amber",
+    "type": "Pushed out",
+    "text": "Audited accounts: FY25 audited results came out on 29 Apr 2026 → now only unaudited 12-month figures “by 31 March 2027”, with audited results for the 15 months to March 2027 due “by 30 September 2027”",
+    "span": "Year-end moved from December to March; FY24 and FY25 audited results both came in April"
+   },
+   {
+    "sev": "grey",
     "type": "Went quiet",
-    "text": "Net cash: “Strong balance sheet with net cash of £0.9 million (H1 2024: £0.7 million) excluding lease liabilities” (H1 R Sep-25) → now gross cash only, “Cash of £0.6 million at 30 June 2026 (31 December 2025: £1.6 million)”, no net cash figure",
-    "span": "Net cash given at YE-TU Jan-24, Jan-25 and H1 R Sep-25 → absent since Jan-26"
+    "text": "Counter contracted revenue: “Approximately £2.4 million of Counter revenue has now either been recognised or contracted for delivery during FY26” (H1 R Sep-26) → no Northcoders contracted revenue or pipeline figure now, only “trading has remained in line with the Board’s expectations”",
+    "span": "Contracted FY26 revenue given at Jan-26, Apr-26 and Sep-26; the RNS gives these figures for Pen Test Partners only"
+   },
+   {
+    "sev": "green",
+    "type": "New",
+    "text": "Medium-term ambition: none in the Sep-26 interims → now, for the enlarged group, “revenue of approximately £45 million and an EBITDA margin of 15 per cent. or more”",
+    "span": "Depends on the acquisition; the company calls these targets, not profit forecasts"
    }
   ]
  }

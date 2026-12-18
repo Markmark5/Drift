@@ -1,42 +1,10 @@
 {
  "ticker": "GDP",
- "v": "2026-11-02.a04c",
+ "v": "2026-12-18.5491",
  "ccy": "GBX",
  "src": "Yahoo GDP.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   7.35
-  ],
-  [
-   "2021-10-29",
-   7.3
-  ],
-  [
-   "2021-11-05",
-   7.15
-  ],
-  [
-   "2021-11-12",
-   7.55
-  ],
-  [
-   "2021-11-19",
-   7.35
-  ],
-  [
-   "2021-11-26",
-   7.1
-  ],
-  [
-   "2021-12-03",
-   7.0
-  ],
-  [
-   "2021-12-10",
-   6.95
-  ],
   [
    "2021-12-17",
    7.45
@@ -1060,18 +1028,33 @@
   [
    "2026-10-30",
    23.25
+  ],
+  [
+   "2026-11-06",
+   21.25
+  ],
+  [
+   "2026-11-13",
+   17.75
+  ],
+  [
+   "2026-11-20",
+   18.5
+  ],
+  [
+   "2026-11-28",
+   16.0
+  ],
+  [
+   "2026-12-04",
+   18.5
+  ],
+  [
+   "2026-12-11",
+   19.75
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-03",
-   "doc": "OPS",
-   "fy": "FY22",
-   "g": "flat",
-   "s": 0,
-   "q": "The Ghana operations continue to perform well as a result of the steady supply of material and achieved an operating profit for Q1 of £839,000 (Q1, 30 September 2020: £280,000).",
-   "file": "20211103_GDP_Quarterly-Update-to-30-September-2021.md"
-  },
   {
    "d": "2021-12-22",
    "doc": "FY R",
@@ -1360,32 +1343,47 @@
    "s": 2,
    "q": "As a result of the continued high gold prices and strong volumes, and subject to a number of year-end adjustments, the Board expects that the Group's results for FY2026 will materially exceed prevailing market expectations.",
    "file": "20260701_GDP_Trading-Update.md"
+  },
+  {
+   "d": "2026-11-25",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "The two recovery operations achieved a strong combined operating profit for the quarter of £4,152,000 (FY Q1 2026 - £2,086,000) (excluding listing and head office costs, finance cost and foreign exchange gains/losses).",
+   "file": "20261125_GDP_Q1-Operating-Results-&-Dividend-Declaration.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-07-01",
-  "doc": "YE-TU",
-  "file": "20260701_GDP_Trading-Update.md",
-  "vs": "YE-TU Aug-25 · Dec-24 results update · Feb-26 TU · Interims Mar-26",
+  "rns": "2026-11-25",
+  "doc": "OPS",
+  "file": "20261125_GDP_Q1-Operating-Results-&-Dividend-Declaration.md",
+  "vs": "Q1 update Nov-24 · back to Nov-22 · Q4 Aug-25 · Q2 Feb-26 · TU Jul-26",
   "lines": [
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Year-end PBT figure: Aug-25 “the adjusted profit before tax to be in the region of £2,600,000” → Jul-26 “materially exceed prevailing market expectations”, no profit figure",
-    "span": "PBT number given at Dec-24 (“in the region of GBP6m”) and Aug-25 → first year-end update without one"
+    "type": "New caution",
+    "text": "Gold price: Feb-26 “supported by increased volumes and the increasing gold price” → now “a high albeit decreasing gold price”, and the Q1 contraction “had an impact on operational margins due to price exposure” (not sized)",
+    "span": "Feb-26 → Nov-26"
    },
    {
     "sev": "amber",
-    "type": "New caution",
-    "text": "Feb-26 “the Board expects that the Group's results for FY2026 will materially exceed prevailing market expectations” unqualified → Jul-26 adds “subject to a number of year-end adjustments”",
-    "span": "Feb-26 → Jul-26"
+    "type": "Target dropped",
+    "text": "Old tailings (TSF) project: Aug-25 “with the aim of getting all approvals completed by December 2025”, Feb-26 “will provide timelines by the end of March 2026” → now concept study, then “a feasibility and economic assessment will follow”, no date",
+    "span": "Approval dates given Nov-24, May-25, Aug-25 → none now"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Cash: Feb-26 “remained strong at £4,700,000” → Nov-26 “were at £1,750,000 at the end of Q1”, beside “excellent results”. Tied up in inventory and debtors; back to £3,854,000 at 23 Nov-26",
+    "span": "“remained strong” used in the Q1 updates of Nov-22, Nov-23 and Nov-24 → gone now"
    },
    {
     "sev": "grey",
-    "type": "Skipped update",
-    "text": "Q3 operating results update (quarter to 31 March) not issued: folder goes Interims 18 Mar-26 → TSF update 9 Apr-26 → this TU, no Q3 operating figures",
-    "span": "Q3 update issued May-22, May-23, May-24, May-25 → first gap in 4 years"
+    "type": "Wording vs number",
+    "text": "Ghana: “GRG had a productive quarter” but gold in locally sourced material “was lower than planned”; Q1 PBT £1,125,000 → £1,046,000 while South Africa rose £1,247,000 → £3,139,000",
+    "span": "Q1 FY26 → Q1 FY27"
    }
   ]
  }
