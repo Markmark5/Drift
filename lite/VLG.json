@@ -1,6 +1,6 @@
 {
  "ticker": "VLG",
- "v": "2026-12-03.a068",
+ "v": "2026-12-21.c07e",
  "ccy": "GBX",
  "src": "Yahoo VLG.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,18 @@
   [
    "2026-11-28",
    65.0
+  ],
+  [
+   "2026-12-04",
+   65.0
+  ],
+  [
+   "2026-12-11",
+   64.0
+  ],
+  [
+   "2026-12-18",
+   66.0
   ]
  ],
  "marks": [
@@ -1291,32 +1303,47 @@
    "q": "The Board is therefore highly confident in meeting market expectations for the year ending 31 May 2027 and beyond.",
    "file": "20260929_VLG_Final-Results-and-CEO-Succession.md",
    "gnote": "early signal: first step up in tone"
+  },
+  {
+   "d": "2026-12-21",
+   "doc": "H1 TU",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -3,
+   "q": "Taken together with impact of the ongoing FDA review on the revenues of the Herpes products, these factors mean that the Board now expects FY27 revenue and Adjusted EBITDA for FY26 to be at least £51 million and £8.0 million respectively.",
+   "file": "20261221_VLG_Trading-Update-and-Directorate-Change.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-29",
-  "doc": "FY R",
-  "file": "20260929_VLG_Final-Results-and-CEO-Succession.md",
-  "vs": "FY R Jun-25 · YE-TU Jun-26 · H1 R Mar-26",
+  "rns": "2026-12-21",
+  "doc": "H1 TU",
+  "file": "20261221_VLG_Trading-Update-and-Directorate-Change.md",
+  "vs": "H1 TU Jul-25 · back to Jan-26 TU · Jun-26 YE-TU · FY R Sep-26",
   "lines": [
    {
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Sep-26: “highly confident in meeting market expectations for the year ending 31 May 2027 and beyond” → Dec-26: “at least £51 million and £8.0 million respectively” for FY27 revenue and Adjusted EBITDA, with market expectations not mentioned, so the size of the cut is not stated",
+    "span": "Sep-26 → Dec-26, under three months"
+   },
+   {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Gross margin: Mar-26 interim “healthy gross margin improvement coming through from accretive new product launches” → Sep-26 “gross margin declined slightly to 44.6% (2024: 45.8%)”",
-    "span": "Mar-26 → Sep-26"
+    "type": "Went quiet",
+    "text": "Like-for-like (proforma) growth: Jun-26 “On a proforma2 basis, which assumes acquisitions were in place for the entirety of the prior period, revenues were up 16.0% over the Prior Period” → Dec-26 only “up 8.2%”, including £4.6m from acquired brands. Without them, revenue is down about 15% (our sum)",
+    "span": "Given at Jul-25, Sep-25, Jan-26, Mar-26, Jun-26, Sep-26 → missing Dec-26"
    },
    {
     "sev": "amber",
     "type": "New caution",
-    "text": "Gross margin mix shortfall “versus management expectations in the final months of the period” at a key UK customer, where “ordering volatility and tighter working capital control reduced volumes of some of the Group’s highest-margin products”",
-    "span": "Not flagged in Jun-26 YE-TU → first mention Sep-26"
+    "text": "US brands: Jun-26 “performing in line with expectations” → Dec-26 “In October 2026, the FDA issued a warning letter on the Herpes Symptoms relief products”, and two key US retailers “have temporarily de-listed them while the warning letter remains open”",
+    "span": "Letter dated Oct-26 → first mention Dec-26. Affected products are c.20% of the acquired portfolio"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Next-year view: Jun-25 FY R “the Board looks forward with confidence”, no anchor → Sep-26 “highly confident in meeting market expectations for the year ending 31 May 2027 and beyond”, plus a new aspiration of “annual revenue in excess of £300 million within the next five years”",
-    "span": "FY R May-22, Apr-23, Apr-24, Jun-25 carried no market-anchored next-year view"
+    "sev": "amber",
+    "type": "Split withheld",
+    "text": "Revenue by brand: Jun-26 and Sep-26 gave a £ table for every brand, with Health & Her at £2.8m for the five months (down 9.7%) → Dec-26 has no table. Health & Her is only “c.28.2% down on the Prior Period”, and Lift and Pomi-T are “positive performances” with no figures",
+    "span": "Brand revenue given at Sep-25, Jan-26, Mar-26, Jun-26, Sep-26 → missing Dec-26"
    }
   ]
  }
