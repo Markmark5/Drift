@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "tickers": [
   {
    "ticker": "STAF",
@@ -3326,18 +3326,18 @@
    "ticker": "VLG",
    "company": "Venture Life Group",
    "kind": "ticker",
-   "direction": "watch",
-   "headline": "Sales momentum real (+16% like-for-like) but profit margin has fired red and the lead brand just went negative; no guide moved.",
-   "trigger": "1 of 3 fired — Numbers & guide (Rank 1 EBITDA margin, Rank 2 marketing %); Language amber (one ⚪ print after a −1 run); Disclosure unlit",
-   "alert": false,
-   "fired": 1,
+   "direction": "down",
+   "headline": "FY27 guide cut — EBITDA floor £8.0m against £11.6m consensus; organic sales fell 15.5% and Health & Her is down 28%.",
+   "trigger": "2 of 3 fired — Numbers & guide (G-column CUT + margin compression, LEAD metrics, full weight) and Language (first −3 print); Disclosure amber (brand table dropped, habit short at TU grain)",
+   "alert": true,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "ra-",
-   "rns_type": "YE-TU (17m)",
-   "rns_date": "2026-06-30",
-   "build_date": "2026-08-19",
-   "spec_version": "5.4",
-   "next_test": "29 Sep 2026 — FY26 adj EBITDA ≥ £8.0m; whether FY27 guidance names a margin; H&H back to growth",
+   "lights": "rra",
+   "rns_type": "H1 TU",
+   "rns_date": "2026-12-21",
+   "build_date": "2026-12-21",
+   "spec_version": "5.8",
+   "next_test": "By 28 Feb 2027 — H1 FY27 interims: £1.9m EBITDA confirmed, FDA closure delivered, and the ≥£51m/£8.0m floor intact",
    "url": "VLG.html",
    "grid": {
     "labels": [
@@ -3348,7 +3348,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -3356,24 +3355,32 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "5m 26"
+     "5m 26",
+     "H1 27"
     ],
     "rows": [
-     "gragrgara",
-     "-----rrr-",
-     "----grggg",
-     "grraa-gra",
-     "--rrr-g-g"
+     "ragrgar-r",
+     "----rrrrr",
+     "---grgggr",
+     "rraa-gr-a",
+     "-rrr-g-gr"
     ],
-    "note": "R1 EBITDA margin · R2 marketing % (H1/FY) · R3 Power Brands £m lfl · R4 gross margin · R5 group revenue; H2 cells derived †"
+    "note": "R1 EBITDA margin · R2 marketing % (H1/FY) · R3 Power Brands £m lfl · R4 gross margin · R5 group revenue; H2 cells derived †; H1 27 is the new Jun–Nov half ʳ"
+   },
+   "prev": {
+    "direction": "watch",
+    "fired": 1,
+    "lights": "ra-",
+    "rns_date": "2026-06-30",
+    "rns_type": "YE-TU (17m)"
    },
    "trend": {
-    "mode": "growth",
-    "cells": "g--",
+    "mode": "share",
+    "cells": "---",
     "rows": [
      {
       "m": "REV",
-      "gap": 18.3
+      "gap": null
      },
      {
       "m": "EBITDA",
@@ -3384,7 +3391,8 @@
       "gap": null
      }
     ]
-   }
+   },
+   "chart": "charts/VLG.json?v=2026-12-21.bb2f"
   },
   {
    "ticker": "VNET",
