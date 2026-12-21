@@ -1,6 +1,6 @@
 {
  "ticker": "AEX",
- "v": "2026-11-06.b1aa",
+ "v": "2026-12-21.160c",
  "ccy": "GBX",
  "src": "Yahoo AEX.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,34 @@
   [
    "2026-10-30",
    1.9
+  ],
+  [
+   "2026-11-06",
+   2.075
+  ],
+  [
+   "2026-11-13",
+   2.1
+  ],
+  [
+   "2026-11-20",
+   1.95
+  ],
+  [
+   "2026-11-28",
+   1.9
+  ],
+  [
+   "2026-12-04",
+   1.9
+  ],
+  [
+   "2026-12-11",
+   1.95
+  ],
+  [
+   "2026-12-18",
+   1.9
   ]
  ],
  "marks": [
@@ -1136,38 +1164,56 @@
    "s": -2,
    "q": "Revised work programme anticipates first gas from Ntorya-2 and the spudding of NT-3 in December 2026.",
    "file": "20260925_AEX_2026-Half-Yearly-Financial-Report.md"
+  },
+  {
+   "d": "2026-11-09",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": -2,
+   "q": "Subject to contract finalisation and the timely mobilisation of the gas processing unit, testing of NT-2 is scheduled to commence in December 2026, followed by production into the Ntorya-Madimba pipeline in late-December 2026.",
+   "file": "20261109_AEX_Ntorya-Operations-Update.md"
+  },
+  {
+   "d": "2026-12-21",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "CUT",
+   "s": -3,
+   "q": "Following customs clearance and further mobilisation, testing of the well is now forecast for early February 2027 with first gas due at the end of February 2027.",
+   "file": "20261221_AEX_Ntorya-Operations-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-25",
-  "doc": "H1 R",
-  "file": "20260925_AEX_2026-Half-Yearly-Financial-Report.md",
-  "vs": "H1 R Sep-25 · FY R Apr-26 · placing Oct-25 · ops updates Aug/Sep-26",
+  "rns": "2026-12-21",
+  "doc": "OPS",
+  "file": "20261221_AEX_Ntorya-Operations-Update.md",
+  "vs": "OPS Dec-25 · Nov-26 · back to Feb/Sep-26",
   "lines": [
    {
     "sev": "red",
     "type": "Pushed out",
-    "text": "First gas: Sep-25 “first gas expected shortly after mid-2026” → Apr-26 pipeline “on track for September 2026” → Sep-26 “Revised work programme anticipates first gas from Ntorya-2 and the spudding of NT-3 in December 2026.”",
-    "span": "End-2024 (2022) → H2-25 (Apr-24) → mid-26 (Apr-25) → Sep-26 → Dec-26"
+    "text": "First gas: Nov-26 “production into the Ntorya-Madimba pipeline in late-December 2026” → Dec-26 “first gas due at the end of February 2027”",
+    "span": "Dec-25 “on track for first gas next year” → now 2027"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Funding claim: Apr-26 “Aminex is therefore fully funded through to anticipated revenues from first gas” → Sep-26 no such statement; going concern assumes “funding will be available to the Group through the exercise of warrants by warrant holders and the exercise of share options by participants”",
-    "span": "Fully funded stated Oct-25 and Apr-26 → absent"
+    "type": "New caution",
+    "text": "NT-2 bridge-plug: Nov-26 removal operations “now scheduled for late November 2026” → Dec-26 “have been unsuccessful. APT is currently reviewing alternative options”",
+    "span": "NT-2 is the well due to deliver first gas"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Production rate: Sep-25 initial production “to reach 60 MMcfd” from three wells “(Ntorya-2, Ntorya-1 and Chikumbi-1) once the pipeline is commissioned” → Sep-26 gives no MMcfd figure for initial or plateau production",
-    "span": "60 MMcfd initial rate given Sep-25 and Apr-26 → absent"
+    "type": "Pushed out",
+    "text": "NT-3 spud: Nov-26 “anticipated in late-December 2026” → Dec-26 “now 1 February 2027, subject to the delivery of critical equipment, materials and services”",
+    "span": "December 2026 spud given Sep-26 and Nov-26"
    },
    {
     "sev": "grey",
-    "type": "Pushed out",
-    "text": "CH-1: Apr-26 “CH-1 drilling and completion remains on schedule” → Sep-26 “CH-1 is confirmed as a commitment well to be drilled at the end of the above programme”",
-    "span": "Moved behind NT-3, NT-E and NT-W"
+    "type": "Went quiet",
+    "text": "Pipeline and NT-1: Nov-26 “the Pipeline remains on schedule for completion in December 2026” and NT-1 maintenance “expected to commence late-November 2026” → Dec-26 mentions neither",
+    "span": "Pipeline status given Dec-25, Feb-26, Sep-26 and Nov-26 → absent"
    }
   ]
  }
