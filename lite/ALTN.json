@@ -1,38 +1,10 @@
 {
  "ticker": "ALTN",
- "v": "2026-11-03.7393",
+ "v": "2026-12-21.0cbf",
  "ccy": "GBX",
  "src": "Yahoo ALTN.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-29",
-   133.5
-  ],
-  [
-   "2021-11-05",
-   120.0
-  ],
-  [
-   "2021-11-12",
-   126.25
-  ],
-  [
-   "2021-11-19",
-   134.5
-  ],
-  [
-   "2021-11-26",
-   128.0
-  ],
-  [
-   "2021-12-03",
-   123.5
-  ],
-  [
-   "2021-12-10",
-   121.0
-  ],
   [
    "2021-12-17",
    117.5
@@ -1056,6 +1028,34 @@
   [
    "2026-10-30",
    856.0
+  ],
+  [
+   "2026-11-06",
+   960.0
+  ],
+  [
+   "2026-11-13",
+   846.0
+  ],
+  [
+   "2026-11-20",
+   720.0
+  ],
+  [
+   "2026-11-28",
+   730.0
+  ],
+  [
+   "2026-12-04",
+   758.0
+  ],
+  [
+   "2026-12-11",
+   742.0
+  ],
+  [
+   "2026-12-18",
+   684.0
   ]
  ],
  "marks": [
@@ -1204,38 +1204,47 @@
    "s": 0,
    "q": "The Company remains on track to meet its full-year production guidance of 52-55Koz.",
    "file": "20260929_ALTN_Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-11-23",
+   "doc": "Q3 R",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -3,
+   "q": "Reflecting the impact of lower-than-expected grades during the year, the Company has revised its full-year 2026 gold production guidance to 50,000- 52,000oz, compared with the previously announced range of 52,000- 55,000oz.",
+   "file": "20261123_ALTN_3rd-Quarter-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-29",
-  "doc": "H1 R",
-  "file": "20260929_ALTN_Half-year-Financial-Report.md",
-  "vs": "H1 R Sep-25 · Q2 OPS Aug-26 · Q1 May-26 · Q4 OPS Jan-26 · Q3 Oct-25",
+  "rns": "2026-11-23",
+  "doc": "Q3 R",
+  "file": "20261123_ALTN_3rd-Quarter-Results.md",
+  "vs": "Q3 R Oct-25 · H1 R Sep-26 · Q2 OPS Aug-26 · Q4 OPS Jan-26",
   "lines": [
+   {
+    "sev": "red",
+    "type": "Wording vs number",
+    "text": "Headline reads “Nine-month revenue up 44%; Sekisovskoye maintains strong processing throughput”, but the guidance cut appears only in the Outlook: Sep-26 “on track to meet its full-year production guidance of 52-55Koz” → now 50,000–52,000oz. Q3 gold poured 12,740oz, down 11% YoY",
+    "span": "Guide held Aug-26 and Sep-26 → cut Nov-26; low end needs c.13,350oz in Q4"
+   },
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "2.0–2.5Mtpa expansion: “a Board decision is expected in H1 2026” (Oct-25, Jan-26) → now “no investment decision has yet been made and the Company expects to provide an update on the project by the end of 2026”",
-    "span": "Decision date given Oct-25 and Jan-26; missed and moved to year-end"
+    "text": "2.0–2.5Mtpa expansion: Board decision due H1 2026 (Oct-25, Jan-26) → Sep-26 “expects to provide an update on the project by the end of 2026” → now “subject to further technical and investment assessments”, no date; the c.200ktpa increase comes first",
+    "span": "Decision date slipped in Sep-26, now no date at all"
    },
    {
     "sev": "amber",
-    "type": "Demoted",
-    "text": "Gold production led H1-25: “gold production increasing considerably, by 44% YoY to 25,081oz” → H1-26 highlights lead with “Gold sold of 24,628oz, up 9.0%”; gold poured 23,906oz (down c.5% YoY) appears only in the table",
-    "span": "H1-25 vs H1-26"
+    "type": "Went quiet",
+    "text": "Teren-Sai: Oct-25 “confident of securing a full mining licence during 2026”; Sep-26 “expects to update shareholders on progress during Q4 2026” → not mentioned in this Q4-dated update",
+    "span": "Covered Oct-25, Jan-26 and Sep-26 → absent Nov-26"
    },
    {
     "sev": "amber",
-    "type": "Target dropped",
-    "text": "Teren-Sai mining licence: “confident of securing a full mining licence during 2026” (Oct-25), “with a view to securing approval in 2026” (Jan-26) → now the Company “will apply to move to the production stage”, update in Q4 2026, no 2026 licence target",
-    "span": "Given Oct-25, Jan-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Restated",
-    "text": "AISC redefined (silver by-product credit, exclusions): H1-25 AISC was “US$1,357oz”, now restated to US$1,299; “Comparative amounts have been restated on the new basis.” H1-26 AISC US$1,995/oz, up c.30% on FY25",
-    "span": "H1-25 as reported Sep-25 vs restated Sep-26"
+    "type": "New caution",
+    "text": "Mine access: Sep-26 said the bridging work “positions the operation well for the second half” → now “delayed access to the higher-grade south-western flank of ore body No. 11”, with a decline realigned “due to local geotechnical conditions”. Mined grade 1.88g/t in Q2 → 1.77g/t in Q3",
+    "span": "H1 R Sep-26 → Q3 Nov-26"
    }
   ]
  }
