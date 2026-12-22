@@ -1,38 +1,10 @@
 {
  "ticker": "HSX",
- "v": "2026-11-03.a066",
+ "v": "2026-12-22.0341",
  "ccy": "GBX",
- "src": "AlphaVantage HSX.LON weekly",
+ "src": "AlphaVantage HSX.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-29",
-   833.0
-  ],
-  [
-   "2021-11-05",
-   824.2
-  ],
-  [
-   "2021-11-12",
-   834.6
-  ],
-  [
-   "2021-11-19",
-   851.8
-  ],
-  [
-   "2021-11-26",
-   829.6
-  ],
-  [
-   "2021-12-03",
-   829.4
-  ],
-  [
-   "2021-12-10",
-   875.4
-  ],
   [
    "2021-12-17",
    858.4
@@ -1060,6 +1032,34 @@
   [
    "2026-11-02",
    1883.0
+  ],
+  [
+   "2026-11-06",
+   1980.0
+  ],
+  [
+   "2026-11-13",
+   1945.0
+  ],
+  [
+   "2026-11-20",
+   1932.0
+  ],
+  [
+   "2026-11-28",
+   1968.0
+  ],
+  [
+   "2026-12-04",
+   2002.0
+  ],
+  [
+   "2026-12-11",
+   2008.0
+  ],
+  [
+   "2026-12-18",
+   2036.0
   ]
  ],
  "marks": [
@@ -1266,29 +1266,10 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-03",
-  "doc": "Q3 TU",
-  "file": "20261103_HSX_Q3-2026-Trading-Statement.md",
-  "vs": "Q3 TU Nov-25 · H1 R Aug-26 · Q1 TU May-26 · FY R Feb-26",
-  "lines": [
-   {
-    "sev": "amber",
-    "type": "Target dropped",
-    "text": "2028 targets: Q3-25 “towards the target of realising a $200 million annual P&L benefit from 2028 onwards”; H1-26 “We are progressing confidently towards delivering double-digit growth in 2028” → Q3-26 only “remain on track to deliver a $75 million P&L benefit in 2026”, no 2028 target or double-digit Retail ambition",
-    "span": "$200m 2028 given at Q3-25, FY-25, Q1-26, H1-26 → first omission"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Big-ticket growth: “Our two big-ticket businesses are delivering growth while maintaining underwriting discipline in competitive market conditions” but London Market “Underlying growth excluding prior-period premium adjustments slowed to 3.9%” (headline 9.9%) and Hiscox Re “net ICWP reduced by 7.5%” (Q3-25: “grew net ICWP by 7.0%”)",
-    "span": "Q3-25 → Q3-26"
-   },
-   {
-    "sev": "grey",
-    "type": "Next-year view dropped",
-    "text": "Q3-25 new deal “will support growth in 2026”; H1-26 “expected to support continued momentum through the second half of the year and into 2027” → Q3-26 no comment on 2027 (qualitative only, never a number)",
-    "span": "Next-year remark at Q3-24, Q3-25, H1-26 → none now"
-   }
-  ]
+  "rns": "2026-11-13",
+  "doc": "OPS",
+  "file": "20261113_HSX_Syndicates-33-and-6104-–-results-and-estimates.md",
+  "vs": "Syndicate estimates Nov-25 · back to Nov-24 · Aug-26",
+  "lines": []
  }
 }
