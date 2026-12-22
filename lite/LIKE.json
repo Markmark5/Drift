@@ -1,6 +1,6 @@
 {
  "ticker": "LIKE",
- "v": "2026-12-21.8db0",
+ "v": "2026-12-22.6943",
  "ccy": "GBX",
  "src": "Yahoo LIKE.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1364,32 +1364,47 @@
    "s": 3,
    "q": "The increased sales revenue combined with operational gearing and subsequent improved profitability provides the Board with confidence that the Group will be materially ahead of current market expectations for the financial year ending 31 December 2026 (“FY26”), with Profit Before Tax expected to be a minimum of £6 million.",
    "file": "20261103_LIKE_Trading-Update.md"
+  },
+  {
+   "d": "2026-12-22",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 1,
+   "q": "As announced on 3 November 2026, the Board expects Profit Before Tax for FY26 to be not less than £6 million, reflecting the various activities outlined above.",
+   "file": "20261222_LIKE_Pre-Close-Statement-and-Trading-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-03",
+  "rns": "2026-12-22",
   "doc": "YE-TU",
-  "file": "20261103_LIKE_Trading-Update.md",
-  "vs": "YE-TU Dec-24 / Jan-26 · back to Dec-23 · H1 R Sep-26 · Oct-26",
+  "file": "20261222_LIKE_Pre-Close-Statement-and-Trading-Update.md",
+  "vs": "TU Nov-26 · YE-TU Jan-26 · back to Dec-24/Jan-25 · Jul/Aug/Sep-26",
   "lines": [
    {
+    "sev": "red",
+    "type": "Anchor softened",
+    "text": "Nov-26: “the Group will be materially ahead of current market expectations for the financial year ending 31 December 2026” → now only “the Board expects Profit Before Tax for FY26 to be not less than £6 million”, no market-expectations reference",
+    "span": "Market-expectations anchor in YE-TU Dec-24, Jan-25, Jan-26 and TU Nov-26 → first year-end update without it"
+   },
+   {
     "sev": "amber",
-    "type": "Split withheld",
-    "text": "Likewise Floors growth was quantified in each late-year update: Dec-24 “Sales revenue in Likewise Floors increased by 18.8% and year to date 15.3%.”, Jan-26 “Sales in Likewise Floors grew by 13.3%.” → now only Group growth, with growth “across all businesses”, no Likewise Floors figure",
-    "span": "Given Dec-23, Dec-24, Jan-26 → no figure in Sep-26 interim or this update"
+    "type": "Target dropped",
+    "text": "Nov-26: “progress the Group rapidly towards its next objective of £300 million sales revenue over the coming years” → not mentioned; replaced by “the Group’s ambition is to reach a 20% market share over the coming years”",
+    "span": "£300m target cited Jul-26, Aug-26, Sep-26, Nov-26 → first omission"
+   },
+   {
+    "sev": "amber",
+    "type": "Next-year view dropped",
+    "text": "Jan-26 gave the next year: “further meaningful growth in profitability anticipated in FY26”; Nov-26: “will be earnings enhancing in FY27” → now “The Board is also confident about the Group’s prospects for 2027 and beyond”, no profit direction for FY27",
+    "span": "YE-TU Jan-26 vs Dec-26"
    },
    {
     "sev": "grey",
-    "type": "Restated",
-    "text": "Profit floor basis changed: Sep-26 floor was on “underlying profit before tax for the year ending 31 December 2026” at “not less than £5.0 million” → now “Profit Before Tax expected to be a minimum of £6 million”, without the word underlying",
-    "span": "Sep-26 H1 R → Nov-26 TU"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Profit floor raised from “not less than £5.0 million” (Sep-26) → “a minimum of £6 million” (Nov-26), with October revenue up 36.7% and year to date up 22.8%",
-    "span": "Second raise in 5 weeks"
+    "type": "Went quiet",
+    "text": "Likewise Floors sales growth: Dec-24 “Sales revenue in Likewise Floors increased by 18.8% and year to date 15.3%”, Jan-26 “Sales in Likewise Floors grew by 13.3%” → now Group revenue only (c.£203m, +25.9%)",
+    "span": "Given in YE-TU Jan-24, Dec-24, Jan-25, Jan-26 → first gap"
    }
   ]
  }

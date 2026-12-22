@@ -1,6 +1,6 @@
 {
  "ticker": "RKT",
- "v": "2026-12-15.c2dc",
+ "v": "2026-12-22.2df1",
  "ccy": "GBX",
  "src": "AlphaVantage RKT.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,10 @@
   [
    "2026-12-11",
    5530.0
+  ],
+  [
+   "2026-12-18",
+   5396.0
   ]
  ],
  "marks": [
@@ -1244,38 +1248,47 @@
    "s": -2,
    "q": "We have adjusted our Core Reckitt full year like-for-like net revenue guidance to +3.5% to +4.5% growth. This reflects the Lysol disruption and category slowdown in China VMS in Q3 and positive demand for our seasonal cold & flu brands in early Q4.",
    "file": "20261027_RKT_Q3-RESULTS-2026.md"
+  },
+  {
+   "d": "2026-12-22",
+   "doc": "YE-TU",
+   "fy": "FY26",
+   "g": "CUT",
+   "s": -2,
+   "q": "Reflecting both this exclusion, and our updated expectations for China in Q4, we now expect Core Reckitt full year 2026 LFL net revenue growth to be between +3.0% and +3.5%.",
+   "file": "20261222_RKT_Pre-Close-Trading-Statement.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-27",
-  "doc": "Q3 R",
-  "file": "20261027_RKT_Q3-RESULTS-2026.md",
-  "vs": "Q3 TU Oct-25 · H1 R Jul-26 · back to Q1-26, FY-25, H1-25, Q3-24",
+  "rns": "2026-12-22",
+  "doc": "YE-TU",
+  "file": "20261222_RKT_Pre-Close-Trading-Statement.md",
+  "vs": "Q3 R Oct-26 (no pre-close a year earlier)",
   "lines": [
    {
     "sev": "red",
-    "type": "Target dropped",
-    "text": "EPS guide: Q3-25 “We expect to deliver another year of adjusted diluted EPS growth.” → Q3-26 no FY26 EPS growth guide, only an ambition “acknowledging in 2026 the headwind from the dilution resulting from the divestment of Essential Home”",
-    "span": "Given FY-24, H1-25, Q3-25 → absent since FY-25 results (Essential Home disposal)"
+    "type": "Restated",
+    "text": "Core LFL guide: Q3 “+3.5% to +4.5%” → now “between +3.0% and +3.5%”, on a new basis: “the c.70 basis point headwind in Core Reckitt from Russia Hygiene is now excluded from LFL net revenue”, so the like-for-like cut is larger than the range shows",
+    "span": "Second FY26 revenue guide cut in two months (Oct-26 → Dec-26); margin and EPS held"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Medium-term “consistently deliver +4% to +5% LFL net revenue growth” reiterated while FY26 Core guide cut from “+4% to +5%” (H1-26) to “+3.5% to +4.5%”, with YTD Core LFL at +2.9%",
-    "span": "H1 Jul-26 → Q3 Oct-26"
+    "type": "New caution",
+    "text": "China: Q3 “China delivered mid-single-digit growth” → now expected to “decline mid-teens in Q4 2026”, citing “significant incremental restrictions on published content in our fastest growing social e-commerce channels”",
+    "span": "Oct-26 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Input-cost (oil) impact: Q1-26 “c.£130 million - £150 million gross impact on our input cost base in 2026” → H1-26 “we currently expect a reduced input cost impact in 2026” → Q3-26 no estimate, only “selective pricing actions to address higher input costs arising from the war in the Middle East”",
-    "span": "Q1-26, H1-26 → Q3-26"
+    "type": "Pushed out",
+    "text": "Seasonal OTC: Q3 “we are now planning for an improved seasonal OTC performance” → now “We currently expect more of the benefit to net revenue to materialise in Q1 2027.”",
+    "span": "FY26 → Q1 2027"
    },
    {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "Market share (Top CMUs): H1-26 “45% of Core Reckitt Top CMUs are holding or gaining share” → Q3-26 “We increased the percentage of Core Reckitt Top CMU’s holding or gaining market share” with no figure",
-    "span": "51% FY-25, 45% H1-26 → no number Q3-26"
+    "sev": "green",
+    "type": "Back / new",
+    "text": "MJN: Q3 “we expect low-single-digit LFL net revenue growth in FY 2026” → now “we expect to deliver mid-single-digit LFL net revenue growth in Q4”",
+    "span": "Oct-26 → Dec-26"
    }
   ]
  }

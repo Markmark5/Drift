@@ -1,6 +1,6 @@
 {
  "ticker": "AVCT",
- "v": "2026-12-18.1cf8",
+ "v": "2026-12-22.c919",
  "ccy": "GBX",
  "src": "Yahoo AVCT.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,10 @@
   [
    "2026-12-11",
    50.2
+  ],
+  [
+   "2026-12-18",
+   51.0
   ]
  ],
  "marks": [
@@ -1289,20 +1293,46 @@
    "s": 0,
    "q": "To provide working capital to extend the Company's cash runway into Q2 2027 and to progress the pre|CISION® platform technology: to continue to develop AVA6103, to continue the ongoing trial with faridoxorubicin (AVA6000), and to progress its Next-Generation dual-payload asset (AVA6207)",
    "file": "20261005_AVCT_Proposed-Fundraise-to-raise-approximately-£12.5m.md"
+  },
+  {
+   "d": "2026-12-22",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Raised £12.5 million in a placing and subscription, extending the cash runway into Q2 2027, beyond multiple value inflection points with transformative potential.",
+   "file": "20261222_AVCT_Fourth-Quarter-2026-Business-Update.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-05",
+  "rns": "2026-12-22",
   "doc": "OPS",
-  "file": "20261005_AVCT_Proposed-Fundraise-to-raise-approximately-£12.5m.md",
-  "vs": "Fundraise Oct-25 · H1 R Sep-26 · fundraises Mar-26/Jun-26",
+  "file": "20261222_AVCT_Fourth-Quarter-2026-Business-Update.md",
+  "vs": "YE-TU Jan-26 · H1 R Sep-26 · Fundraise Oct-26 · AVA6000 data Oct-26",
   "lines": [
+   {
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "AVA6000 TNBC readout: Jan-26 outlook “with triple negative breast cancer updates expected in H1 2026”; Oct-26 “Data sets for STS and TNBC continue to mature.” → Q4-26 has no TNBC mention and no AVA6000 item in its 2027 outlook",
+    "span": "Promised Jan-26, still pending Oct-26, now not mentioned"
+   },
+   {
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "“The funding provides cash for operations through major value inflection points in 2027” beside a runway unchanged since Oct-26: “extending the cash runway into Q2 2027”, with efficacy data due H1 2027",
+    "span": "Runway Q2 2027 since Oct-26 fundraise"
+   },
+   {
+    "sev": "grey",
+    "type": "Went quiet",
+    "text": "Cash balance: Jan-26 “Unaudited cash and cash equivalents as of December 31, 2025: £16.9m”; Sep-26 “Cash and cash-equivalents were £10.59 million as of 31 August 2026.” → Q4-26 gives runway only, no cash figure",
+    "span": "Dated before year end; a January figure may follow"
+   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Runway guide re-set: “the Company currently has a cash runway into early Q1 2027” (H1 R Sep-26, Mar-26 raise) → “extend the Company's cash runway into Q2 2027”",
-    "span": "Oct-25 raise: “cash runway into H2 2026” → Mar-26: early Q1 2027 → now Q2 2027"
+    "text": "Sep-26 “First efficacy data from the FOCUS-01 trial with AVA6103 is anticipated to be presented in H1 2027” → Q4-26 adds “Avacta will now release the full safety, plasma and tumor (PK) data for completed cohorts in early January 2027, ahead of schedule.”"
    }
   ]
  }
