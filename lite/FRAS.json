@@ -1,8 +1,8 @@
 {
  "ticker": "FRAS",
- "v": "2026-12-10.107e",
+ "v": "2026-12-23.5f26",
  "ccy": "GBX",
- "src": "AlphaVantage FRAS.LON weekly",
+ "src": "AlphaVantage FRAS.LON weekly + ShareScope snapshots",
  "adj": [],
  "px": [
   [
@@ -1056,6 +1056,14 @@
   [
    "2026-12-09",
    927.0
+  ],
+  [
+   "2026-12-11",
+   975.0
+  ],
+  [
+   "2026-12-18",
+   1018.0
   ]
  ],
  "marks": [
@@ -1163,34 +1171,16 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-12-10",
-  "doc": "H1 R",
-  "file": "20261210_FRAS_Half-year-Report.md",
-  "vs": "H1 R Dec-25 · FY R Jul-26 · back to H1 R Dec-24",
+  "rns": "2026-12-23",
+  "doc": "OPS",
+  "file": "20261223_FRAS_Extension-of-Directed-Trading-Programme.md",
+  "vs": "Launch of Directed Trading Programme 5-Nov-26 · H1 R 10-Dec-26 (no same-type document a year earlier)",
   "lines": [
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“Our strong first-half performance” and APBT +30.9% to £380.7m → but that includes “a £71.4m gain from the disposal of the Group’s business in Malaysia” (last year's one-off gain: £33.8m), while “Retail profit from trading down 2.8% to £390.2m”",
-    "span": "Retail profit from trading: +12.2% at Dec-25, +22.1% at Jul-26 → -2.8% now"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Cost savings: “Delivered £20.3m of underlying net cost-savings and synergy benefits” (Jul-26) → no savings figure now, only “Increase in underlying overheads mitigated to less than £20m”",
-    "span": "£74.7m Dec-24, £127.2m Jul-25, £10.3m Dec-25, £20.3m Jul-26 → first gap in 5 results"
-   },
-   {
-    "sev": "grey",
-    "type": "Demoted",
-    "text": "UK Sports profit from trading: in the Jul-26 headlines as “UK Sports profit from trading up £83.6m (17.6%) to £559.4m” → now only in the segment review, where it “decreased by £34.4m (13.8%) to £214.1m”",
-    "span": "In the headlines at Dec-24, Jul-25 and Jul-26; not at Dec-25 or now"
-   },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "FY27 guide: “not appropriate to provide financial guidance for FY27 at this time” (Jul-26) → “reinstating FY27 APBT guidance of £600m to £650m”, excluding HUGO BOSS as a subsidiary from 23 October 2026",
-    "span": "FY26 actual APBT £538.0m"
+    "text": "Directed buyback from MASH: 5-Nov “up to a maximum aggregate purchase price of £100,000,000” → 23-Dec “by increasing the maximum aggregate purchase price to £200,000,000”; no trading or guidance content",
+    "span": "Nov-26 → Dec-26; FY27 APBT guide of £600m-£650m (H1 R, 10-Dec) not restated"
    }
   ]
  }

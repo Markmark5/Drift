@@ -1,6 +1,6 @@
 {
  "ticker": "BVC",
- "v": "2026-11-28.d5fe",
+ "v": "2026-12-23.49d0",
  "ccy": "GBX",
  "src": "Yahoo BVC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,22 @@
   [
    "2026-11-20",
    10.8
+  ],
+  [
+   "2026-11-28",
+   10.4
+  ],
+  [
+   "2026-12-04",
+   9.06
+  ],
+  [
+   "2026-12-11",
+   9.84
+  ],
+  [
+   "2026-12-18",
+   9.38
   ]
  ],
  "marks": [
@@ -1171,38 +1187,35 @@
    "s": 0,
    "q": "The Group entered the second half of the year with increasing momentum across the business and remains on track to deliver results for the full year in line with market expectations, including revenue growth for the core business of networking and cybersecurity.",
    "file": "20260824_BVC_Interim-Results.md"
+  },
+  {
+   "d": "2026-12-23",
+   "doc": "AGM",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "With a clear strategy, proven technologies and growing demand in our chosen markets, the Board looks forward with confidence to an exciting future for BATM as a focused networking and encryption business.",
+   "file": "20261223_BVC_AGM-Statement-and-Withdrawal-of-AGM-Resolution.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-08-24",
-  "doc": "H1 R",
-  "file": "20260824_BVC_Interim-Results.md",
-  "vs": "H1 R Aug-25 · FY R Mar-26 · back to H1 R Aug-24",
+  "rns": "2026-12-23",
+  "doc": "AGM",
+  "file": "20261223_BVC_AGM-Statement-and-Withdrawal-of-AGM-Resolution.md",
+  "vs": "H1 R Aug-26 · Update on Transaction Dec-26 · no earlier AGM statement on file",
   "lines": [
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“This has been a strong six-month period for BATM.” beside reported Adj. EBITDA of $1.7m (H1-25: $4.0m) and Adj. operating profit of $0.4m (H1-25: $2.0m); headline growth rests on new “Adjusted” and CER columns that strip out the 2025 disposals",
-    "span": "Aug-25 → Aug-26"
-   },
-   {
-    "sev": "amber",
-    "type": "New caution",
-    "text": "First flag of an order-timing risk in Cyber: “although the timing of certain cyber orders could be affected by the Israeli national elections expected in October”",
-    "span": "Not in Aug-25 or Mar-26 → first mention"
-   },
-   {
-    "sev": "amber",
     "type": "Went quiet",
-    "text": "Adj. profit before tax: in the summary table at H1-25 (1.6 vs 3.0) and FY-25 → missing from the H1-26 financial highlights, which stop at Adj. EBITDA",
-    "span": "Given Aug-25 and Mar-26 → first gap"
+    "text": "H1 R Aug-26: “remains on track to deliver results for the full year in line with market expectations” → AGM Dec-26 gives no FY26 guide or expectations anchor, only “our core businesses continue to build momentum”",
+    "span": "Anchor given in H1 R Aug-26; first AGM statement on file, so no same-type record"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Market anchor back: H1-25 “in line with management's expectations” → H1-26 “remains on track to deliver results for the full year in line with market expectations”",
-    "span": "Market anchor last used Aug-24 → back Aug-26"
+    "sev": "amber",
+    "type": "Target dropped",
+    "text": "H1 R Aug-26: “we expect to exit 2026 as a substantially transformed business” → AGM Dec-26 after the Purchaser rescinded the Agreements: “We remain committed to selling our non-core businesses and, we will explore any opportunities with care and discipline”, no timing",
+    "span": "Disposal rescinded 1 and 10 Dec 2026"
    }
   ]
  }
