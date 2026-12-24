@@ -1,6 +1,6 @@
 {
  "ticker": "VCP",
- "v": "2026-12-18.65a8",
+ "v": "2026-12-24.dd9d",
  "ccy": "GBX",
  "src": "Yahoo VCP.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,10 @@
   [
    "2026-12-11",
    27.95
+  ],
+  [
+   "2026-12-18",
+   33.5
   ]
  ],
  "marks": [
@@ -1327,38 +1331,47 @@
    "s": -3,
    "q": "FY27 Underlying EBITDA is expected to be approximately £100 million after Balta’s manufacturing transition losses, subject to movements in input costs and the selling price increases achieved.",
    "file": "20261218_VCP_Victoria-Secures-£50-million-Incremental-Funding.md"
+  },
+  {
+   "d": "2026-12-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Victoria PLC (LSE: VCP), the international designers, manufacturers and distributors of innovative flooring, announces its half-year report for the six months ended 30 September 2026, which is in line with the trading update of 18 December.",
+   "file": "20261224_VCP_Half-Year-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-12-18",
-  "doc": "H1 TU",
-  "file": "20261218_VCP_Victoria-Secures-£50-million-Incremental-Funding.md",
-  "vs": "H1 TU Nov-25 · back to Oct-24 · TU Nov-26, Refi Update Nov-26, FY R Jul-26",
+  "rns": "2026-12-24",
+  "doc": "H1 R",
+  "file": "20261224_VCP_Half-Year-Report.md",
+  "vs": "H1 R Dec-25 · TU 18 Dec-26 · FY R Jul-26 · back to H1 R Nov-24",
   "lines": [
    {
-    "sev": "red",
+    "sev": "amber",
     "type": "Target dropped",
-    "text": "FY R Jul-26: “we currently expect to deliver at least £115m EBITDA in FY2027” → now “expected to be approximately £100 million”, with no mention of the earlier £115m floor",
-    "span": "Jul-26 floor → Nov-26 deferred to the HY results → now c.13% lower and “subject to movements in input costs”"
-   },
-   {
-    "sev": "red",
-    "type": "Pushed out",
-    "text": "Refinancing: 2 Nov-26 “expected to close on or around 10 December 2026” → now completion “would require the agreement of an extended timetable”, and a new recapitalisation structure is due “by 22 January 2027”",
-    "span": "Sep-26 and early Nov-26: 10 Dec 2026 → deferred 18 Nov-26 → now no completion date"
+    "text": "H1 Dec-25: “£70m annual EBITDA improvements vs FY25” and “a clear path to mid-to-high teen EBITDA margins” → this H1 neither target appears; only “Management expect EBITDA improvements through FY28”, with H1 margin 9.1% (10.1%)",
+    "span": "Teen-margin path given Nov-24, Jul-25, Dec-25 → absent since Jul-26"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "Liquidity: Nov-25 “Cash at the period end was £86m” → now no cash or available-liquidity figure, beside £50m of new funding at “fifteen per cent. per annum, payable in kind”",
-    "span": "Given in H1 TU Oct-24 (“more than £200 million of available liquidity”) and Nov-25 → missing now"
+    "type": "Pushed out",
+    "text": "Rugs/Balta: H1 Dec-25 “with a return to profitability targeted for FY27”; TU 18 Dec-26 “Balta’s Turkish rugs plant is now consistently meeting target volumes” → now “Target volumes are expected to be achieved before the start of FY28 when Balta is expected to generate positive EBITDA”",
+    "span": "FY27 → FY28; walked back six days after the TU"
    },
    {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Group H1 EBITDA is back: 2 Nov-26 gave only “EBITDA for H1 FY27 excluding Balta” in words → now “Underlying EBITDA was £50.2m (H1 FY26: £53.5m)”, and £55.7m excluding Balta (£55.4m)",
-    "span": "Given in H1 TU Oct-24 and Nov-25, missing 2 Nov-26 → restored"
+    "sev": "amber",
+    "type": "New caution",
+    "text": "Going concern: H1 Dec-25 “The material uncertainty at the FY25 year end has been removed” → now “there is therefore a material uncertainty relating to events or conditions that may cast significant doubt on the Group and Parent Company’s ability to continue as a going concern”",
+    "span": "Removed Dec-25 → back at FY R Jul-26, still in place"
+   },
+   {
+    "sev": "amber",
+    "type": "Pushed out",
+    "text": "Asset sales: FY R Jul-26 “cumulative proceeds expected to be at least £70m” → now about £26m done and “we expect the process to take longer than originally expected”",
+    "span": "Jul-26 → Dec-26"
    }
   ]
  }
