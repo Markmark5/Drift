@@ -1938,19 +1938,20 @@
   },
   {
    "ticker": "PEB",
-   "company": "Pebble Beach Systems Group plc",
+   "company": "Pebble Beach Systems Group",
    "kind": "ticker",
-   "direction": "down",
-   "headline": "Orders return on a third basis showing projects down 3%; guide held, not raised, despite the beat; H2 margin warning repeated; ARR +20% argues back.",
-   "trigger": "2 of 3 - July G-column CUT unreversed; Text -1 at latest print. Drift flipped to green shoot on re-disclosure",
-   "alert": true,
+   "direction": "watch",
+   "headline": "Cash profit and net debt keep improving, but management has switched from market to its own expectations and warned second-half margins will ease.",
+   "trigger": "2 of 3 lit, opposite ways: cash profit, net debt and margin green; language red after two weaker prints. Disclosure amber, not counted. No alert",
+   "alert": false,
    "fired": 2,
    "fired_of": 3,
-   "rns_type": "H1 R",
+   "lights": "gra",
+   "rns_type": "Interim Results",
    "rns_date": "2026-09-09",
-   "build_date": "2026-09-09",
-   "spec_version": "4.7",
-   "next_test": "Jan 2027 YE-TU: FY26 guide raised or just met; ARR conversion; H2 margin near 30%.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (usual slot, date not announced): net cash at December, H2 adjusted EBITDA against £2.21m, and whether market expectations are named again.",
    "url": "PEB.html",
    "grid": {
     "labels": [
@@ -1972,14 +1973,15 @@
      "H1 26"
     ],
     "rows": [
-     "------g--",
-     "--grrrgga",
-     "--gggaraa",
+     "--garrgga",
      "--grrrggg",
+     "aaaaagagg",
+     "--ggarggr",
      "rgagarggg"
     ],
-    "note": "One row per ledger rank at half-year grain; rightmost cell is the 9 Sep 2026 interim results."
-   }
+    "note": "R1 project revenue · R2 adjusted EBITDA after development spend · R3 net debt before leases · R4 adjusted EBITDA · R5 adjusted EBITDA margin; rightmost = Buy/Sell interim results, 9 Sep 2026"
+   },
+   "chart": "charts/PEB.json?v=2026-12-24.7d74"
   },
   {
    "ticker": "SYS",
