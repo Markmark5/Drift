@@ -3718,17 +3718,17 @@
    "company": "Raspberry Pi Holdings",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Third RAISE — record H1 EBITDA $40.3m beats the floor — but the cheap-memory windfall is spent and net debt arrived in July.",
-   "trigger": "Hard/G fired green: G RAISE (Sep-26) plus second consecutive green half on EBITDA and GP/unit; Language and Disclosure not fired. Tier-1 net cash to net debt (Jul-26).",
+   "headline": "Guide raised again as first-half EBITDA doubled to $40.3m. But the cheap memory is largely used up, and net debt arrived in July.",
+   "trigger": "1 of 3 fired, green: guide raised in September 2026, with direct units, profit per board, gross profit and EBITDA all green. Language and disclosure unlit. Tier 1 flag: net debt since July 2026",
    "alert": true,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-24",
-   "build_date": "2026-09-24",
-   "spec_version": "v5.5",
-   "next_test": "FY26 YE-TU Jan 2027: FY EBITDA vs $57.9m consensus, H2 profit per board vs $10.8 June exit, year-end net debt, 2–3 months memory cover",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 year-end update (last year: 13 January): FY26 EBITDA against $57.9m, year-end net debt, and memory held against two to three months of sales. Profit per board against $10.8 follows in March.",
    "url": "RPI.html",
    "grid": {
     "labels": [
@@ -3739,8 +3739,8 @@
      "R5"
     ],
     "periods": [
-     "-",
-     "-",
+     "",
+     "",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -3750,13 +3750,13 @@
      "H1 26"
     ],
     "rows": [
-     "-----agag",
+     "---arrgga",
+     "------ggg",
      "----gragg",
-     "------rgg",
      "------rgg",
      "------rgg"
     ],
-    "note": "R1 supply-posture ladder / R2 GP per unit / R3 units / R4 revenue / R5 adj EBITDA, halves H1-23 to H1-26, right-anchored on Sep-26 H1 R"
+    "note": "R1 finished stock cover · R2 direct board units · R3 gross profit per board · R4 gross profit · R5 adjusted EBITDA; rightmost = Buy/Sell H1 results, 24 Sep 2026"
    },
    "tier1": true,
    "prev": {
@@ -3766,24 +3766,7 @@
     "rns_date": "2026-06-05",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ag-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": 26.7
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/RPI.json?v=2026-12-24.22ae"
   },
   {
    "ticker": "DGE",
