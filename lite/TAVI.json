@@ -1,6 +1,6 @@
 {
  "ticker": "TAVI",
- "v": "2026-11-11.ff9e",
+ "v": "2026-12-24.1871",
  "ccy": "GBX",
  "src": "AlphaVantage TAVI.LON weekly + ShareScope snapshots",
  "adj": [],
@@ -1060,6 +1060,30 @@
   [
    "2026-11-06",
    1.6
+  ],
+  [
+   "2026-11-13",
+   1.5
+  ],
+  [
+   "2026-11-20",
+   3.15
+  ],
+  [
+   "2026-11-28",
+   3.25
+  ],
+  [
+   "2026-12-04",
+   3.15
+  ],
+  [
+   "2026-12-11",
+   3.2
+  ],
+  [
+   "2026-12-18",
+   2.9
   ]
  ],
  "marks": [
@@ -1171,35 +1195,47 @@
    "s": 0,
    "q": "The priority for the remainder of the current financial year and in 2027 will therefore be on completing the integration of these businesses and successfully addressing our new, much larger, business opportunity.",
    "file": "20260924_TAVI_Results-for-the-year-ended-31-March-2026.md"
+  },
+  {
+   "d": "2026-12-24",
+   "doc": "H1 R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": -1,
+   "q": "TP experienced a higher than usual level of policy cancelations during the period, believed to be due to its clients’ exposure to cost-of-living pressures, and this adversely affected, that company’s contribution to the Group’s Adjusted EBITDA.",
+   "file": "20261224_TAVI_Interim-Results.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-24",
-  "doc": "FY R",
-  "file": "20260924_TAVI_Results-for-the-year-ended-31-March-2026.md",
-  "vs": "FY R Sep-25 · H1 R Dec-25 · Plus Group acquisition Jul-26",
+  "rns": "2026-12-24",
+  "doc": "H1 R",
+  "file": "20261224_TAVI_Interim-Results.md",
+  "vs": "H1 R Dec-25 · FY R Sep-26 · Disposal Dec-26",
   "lines": [
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "Payback timing: Sep-25 benefit “reflected in the results for the latter part of the year ending 31 March 2026 and beyond” → Dec-25 “fully reflected in the results for the year to 31 March 2027” → Sep-26 “the first of a two-year transition”, with the ecosystem “to be launched in 2027”",
-    "span": "Moved later at each of Sep-25, Dec-25, Sep-26"
+    "text": "FY R Sep-26: “TAVI will formally launch its AI-enabled financial ecosystem to consumers, employers and advisory firms in 2027” → H1 Dec-26: “The Company’s new services will be launched during the next financial year” (year to Mar-28); only the rebrand is now dated to Q1 2027",
+    "span": "Sep-26 → Dec-26"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "“The Board considers the Company's prospects to be excellent” (as at Sep-25) beside “adjusted EBITDA of £(2.1) million (2025: £1.8 million)” and “gross revenues of £23.2 million (2025: £32.6 million)”"
+    "type": "Target dropped",
+    "text": "H1 Dec-25 on Alpha Beta Partners: “the benefits of which will be seen in the last quarter of the current financial year and will be fully reflected in the results for the year to 31 March 2027” → H1 Dec-26: “its profitability had not yet fully recovered”, no restated recovery date",
+    "span": "Dec-25 → Dec-26"
+   },
+   {
+    "sev": "amber",
+    "type": "New caution",
+    "text": "FY R Sep-26 on Protect: “The Directors believe that the company is now well placed for strong and profitable growth.” → H1 Dec-26: “higher than usual level of policy cancelations during the period, believed to be due to its clients’ exposure to cost-of-living pressures”",
+    "span": "first mention of cancellations in the record"
    },
    {
     "sev": "grey",
     "type": "Restated",
-    "text": "Prior-year operating result: Sep-25 “Operating profit after exceptional costs of £11.07 million” → Sep-26 comparative “(31 March 2024: £9.7 million)”, with FY25 columns marked “31 March 2025 (Restated)”"
-   },
-   {
-    "sev": "grey",
-    "type": "Number to words",
-    "text": "LEBC recovery timing: Dec-25 “a further £1.75 million will be received in the next financial year and a further £3.75 million in the year after” → Sep-26 “a further £4.23 million will ultimately be received from LEBC”, no timing"
+    "text": "H1 Sep-25 comparative: reported loss from operations was £(1,066)k in the Dec-25 interims → shown as £(1,614)k in Dec-26 after subsidiary LLP members’ remuneration (£548k) was moved into operating costs; Adjusted EBITDA £(685)k unchanged",
+    "span": "same period, Dec-25 vs Dec-26"
    }
   ]
  }
