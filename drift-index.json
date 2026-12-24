@@ -4604,17 +4604,17 @@
    "company": "Eagle Eye Solutions",
    "kind": "ticker",
    "direction": "up",
-   "headline": "G RAISE on the latest RNS: January upgrade reconfirmed at H1, ARR rebuilt to £42.2m (+29% ex-NRS) while profit digests the NRS exit",
-   "trigger": "Numbers & guide green (G RAISE, ARR sequential resumed); Language green (rising three prints); Disclosure amber (July YE-TU absent, watch-flagged)",
-   "alert": true,
-   "fired": 2,
+   "headline": "FY27 guided in line with market expectations after a 40% FY26 profit beat; recurring revenue is still rising, but most growth came in H1",
+   "trigger": "Numbers & guide green (ARR up two prints, guide raised January and beaten in July); Language and Disclosure unlit",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gga",
-   "rns_type": "H1 R",
-   "rns_date": "2026-03-17",
-   "build_date": "2026-09-14",
-   "spec_version": "v5.5",
-   "next_test": "FY26 R 15 Sep 2026: FY EBITDA vs raised expectations, 20% exit run-rate, ARR >= £42.2m, and why no July TU appeared",
+   "lights": "g--",
+   "rns_type": "AGM",
+   "rns_date": "2026-11-19",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "Jan-27 — H1 FY27 trading update: ARR above £44.5m, revenue above £25.3m for double-digit growth, and EBITDA margin against last year's 18%.",
    "url": "EYE.html",
    "grid": {
     "labels": [
@@ -4625,7 +4625,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -4633,17 +4632,26 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "-ggggggrg",
-     "ggarrrrag",
-     "--rrggrrr",
-     "--arrgrrr",
-     "--rgrrrgr"
+     "ggggggrgg",
+     "garrrraga",
+     "-rrggrrrg",
+     "-arrgrrrr",
+     "-rgrrrgrr"
     ],
-    "note": "Rows = ledger ranks R1 ARR, R2 NRR, R3 PS revenue, R4 Adj EBITDA, R5 Sub&Txn revenue; rightmost = H1 FY26 R (Buy/Sell)"
-   }
+    "note": "Rows = ledger ranks R1 ARR, R2 NRR, R3 PS revenue, R4 Adj EBITDA, R5 Sub&Txn; rightmost = H2 FY26, latest figures at the Nov-26 AGM"
+   },
+   "prev": {
+    "direction": "up",
+    "fired": 2,
+    "lights": "gga",
+    "rns_date": "2026-03-17",
+    "rns_type": "H1 R"
+   },
+   "chart": "charts/EYE.json?v=2026-12-24.4be8"
   },
   {
    "ticker": "CURY",
