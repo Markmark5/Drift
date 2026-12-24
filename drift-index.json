@@ -2297,17 +2297,17 @@
    "company": "Made Tech Group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY26 audited on plan, FY27 guide held and backlog at a record £115m — but full-year bookings land £3.3m below April's own year-to-date claim.",
-   "trigger": "Numbers & guide green (audited margin +250bps, H2 exit 11.1%, guide held) and Disclosure green (both Jun-26 withholds now quantified). Language stepped down to flat, not fired.",
+   "headline": "FY27 guide held at £63m to £66m. EBITDA margin has reached 10% and the backlog is refilling, but growth slows sharply from here.",
+   "trigger": "2 of 3 fired: EBITDA margin 10.0%, up 2.5 points, after the 18 August guide raise; bookings and backlog back in print after June left them out. Language is back to 0, and bookings fell 38% in FY26",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "g-g",
-   "rns_type": "FY Final Results",
+   "rns_type": "Final Results",
    "rns_date": "2026-09-29",
-   "build_date": "2026-09-29",
-   "spec_version": "5.6",
-   "next_test": "Dec 2026 — the H1 FY27 update must quantify the strongest-ever bookings half and hold backlog near £115m through the change of government.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "First-half update for June to November 2026, expected by late February 2027. Record bookings above £42.0m, backlog against about £115m, FY27 range held, and cash after £3.0m paid for CX Feedback.",
    "url": "MTEC_drift_tracker.html",
    "grid": {
     "labels": [
@@ -2318,6 +2318,7 @@
      "R5"
     ],
     "periods": [
+     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -2325,17 +2326,16 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26",
-     "Sep 26"
+     "H2 26"
     ],
     "rows": [
-     "ggrrggr-a",
-     "ggrgggrgg",
-     "rrgaaaag-",
-     "ggrrgggg-",
-     "rrrrgggg-"
+     "grrgaaaag",
+     "graaagggg",
+     "-rrrrggrr",
+     "-rrrrggga",
+     "gggraggrg"
     ],
-    "note": "Half grain incl. derived H2; rightmost = FY R 29 Sep 26 current-trading column (backlog at 31 Jul). R1 H2 FY26 basis break, unscored."
+    "note": "R1 adjusted EBITDA margin · R2 net cash · R3 sales bookings · R4 revenue · R5 contracted backlog; rightmost = Buy/Sell full-year results, 29 Sep 2026"
    },
    "prev": {
     "direction": "up",
@@ -2344,24 +2344,7 @@
     "rns_date": "2026-08-18",
     "rns_type": "Contract Award & FY27 Guidance Upgrade"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 17.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": 96.1
-     },
-     {
-      "m": "PBT",
-      "gap": 88.7
-     }
-    ]
-   }
+   "chart": "charts/MTEC.json?v=2026-12-24.df4e"
   },
   {
    "ticker": "HVO",
