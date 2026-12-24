@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "tickers": [
   {
    "ticker": "STAF",
@@ -1937,17 +1937,17 @@
    "company": "FRP Advisory Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Q1 “continued positively” with no numbers attached; the only fresh figure is a 5% dividend rise — November’s WIP and appointment print decides it.",
-   "trigger": "Condition 1 red (two-year stacked EBITDA slowed in both FY26 halves); condition 3 green (withheld metrics re-quantified Jul-26); opposite directions, no alert",
+   "headline": "H1 EBITDA up 9% and on track, but deals were rushed through before the Budget and consensus now needs no second-half growth.",
+   "trigger": "Condition 3 red (Q3 trading update dropped Feb-26; Partners withheld Nov-26); condition 1 met on a confirming metric only, not counted; no alert",
    "alert": false,
-   "fired": 2,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "r-g",
-   "rns_type": "AGM",
-   "rns_date": "2026-09-24",
-   "build_date": "2026-09-24",
-   "spec_version": "v5.6",
-   "next_test": "H1 FY27 TU, mid-Nov 2026: WIP growth against revenue, H1 appointment count, Partners holding 104.",
+   "lights": "a-r",
+   "rns_type": "H1 TU",
+   "rns_date": "2026-11-20",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "Half-year results, 12 Jan 2027: appointments against 87, Partners against 104, unbilled work against £73.9m.",
    "url": "FRP.html",
    "grid": {
     "labels": [
@@ -1966,41 +1966,23 @@
      "H2 25",
      "H1 26",
      "H2 26",
-     "Q1 27"
+     "H1 27"
     ],
     "rows": [
-     "--g-r-g--",
+     "g-g-r-g--",
      "aaggrraa-",
-     "------rr-",
-     "--gggrrg-",
-     "arggggrg-"
+     "--gggrrrr",
+     "rrgggrrgg",
+     "arggggrax"
     ],
-    "note": "Ledger ranks 1-5 at half grain; rightmost cell is the AGM Statement (no figures)."
+    "note": "Ledger ranks 1-5 at half grain; rightmost cell is the H1 FY27 trading update."
    },
    "prev": {
     "direction": "watch",
-    "fired": 1,
-    "lights": null,
-    "rns_date": "2026-07-22",
-    "rns_type": "FY R"
-   },
-   "trend": {
-    "mode": "growth",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 16.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": 17.2
-     },
-     {
-      "m": "PBT",
-      "gap": 18.2
-     }
-    ]
+    "fired": 2,
+    "lights": "r-g",
+    "rns_date": "2026-09-24",
+    "rns_type": "AGM"
    }
   },
   {
