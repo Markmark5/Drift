@@ -2632,18 +2632,17 @@
    "company": "Michelmersh Brick Holdings PLC",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Net debt to £5m, stock to a record, and “growth” has become “within a range” whose floor is 4% up.",
-   "trigger": "3 of 3 fired — net position red three halves and stock at a record, seven consecutive negative language prints, leverage policy withheld three documents",
+   "headline": "Net debt jumped to £5.0m and first-half sales fell 9%. Margin recovered two points, but the full-year range needs a stronger second half.",
+   "trigger": "2 of 3 fired: cash conversion red two halves running with net debt worse three running; language at −1. Disclosure amber, not counted. Tier 1 flag for rising net debt",
    "alert": true,
-   "fired": 3,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "rrr",
-   "tier1": true,
+   "lights": "rra",
    "rns_type": "H1 Results",
    "rns_date": "2026-09-01",
-   "build_date": "2026-09-01",
-   "spec_version": "v5.3a",
-   "next_test": "Early Dec 2026 — whether a pre-close update comes at all, and whether it names a number inside £12.9m–£14.3m.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late March 2027 (usual results slot, date not announced), or a late trading update sooner: EBITDA against £12.9m, net debt against £5.0m, stock against £20.6m.",
    "url": "MBH.html",
    "grid": {
     "labels": [
@@ -2671,33 +2670,17 @@
      "gaaargrrr",
      "rgarrragg"
     ],
-    "note": "R1 inventories · R2 adjusted EBITDA margin · R3 cash conversion · R4 net cash/(net debt) · R5 adjusted EBITDA"
+    "note": "R1 inventories · R2 adjusted EBITDA margin · R3 cash conversion · R4 net cash/(net debt) · R5 adjusted EBITDA; rightmost = Buy/Sell H1 results, 1 Sep 2026"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "rrr",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -5.9
-     },
-     {
-      "m": "EBITDA",
-      "gap": -5.9
-     },
-     {
-      "m": "PBT",
-      "gap": -13.6
-     }
-    ]
-   },
+   "tier1": true,
    "prev": {
     "direction": "down",
     "fired": 3,
     "lights": "rrr",
     "rns_date": "2026-05-21",
     "rns_type": "AGM Statement"
-   }
+   },
+   "chart": "charts/MBH.json?v=2026-12-24.065e"
   },
   {
    "ticker": "CER",
