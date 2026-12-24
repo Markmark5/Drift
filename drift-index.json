@@ -306,17 +306,17 @@
    "company": "Elixirr International plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Revenue guide walked to \"broadly in line\" as organic stalls at 5% constant-currency (~1% reported); EBITDA holds the market anchor; net debt £56.5m.",
-   "trigger": "2-of-3 deterioration fired, undiscounted: G CUT (revenue \"broadly in line\", Sep-26) + Language (third consecutive −1, Apr-26 →). Disclosure unlit — organic re-printed (cc basis), AI sized. ⛔ Tier-1 standing: net debt £56.5m, 1.1x, acquisition-funded, covenants clean.",
+   "headline": "Growth without acquisitions fell to 5% and the revenue guide slipped to “broadly in line”. A possible ICG offer now decides what comes next.",
+   "trigger": "2 of 3 fired: revenue guide cut to “broadly in line” with sales growth and cash conversion both red; language at −1 for three updates running. Disclosure not fired",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-21",
-   "build_date": "2026-09-21",
-   "spec_version": "5.5",
-   "next_test": "YE-TU/FY R (Feb–Apr 27): FY26 revenue vs market's £185.5m; any H2 organic print; net debt vs £39.2m fc year-end (£17m H2 deleveraging implied); a numeric FY27 guide would be the green shoot.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "By 8 January 2027: ICG makes a firm offer or walks away. Then the January trading update, date not announced: 2026 revenue, organic growth, and net debt against £56.5m.",
    "url": "ELIX.html",
    "grid": {
     "labels": [
@@ -338,15 +338,14 @@
      "H1 26"
     ],
     "rows": [
-     "--grarggr",
      "--r-ggggr",
-     "--agaaaaa",
-     "----grggr",
-     "-gaagrrrr"
+     "ragrggarr",
+     "-rgraaggr",
+     "--ragrggr",
+     "rgaaarrrr"
     ],
-    "note": "Five ledger ranks in rank order, right-anchored on the ⭐ H1 26 R Buy/Sell column; R1 renders H1/FY under B.2a."
+    "note": "R1 revenue growth · R2 cash conversion · R3 organic growth (H2 slots hold the full year) · R4 adjusted profit before tax · R5 net cash or debt; rightmost = Buy/Sell half-year results, 21 Sep 2026"
    },
-   "tier1": true,
    "prev": {
     "direction": "up",
     "fired": 1,
@@ -354,24 +353,7 @@
     "rns_date": "2026-08-03",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "aaa",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": 1
-     },
-     {
-      "m": "PBT",
-      "gap": 0.7
-     }
-    ]
-   }
+   "chart": "charts/ELIX.json?v=2026-12-24.3355"
   },
   {
    "ticker": "MIDW",
