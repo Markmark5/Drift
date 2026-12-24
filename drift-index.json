@@ -252,17 +252,18 @@
    "company": "Anpario plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Growth halved and the margin turned, while volumes and prices stayed dark for a third print — and the company says the second half has softened.",
-   "trigger": "Numbers + Text + Drift (3 of 3); context discount exhausted",
+   "headline": "Sales growth slowed again to 7% and the second half has started softer. Volumes and prices are still missing, though adjusted profit rose 22%.",
+   "trigger": "3 of 3 fired: revenue and EBITDA growth slowing two halves running with cash conversion red; language −1 then −2; group volumes withheld three reports running",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "Interim Results",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-09",
-   "build_date": "2026-09-09",
-   "spec_version": "5.5",
-   "next_test": "Jan 2027 year-end trading update — whether full-year adjusted EBITDA still clears the £10.3m consensus.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 year-end trading update: adjusted EBITDA against £10.3m, revenue against £50.3m.",
+   "url": "ANP.html",
    "grid": {
     "labels": [
      "R1",
@@ -283,32 +284,13 @@
      "H1 26"
     ],
     "rows": [
-     "rraggagga",
+     "rrgggagga",
      "--rrggxxx",
-     "--ggrrgxx",
-     "--ragggrr",
-     "--rggggrr"
+     "rgggrrrar",
+     "grragggrr",
+     "rrrggggrr"
     ],
-    "note": "One row per ledger rank; R1/R4/R5 at H1/H2 grain, R2/R3 at B.2a reduced H1/FY grain. Rightmost cell = Buy/Sell (H1 FY26 interims)."
-   },
-   "url": "ANP.html",
-   "trend": {
-    "mode": "share",
-    "cells": "agr",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 1
-     },
-     {
-      "m": "EBITDA",
-      "gap": 7.2
-     },
-     {
-      "m": "PBT",
-      "gap": -2.8
-     }
-    ]
+    "note": "R1 gross margin · R2 group volumes (half and full year) · R3 cash conversion · R4 revenue · R5 adjusted EBITDA; rightmost = Buy/Sell H1 results, 9 Sep 2026"
    },
    "prev": {
     "direction": "watch",
@@ -316,7 +298,8 @@
     "lights": "arr",
     "rns_date": "2026-06-18",
     "rns_type": "AGM Statement"
-   }
+   },
+   "chart": "charts/ANP.json?v=2026-12-24.c980"
   },
   {
    "ticker": "ELIX",
