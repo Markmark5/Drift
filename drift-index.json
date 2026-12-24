@@ -4158,17 +4158,17 @@
    "company": "Fevertree Drinks plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "First green half: brand revenue +8%, EBITDA +9% with the US marketing surge absorbed — guide held “in line”; one more half confirms the turn.",
-   "trigger": "No condition counted: condition 1 amber (Mar-26 fire superseded by the H1 print), condition 3 amber (explained/unranked absences).",
+   "headline": "Sales, profit and cash conversion all improved in the first half, but against a weak 2025 and with the full-year guide unchanged.",
+   "trigger": "0 of 3 fired. Numbers amber: four ranks green, but only one half, against the US handover. Disclosure amber: cash conversion figure not printed, though its inputs are. Language unlit",
    "alert": false,
    "fired": 0,
    "fired_of": 3,
    "lights": "a-a",
    "rns_type": "H1 Interim Results",
    "rns_date": "2026-09-10",
-   "build_date": "2026-09-13",
-   "spec_version": "v5.5",
-   "next_test": "Jan 2027 pre-close — H2 must deliver c.£30m EBITDA (vs £24.0m) for consensus; tariff refunds and no further EPR top-up are the swing factors.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (usual slot 25–30 January, date not announced): EBITDA against £49.9m, January 2026's printed consensus, and whether the guide says ‘ahead’ or still ‘in line’.",
    "url": "FEVR.html",
    "grid": {
     "labels": [
@@ -4191,12 +4191,12 @@
     ],
     "rows": [
      "rrraggara",
-     "rrraggxxx",
+     "rrrrraaag",
      "rrrrggrrg",
-     "--rgggrrg",
-     "--rrraaag"
+     "rrrgggrrg",
+     "ragrrarrg"
     ],
-    "note": "Ledger ranks 1-5 at half grain, right-anchored on H1 FY26 (⭐ H1 R Sep-26)"
+    "note": "R1 adjusted EBITDA margin · R2 brand revenue growth · R3 cash conversion · R4 adjusted EBITDA · R5 US revenue; rightmost = Buy/Sell H1 results, 10 Sep 2026"
    },
    "prev": {
     "direction": "watch",
@@ -4205,24 +4205,7 @@
     "rns_date": "2026-06-09",
     "rns_type": "AGM Statement"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "-g-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": null
-     },
-     {
-      "m": "EBITDA",
-      "gap": 2.5
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/FEVR.json?v=2026-12-24.e079"
   },
   {
    "ticker": "MOTR",
