@@ -4977,18 +4977,18 @@
    "ticker": "NFG",
    "company": "Next 15 Group plc",
    "kind": "ticker",
-   "direction": "down",
-   "headline": "Profit-growth guide quietly withdrawn and Track 1 growth halved; headline LFL improving only because one government consultancy is carrying it.",
-   "trigger": "3 of 3 - Numbers & guide (Track 1 4.2 to 1.8; profit-growth guide cut Oct-26), Language (Oct-26 -1), Disclosure (organic withheld at Jan-25 and Jan-26 YE-TUs)",
+   "direction": "watch",
+   "headline": "October dropped the promise of profit growth. Sales are shrinking far more slowly, but one government IT firm does the lifting and a ruling looms.",
+   "trigger": "3 of 3 fired: profit-growth promise dropped and Track 1 growth down to 1.8%; language -1 in October; like-for-like sales missing from three January updates. Held at Stable, watch by judgement: like-for-like sales -1.3% from -5.3%, margin up, debt cleared by the Marker sale",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-10-08",
-   "build_date": "2026-10-16",
-   "spec_version": "5.7",
-   "next_test": "Late Jan 2027 YE-TU: group organic growth re-quantified, and FY27 AOP against FY26's £67.6m",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 year-end update, date not announced: like-for-like sales printed again, profit against £67.6m or about £57.8m without Marker, and the Mach49 ruling.",
    "url": "NFG.html",
    "grid": {
     "labels": [
@@ -5010,33 +5010,16 @@
      "H1 27"
     ],
     "rows": [
-     "rr-r-rgga",
-     "rr-r-arrg",
+     "rrrrrrgga",
+     "rrrrgarrg",
      "-------ar",
-     "gr-r-raag",
-     "--------a"
+     "grrraraag",
+     "--rarr--a"
     ],
-    "note": "R1-R4 reduced grain: H2 slot carries the FY score; R5 AOP H1/H2. Rightmost = H1 FY27 (Buy/Sell)."
+    "note": "R1 UK like-for-like · R2 core like-for-like · R3 Track 1 like-for-like · R4 group like-for-like (H2 cells = full year) · R5 adjusted operating profit; rightmost = Buy/Sell half-year results, 8 Oct 2026"
    },
    "tier1": true,
-   "trend": {
-    "mode": "share",
-    "cells": "a-a",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -0.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 0.1
-     }
-    ]
-   }
+   "chart": "charts/NFG.json?v=2026-12-24.9b6c"
   },
   {
    "ticker": "BKS",
