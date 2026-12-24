@@ -25,7 +25,7 @@ section{margin-bottom:30px}
 /* Direction sets --dir once on the card class; border, rail, badge and box
 top-rule all read it. No build writes a direction hex anywhere. */
 .card{display:flex;border:6px solid var(--dir);border-radius:12px;overflow:hidden;
-max-width:1180px;margin:0 0 30px;background:#fff}
+max-width:1236px;margin:0 0 30px;background:#fff}
 .card.up{--dir:#2f9e5c}
 .card.watch{--dir:#c98f16}
 .card.down{--dir:#d94436}
@@ -309,6 +309,23 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .railco{white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
 }
 /* ==== END PHONE FIT ==== */
+
+/* ==== MATCHED BOXES — bridge and current state: equal width and height, same centre line as the four boxes ==== */
+.cbody .row20{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:12px;row-gap:0;align-items:stretch}
+.cbody .bridge,.cbody .bar{min-width:0;max-width:none;box-sizing:border-box;border-width:2px;display:grid;grid-row:span 2;grid-template-rows:subgrid}
+.cbody .row20 .dbar .ttl{line-height:1.2}
+.cbody .bbody{display:flex;flex-direction:column}
+.cbody .bbody .brow{flex:1 0 auto}
+.cbody .bbody .brow:first-child{border-top:0}
+@media (min-width:761px) and (max-width:1080px){
+ .cbody .brow{grid-template-columns:1fr auto}
+ .cbody .brow .cl{grid-column:1/-1;padding-top:0}
+}
+@media (max-width:760px){
+ .cbody .row20{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:14px}
+ .cbody .bridge,.cbody .bar{display:block;grid-row:auto}
+}
+/* ==== END MATCHED BOXES ==== */
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -380,7 +397,7 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 </div>
 </details>
 <div class="row20">
-<div class="bridge"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🍺</span>IDIOT'S GUIDE TO THE ADJUSTED EBITDA BRIDGE — why profit went down (£61.6m → c.£50m)</span><span class="stamp">⭐ Nov TU · 11 Nov 2026</span></div><div class="brow t-r"><div class="dr">🚚 Lorries leaving half asleep</div><div class="cn">n/q</div><div class="cl">Ten-month sales fell 11.9% once shut businesses are stripped out. New homes and home extensions are both slow.</div></div><div class="brow t-r"><div class="dr">🔥 Kilns on a crash diet</div><div class="cn">n/q</div><div class="cl">Fewer bricks get fired, but the kiln, the quarry and the wages cost much the same, so each brick carries a fatter bill.</div></div><div class="brow t-a"><div class="dr">🏷️ Price tags holding their nerve</div><div class="cn">n/q</div><div class="cl">Prices landed roughly where managers planned. Nice, but you can’t bank a price on a brick nobody ordered.</div></div><div class="brow t-g"><div class="dr">✂️ Fewer biscuits at head office</div><div class="cn">+c.£1m</div><div class="cl">Job cuts announced earlier this year start to pay in the second half, at about £2m a year.</div></div><div class="bcap"><b>So in one sentence:</b> too few bricks are sharing the cost of very large ovens, and a £1m saving doesn’t cover it.<br><b>Profit goes back up when:</b> builders order enough to refill the kilns, and January’s price rises stick.</div></div>
+<div class="bridge"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🍺</span>IDIOT'S GUIDE TO THE ADJUSTED EBITDA BRIDGE — why profit went down (£61.6m → c.£50m)</span><span class="stamp">⭐ Nov TU · 11 Nov 2026</span></div><div class="bbody"><div class="brow t-r"><div class="dr">🚚 Lorries leaving half asleep</div><div class="cn">n/q</div><div class="cl">Ten-month sales fell 11.9% once shut businesses are stripped out. New homes and home extensions are both slow.</div></div><div class="brow t-r"><div class="dr">🔥 Kilns on a crash diet</div><div class="cn">n/q</div><div class="cl">Fewer bricks get fired, but the kiln, the quarry and the wages cost much the same, so each brick carries a fatter bill.</div></div><div class="brow t-a"><div class="dr">🏷️ Price tags holding their nerve</div><div class="cn">n/q</div><div class="cl">Prices landed roughly where managers planned. Nice, but you can’t bank a price on a brick nobody ordered.</div></div><div class="brow t-g"><div class="dr">✂️ Fewer biscuits at head office</div><div class="cn">+c.£1m</div><div class="cl">Job cuts announced earlier this year start to pay in the second half, at about £2m a year.</div></div><div class="bcap"><b>So in one sentence:</b> too few bricks are sharing the cost of very large ovens, and a £1m saving doesn’t cover it.<br><b>Profit goes back up when:</b> builders order enough to refill the kilns, and January’s price rises stick.</div></div></div>
 <div class="bar" style="background:#fdecea;border-color:var(--red2)"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🌡️</span>CURRENT STATE — the read right now</span><span class="stamp">⭐ Nov TU · 11 Nov 2026</span></div><div class="inner"><p class="lead">🔴 TURNING DOWN</p><ul><li>Full-year adjusted EBITDA guide cut to c.£50m; consensus was £54.8m.</li><li>Year-end leverage guide moved to c.1.9x; in July it was to stay near 1.47x. No net debt figure given.</li><li>July to October like-for-like sales fell about 15.5%, after a 9.3% fall in H1.</li><li>Stock rose in both of the last two balance sheets, and cash conversion fell in both halves.</li><li>Industry brick despatches were down 11% over nine months, from 8% at the half year.</li><li>⚠️ The company says profit stays constrained by fixed costs unless volumes improve.</li><li>⚠️ £12m of land proceeds is still subject to completion by year end.</li><li>⚠️ New CFO took over in October, just before this cut.</li></ul></div></div>
 </div>
 <div class="boxes">
