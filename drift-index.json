@@ -2735,18 +2735,18 @@
    "ticker": "CER",
    "company": "Cerillion plc",
    "kind": "ticker",
-   "direction": "down",
-   "headline": "First guidance cut in the listed record: revenue guided £46-48m against £52.8m consensus, and profit falls for the first time.",
-   "trigger": "A G-column CUT on the newest announcement, alongside language falling a third consecutive print to an explicit, unflagged guidance cut. Disclosure technically met and not counted: the pre-tax profit anchor and the net cash figure both dropped from a document type that carried them every prior year, but neither is a ranked metric.",
-   "alert": true,
-   "fired": 2,
+   "direction": "watch",
+   "headline": "First annual profit fall on record; one new customer masked a 21% drop from existing ones, and near-term contracted revenue halved.",
+   "trigger": "Near-term contracted revenue and new orders, both LEAD ranks, fell at the latest print. Language is neutral at 0. Disclosure technically met and not counted: adjusted pre-tax profit dropped from final results for the first time, but it is not a ranked metric.",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "rra",
-   "rns_type": "Full Year Trading Update",
-   "rns_date": "2026-09-14",
-   "build_date": "2026-09-14",
-   "spec_version": "5.5",
-   "next_test": "Full-year results, end November 2026. Whether the £46-48m range settles at the top or the bottom, and whether the deferred orders are split into delayed and gone.",
+   "lights": "r-a",
+   "rns_type": "Final Results",
+   "rns_date": "2026-11-23",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "April 2027. Half-year trading update: H1 revenue against £18.0m, and whether existing customers' deferred upgrades have been signed.",
    "url": "CER.html",
    "grid": {
     "labels": [
@@ -2757,7 +2757,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -2765,42 +2764,26 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "-r-g-r-r-",
-     "agr-rggrg",
-     "--grrgrgg",
-     "grggagagr",
-     "--arrarar"
+     "r-g-r-r-g",
+     "gr-rggrgr",
+     "-grrgrggr",
+     "rggagagra",
+     "-arrarara"
     ],
     "note": "R1 initial licence fees, R2 near-term contracted revenue, R3 new orders, R4 adjusted EBITDA margin, R5 revenue."
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "rrr",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -15.9
-     },
-     {
-      "m": "EBITDA",
-      "gap": -24.7
-     },
-     {
-      "m": "PBT",
-      "gap": -26.1
-     }
-    ]
    },
    "prev": {
     "direction": "down",
     "fired": 2,
     "lights": "rra",
-    "rns_date": "2026-06-01",
-    "rns_type": "Interim Results"
-   }
+    "rns_date": "2026-09-14",
+    "rns_type": "Full Year Trading Update"
+   },
+   "chart": "charts/CER.json?v=2026-12-24.a67c"
   },
   {
    "ticker": "DEBS",
