@@ -2403,18 +2403,18 @@
    "company": "hVIVO plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "FY26 guide CUT to ~£47m — organic revenue now declining — yet the orderbook doubled, operating cash turned positive, and the deferred work is contracted, not lost.",
-   "trigger": "3 of 3 fired (Hard/G: second CUT Sep-26 · Text: pre-flagged fall · Drift: coverage % withheld 5th time)",
+   "headline": "FY26 guide cut to about £47m, or £44m without Berlin. The order book has more than doubled, but clients keep moving the start dates.",
+   "trigger": "3 of 3 fired: FY26 guide cut to about £47m, or £44m without CRS Berlin; language −1, −2, −3; share of guide contracted missing since April 2025. Against that, order book and client deposits both turned up",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
    "rns_type": "Interim Results",
    "rns_date": "2026-09-15",
-   "build_date": "2026-09-15",
-   "spec_version": "5.5",
-   "next_test": "Jan-27 TU: orderbook printed early = strength, absent = weakness (deferred 15 Apr 27); net Berlin £8.6m either way; organic ~£44m delivered, cash ≥£12m, coverage % restored → 🟢.",
-   "url": "HVO_DriftTracker_v5.5.html",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 trading update (last year: 29 January): FY26 revenue against £47m, adjusted EBITDA against a low single-digit loss, and cash against £13.0m.",
+   "url": "HVO.html",
    "grid": {
     "labels": [
      "R1",
@@ -2424,24 +2424,24 @@
      "R5"
     ],
     "periods": [
-     "-",
-     "-",
+     "H1 22",
+     "H2 22",
      "H1 23",
-     "FY 23",
+     "H2 23",
      "H1 24",
-     "FY 24",
+     "H2 24",
      "H1 25",
-     "FY 25",
+     "H2 25",
      "H1 26"
     ],
     "rows": [
-     "----rrrrg",
-     "----ggrrr",
-     "----ggrrr",
-     "----ggrrr",
-     "----gaxxx"
+     "ggagrarrg",
+     "gaaararrg",
+     "---aarxxx",
+     "--grrarra",
+     "gggggarrr"
     ],
-    "note": "Ranks 1–5: orderbook, EBITDA margin, revenue, cash, contracted coverage %"
+    "note": "R1 deferred income · R2 contracted order book · R3 share of guide contracted · R4 revenue · R5 adjusted EBITDA margin; rightmost = Buy/Sell interim results, 15 Sep 2026"
    },
    "prev": {
     "direction": "watch",
@@ -2450,24 +2450,7 @@
     "rns_date": "2026-07-23",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "r--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -20.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/HVO.json?v=2026-12-24.aa38"
   },
   {
    "ticker": "IGP",
