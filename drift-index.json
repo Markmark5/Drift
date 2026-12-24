@@ -3497,17 +3497,17 @@
    "company": "Alfa Financial Software",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "The November raise survives — profit guided \"slightly ahead\" on cost control — but revenue slips to \"close to expectations\" and the quarter fell sequentially.",
-   "trigger": "Numbers & guide green-fired Nov-26 (G RAISE); Language red Mar-26 · Sep-26; opposite directions — no alert",
+   "headline": "Profit guide raised to “slightly ahead” on lower costs, but revenue is now only “close to expectations” and fell 1.5% on the previous quarter.",
+   "trigger": "Numbers & guide green (profit guide raised 12 Nov 2026, on costs); Language red (−2 in March, −1 in September 2026). Opposite directions, so no alert. Disclosure unlit",
    "alert": false,
    "fired": 2,
    "fired_of": 3,
    "lights": "gr-",
    "rns_type": "Q3 TU",
    "rns_date": "2026-11-12",
-   "build_date": "2026-11-12",
-   "spec_version": "v5.4",
-   "next_test": "Jan 2027 YE-TU — the Q4 outturn against the £36.4m ask, and whether \"close to expectations\" lands as in-line or a miss.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (usual slot, date not announced): Q4 revenue against £36.4m, full-year profit against “slightly ahead”, and whether preferred-supplier prospects recover from six.",
    "url": "ALFA.html",
    "grid": {
     "labels": [
@@ -3529,31 +3529,13 @@
      "Q3 26"
     ],
     "rows": [
+     "-g-r-a-ga",
      "ggargaaga",
-     "gggaaarar",
-     "raaaaagaa",
-     "---a-r-r-",
+     "aagaaarar",
+     "-a-a-a-r-",
      "-g-g-r-r-"
     ],
-    "note": "Ranks 1-5 at grid grain; R4/R5 half-grain cells render at H-end quarters only"
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "a-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -5.3
-     }
-    ]
+    "note": "R1 project order book (half-ends) · R2 total contract value · R3 revenue · R4 subscription revenue (halves) · R5 operating profit (halves); rightmost = Buy/Sell trading update, 12 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -3561,7 +3543,8 @@
     "lights": "rr-",
     "rns_date": "2026-09-03",
     "rns_type": "H1 R"
-   }
+   },
+   "chart": "charts/ALFA.json?v=2026-12-24.ae38"
   },
   {
    "ticker": "HAS",
