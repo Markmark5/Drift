@@ -1732,17 +1732,17 @@
    "company": "Audioboom Group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "First numeric FY26 guide: at least $7.7m EBITDA, above consensus — record Q3 and margin back up, but the booked figure has gone dark again.",
-   "trigger": "2 of 3 fired, opposed: Numbers & guide green on the Oct-26 RAISE (first numeric FY26 guide, at least $7.7m vs a $7.1m consensus, all flow ranks up sequentially); Disclosure red on booked revenue withheld again, one print after returning. No same-direction convergence.",
+   "headline": "Record third quarter and 2026 EBITDA guided to at least $7.7m, above the market. But the booked revenue figure is missing again.",
+   "trigger": "2 of 3 fired, pointing opposite ways: EBITDA guide raised to at least $7.7m with gross profit up two quarters running (green); booked revenue withheld in October (red). Language not fired",
    "alert": false,
    "fired": 2,
    "fired_of": 3,
    "lights": "g-r",
-   "rns_type": "Q3 TU",
+   "rns_type": "Q3 Trading Update",
    "rns_date": "2026-10-14",
-   "build_date": "2026-10-14",
-   "spec_version": "v5.6",
-   "next_test": "YE-TU ~15 Jan 2027: FY EBITDA vs the $7.7m floor, Q4 revenue vs $24.9m, booked-2027 first print, RPM restored.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Mid-January 2027 year-end update (last year 15 January): EBITDA against $7.7m without Sonoro, Q4 revenue against $24.9m, the first 2027 booked figure against $54m, and cash after the Sonoro payment.",
    "url": "BOOM.html",
    "grid": {
     "labels": [
@@ -1764,13 +1764,13 @@
      "Q3 26"
     ],
     "rows": [
-     "gggggxxgx",
-     "ggrgggrgg",
-     "ggrgggrgg",
+     "-ggggxxgx",
+     "ggrgagrgg",
+     "ggraggraa",
      "ggrgagrgg",
      "--ggaraag"
     ],
-    "note": "One row per ledger rank at quarter grain; rightmost cell = Q3 FY26 Trading Update, 14-Oct-26."
+    "note": "R1 booked revenue · R2 gross profit · R3 revenue · R4 adjusted EBITDA · R5 gross margin; rightmost = Buy/Sell Q3 trading update, 14 Oct 2026"
    },
    "prev": {
     "direction": "up",
@@ -1779,24 +1779,7 @@
     "rns_date": "2026-07-15",
     "rns_type": "H1 Report"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "g--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 4
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/BOOM.json?v=2026-12-24.cee1"
   },
   {
    "ticker": "FRP",
