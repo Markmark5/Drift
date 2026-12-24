@@ -623,17 +623,17 @@
    "company": "Quartix Technologies plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Profit nudged ahead on deferred spend, but new subscriptions and customers fell 15% and their growth rates have vanished from the tables.",
-   "trigger": "All three converging on deterioration: lead unit flows falling three quarters; Jul-26 second-half lean; subs and customer growth % withheld two prints. Balance sheet clean.",
+   "headline": "Profit nudged ahead on £0.2m of delayed spending, but new customers fell 15% in Q3, the third falling quarter and the steepest.",
+   "trigger": "2 of 3 fired: new customers and new subscriptions both down three quarters running, Q3 the steepest at −15%; July 2026 leaned on the second half (−1). Growth rates for both dropped from the last two updates, amber. Against that, FY26 profit nudged up on £0.2m of spending moved to 2027",
    "alert": true,
-   "fired": 3,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "rrr",
-   "rns_type": "Q3 TU",
+   "lights": "rra",
+   "rns_type": "Q3 Trading Statement",
    "rns_date": "2026-10-05",
-   "build_date": "2026-10-05",
-   "spec_version": "v5.6",
-   "next_test": "Jan-27 — Year-end update: Q4 ARR add against last year's £1.0m, the first 2027 guide, and whether the dropped growth columns come back.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 year-end update (last year: 8 January): Q4 new customers against 1,847, ARR added against £1.0m, and the first 2027 guide.",
    "url": "QTX.html",
    "grid": {
     "labels": [
@@ -655,13 +655,13 @@
      "Q3 26"
     ],
     "rows": [
-     "--g---rrg",
-     "--g-aarrr",
-     "--g---rrr",
-     "--ggagara",
-     "rrrrgggg-"
+     "gggggarrr",
+     "gggagarrr",
+     "agggagrra",
+     "-g-g-ggaa",
+     "-a-a-g-g-"
     ],
-    "note": "Five ranked metrics, quarter grain, right-anchored on the 05-Oct-26 Q3 trading statement."
+    "note": "R1 new customers won · R2 new subscriptions · R3 ARR added · R4 net revenue retention · R5 revenue, half-years only; rightmost = Buy/Sell Q3 trading statement, 5 Oct 2026"
    },
    "prev": {
     "direction": "down",
@@ -670,24 +670,7 @@
     "rns_date": "2026-07-27",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.3
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/QTX.json?v=2026-12-24.73ad"
   },
   {
    "ticker": "SOLI",
