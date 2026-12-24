@@ -5,18 +5,18 @@
    "ticker": "STAF",
    "company": "Staffline Group plc",
    "kind": "ticker",
-   "direction": "up",
-   "headline": "Anchored RAISE to the top of a printed £8.7–9.2m range, Rank-1 reversing +6.3pp, exit rate accelerating. Firmly held.",
-   "trigger": "Green-shoot: G-column RAISE anchored to an in-RNS consensus range, plus Rank-1 seasonally-matched reversal +6.3pp; Language ⚪→🟢🟢",
-   "alert": true,
-   "fired": 2,
+   "direction": "watch",
+   "headline": "Guide raised to the top of an £8.7m to £9.2m profit range. Growth and profit conversion are strong, but June debt more than doubled.",
+   "trigger": "1 of 3 fired: guide raised to the top of a printed £8.7m to £9.2m profit range, with profit conversion green five halves running. Language is up one step, not two; disclosure unlit",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gg-",
-   "rns_type": "H1 Interim Results",
+   "lights": "g--",
+   "rns_type": "H1 Results",
    "rns_date": "2026-07-28",
-   "build_date": "2026-08-11",
-   "spec_version": "v5.3",
-   "next_test": "FY26 trading update ~Jan-27: PBT against the £9.2m top end, Q4 peak hours against +11.1%, and whether the year-end cash print clears the payroll-timing quirk.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 trading update (last year: 20 January): FY26 profit before tax against £9.2m, Q4 hours against +11.1%, year-end net cash against £1.5m.",
    "url": "STAF.html",
    "grid": {
     "labels": [
@@ -38,32 +38,15 @@
      "H1 26"
     ],
     "rows": [
-     "-r-g-grrg",
-     "--r---ggg",
-     "a-ar-grrg",
-     "r-r---ggg",
-     "-grgrgrgr"
+     "-grggarga",
+     "rgraggggg",
+     "-argggrga",
+     "-rrggarrg",
+     "ragarggrr"
     ],
-    "note": "Ranks 1–5 at grid sub-period grain; R1 and R3 render H1/FY under B.2a, so their even cells are FY."
+    "note": "R1 GB temporary hours · R2 profit conversion · R3 recruitment gross profit · R4 Ireland permanent fees · R5 net debt before leases; rightmost = Buy/Sell H1 results, 28 Jul 2026"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "agg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -0.9
-     },
-     {
-      "m": "EBITDA",
-      "gap": 6.7
-     },
-     {
-      "m": "PBT",
-      "gap": 23.8
-     }
-    ]
-   }
+   "chart": "charts/STAF.json?v=2026-12-24.2f32"
   },
   {
    "ticker": "FDM",
