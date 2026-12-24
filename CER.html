@@ -25,7 +25,7 @@ section{margin-bottom:30px}
 /* Direction sets --dir once on the card class; border, rail, badge and box
 top-rule all read it. No build writes a direction hex anywhere. */
 .card{display:flex;border:6px solid var(--dir);border-radius:12px;overflow:hidden;
-max-width:1180px;margin:0 0 30px;background:#fff}
+max-width:1236px;margin:0 0 30px;background:#fff}
 .card.up{--dir:#2f9e5c}
 .card.watch{--dir:#c98f16}
 .card.down{--dir:#d94436}
@@ -309,6 +309,23 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .railco{white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
 }
 /* ==== END PHONE FIT ==== */
+
+/* ==== MATCHED BOXES — bridge and current state: equal width and height, same centre line as the four boxes ==== */
+.cbody .row20{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:12px;row-gap:0;align-items:stretch}
+.cbody .bridge,.cbody .bar{min-width:0;max-width:none;box-sizing:border-box;border-width:2px;display:grid;grid-row:span 2;grid-template-rows:subgrid}
+.cbody .row20 .dbar .ttl{line-height:1.2}
+.cbody .bbody{display:flex;flex-direction:column}
+.cbody .bbody .brow{flex:1 0 auto}
+.cbody .bbody .brow:first-child{border-top:0}
+@media (min-width:761px) and (max-width:1080px){
+ .cbody .brow{grid-template-columns:1fr auto}
+ .cbody .brow .cl{grid-column:1/-1;padding-top:0}
+}
+@media (max-width:760px){
+ .cbody .row20{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:14px}
+ .cbody .bridge,.cbody .bar{display:block;grid-row:auto}
+}
+/* ==== END MATCHED BOXES ==== */
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -362,7 +379,7 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 </div>
 </details>
 <div class="row20">
-<div class="bridge"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🍺</span>IDIOT'S GUIDE TO THE ADJUSTED EBITDA BRIDGE — why profit went down (£23.1m → £21.1m)</span><span class="stamp">⭐ FY R · 23 Nov 2026</span></div><div class="brow t-g"><div class="dr">🐪 One enormous new phone bill</div><div class="cn">+£1.15m</div><div class="cl">Sales rose by this much overall. One new Middle East customer brought in £12.9m; everybody else, added together, bought less than last year.</div></div><div class="brow t-r"><div class="dr">📦 Selling other people's boxes</div><div class="cn">−£1.93m</div><div class="cl">Delivering the work cost more, partly because more of it was other firms' kit and software, passed along for a thinner slice.</div></div><div class="brow t-r"><div class="dr">🪑 More chairs in Pune, Sofia and London</div><div class="cn">−£0.75m</div><div class="cl">They hired more people, salespeople included, and wages went up. The new sellers haven't sold their keep yet.</div></div><div class="brow t-r"><div class="dr">👻 Customers who've gone quiet on the invoice</div><div class="cn">−£0.40m</div><div class="cl">Money set aside in case some customers don't pay. Last year it was £27,000, which is roughly a rounding error with a lanyard.</div></div><div class="bcap"><b>So in one sentence:</b> one giant customer arrived, the regulars kept their wallets shut, and the wage bill didn't wait for either.<br><b>Profit goes back up when:</b> existing customers sign the upgrades they put off, and another big licence lands without needing a matching pile of other firms' kit.</div></div>
+<div class="bridge"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🍺</span>IDIOT'S GUIDE TO THE ADJUSTED EBITDA BRIDGE — why profit went down (£23.1m → £21.1m)</span><span class="stamp">⭐ FY R · 23 Nov 2026</span></div><div class="bbody"><div class="brow t-g"><div class="dr">🐪 One enormous new phone bill</div><div class="cn">+£1.15m</div><div class="cl">Sales rose by this much overall. One new Middle East customer brought in £12.9m; everybody else, added together, bought less than last year.</div></div><div class="brow t-r"><div class="dr">📦 Selling other people's boxes</div><div class="cn">−£1.93m</div><div class="cl">Delivering the work cost more, partly because more of it was other firms' kit and software, passed along for a thinner slice.</div></div><div class="brow t-r"><div class="dr">🪑 More chairs in Pune, Sofia and London</div><div class="cn">−£0.75m</div><div class="cl">They hired more people, salespeople included, and wages went up. The new sellers haven't sold their keep yet.</div></div><div class="brow t-r"><div class="dr">👻 Customers who've gone quiet on the invoice</div><div class="cn">−£0.40m</div><div class="cl">Money set aside in case some customers don't pay. Last year it was £27,000, which is roughly a rounding error with a lanyard.</div></div><div class="bcap"><b>So in one sentence:</b> one giant customer arrived, the regulars kept their wallets shut, and the wage bill didn't wait for either.<br><b>Profit goes back up when:</b> existing customers sign the upgrades they put off, and another big licence lands without needing a matching pile of other firms' kit.</div></div></div>
 <div class="bar" style="background:#fdecea;border-color:var(--red2)"><div class="dbar" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="ttl"><span class="em">🌡️</span>CURRENT STATE — the read right now</span><span class="stamp">⭐ FY R · 23 Nov 2026</span></div><div class="inner"><p class="lead">🔴 TURNING DOWN</p><ul><li>Revenue due within twelve months is £14.4m, the lowest in the record.</li><li>Second-half orders were £9.7m against £28.0m a year earlier.</li><li>Full-year adjusted EBITDA fell 8.4% to £21.1m, inside September's lowered guide.</li><li>Existing-customer revenue fell about 21%; one new Middle East customer, probably Omantel, filled the gap with £12.9m.</li><li>New customer pipeline fell to £255m from £275m, its first annual fall.</li><li>Adjusted pre-tax profit, printed in all five earlier final results, is absent here.</li><li>⚠️ No numeric guide for FY27, and no date for the deferred orders.</li><li>⚠️ Alan Howarth, chairman since the 2016 float, died suddenly in November; Mike Dee is interim while the board recruits.</li><li>⚠️ Accrued revenue rose 35% while sales rose 2.5%; much of the new customer's revenue isn't billed yet.</li></ul></div></div>
 </div>
 <div class="boxes">
