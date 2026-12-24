@@ -394,18 +394,18 @@
    "ticker": "MIDW",
    "company": "Midwich Group plc",
    "kind": "ticker",
-   "direction": "up",
-   "headline": "H1 audited clean — PBT +10%, dividend up, guide held through the escalation; but the order-book tell has gone silent for the first time.",
-   "trigger": "green-shoot mirror lapsed to 1 of 3; Disclosure amber both directions",
-   "alert": false,
-   "fired": 1,
+   "direction": "watch",
+   "headline": "Sales are growing again, but little reaches operating profit. The flat full-year guide keeps its ‘if’, and the cash conversion figure has vanished.",
+   "trigger": "2 of 3 fired: language below zero three updates running; cash conversion percentage dropped from the H1 report after four straight. Numbers amber, not counted: sales are growing but July cut the profit guide",
+   "alert": true,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "gaa",
-   "rns_type": "H1 R",
+   "lights": "arr",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-22",
-   "build_date": "2026-09-22",
-   "spec_version": "5.1",
-   "next_test": "Jan 2027 YE-TU: H2 needs ~£19.4m to hold the £30m guide, and does the order-book phrase return — a second silent print exhausts the new-CFO discount.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (usual slot 17–20 January, date not announced): adjusted profit before tax against £30.5m, leverage against 2.0x, and whether a cash conversion figure comes back.",
    "url": "MIDW.html",
    "grid": {
     "labels": [
@@ -427,14 +427,15 @@
      "H1 26"
     ],
     "rows": [
-     "--a-x-g-x",
-     "--rrrrrag",
-     "--aaaaaaa",
-     "--ggrrrag",
-     "-gagrargg"
+     "aggrrrraa",
+     "--rrrargg",
+     "-aggrrraa",
+     "--rrrrrgg",
+     "agggrrgar"
     ],
-    "note": "One row per ledger rank at half-year grain; Ranks 2/3 render H1·FY (their FY scores occupy the H2-position slots); rightmost cell is the 22 Sep 2026 H1 results."
-   }
+    "note": "R1 operating profit kept from gross profit · R2 organic revenue growth · R3 leverage · R4 adjusted PBT · R5 cash conversion; rightmost = Buy/Sell H1 results, 22 Sep 2026"
+   },
+   "chart": "charts/MIDW.json?v=2026-12-24.169d"
   },
   {
    "ticker": "BILN",
