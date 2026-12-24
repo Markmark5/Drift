@@ -4486,17 +4486,17 @@
    "company": "Babcock International Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Guide held into FY27 with a £26bn dockyard programme behind it — but Gateway’s October date has gone quiet, and the May Type 31 fire is still in window.",
-   "trigger": "2/3 — Numbers & guide: G CUT May-26 (third T31 charge, discount exhausted); Language: −2 print May-26; Disclosure unlit",
+   "headline": "Half-year profit up 13% and FY27 guide held, but growth slowed, backlog fell 8% and May's £140m frigate charge remains in window.",
+   "trigger": "2/3 — Numbers & guide: G CUT May-26 plus Rank 2 below the prior half Nov-26; Language: −2 print May-26; Disclosure unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
-   "rns_type": "AGM TU",
-   "rns_date": "2026-09-16",
-   "build_date": "2026-09-16",
-   "spec_version": "v5.5",
-   "next_test": "HY27 results 19 Nov 2026; before that, Gateway signature — the six-month FMSP bridge expires in early October",
+   "rns_type": "H1 Results",
+   "rns_date": "2026-11-19",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "January 2027: Q3 update, if it follows last January's timing: guide unchanged, no new Type 31 cost, and what Gateway does to margin.",
    "url": "BAB.html",
    "grid": {
     "labels": [
@@ -4507,7 +4507,6 @@
      "R5"
     ],
     "periods": [
-     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -4515,34 +4514,26 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26"
+     "H2 26",
+     "H1 27"
     ],
     "rows": [
-     "---arggra",
-     "---grragg",
-     "-agggaagg",
-     "raragrgra",
-     "-gggagrgg"
+     "--arggraa",
+     "--grraggr",
+     "agggaaggg",
+     "aragrgrar",
+     "gggagrggr"
     ],
-    "note": "Ledger ranks R1–R5 at half grain, right-anchored on the FY26 FY R (rightmost cell = H2 FY26)"
+    "note": "Ledger ranks R1–R5 at half grain, right-anchored on the H1 FY27 results (rightmost cell = H1 FY27)"
    },
    "prev": {
     "direction": "watch",
     "fired": 2,
     "lights": "rr-",
-    "rns_date": "2026-06-22",
-    "rns_type": "FY R"
+    "rns_date": "2026-09-16",
+    "rns_type": "AGM TU"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "a--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 3
-     }
-    ]
-   }
+   "chart": "charts/BAB.json?v=2026-12-24.751c"
   },
   {
    "ticker": "AT.",
