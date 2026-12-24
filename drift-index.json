@@ -1993,17 +1993,17 @@
    "company": "Bango plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Cash turn now printed on both sides and Payments still funds the build — but revenue guidance softened and the tone cooled.",
-   "trigger": "1 of 3: Numbers green (Cash EBITDA turn printed, ARR year-add up); Language amber (revenue hedge, context-discounted)",
+   "headline": "Existing customers are spending more and Bango now makes cash. But growth leans on last year’s job cuts, and revenue may miss forecasts slightly.",
+   "trigger": "1 of 3 fired: retention, recurring revenue and Cash EBITDA all green with profit guidance held. Language amber on a revenue hedge tied to route closures. Disclosure not fired",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ga-",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-25",
-   "build_date": "2026-09-25",
-   "spec_version": "v5.6",
-   "next_test": "Jan 2027 YE-TU: FY26 NRR vs the 112–122% band, revenue vs $53.8M, Cash EBITDA vs $8.3M, and the $10.0M loan refinancing.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 year-end update, date not announced: retention against 119%, revenue against $53.8M, Cash EBITDA against $8.3M and net debt against $8.7M.",
    "url": "BGO.html",
    "grid": {
     "labels": [
@@ -2026,12 +2026,12 @@
     ],
     "rows": [
      "-----rrrg",
-     "---ggrrgg",
-     "--------g",
-     "----g-rra",
-     "--rggrgrr"
+     "--rggrrgg",
+     "rrrggggag",
+     "------rrr",
+     "--rggggrr"
     ],
-    "note": "Ledger ranks 1-5 at half grain; rightmost cell is the 25 Sep 2026 H1 results."
+    "note": "R1 net revenue retention · R2 annual recurring revenue · R3 Cash EBITDA · R4 subscriptions revenue · R5 adjusted EBITDA; rightmost = Buy/Sell half-year results, 25 Sep 2026"
    },
    "prev": {
     "direction": "up",
@@ -2040,24 +2040,7 @@
     "rns_date": "2026-07-09",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "gg-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 2.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": 25.2
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/BGO.json?v=2026-12-24.4b62"
   },
   {
    "ticker": "CNS",
