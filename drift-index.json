@@ -1113,17 +1113,17 @@
    "company": "GlobalData Plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Guidance cut: FY26 EBITDA now below a consensus range itself cut 5%, with underlying growth stuck at 1% for a fourth straight half.",
-   "trigger": "Conditions 1 and 2 fired: G-column CUT on FY26 EBITDA plus a cut consensus range; Text -3 following -2 in July",
+   "headline": "Second profit cut in ten weeks: FY26 EBITDA is now guided below a range already lowered, with underlying growth stuck at 1%.",
+   "trigger": "2 of 3 fired: FY26 EBITDA guide cut in July and September with renewals and forward growth down on last year; language at −1 or lower for seven updates",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
-   "rns_type": "H1 R",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-09-14",
-   "build_date": "2026-09-14",
-   "spec_version": "v5.5",
-   "next_test": "Jan-27 FY26 trading update — whether EBITDA lands inside the cut GBP121.0-126.7m range and whether 91% renewal holds",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "January 2027, FY26 trading update (usual slot): EBITDA against about £109m to £113m, forward revenue growth against 1%, and whether 2027 gets a margin figure.",
    "url": "DATA.html",
    "grid": {
     "labels": [
@@ -1145,13 +1145,13 @@
      "H1 26"
     ],
     "rows": [
-     "-grgrgrgr",
-     "--ggraggr",
-     "--gggarra",
-     "-grraaarg",
-     "--ggrrrrg"
+     "-grrrrrra",
+     "-garraarr",
+     "-grrraaar",
+     "gggggrrra",
+     "--grrrrrg"
     ],
-    "note": "R1 CFR/IFR - R2 Revenue - R3 EBITDA margin - R4 Value renewal rate - R5 Adj. EBITDA. H-reporter halves; rightmost cell = Buy/Sell H1 FY26."
+    "note": "R1 underlying revenue growth (H2 slots hold the full year) · R2 value renewal rate, clients over £20k · R3 underlying growth in forward revenue · R4 adjusted EBITDA margin · R5 adjusted EBITDA; rightmost = Buy/Sell half-year results, 14 Sep 2026"
    },
    "prev": {
     "direction": "down",
@@ -1160,24 +1160,7 @@
     "rns_date": "2026-07-09",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ar-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": -4.6
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/DATA.json?v=2026-12-24.ede4"
   },
   {
    "ticker": "SNX",
