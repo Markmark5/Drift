@@ -2618,17 +2618,17 @@
    "company": "Forterra plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Guide reset to consensus £55.6m, ten per cent below March's own promise; stock and cash turned two quarters earlier.",
-   "trigger": "3 of 3 fired — guide cut c.10%, language at −2 for three consecutive prints, expectations anchor withheld at the May AGM",
+   "headline": "Third guide cut of 2026: full-year EBITDA now c.£50m against £54.8m consensus, with year-end leverage lifted from about 1.5x to c.1.9x.",
+   "trigger": "2 of 3 fired: guide cut to c.£50m with stock and cash conversion red two halves running; language at −3 after three prints at −2. Disclosure amber, not counted",
    "alert": true,
-   "fired": 3,
+   "fired": 2,
    "fired_of": 3,
-   "lights": "rrr",
-   "rns_type": "H1 Results",
-   "rns_date": "2026-07-28",
-   "build_date": "2026-08-10",
-   "spec_version": "v5.1a",
-   "next_test": "11 Nov 2026 — whether inventories release seasonally as promised, and whether the company resumes guiding in its own words rather than pointing at brokers.",
+   "lights": "rra",
+   "rns_type": "Trading Update",
+   "rns_date": "2026-11-11",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "Late January 2027 (usual slot, date not announced): EBITDA against c.£50m, leverage against c.1.9x, net debt against £74.5m, and whether the £12m land cash arrived.",
    "url": "FORT.html",
    "grid": {
     "labels": [
@@ -2639,7 +2639,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -2647,17 +2646,26 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "rrrraggrr",
-     "arrrgggrr",
-     "rrrragggr",
-     "--rrggggr",
-     "aarrrraga"
+     "rrraggrra",
+     "rrrgggrr-",
+     "rrragggra",
+     "-rrggggra",
+     "arrrraga-"
     ],
-    "note": "R1 inventories · R2 cash conversion · R3 net debt before leases · R4 adjusted EBITDA · R5 adjusted EBITDA margin"
-   }
+    "note": "R1 inventories · R2 cash conversion · R3 net debt before leases · R4 adjusted EBITDA · R5 adjusted EBITDA margin; rightmost = Buy/Sell trading update, 11 Nov 2026"
+   },
+   "prev": {
+    "direction": "down",
+    "fired": 3,
+    "lights": "rrr",
+    "rns_date": "2026-07-28",
+    "rns_type": "H1 Results"
+   },
+   "chart": "charts/FORT.json?v=2026-12-24.5b39"
   },
   {
    "ticker": "MBH",
