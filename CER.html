@@ -332,6 +332,18 @@ tr.secbar.unsc td{background:#e4e1d9;color:var(--ink)}
 tr.secbar.unsc .nat{color:var(--mute)}
 tr.secbar.unsc + .vrow .val{font-weight:600}
 /* ==== END UNSCORED GRID ROW ==== */
+
+/* ==== CONTEXT DRAWER — added only to pages that carry context items ==== */
+.ctxb b{display:inline;margin:0}
+.ctxb>.csrc{color:var(--mute);font-size:11.5px}
+.ctxw{overflow-x:auto;margin:10px 0}
+table.ctxt{width:100%;min-width:640px;border-collapse:collapse;font-size:12.5px;line-height:1.45}
+.ctxt th,.ctxt td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.ctxt th{background:var(--paper);font-size:11.5px}
+.ctxt td:first-child{font-weight:600;white-space:nowrap}
+details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
+@media (max-width:760px){details.sub>summary .stamp{display:block;margin:2px 0 0}}
+/* ==== END CONTEXT DRAWER ==== */
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -602,6 +614,14 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 </div></details>
 </section>
 
+<!-- ================= CONTEXT ================= -->
+<section id="context">
+<details class="top"><summary>Context, not scored — FY27 scenarios</summary>
+<div class="tbody">
+<details class="sub"><summary>Next financial year: calculated FY27 scenarios, not company guidance<span class="stamp">as at 24 Dec 2026</span></summary>
+<div class="sbody ctxb"><p>Adjusted EBITDA is revenue × margin. Each line changes one input from the FY26 actuals and leaves the rest alone. None is a forecast.</p><p>“Upgrades as in FY25” puts existing customers’ extra licences and renewals back to £7.3m from £2.6m, with every pound reaching profit. Treat it as an upper limit.</p><div class="ctxw"><table class="ctxt"><tr><th>If this happens in FY27</th><th>Revenue</th><th>Margin</th><th>The sum, £m</th><th>Adjusted EBITDA</th><th>Against FY26</th></tr><tr><td>FY26 actual</td><td>£46.5m</td><td>45.5%</td><td>reported</td><td>£21.1m</td><td>—</td></tr><tr><td>Sales down 5%</td><td>£44.2m</td><td>45.5%</td><td>44.2 × 45.5%</td><td>£20.1m</td><td>−5%</td></tr><tr><td>Sales up 2.5%</td><td>£47.7m</td><td>45.5%</td><td>47.7 × 45.5%</td><td>£21.7m</td><td>+2%</td></tr><tr><td>Margin at 47%</td><td>£46.5m</td><td>47.0%</td><td>46.5 × 47.0%</td><td>£21.9m</td><td>+3%</td></tr><tr><td>Margin as in FY25</td><td>£46.5m</td><td>50.9%</td><td>46.5 × 50.9%</td><td>£23.7m</td><td>+12%</td></tr><tr><td>Upgrades as in FY25</td><td>£51.2m</td><td>50.5%</td><td>21.1 + (7.3 − 2.6)</td><td>£25.8m</td><td>+22%</td></tr></table></div><p><b>For CER:</b> margin matters more than growth. Getting back to FY25's £23.1m takes either the old margin on flat sales, or £50.8m of sales at today's margin (23.1 ÷ 45.5%), which is 9% growth. The last two years grew 3.7% and 2.5%.</p><ul><li><b>For a recovery:</b> existing customers bought £2.6m of extra licences and renewals, against £7.3m in FY25. The company still expects those upgrades “to come through over time”. A software licence costs little to deliver, so most of any return would reach profit.</li><li><b>Against, the starting point:</b> about £14.4m of contracted sales falls due within twelve months, plus £9.4m a year of support. That is £23.8m, or 51% of FY26 revenue. A year earlier the same sum was £25.2m. The rest must come from new orders and other work.</li><li><b>Against, a high bar:</b> one new customer supplied £12.9m of FY26 revenue, and a win that size may not repeat. In September the hope was that first-time licence fees would recover. They did, to £8.6m, and profit still fell.</li><li><b>Don't double the second half:</b> H2'26 revenue of £28.5m would make £57.0m a year, but H2 was also the larger half in FY25, and H1'26 was only £18.0m.</li><li><b>What would tell us:</b> H1 revenue against £18.0m in April 2027, whether the upgrades have been signed, the share of contracted sales due within twelve months against 25%, and whether the company blames second-half timing for a third year.</li><li><b>Changed from the September version:</b> the sums used the £47.0m and 44.0% guide midpoints, now replaced by actual results. The comparison with broker forecasts was dropped, because those forecasts predated the cut.</li></ul><p class="csrc">Source: Final Results 23 Nov 2026 (income statement, revenue note, contracted-sales note) and Final Results 24 Nov 2025. The scenarios and their assumptions are ours. Cerillion has given no numeric FY27 guide.</p></div></details>
+</div></details>
+</section>
 <script>
 // §2 grid: click a period header, highlight all columns of that type
 document.querySelectorAll('table.grid th.phead').forEach(function(th){
