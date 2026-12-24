@@ -4435,17 +4435,17 @@
    "company": "Ashtead Technology Holdings",
    "kind": "ticker",
    "direction": "down",
-   "headline": "August guidance cut confirmed: profit down for the first time, and the rental base is shrinking beneath a flat top line.",
-   "trigger": "2-of-3 exceeded: Hard/G, Text and Drift all fired in the same direction",
+   "headline": "First-half profit fell 7.3% after August’s guide cut. Ember then bought the company at 615p; the shares left the market on 17 December 2026.",
+   "trigger": "3 of 3 fired: guide cut with two margin ranks red; three conditional prints, then a cut; cost utilisation withheld since March 2025. Final read, company now private",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-01",
-   "build_date": "2026-09-07",
-   "spec_version": "v5.5",
-   "next_test": "The full-year trading update in January 2027. The number that settles it is rental revenue: whether it returns to growth, or falls for a second straight half.",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "None. Ember’s 615p cash offer took effect on 16 December 2026 and the listing was cancelled the next day. No further results will reach the market.",
    "url": "AT.html",
    "grid": {
     "labels": [
@@ -4467,32 +4467,15 @@
      "H1 26"
     ],
     "rows": [
-     "ggggrraar",
-     "--------r",
+     "ggggrarrr",
      "gggarxxxx",
+     "ggggrraar",
      "--gggarrr",
      "--ggrrrrr"
     ],
-    "note": "Five ranked metrics at half-year grain, right-anchored on the H1 2026 results."
+    "note": "R1 margin after outside costs · R2 cost utilisation · R3 adjusted EBITA margin · R4 revenue · R5 adjusted EBITA; rightmost = Buy/Sell half-year results, 1 Sep 2026"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ggr",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 2.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": 3.5
-     },
-     {
-      "m": "PBT",
-      "gap": -4
-     }
-    ]
-   }
+   "chart": "charts/AT..json?v=2026-12-24.4d7e"
   },
   {
    "ticker": "EYE",
