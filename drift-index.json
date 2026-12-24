@@ -817,16 +817,17 @@
    "company": "The Alumasc Group plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "H2 recovery confirmed in print and guide met — but organic stays dark, FY27 consensus needs +25% profit growth, and a third leader in six months.",
-   "trigger": "2 of 3 lamps lit but split: Numbers & guide fired green (sequential growth resumed, print-corroborated, guide met); Disclosure fired red (organic withheld third consecutive document); Language amber — five-print run ended at +1, mirror needs two rises. Not converging in one direction, so no alert.",
+   "headline": "Sales are growing again, up about 10%, and the full-year expectations statement is back, but airports supplied half and no profit figure is given.",
+   "trigger": "1/3 — Numbers & guide fired green Oct-26 (Water Management +13.3% after three falling halves, group sales +9.6%); Language not fired; Disclosure amber, not counted (UK market benchmark gone to words)",
    "alert": false,
-   "fired": 2,
+   "fired": 1,
    "fired_of": 3,
-   "rns_type": "FY Results",
-   "rns_date": "2026-09-15",
-   "build_date": "2026-09-15",
-   "spec_version": "v5.5",
-   "next_test": "Oct-2026 AGM: a market-expectations anchor for FY27, and first evidence of the +56% book converting at recovering margin.",
+   "lights": "g-a",
+   "rns_type": "AGM Trading Update",
+   "rns_date": "2026-10-27",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "Half-year results, probably February 2027: operating margin well above last year’s 8.9%, and Water Management growth without the airports.",
    "url": "ALU.html",
    "grid": {
     "labels": [
@@ -837,51 +838,33 @@
      "R5"
     ],
     "periods": [
-     "22 H2",
-     "23 H1",
-     "23 H2",
-     "24 H1",
-     "24 H2",
-     "25 H1",
-     "25 H2",
-     "26 H1",
-     "26 H2"
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "Q1 27"
     ],
     "rows": [
-     "aaaaxxxag",
-     "-aaaaagxx",
-     "-aaaaaarr",
-     "-----ggr-",
-     "-rrgggrrr"
+     "aaaxxxagg",
+     "aaaaaarr-",
+     "aaaaaaraa",
+     "a---garaa",
+     "rrgggrrr-"
     ],
-    "note": "One row per ledger rank (R1 order book, R2 organic growth, R3 margin, R4 overseas, R5 Water Management) at half grain; rightmost cell = H2 FY26, the Buy/Sell period."
+    "note": "Ledger ranks R1-R5 at half grain, right-anchored on the Oct-26 AGM update (rightmost cell = Q1 FY27, one quarter)"
    },
-   "lights": "gar",
    "prev": {
     "direction": "watch",
-    "fired": 3,
-    "lights": "rrr",
-    "rns_date": "2026-07-17",
-    "rns_type": "FY Trading Update"
+    "fired": 2,
+    "lights": "gar",
+    "rns_date": "2026-09-15",
+    "rns_type": "FY Results"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "r-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -4.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -35.4
-     }
-    ]
-   }
+   "chart": "charts/ALU.json?v=2026-12-24.b450"
   },
   {
    "ticker": "W7L",
