@@ -1424,17 +1424,17 @@
    "company": "Microlise Group plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Fourth revenue rebase puts a down-year inside “expectations”; EBITDA floor holds for the first time; subscriptions withheld twice; interim dividend quietly gone.",
-   "trigger": "2-of-3 deterioration — Numbers & guide, Language and Disclosure all fired",
+   "headline": "Revenue guide lowered again, the fourth cut in ten months. The profit guide held, but the subscription count and interim dividend have gone quiet.",
+   "trigger": "3 of 3 fired: revenue consensus lowered again with H1 revenue down 10%; language −1 or worse in six updates running; subscription count withheld twice",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-09-22",
-   "build_date": "2026-09-22",
-   "spec_version": "v5.5",
-   "next_test": "FY26 YE-TU ~late Jan-27 — ARR ≥~£62m, H2 revenue ≥£42.6m, and whether the January update appears at all",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 year-end trading update: revenue of at least £82.1m and adjusted EBITDA of at least £10.0m.",
    "url": "SAAS.html",
    "grid": {
     "labels": [
@@ -1456,13 +1456,13 @@
      "H1 26"
     ],
     "rows": [
-     "-aaagarrr",
-     "-------ra",
+     "--gggrrrr",
+     "ggggggaxx",
      "-------rr",
-     "----ggrrr",
-     "----gagrr"
+     "gggggggag",
+     "--aggrarr"
     ],
-    "note": "Rows = ledger ranks R1-R5 at half-year grain, right-anchored on the H1 FY26 Buy/Sell (22-Sep-26 interim print)."
+    "note": "R1 revenue · R2 subscriptions · R3 net revenue retention, group · R4 annual recurring revenue · R5 adjusted EBITDA; rightmost = Buy/Sell H1 results, 22 Sep 2026"
    },
    "prev": {
     "direction": "down",
@@ -1471,24 +1471,7 @@
     "rns_date": "2026-08-03",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "rr-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -2.5
-     },
-     {
-      "m": "EBITDA",
-      "gap": -6.7
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   }
+   "chart": "charts/SAAS.json?v=2026-12-24.d4b0"
   },
   {
    "ticker": "PEN",
