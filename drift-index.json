@@ -3221,18 +3221,18 @@
    "ticker": "CLX",
    "company": "Calnex Solutions",
    "kind": "ticker",
-   "direction": "down",
-   "headline": "Guide skips a year — growth now promised for FY28, FY27 an investment year — while cash-true profit fell 91% to £55k.",
-   "trigger": "G-column cut on the Buy/Sell RNS plus a first negative language print; disclosure unlit.",
-   "alert": true,
+   "direction": "watch",
+   "headline": "Full-year guide restored to in line and orders up over 20%, but sales growth slowed again and the first-half loss widened.",
+   "trigger": "Revenue growth slowed two halves running (red); language rose from −2 to 0 with the full-year anchor restored (green); disclosure unlit. Opposite directions, so no 2-of-3 alert.",
+   "alert": false,
    "fired": 2,
    "fired_of": 3,
-   "lights": "rr-",
-   "rns_type": "AGM",
-   "rns_date": "2026-09-02",
-   "build_date": "2026-09-02",
-   "spec_version": "v5.5",
-   "next_test": "H1 FY27 interims, November 2026: does capitalised development spend hold above H1 FY26's £2.78m, and does the interim restore a full-year anchor?",
+   "lights": "rg-",
+   "rns_type": "H1 R",
+   "rns_date": "2026-11-24",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "April 2027. The pre-close update: is FY27 still in line, and did second-half revenue beat last year's £13.8m?",
    "url": "CLX.html",
    "grid": {
     "labels": [
@@ -3243,7 +3243,6 @@
      "R5"
     ],
     "periods": [
-     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -3251,42 +3250,26 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26"
+     "H2 26",
+     "H1 27"
     ],
     "rows": [
-     "-grrrgggr",
-     "ggarragar",
-     "-grgrggrr",
-     "ggarragaa",
-     "raaaaagga"
+     "grrrgggrr",
+     "garragara",
+     "grgrggrra",
+     "garragaaa",
+     "aaaaaggag"
     ],
-    "note": "R1 revenue, R2 cash-true EBITDA, R3 capitalised R&D spend, R4 underlying EBITDA, R5 gross margin — half grain, right-anchored on FY26 results."
-   },
-   "trend": {
-    "mode": "growth",
-    "cells": "gar",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 22.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": -0.8
-     },
-     {
-      "m": "PBT",
-      "gap": -13.5
-     }
-    ]
+    "note": "R1 revenue, R2 cash-true EBITDA, R3 capitalised R&D spend, R4 underlying EBITDA, R5 gross margin; half grain, right-anchored on the H1 FY27 interims."
    },
    "prev": {
     "direction": "down",
     "fired": 2,
     "lights": "rr-",
-    "rns_date": "2026-05-26",
-    "rns_type": "FY R"
-   }
+    "rns_date": "2026-09-02",
+    "rns_type": "AGM"
+   },
+   "chart": "charts/CLX.json?v=2026-12-24.2217"
   },
   {
    "ticker": "VLG",
