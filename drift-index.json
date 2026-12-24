@@ -3491,18 +3491,18 @@
    "ticker": "GRG",
    "company": "Greggs plc",
    "kind": "ticker",
-   "direction": "watch",
-   "headline": "Guide held; H1 profit rebounds 19.7% off a sunburnt comparator, but LFL still slows and Greggs itself guides H2 profit down.",
-   "trigger": "0 of 3 fired; Numbers & guide amber (single-print green shoot, comparator-discounted)",
+   "direction": "up",
+   "headline": "Greggs raises its 2026 guide for the first time since 2022 as shop sales growth reaches 3.4%, but 2027 costs are building.",
+   "trigger": "Guide raised and like-for-like growth, a LEAD rank, turned green. Language technically met and not counted: January's conditional guide, since superseded. Disclosure not fired.",
    "alert": false,
-   "fired": 0,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "a--",
-   "rns_type": "H1 Results",
-   "rns_date": "2026-07-29",
-   "build_date": "2026-08-21",
-   "spec_version": "v5.4",
-   "next_test": "~6 Oct 2026 Q3 TU: LFL vs a weak 1.5% comparator, and whether 'expectations unchanged' survives the Derby cost step-up",
+   "lights": "ga-",
+   "rns_type": "Q3 Trading Update",
+   "rns_date": "2026-09-30",
+   "build_date": "2026-12-24",
+   "spec_version": "v5.8",
+   "next_test": "Early Jan 2027 Q4 trading update: like-for-like growth against a tougher 2.9%, and what Greggs says about 2027 profit",
    "url": "GRG.html",
    "grid": {
     "labels": [
@@ -3513,7 +3513,6 @@
      "R5"
     ],
     "periods": [
-     "Q2 24",
      "Q3 24",
      "Q4 24",
      "Q1 25",
@@ -3521,31 +3520,26 @@
      "Q3 25",
      "Q4 25",
      "Q1 26",
-     "Q2 26"
+     "Q2 26",
+     "Q3 26"
     ],
     "rows": [
-     "rrr-rra-a",
-     "rr--rra-a",
-     "g-a-r-r-g",
-     "a-a-a-a-a",
-     "r-r-r-g-r"
+     "rrrrra-ag",
+     "r--rra-aa",
+     "-a-r-r-g-",
+     "-a-r-a-a-",
+     "-a-r-g-a-"
     ],
-    "note": "R1 LFL, R2 sales growth, R3 underlying PBT, R4 margin, R5 net cash; H1/FY prints sit in Q2/Q4 slots"
+    "note": "R1 like-for-like, R2 sales growth, R3 underlying PBT, R4 margin, R5 net cash; H1 and FY prints sit in Q2 and Q4"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.6
-     },
-     {
-      "m": "PBT",
-      "gap": 5.8
-     }
-    ]
-   }
+   "prev": {
+    "direction": "watch",
+    "fired": 0,
+    "lights": "a--",
+    "rns_date": "2026-07-29",
+    "rns_type": "H1 Results"
+   },
+   "chart": "charts/GRG.json?v=2026-12-24.ff90"
   },
   {
    "ticker": "ALFA",
