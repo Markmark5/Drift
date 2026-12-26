@@ -2587,20 +2587,20 @@
   },
   {
    "ticker": "KNOS",
-   "company": "Kainos Group",
+   "company": "Kainos Group plc",
    "kind": "ticker",
-   "direction": "watch",
-   "headline": "The numbers delivered everything August promised — revenue +37%, profit +30% — and the language, the retention score and the growth rate all stopped improving at once.",
-   "trigger": "Green-shoot 1-of-3 and deterioration 1-of-3 — mixed directions, no alert. Numbers & guide green, Disclosure red.",
+   "direction": "up",
+   "headline": "Revenue up 37%, profit up 30%, orders at a record. August’s raised guide stands, but hired help is eating into margins.",
+   "trigger": "1 of 3 fired: bookings and existing-customer revenue green for a third half, with August’s raise held. Language fell from +2 to 0 and is unlit; the reused March customer score is noted, not counted",
    "alert": false,
-   "fired": 2,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "g-r",
-   "rns_type": "Interim results",
+   "lights": "g-a",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-09",
-   "build_date": "2026-11-09",
-   "spec_version": "5.8",
-   "next_test": "Apr-27 YE-TU — contractors below 8% of headcount with the H2 FY27 margin recovery quantified; retention re-published as a number.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Year-end trading update, April 2027 (last year: 20 April). FY27 profit against forecasts, contractors against 8% of staff, and whether H2 margins improved.",
    "url": "KNOS.html",
    "grid": {
     "labels": [
@@ -2622,13 +2622,13 @@
      "H1 27"
     ],
     "rows": [
+     "rgrrrrggg",
      "--rrrrggg",
-     "-gagagggg",
-     "-gggggggg",
-     "-r-r-a-a-",
-     "--agarraa"
+     "ggagagggg",
+     "ggggggggg",
+     "aaagarraa"
     ],
-    "note": "Ranks 1-5 at half grain, previous bookings/backlog methodology throughout (new TCV basis tracked unscored); rightmost cell is the 9-Nov-26 interim results."
+    "note": "R1 bookings · R2 existing-customer revenue · R3 contracted backlog · R4 software subscriptions (ARR) · R5 adjusted profit margin; rightmost = Buy/Sell H1 results, 9 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -2637,25 +2637,7 @@
     "rns_date": "2026-08-18",
     "rns_type": "Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "aa-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 1.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": -0.9
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/KNOS.json?v=2026-11-09.d8dc"
+   "chart": "charts/KNOS.json?v=2026-12-26.f684"
   },
   {
    "ticker": "CHRT",
