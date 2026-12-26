@@ -2644,17 +2644,17 @@
    "company": "Somero Enterprises",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Third guide raise in four months — FY26 to ~$100m / $20.5m — in the record's first unscheduled upgrade; a capital-deployment review is announced.",
-   "trigger": "G RAISE ×3 (Jul-26 →) + Text +3 three consecutive prints; Drift unlit",
+   "headline": "Third guide raise in four months, to about $100m of revenue and $20.5m of core profit. Second-half profit is still guided below last year.",
+   "trigger": "2 of 3 fired, both green: a third guide raise in four months with the big machines growing 32%, and wording that climbed from −1 to +3. Disclosure is unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "gg-",
    "rns_type": "Trading Update",
    "rns_date": "2026-11-17",
-   "build_date": "2026-11-17",
-   "spec_version": "5.8",
-   "next_test": "YE-TU ~Jan 2027 — FY26 revenue ≥ ~$100m (H2 ≥ $51.3m); capital-deployment update due; standstill expires 31 Jan",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Year-end update, late January 2027 (last year: 29 January). Revenue of $100m or more, core profit of $20.5m, cash near $34m, and a first view on 2027 above “similar”.",
    "url": "SOM.html",
    "grid": {
     "labels": [
@@ -2676,31 +2676,13 @@
      "H2 26"
     ],
     "rows": [
+     "rrrgrrgg-",
      "rrggrrrg-",
-     "grrgrrgg-",
-     "aaaraaaa-",
+     "rrarrrra-",
      "ggrrgrrg-",
-     "-arrrrgg-"
+     "rrrarrrg-"
     ],
-    "note": "Ranks 1–5 turn emoji per H1/H2† sub-period; H2 26 = Buy/Sell TU (no per-metric content)"
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "gg-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 4.3
-     },
-     {
-      "m": "EBITDA",
-      "gap": 8.9
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
+    "note": "R1 boomed screeds · R2 North America · R3 gross margin · R4 Europe · R5 core profit; rightmost = Buy/Sell trading update, 17 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -2709,7 +2691,7 @@
     "rns_date": "2026-09-08",
     "rns_type": "Interim Results"
    },
-   "chart": "charts/SOM.json?v=2026-11-17.2801"
+   "chart": "charts/SOM.json?v=2026-12-26.294c"
   },
   {
    "ticker": "GFRD",
