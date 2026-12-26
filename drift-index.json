@@ -3789,17 +3789,17 @@
    "company": "Gattaca plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY26 audited at £6.1m, +85%; contractors re-quantified at +10%; FY27 anchored to the £6.5m consensus the exit rate already beats.",
-   "trigger": "Numbers & guide green (Feb-26 · May-26) · Language unlit · Disclosure green (Nov-26) — 2-of-3 green-shoot alert",
-   "alert": true,
-   "fired": 2,
+   "headline": "Profit up 85% on more contractors and busier salespeople. FY27 is guided to £6.5m, only 7% more, and contract growth has started to slow.",
+   "trigger": "1 of 3 fired: contractor numbers went from flat to more than 10% up and fees per salesperson grew 20%. Language unlit. Disclosure amber: contract margin not printed, but it can be worked out and rose",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "g-g",
-   "rns_type": "FY26 FY R",
+   "lights": "g-a",
+   "rns_type": "FY26 Results",
    "rns_date": "2026-11-03",
-   "build_date": "2026-11-03",
-   "spec_version": "v5.8",
-   "next_test": "H1 FY27 TU c.12 Feb 2027: an 'ahead of £6.5m' phrase, a contractor rate repeated, SoW stabilising",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "February 2027 half-year trading update (last year: 11 February): any move from £6.5m for FY27, contractor numbers, and contract fee growth against 15.4%.",
    "url": "GATC.html",
    "grid": {
     "labels": [
@@ -3821,13 +3821,13 @@
      "H2 26"
     ],
     "rows": [
-     "-aaggagag",
-     "-rrraggga",
-     "-ggrggrgg",
-     "-grrgargr",
-     "gggaaaaga"
+     "-aaagagag",
+     "rarrggaga",
+     "-grrgraga",
+     "--ragragr",
+     "-gaaaraga"
     ],
-    "note": "R1 contractor volume · R2 perm fees · R3 NFI/sales head (H1/FY) · R4 contract+SoW NFI · R5 contract margin (H1/FY); rightmost = H2 FY26†/FY26 audited, 3 Nov 2026 FY R"
+    "note": "R1 contractor numbers · R2 permanent hire fees · R3 fees per salesperson · R4 contract fees · R5 contract margin; rightmost = Buy/Sell full-year results, 3 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -3836,25 +3836,7 @@
     "rns_date": "2026-08-17",
     "rns_type": "FY26 YE-TU"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 7
-     },
-     {
-      "m": "EBITDA",
-      "gap": 38.9
-     },
-     {
-      "m": "PBT",
-      "gap": 30.6
-     }
-    ]
-   },
-   "chart": "charts/GATC-chart.json?v=2026-11-03.8b9c"
+   "chart": "charts/GATC-chart.json?v=2026-12-26.7ef9"
   },
   {
    "ticker": "TPK",
