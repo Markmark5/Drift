@@ -4643,20 +4643,20 @@
   },
   {
    "ticker": "GBG",
-   "company": "GB Group",
+   "company": "GB Group plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Guide reiterated, but margin fell 2.4pp, new-logo growth withheld again and £126m of Americas goodwill burned; the CFO is leaving too.",
-   "trigger": "3 of 3 — Numbers & guide, Language and Disclosure all fired in the deterioration direction",
+   "headline": "Guide held after August’s cut, but profit fell 9%, America shrank 13% and a £126m write-down followed. The finance chief is leaving too.",
+   "trigger": "3 of 3 fired, all downward: sales guide cut in August and margin down 2.4 points, four of the last five updates scored below zero, and growth from new customers is no longer given",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "H1 R",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-11-24",
-   "build_date": "2026-12-02",
-   "spec_version": "5.8",
-   "next_test": "FY27 YE-TU (April 2027): NRR with the attrition fully reflected, the 1–3% and c.21% landing, a named CFO and the GFS decision.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 22 April): year-end trading update. Sales growth inside 1% to 3%, a margin near 21%, retention after the American losses, and a new finance chief.",
    "url": "GBG.html",
    "grid": {
     "labels": [
@@ -4679,39 +4679,21 @@
     ],
     "rows": [
      "---gggrrg",
-     "----ggraa",
+     "rragggraa",
      "---a-rgax",
-     "----garaa",
-     "--rggaaar"
+     "rraggaraa",
+     "rrrggaaar"
     ],
-    "note": "R1 NRR · R2 Identity CCY · R3 new-logo · R4 group CCY · R5 adj margin; YoY pp, H1/FY (R5 H1/H2)"
+    "note": "R1 spend kept from existing customers · R2 Identity growth · R3 growth from new customers · R4 group growth · R5 margin; R1 to R4 show H1 then full year; rightmost = H1 FY27, from the half-year results of 24 Nov 2026"
    },
    "prev": {
     "direction": "down",
     "fired": 3,
     "lights": "rrr",
     "rns_date": "2026-10-20",
-    "rns_type": "H1 TU"
+    "rns_type": "H1 Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "aaa",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.3
-     },
-     {
-      "m": "EBITDA",
-      "gap": 1.7
-     },
-     {
-      "m": "PBT",
-      "gap": 2
-     }
-    ]
-   },
-   "chart": "charts/GBG.json?v=2026-12-02.f237"
+   "chart": "charts/GBG.json?v=2026-12-26.759d"
   },
   {
    "ticker": "EVPL",
