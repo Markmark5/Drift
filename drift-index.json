@@ -1516,17 +1516,18 @@
    "company": "Genuit Group plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Guidance cut to £84m, seven million below the consensus floor; like-for-like still negative but improving for a third straight print",
-   "trigger": "Cond 1 hard/G (CUT to £84m) · Cond 2 text (-3) · Cond 3 drift (vitality withheld)",
+   "headline": "2026 profit guide cut to about £84m, 8% below the lowest forecast. Warm weather and rate worries hit heating, and margin was already falling.",
+   "trigger": "3 of 3 fired: 2026 operating profit guide cut to about £84m with first-half margin down again; five negative prints running to −3; new-product share of sales missing from the August results",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "rrr",
-   "rns_type": "YE-TU",
+   "rns_type": "Trading Update",
    "rns_date": "2026-10-20",
-   "build_date": "2026-10-20",
-   "spec_version": "v5.8",
-   "next_test": "Mar-2027 full year results — whether £84m holds, whether like-for-like turns positive, and whether vitality returns to print",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Full-year results in March 2027 (last year: 10 March): operating profit against about £84m, second-half margin against 16.4%, net debt against £179.3m, and any guide for 2027.",
+   "url": "GEN.html",
    "grid": {
     "labels": [
      "R1",
@@ -1536,7 +1537,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -1544,18 +1544,18 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "rrrrrggar",
-     "-rgrrggar",
-     "rgaaaaraa",
-     "--rxrxrxx",
-     "------r-g"
+     "gaaaarar-",
+     "gaxrxrxx-",
+     "aaagrrar-",
+     "rrrrggar-",
+     "rarrggar-"
     ],
-    "note": "R1 like-for-like · R2 profit · R3 margin · R4 vitality · R5 cash conversion, half grain, right-anchored on H1 FY26 — the latest scored column."
+    "note": "R1 operating margin · R2 new-product share of sales · R3 stock and customer bills in days · R4 like-for-like sales growth · R5 operating profit; rightmost = Buy/Sell trading update, 20 Oct 2026"
    },
-   "url": "GEN.html",
    "prev": {
     "direction": "down",
     "fired": 3,
@@ -1563,25 +1563,7 @@
     "rns_date": "2026-08-11",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -2.7
-     }
-    ]
-   },
-   "chart": "charts/GEN.json?v=2026-10-20.b99d"
+   "chart": "charts/GEN.json?v=2026-12-26.1d7e"
   },
   {
    "ticker": "ZOO",
