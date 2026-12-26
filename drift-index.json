@@ -53,17 +53,17 @@
    "company": "FDM Group (Holdings) plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Third confirming print: consultants 2,070 at October — the first positive year-on-year count since 2022 — and the FY26 guide held.",
-   "trigger": "green-shoot conditions 1+2 — second consecutive sequential rise in rank-1 plus six consecutive rising language prints",
-   "alert": true,
-   "fired": 2,
+   "headline": "Consultants out working for clients rose again to 2,070, the first yearly rise since April 2023. Full-year profit is expected in line.",
+   "trigger": "1 of 3 fired: consultants at clients up two counts running, to 2,042 in June and 2,070 in October",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gg-",
+   "lights": "g-a",
    "rns_type": "Trading Update",
    "rns_date": "2026-11-04",
-   "build_date": "2026-11-04",
-   "spec_version": "v5.8",
-   "next_test": "Jan-27 YE-TU — FY revenue at the c.£164m consensus needs H2 above H1's £78.6m; the first sequential revenue rise since 2022.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Year-end update in late January 2027 (last year: 28 January): December consultant count against 2,070, full-year revenue against £157m, which is twice the first half, and any first words on 2027.",
    "url": "FDM.html",
    "grid": {
     "labels": [
@@ -85,13 +85,13 @@
      "H2 26"
     ],
     "rows": [
-     "rrrrrragg",
-     "-rrrrrrg-",
-     "-grrrrrg-",
+     "grrrrrrgg",
+     "rrarrrrr-",
+     "arrraaag-",
      "-arrrrrg-",
-     "-rraaaaa-"
+     "-rrrrrrg-"
     ],
-    "note": "One row per ledger rank (R1–R5) at H-grain sub-period; rightmost cell = Buy/Sell (FY26 TU, 4 Nov 2026); g=🟢↗ a=🟡→ r=🔴↘ x=❌ -=no score"
+    "note": "R1 consultants at clients · R2 adjusted operating margin · R3 utilisation · R4 revenue · R5 adjusted pre-tax profit; rightmost = Buy/Sell trading update, 4 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -100,25 +100,7 @@
     "rns_date": "2026-08-03",
     "rns_type": "H1 Results"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "r-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -6.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -15.1
-     }
-    ]
-   },
-   "chart": "charts/FDM.json?v=2026-11-04.46ab"
+   "chart": "charts/FDM.json?v=2026-12-26.d517"
   },
   {
    "ticker": "NWF",
