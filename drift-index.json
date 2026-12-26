@@ -3166,17 +3166,17 @@
    "company": "Greggs plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Greggs raises its 2026 guide for the first time since 2022 as shop sales growth reaches 3.4%, but 2027 costs are building.",
-   "trigger": "Guide raised and like-for-like growth, a LEAD rank, turned green. Language technically met and not counted: January's conditional guide, since superseded. Disclosure not fired.",
+   "headline": "First guide raise since January 2022. Growth in existing shops reached 3.4%, but new depots will cost more in 2027.",
+   "trigger": "1 of 3 fired: the guide was raised and like-for-like growth, a LEAD rank, turned green. Language met but not counted: January’s conditional guide has been overtaken. Disclosure unlit",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ga-",
    "rns_type": "Q3 Trading Update",
    "rns_date": "2026-09-30",
-   "build_date": "2026-12-24",
-   "spec_version": "v5.8",
-   "next_test": "Early Jan 2027 Q4 trading update: like-for-like growth against a tougher 2.9%, and what Greggs says about 2027 profit",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Q4 trading update, early January 2027 (last year: 8 January). Like-for-like growth against a tougher 2.9%, and the first guide for 2027 profit.",
    "url": "GRG.html",
    "grid": {
     "labels": [
@@ -3204,7 +3204,7 @@
      "-a-r-a-a-",
      "-a-r-g-a-"
     ],
-    "note": "R1 like-for-like, R2 sales growth, R3 underlying PBT, R4 margin, R5 net cash; H1 and FY prints sit in Q2 and Q4"
+    "note": "R1 like-for-like sales growth · R2 total sales growth · R3 profit before tax · R4 operating margin · R5 net cash; half years sit in Q2 and full years in Q4; rightmost = Buy/Sell Q3 update, 30 Sep 2026"
    },
    "prev": {
     "direction": "watch",
@@ -3213,7 +3213,7 @@
     "rns_date": "2026-07-29",
     "rns_type": "H1 Results"
    },
-   "chart": "charts/GRG.json?v=2026-12-24.c71e"
+   "chart": "charts/GRG.json?v=2026-12-26.5e69"
   },
   {
    "ticker": "ALFA",
