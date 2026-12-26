@@ -4209,17 +4209,17 @@
    "company": "Wynnstay Group",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Raised to \"ahead\": FY26 profit c.£10.3m beats the £10.0m consensus, but feed volumes went unmentioned and net cash fell to £15m.",
-   "trigger": "3 of 3 lit — Numbers & guide green (in line → ahead, Nov-26), Language green (−2 → 0 → +2, Jun-26 · Nov-26), Disclosure red (feed volume qualitative then unmentioned, Jun-26 · Nov-26); 2-of-3 green-shoot alert",
+   "headline": "FY26 profit beats forecasts at about £10.3m. But feed volumes went unmentioned, cash fell by £10.7m, and FY27 is only “in line”.",
+   "trigger": "3 of 3 fired: the FY26 guide went from “in line” to “ahead”, the tone rose twice running from −2 to 0 to +2, and feed volume has lost its figure, then its mention. Two of the three point up",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "ggr",
-   "rns_type": "YE-TU",
+   "rns_type": "Year-end Trading Update",
    "rns_date": "2026-11-30",
-   "build_date": "2026-11-30",
-   "spec_version": "5.8",
-   "next_test": "8 Feb 2027 — FY26 audited results: adjusted PBT holds c.£10.3m, and feed volume, Stores profit and the net-cash unwind reappear as figures",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "8 February 2027, FY26 audited results: is profit still about £10.3m, do feed volume and Stores profit come back as figures, and has the £10m bank facility that ends on 28 February been renewed?",
    "url": "WYN.html",
    "grid": {
     "labels": [
@@ -4241,13 +4241,13 @@
      "H2 26"
     ],
     "rows": [
-     "rrrg--a-a",
      "----ggrga",
+     "rrrg--a-a",
      "arrggrra-",
      "grrgrgrga",
      "-----gaga"
     ],
-    "note": "Rank-by-rank half-year scores, right-anchored on the FY26 YE-TU (30 Nov 2026)"
+    "note": "R1 gross profit · R2 Stores profit · R3 manufactured feed volume · R4 adjusted profit before tax · R5 Arable profit; rightmost = the half to October 2026, words only except R4"
    },
    "prev": {
     "direction": "watch",
@@ -4256,25 +4256,7 @@
     "rns_date": "2026-06-29",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "--a",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": null
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 1.3
-     }
-    ]
-   },
-   "chart": "charts/WYN.json?v=2026-11-30.0283"
+   "chart": "charts/WYN.json?v=2026-12-26.44f4"
   },
   {
    "ticker": "BBY",
