@@ -1588,17 +1588,17 @@
    "company": "4imprint Group plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Guide held at $130m as consensus caught up; new-customer decline narrowed again to −3%, but margins kept slipping through the autumn.",
-   "trigger": "Numbers & guide fired red on a continuing run — seven red turns on adjusted profit before tax and a first gross margin fall at H1-26. Disclosure fired the green-shoot mirror at Aug-26. Language is technically met on the Mar-26 and May-26 prints but discounted by the August reversal; Nov-26 scored 0. Two conditions fired in opposite directions, so nothing converges and no alert follows. G at this RNS: flat — the guide was reaffirmed and consensus rose to meet it.",
+   "headline": "Guide held at about $130m, 14% below last year. New customer orders are falling more slowly, but tariff costs are still eating the margin.",
+   "trigger": "2 of 3 fired: gross margin fell 1.3 points and profit fell two halves running (red), against new-customer figures and a profit number coming back (green). They pull opposite ways, so no alert",
    "alert": false,
    "fired": 2,
    "fired_of": 3,
    "lights": "rag",
    "rns_type": "Trading Statement",
    "rns_date": "2026-11-10",
-   "build_date": "2026-11-11",
-   "spec_version": "v5.8",
-   "next_test": "Jan 2027 year-end update: does profit print at or above $130m, and does 'not less than' floor language return?",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Year-end update in January 2027 (last year: 20 January). Profit at $130m or more, gross margin still above 31%, and new customer orders no worse than the third quarter’s −3%.",
    "url": "FOUR.html",
    "grid": {
     "labels": [
@@ -1609,7 +1609,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -1617,16 +1616,17 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "--rrrrrxg",
-     "--rrrrrra",
-     "aaggggaar",
-     "ggarrraaa",
-     "--rrrrrrr"
+     "aggggaar-",
+     "rrrrrrxg-",
+     "rrrrrrra-",
+     "garrraaa-",
+     "ggrrrrrr-"
     ],
-    "note": "Rows are the five ledger ranks in rank order at half-year grain, right-anchored on H1-26, the latest scored half; the 10 Nov 2026 Buy/Sell trading statement carries no grid column."
+    "note": "R1 gross margin · R2 new customers · R3 total orders · R4 sales per marketing dollar · R5 adjusted pre-tax profit; rightmost = Buy/Sell trading update, 10 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -1635,25 +1635,7 @@
     "rns_date": "2026-08-05",
     "rns_type": "H1 Results"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.5
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 2
-     }
-    ]
-   },
-   "chart": "charts/FOUR.json?v=2026-11-11.0d96"
+   "chart": "charts/FOUR.json?v=2026-12-26.10bd"
   },
   {
    "ticker": "BOOM",
