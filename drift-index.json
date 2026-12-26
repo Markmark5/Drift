@@ -3763,17 +3763,17 @@
    "company": "Currys plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "H1 profit +55% and iD Mobile hits 2.8m six months early; guide held at consensus — but sales have moderated into Peak.",
-   "trigger": "Numbers & guide green — May-26 raise delivered and iD Mobile's six-half green run continues; Language unlit; Disclosure unlit",
+   "headline": "First-half profit rose 55% to £34m with both regions up. The guide is held at about £202m, though sales growth has slowed since October.",
+   "trigger": "1 of 3 fired: both regions grew first-half profit and group margin widened to 1.6%. Language is flat at 0, a held guide beside a named sales slowdown. Disclosure is clear: no ranked figure withheld",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
-   "rns_type": "H1 Results",
+   "rns_type": "Half-year results",
    "rns_date": "2026-12-17",
-   "build_date": "2026-12-17",
-   "spec_version": "v5.8",
-   "next_test": "Peak trading update plus the new CEO's strategy statement, Jan 2027: whether the habitual January raise arrives for a fourth consecutive year.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "21 January 2027, Peak trading and strategy update: a fourth January raise, or at least £202m held, with UK and Nordic Peak sales growing despite the console shortage.",
    "url": "CURY.html",
    "grid": {
     "labels": [
@@ -3785,23 +3785,23 @@
     ],
     "periods": [
      "H1 23",
-     "H2 23",
+     "H2† 23",
      "H1 24",
-     "H2 24",
+     "H2† 24",
      "H1 25",
-     "H2 25",
+     "H2† 25",
      "H1 26",
-     "H2 26",
+     "H2† 26",
      "H1 27"
     ],
     "rows": [
-     "r-aggagga",
-     "rragarggr",
-     "---gggggg",
-     "ggrrggrgg",
-     "r-gaggaaa"
+     "rrgggagag",
+     "rraggagga",
+     "ragaggaaa",
+     "ggggggggg",
+     "ggrrgarag"
     ],
-    "note": "Nordics LFL, Nordics adj EBIT, iD Mobile subs, UK&I adj EBIT, UK&I LFL — half-year grain"
+    "note": "R1 Nordics adjusted EBIT · R2 Nordics like-for-like · R3 UK and Ireland like-for-like · R4 iD Mobile subscribers · R5 UK and Ireland adjusted EBIT; rightmost = Buy/Sell half-year results, 17 Dec 2026"
    },
    "prev": {
     "direction": "up",
@@ -3810,25 +3810,7 @@
     "rns_date": "2026-09-10",
     "rns_type": "AGM TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "aag",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 1.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": 1.3
-     },
-     {
-      "m": "PBT",
-      "gap": 15.6
-     }
-    ]
-   },
-   "chart": "charts/CURY.json?v=2026-12-17.a04a"
+   "chart": "charts/CURY.json?v=2026-12-26.2ee9"
   },
   {
    "ticker": "KIE",
