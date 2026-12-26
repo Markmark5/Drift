@@ -4702,20 +4702,20 @@
   },
   {
    "ticker": "TPX",
-   "company": "TPXimpact",
+   "company": "TPXimpact Holdings plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "H1 beats its own three-week-old floors — revenue +60%, margin 13.9%, debt eliminated; ≥£105m and ≥£14m reconfirmed.",
-   "trigger": "Green-shoot: conditions 1 and 2 converge on hard prints; condition 3 fires red on disclosure",
+   "headline": "Revenue up 60%, profit up 152%, debt gone. October’s raise stands, but the order book still has no number.",
+   "trigger": "3 of 3 fired: margin green a fourth half and new business a second, with October’s raise held; five strongly positive documents in a row; no committed-revenue figure since November 2024",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "ggr",
-   "rns_type": "H1 Results",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-10",
-   "build_date": "2026-11-10",
-   "spec_version": "v5.8",
-   "next_test": "Q3 TU ~Feb-27: a floor raised above £105m, and a forward order book £ figure — the one number still dark.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Third-quarter update, late February 2027 (last year: 24 February). A guide above £105m, new business above £110m for the year so far, and a figure for committed revenue.",
    "url": "TPX.html",
    "grid": {
     "labels": [
@@ -4737,13 +4737,13 @@
      "H1 27"
     ],
     "rows": [
-     "--g-r-x-a",
-     "--agagggg",
-     "xx--raxxg",
-     "-rggaaagg",
-     "----rrggg"
+     "a-g-r-x-x",
+     "rggrrgrgg",
+     "rrggagggg",
+     "rrggaaagg",
+     "rrggrrrgg"
     ],
-    "note": "R1 forward committed revenue, R2 adj EBITDA margin, R3 new business wins, R4 net debt, R5 revenue"
+    "note": "R1 committed revenue · R2 new business won · R3 adjusted EBITDA margin · R4 net debt · R5 revenue; rightmost = Buy/Sell H1 results, 10 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -4752,25 +4752,7 @@
     "rns_date": "2026-10-15",
     "rns_type": "H1 Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "gg-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 6.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": 16.9
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/TPX.json?v=2026-11-10.7e5d"
+   "chart": "charts/TPX.json?v=2026-12-26.1c1c"
   },
   {
    "ticker": "BBSN",
