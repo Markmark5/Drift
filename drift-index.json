@@ -952,17 +952,17 @@
    "company": "CML Microsystems Plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "First profitable half in two years and a RAISE to “ahead of market expectations” — order backlog now beyond two years, margin still the laggard.",
-   "trigger": "green mirror 3-of-3 (G-column RAISE to market expectations on the latest RNS + language rising four prints from below zero + order book re-quantified and backlog/pipeline printed); deterioration 3-of-3 all printed history",
+   "headline": "First operating profit in two years, and the year is now guided ahead of the market. Chips led, but gross margin is still lower.",
+   "trigger": "3 of 3 fired, all green. Guide raised to ahead of the market with chip sales up 29%. Language has risen from −3 to +2 in four updates. Order book length is given again for the first time since November 2022",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
    "lights": "ggg",
-   "rns_type": "H1 R",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-17",
-   "build_date": "2026-11-17",
-   "spec_version": "v5.8",
-   "next_test": "Apr 2027 YE-TU: FY27 revenue at or above £23.9m with H2 gross margin above 64%, and GNSS still on a CY2028 production path.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Early April 2027, year-end trading update (last year: 1 April). Revenue above £24.6m, a second half in profit, and “ahead of market expectations” still there.",
    "url": "CML.html",
    "grid": {
     "labels": [
@@ -984,13 +984,13 @@
      "H1 27"
     ],
     "rows": [
-     "ggaxxaggg",
-     "--ragrrgg",
+     "--rrrargg",
+     "arrrxxgag",
+     "aaarrrrgg",
      "aaarrarrr",
-     "aaaarrrgg",
-     "--arrrrrg"
+     "ggarrrrrg"
     ],
-    "note": "R1 order book/intake · R2 revenue · R3 gross margin · R4 inventory/revenue · R5 PfO pre-exceptional. Halves, oldest left; rightmost = FY27 H1 (Buy/Sell)."
+    "note": "R1 chip sales · R2 order book wording · R3 stock against sales · R4 gross margin · R5 operating profit; rightmost = Buy/Sell half-year results, 17 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -999,25 +999,7 @@
     "rns_date": "2026-08-11",
     "rns_type": "AGM Statement"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ga-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 3
-     },
-     {
-      "m": "EBITDA",
-      "gap": -1.3
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/CML.json?v=2026-11-17.fefd"
+   "chart": "charts/CML.json?v=2026-12-26.207f"
   },
   {
    "ticker": "DATA",
