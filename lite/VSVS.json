@@ -1,46 +1,10 @@
 {
  "ticker": "VSVS",
- "v": "2026-11-05.d167",
+ "v": "2026-12-26.add3",
  "ccy": "GBX",
  "src": "Yahoo VSVS.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   475.8
-  ],
-  [
-   "2021-10-29",
-   472.0
-  ],
-  [
-   "2021-11-05",
-   470.4
-  ],
-  [
-   "2021-11-12",
-   480.2
-  ],
-  [
-   "2021-11-19",
-   465.4
-  ],
-  [
-   "2021-11-26",
-   428.6
-  ],
-  [
-   "2021-12-03",
-   431.6
-  ],
-  [
-   "2021-12-10",
-   423.2
-  ],
-  [
-   "2021-12-17",
-   430.2
-  ],
   [
    "2021-12-24",
    438.0
@@ -1060,18 +1024,37 @@
   [
    "2026-10-30",
    474.0
+  ],
+  [
+   "2026-11-06",
+   461.2
+  ],
+  [
+   "2026-11-13",
+   459.8
+  ],
+  [
+   "2026-11-20",
+   465.2
+  ],
+  [
+   "2026-11-28",
+   489.4
+  ],
+  [
+   "2026-12-04",
+   481.0
+  ],
+  [
+   "2026-12-11",
+   482.0
+  ],
+  [
+   "2026-12-18",
+   477.4
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-11",
-   "doc": "Q3 TU",
-   "fy": "FY21",
-   "g": "flat",
-   "s": -1,
-   "q": "Consequently, we expect Group trading profit (EBITA (1) ) for 2021 to be in line with current analyst expectations (2) , albeit towards the lower end of the range.",
-   "file": "20211111_VSVS_Trading-Statement.md"
-  },
   {
    "d": "2022-03-03",
    "doc": "FY R",
@@ -1279,38 +1262,24 @@
    "q": "Accordingly, our trading profit outturn for the full year 2026 is expected to be broadly in line with FY25 trading profit on a constant currency basis.",
    "file": "20261105_VSVS_Trading-Statement.md",
    "gnote": "discounted: RHI Magnesita possible offer"
+  },
+  {
+   "d": "2026-11-30",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "The Vesuvius Directors have considered the Vesuvius FY26 Profit Forecast and confirm that, as at the date of this Announcement, the Vesuvius FY26 Profit Forecast remains valid, that it has been properly compiled on the basis of the assumptions set out below and that the basis of accounting used is consistent with Vesuvius’ existing accounting policies.",
+   "file": "20261130_VSVS_RECOMMENDED-ACQUISITION-OF-VESUVIUS-PLC.md",
+   "gnote": "discounted: RHIM recommended acquisition (offer period)"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-05",
-  "doc": "Q3 TU",
-  "file": "20261105_VSVS_Trading-Statement.md",
-  "vs": "Q3 TU Nov-25 · H1 R Jul-26 · H1 TU Jul-26 · back to Nov-23, Nov-24",
-  "lines": [
-   {
-    "sev": "red",
-    "type": "Anchor softened",
-    "text": "Jul-26 “we now expect full-year trading profit to be slightly ahead of trading profit for FY25” → Nov-26 “expected to be broadly in line with FY25 trading profit”, a lower guide not described as a change; “in line with our expectations” now covers Flow Control and Foundry only",
-    "span": "Group expectations anchor Mar-26 and May-26 → dropped Jul-26 → guide lower again"
-   },
-   {
-    "sev": "amber",
-    "type": "Pushed out",
-    "text": "North America operational issues: Jul-26 “are expected to be resolved by the end of the year” → Nov-26 “substantively resolved by the year end”, backlog “expected to be substantially eliminated by the year-end”"
-   },
-   {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "Market share: Nov-24 “Continued market share gains in Flow Control and Foundry”, Nov-25 “Continued market share gains in both Steel and Foundry” → Nov-26 no mention; H1-26 had said “both Flow Control and Advanced Refractories lost market share overall”",
-    "span": "Share gains in the autumn update Nov-23, Nov-24, Nov-25 → first gap"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Medium-term view: Nov-25 “In the medium term, the market outlook is more positive” and Jul-26 “will continue in the second half and beyond” → Nov-26 no view past year end",
-    "span": "Inside the RHI Magnesita offer period"
-   }
-  ]
+  "rns": "2026-11-30",
+  "doc": "OPS",
+  "file": "20261130_VSVS_RECOMMENDED-ACQUISITION-OF-VESUVIUS-PLC.md",
+  "vs": "Q3 TU 5 Nov-26 · PUSU extension 24 Nov-26 · H1 R Jul-26",
+  "lines": []
  }
 }
