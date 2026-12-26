@@ -1516,17 +1516,17 @@
    "company": "ZOO Digital Group plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "First profit in three and a half years on returning growth — but the half leaned on one-off work the company says won't repeat",
-   "trigger": "0 of 3 — all three lamps amber: Numbers & guide split both ways; the Sep-26 Language fire resolved one print later; Disclosure drops resumed, freelancer count withheld (unranked).",
+   "headline": "First half-year pre-tax profit in over three years, and EBITDA up 79%. Part of it was one-off work the company won’t count on again.",
+   "trigger": "0 of 3 fired. Numbers split both ways: localisation and EBITDA up, media services, margin and net cash down. Language is back to neutral. September’s missing profit and cash figures returned",
    "alert": false,
    "fired": 0,
    "fired_of": 3,
    "lights": "aaa",
-   "rns_type": "H1 R",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-10",
-   "build_date": "2026-11-10",
-   "spec_version": "v5.8",
-   "next_test": "Apr-27 YE-TU: H2 revenue near $20m with the one-offs gone, the market anchor intact, and the dubbing pipeline converting into orders.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late April 2027, year-end trading update (last year: 29 April). Second-half revenue near $20m without one-off work, EBITDA of at least $4.1m for the year.",
    "url": "ZOO.html",
    "grid": {
     "labels": [
@@ -1548,13 +1548,13 @@
      "H1 27"
     ],
     "rows": [
-     "g-rrggrag",
-     "r-rrggrrr",
-     "g-rrggagg",
+     "grrrggrag",
+     "rrrrggrrr",
+     "grrrggagg",
      "agrrgggar",
      "gggrrrrgr"
     ],
-    "note": "R1 localisation, R2 media services, R3 adj EBITDA, R4 gross margin, R5 net cash (R5 at H1/FY-end dates, Sep-22 to Sep-26)."
+    "note": "R1 localisation revenue · R2 media services revenue · R3 adjusted EBITDA · R4 gross margin · R5 net cash; rightmost = Buy/Sell half-year results, 10 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -1563,25 +1563,7 @@
     "rns_date": "2026-09-29",
     "rns_type": "AGM"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -0.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/ZOO.json?v=2026-11-10.7df9"
+   "chart": "charts/ZOO.json?v=2026-12-26.c895"
   },
   {
    "ticker": "FOUR",
