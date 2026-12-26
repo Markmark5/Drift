@@ -2085,16 +2085,16 @@
    "company": "LBG Media plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "In line only after June's cut: second-half Indirect fell about 63%, and EBITDA without Uncovered was £15.0m, the bottom of guidance.",
-   "trigger": "Numbers & guide: guide cut in April and June 2026, both LEAD ranks red at the last two prints, full-year margin about 15.6% against 27.4%. Language: −2 in April and −3 in June, neutral in October. Disclosure not fired.",
+   "headline": "In line only after June’s cut: second-half Indirect fell about 63%, and EBITDA without Uncovered was £15.0m, the bottom of guidance.",
+   "trigger": "2 of 3 fired: guide cut in April and June 2026 with both LEAD ranks red at the last two prints; language −2 in April and −3 in June, neutral in October. Disclosure not fired. Tier 1: net cash became net debt",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
    "rns_type": "Full Year Trading Update",
    "rns_date": "2026-10-27",
-   "build_date": "2026-12-24",
-   "spec_version": "v5.8",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
    "next_test": "February 2027. Full-year results: second-half Indirect in pounds, margin against 15.6%, and whether FY27 gets a number.",
    "url": "LBG.html",
    "grid": {
@@ -2123,7 +2123,7 @@
      "rr-g---gg",
      "gr-g---gg"
     ],
-    "note": "R1 Indirect revenue, R2 adjusted EBITDA margin, R3 adjusted EBITDA, R4 Direct revenue, R5 total revenue."
+    "note": "R1 Indirect revenue · R2 adjusted EBITDA margin · R3 adjusted EBITDA · R4 Direct revenue · R5 total revenue; rightmost = Buy/Sell full-year trading update, 27 Oct 2026"
    },
    "tier1": true,
    "prev": {
@@ -2133,7 +2133,7 @@
     "rns_date": "2026-06-09",
     "rns_type": "H1 Results"
    },
-   "chart": "charts/LBG.json?v=2026-12-24.1301"
+   "chart": "charts/LBG.json?v=2026-12-26.9ea3"
   },
   {
    "ticker": "HOUSEBUILDERS",
