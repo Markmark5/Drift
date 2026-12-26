@@ -800,20 +800,20 @@
   },
   {
    "ticker": "SFR",
-   "company": "Severfield plc",
+   "company": "Severfield",
    "kind": "ticker",
-   "direction": "watch",
-   "headline": "First raise in 29 months — profit nearly quadruples and the book hits £629m — but net debt doubled year-on-year and India's book printed its first fall.",
-   "trigger": "1 of 3 — Numbers & guide green-shoot (G RAISE + order-book refill); Language amber (red run superseded); Tier-1 net debt technically met, operator-discounted — no alert",
+   "direction": "up",
+   "headline": "Profit guide lifted towards the top of £12–15m, above the £12.9m forecast. Order book hit £629m, but net debt jumped to £44.8m.",
+   "trigger": "1 of 3 fired: green. Guide raised towards the top of £12-15m, above the £12.9m market forecast, with the order book, work due in 12 months, profit and margin all better two columns running. Language is one step up, to +1, and needs two. Nothing ranked has gone quiet",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
-   "lights": "ga-",
-   "rns_type": "H1 R",
+   "lights": "g--",
+   "rns_type": "Interim Results",
    "rns_date": "2026-11-24",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "FY27 Final ~Jun-27: underlying PBT ≥£14m, net debt broadly flat on £28.2m, JSSL book back above ₹4,143cr",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (last year: 31 March), year-end update: is FY27 profit still towards £15m, is net debt back to about £28m, and is the first FY28 guide higher?",
    "url": "SFR.html",
    "grid": {
     "labels": [
@@ -824,7 +824,6 @@
      "R5"
     ],
     "periods": [
-     "H1 23",
      "H2 23",
      "H1 24",
      "H2 24",
@@ -832,16 +831,17 @@
      "H2 25",
      "H1 26",
      "H2 26",
-     "H1 27"
+     "H1 27",
+     "H2 27"
     ],
     "rows": [
-     "-grrrgrgg",
-     "--gggrrgg",
-     "--ggrrrra",
-     "--rrgrrgg",
-     "-aggggggr"
+     "garrrrgg-",
+     "grgrrrggg",
+     "grgrraggg",
+     "aggarrgg-",
+     "rgrggggga"
     ],
-    "note": "Rows = ledger ranks R1-R5 at half grain (R3 FY cells span two slots); rightmost = ⭐ H1 FY27 R, 24 Nov 2026."
+    "note": "R1 profit before tax and one-offs · R2 order book · R3 work due in 12 months · R4 profit margin · R5 India order book; rightmost = the half to March 2027, still open, so it holds only the November order counts"
    },
    "prev": {
     "direction": "watch",
@@ -850,25 +850,7 @@
     "rns_date": "2026-07-29",
     "rns_type": "AGM Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 5.5
-     }
-    ]
-   },
-   "chart": "charts/SFR.json?v=2026-12-02.a604"
+   "chart": "charts/SFR.json?v=2026-12-26.ef71"
   },
   {
    "ticker": "GNS",
