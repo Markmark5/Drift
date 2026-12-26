@@ -3049,17 +3049,17 @@
    "company": "Renishaw plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "First numeric FY27 guide: revenue growth over 30% and margins in the mid-20%s — about 6% above the £1.0bn consensus.",
-   "trigger": "1 of 3: G RAISE on first numeric FY27 guide; language cleared; disclosure amber (policy)",
+   "headline": "First hard numbers for this year: sales up over 30% and a mid-20%s margin. That floor is 6% above the forecast on the day.",
+   "trigger": "1 of 3 fired, green: “strong progress” for FY27 became revenue growth of over 30% at a mid-20%s margin. Language is unlit. Disclosure is amber because quarterly profit stopped by stated policy",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "g-a",
-   "rns_type": "Guide TU",
+   "rns_type": "Trading Update",
    "rns_date": "2026-12-16",
-   "build_date": "2026-12-16",
-   "spec_version": "5.8",
-   "next_test": "Feb-27 H1 FY27 results: first hard profit print against the mid-20%s margin guide and the £1,003m / £227m consensus.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Mid February 2027 (last year: 11 February): half-year results. Margin above 20%, second-quarter revenue above £252m, and “over 30%” kept or raised.",
    "url": "RSW.html",
    "grid": {
     "labels": [
@@ -3081,13 +3081,13 @@
      "Q2 27"
     ],
     "rows": [
-     "ggaggggga",
-     "aggrggga-",
-     "a-a-a-g--",
+     "rggrggga-",
+     "grrggaaaa",
+     "g-g-r-g--",
      "rgg-g-g--",
-     "----a-g--"
+     "a-a-a-g--"
     ],
-    "note": "Ranks 1-5 at quarter grain, right-anchored on the 16 Dec 2026 FY27 Guide TU."
+    "note": "R1 quarterly revenue · R2 order book in words · R3 contract liabilities · R4 adjusted profit before tax · R5 adjusted operating margin; rightmost = Q2 FY27, from the trading update of 16 Dec 2026"
    },
    "prev": {
     "direction": "up",
@@ -3096,25 +3096,7 @@
     "rns_date": "2026-10-22",
     "rns_type": "Q1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "g--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 2.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/RSW.json?v=2026-12-16.b707"
+   "chart": "charts/RSW.json?v=2026-12-26.a9a9"
   },
   {
    "ticker": "RPI",
