@@ -3138,17 +3138,17 @@
    "company": "Hays plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Unscheduled upgrade: H1 guided to at least £35m, 41% above consensus, five weeks after the profit-silent Q1 — the silence was an upgrade in waiting.",
-   "trigger": "2-of-3 fired, converging green: G RAISE (first numeric H1 floor) + profit guide re-quantified; Language amber (one rising print, mirror needs two)",
-   "alert": true,
-   "fired": 2,
+   "headline": "Unscheduled upgrade: first-half profit of at least £35m, 41% above forecasts and up from £20.1m. Fees were still falling at the last count.",
+   "trigger": "1 of 3 fired, green: first-half profit guided to at least £35m, second raise in four months, and permanent fees are falling more slowly. Language has one rise and needs two. Disclosure is unlit",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gag",
-   "rns_type": "TU",
+   "lights": "g--",
+   "rns_type": "Trading Update",
    "rns_date": "2026-11-18",
-   "build_date": "2026-11-18",
-   "spec_version": "v5.8",
-   "next_test": "14 Jan 2027 — Q2 27 TU: Germany prints modest positive LFL and the ≥£35m H1 floor is held or raised; H1 results 26 Feb deliver the proof",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "14 January 2027: second-quarter update. Germany back to growth, the £35m floor held or beaten, and permanent fees falling by less than 7%. Half-year results follow on 26 February.",
    "url": "HAS.html",
    "grid": {
     "labels": [
@@ -3159,7 +3159,6 @@
      "R5"
     ],
     "periods": [
-     "Q1 25",
      "Q2 25",
      "Q3 25",
      "Q4 25",
@@ -3167,16 +3166,17 @@
      "Q2 26",
      "Q3 26",
      "Q4 26",
-     "Q1 27"
+     "Q1 27",
+     "Q2 27"
     ],
     "rows": [
-     "raaggaaaa",
-     "aaaxgaa-g",
-     "raaaaaaag",
-     "-r-r-a-g-",
-     "rgrgrgrgr"
+     "aaggaagg-",
+     "aaggaaaa-",
+     "raggaaaa-",
+     "rrrrarra-",
+     "r-r-a-g--"
     ],
-    "note": "Rows are ledger ranks R1-R5 at quarterly grain; R4 prints at half-ends only"
+    "note": "R1 permanent fees · R2 group fees · R3 Germany fees · R4 consultants · R5 operating profit; rightmost = Buy/Sell trading update, 18 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -3185,25 +3185,7 @@
     "rns_date": "2026-10-12",
     "rns_type": "Q1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "g--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 5.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/HAS.json?v=2026-11-18.2b65"
+   "chart": "charts/HAS.json?v=2026-12-26.c1bb"
   },
   {
    "ticker": "VLX",
