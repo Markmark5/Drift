@@ -389,18 +389,18 @@
    "company": "Billington Holdings Plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "FY26 guide cut 34–52% below the £8.3m consensus, five weeks after “in line” — one contract loss, one deferral, order book still record.",
-   "trigger": "2 of 3 lit, same direction — ALERT: Numbers & guide red (G CUT, £4.0–5.5m vs £8.3m); Language red (−3, “below current market expectations”); Disclosure amber (year-end update resumed, but as a forced warning).",
+   "headline": "FY26 profit guide cut to £4.0m–£5.5m, against £8.3m forecasts, 38 days after “in line”. One job lost margin. One slipped to 2027.",
+   "trigger": "2 of 3 fired: FY26 profit guide cut to £4.0m–£5.5m against £8.3m forecasts, and language at −3. Disclosure amber, not counted: the year-end update skipped in December 2025 is back, but only as a warning",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rra",
-   "rns_type": "YE-TU",
+   "rns_type": "Trading Update",
    "rns_date": "2026-11-06",
-   "build_date": "2026-11-11",
-   "spec_version": "v5.8",
-   "next_test": "CMD 26 Nov, then FY R Apr-27 — does the outturn reach the £5.5m top, and does an FY27 guide near £9.5m consensus survive?",
-   "url": "20261111_BILN_Drift_Tracker.html",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "FY26 results, about 21 April 2027, or an earlier year-end update: does profit reach £5.5m, is the northern job finished, and is 2027 still in line?",
+   "url": "BILN.html",
    "grid": {
     "labels": [
      "R1",
@@ -421,13 +421,13 @@
      "H1 26"
     ],
     "rows": [
-     "grggrrrgg",
+     "--ggrrrgg",
+     "-rrggarar",
      "arrgrrrgg",
-     "aragrrrag",
-     "ggggarrrg",
+     "agggarrrg",
      "aggaaarrg"
     ],
-    "note": "R1 revenue, R2 steel content, R3 labour intensity (inverted), R4 underlying PBT, R5 steel-frames segment margin; half-year cells, rightmost = H1 FY26"
+    "note": "R1 revenue · R2 unbilled work as a share of a year’s revenue · R3 steel content · R4 profit before tax and one-offs · R5 steel frames margin; rightmost = half-year to June 2026. The 6 Nov 2026 update gives only a forecast range, so it adds no column"
    },
    "prev": {
     "direction": "watch",
@@ -436,25 +436,7 @@
     "rns_date": "2026-09-29",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "rar",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -3.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": -1.4
-     },
-     {
-      "m": "PBT",
-      "gap": -2.3
-     }
-    ]
-   },
-   "chart": "charts/BILN.json?v=2026-11-11.8818"
+   "chart": "charts/BILN.json?v=2026-12-26.081e"
   },
   {
    "ticker": "DSCV",
