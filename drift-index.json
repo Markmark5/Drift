@@ -3589,18 +3589,18 @@
    "company": "TT Electronics plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Second raise in three months — a £45m floor set materially ahead of a consensus that had already caught up.",
-   "trigger": "Second G RAISE (£45m floor vs £40m consensus) plus Lexicon at +3, four rising prints; Disclosure amber, not counted",
+   "headline": "Second profit raise in three months: at least £45m, against a £40.0m forecast. Sales have not grown yet, and the update gives no other figure.",
+   "trigger": "2 of 3 fired, both green. Guide raised in September and December 2026 after two better halves of profit, and the wording has risen twice running. Disclosure is amber, not counted: the update gives no sales or debt figure, but promises them for 14 January",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "gga",
-   "rns_type": "YE-TU",
+   "rns_type": "Trading Update",
    "rns_date": "2026-12-03",
-   "build_date": "2026-12-03",
-   "spec_version": "v5.8",
-   "next_test": "14 Jan 2027 post-close update: the outturn against the £45m floor, and whether book-to-bill and FY27 language appear.",
-   "url": "20261203_TTG_Drift_Tracker.html",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "14 January 2027, year-end trading update: is profit above £45m, did sales grow in the second half, and is there a first view of FY27? Full results follow on 16 March 2027.",
+   "url": "TTG.html",
    "grid": {
     "labels": [
      "R1",
@@ -3622,30 +3622,12 @@
     ],
     "rows": [
      "--grrrrgg",
-     "-rxx--rgg",
-     "-aararrag",
+     "-ggrrrrag",
      "aaggarrgg",
-     "raaaagaga"
+     "raaaagaga",
+     "gaaaarrag"
     ],
-    "note": "Rows are the five ledger ranks; rightmost cell is the H1 FY26 Buy/Sell print."
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "r-a",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -3.4
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 0.3
-     }
-    ]
+    "note": "R1 operating profit before one-offs · R2 like-for-like sales growth · R3 profit margin · R4 net debt without leases · R5 inventories; rightmost = the half to June 2026"
    },
    "prev": {
     "direction": "up",
@@ -3654,7 +3636,7 @@
     "rns_date": "2026-09-02",
     "rns_type": "H1 R"
    },
-   "chart": "charts/TTG.json?v=2026-12-03.94da"
+   "chart": "charts/TTG.json?v=2026-12-26.0c9c"
   },
   {
    "ticker": "BAB",
