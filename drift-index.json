@@ -1271,17 +1271,17 @@
    "company": "Fonix plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY27 opens in line with UK momentum strong — the +18% H2 exit rate now waits on January's first numbers.",
-   "trigger": "2 of 3 green-shoot: Numbers & guide (H2 GP Δrate +16.4pp audited, Jul-26 · Sep-26) + Disclosure (Jul-26 window fire stands)",
-   "alert": true,
-   "fired": 2,
+   "headline": "FY27 opens “in line” with strong UK momentum, after second-half gross profit jumped 18%. But overseas income slipped, and the AGM gave no numbers.",
+   "trigger": "1 of 3 fired: FY26 beat its guide in July, and audited second-half gross profit grew 18.4%. Disclosure amber, not counted: the AGM dropped the Board’s usual line on growth",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "g-g",
-   "rns_type": "AGM",
+   "lights": "g-a",
+   "rns_type": "AGM Statement",
    "rns_date": "2026-11-18",
-   "build_date": "2026-11-18",
-   "spec_version": "v5.8",
-   "next_test": "H1 FY27 TU Jan-27 — first FY27 numbers vs consensus revenue +4.8%, EBITDA +8.9%",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 22 January), half-year trading update: is gross profit at least £11.6m, 10% up, and is payment volume above £160m?",
    "url": "FNX.html",
    "grid": {
     "labels": [
@@ -1303,18 +1303,13 @@
      "H2 26"
     ],
     "rows": [
-     "-ggggrrag",
-     "-gagaaaag",
-     "-ggggrrrg",
-     "-ggggrrrg",
-     "-aaaaagaa"
+     "-----rrga",
+     "-ragarrgg",
+     "-rgggrggr",
+     "-rgggrrag",
+     "-raggrrag"
     ],
-    "note": "Five ledger ranks, H1/H2 sub-periods, right-anchored on the FY26 FY TU."
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "---",
-    "rows": []
+    "note": "R1 overseas gross profit · R2 payment volume · R3 messaging gross profit · R4 group gross profit · R5 adjusted EBITDA; rightmost = second half of FY26, printed in September 2026. The November AGM gave no figures"
    },
    "prev": {
     "direction": "up",
@@ -1323,7 +1318,7 @@
     "rns_date": "2026-09-22",
     "rns_type": "FY R"
    },
-   "chart": "charts/FNX.json?v=2026-11-18.57db"
+   "chart": "charts/FNX.json?v=2026-12-26.eea2"
   },
   {
    "ticker": "SAAS",
