@@ -367,6 +367,8 @@ function render(){
 /* ── price overlay (chart.js, dark theme, no snapshot tail on the wall) ── */
 var HASDC=typeof window.DriftChart==='object';
 var CHARTS={};
+/* Ad blockers refuse any address containing /gatc.js, which charts/GATC.json does, so that file has its own name. */
+function chartFile(t){return 'charts/'+(t==='GATC'?'GATC-chart':t)+'.json';}
 function loadChart(url,tries){
   return fetch(url).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
     .catch(function(e){if(!tries)throw e;
@@ -545,7 +547,7 @@ function commitFiles(tok,entry,htmlPath,htmlB64,attempt){
     if(idxPos>=0)idx.tickers[idxPos]=entry; else idx.tickers.push(entry);
     idx.updated=new Date().toISOString().slice(0,10);
     var files=[[htmlPath,htmlB64],['drift-index.json',toB64(JSON.stringify(idx,null,2))]];
-    if(UPCHART.data)files.push(['charts/'+entry.ticker+'.json',toB64(JSON.stringify(UPCHART.data))]);
+    if(UPCHART.data)files.push([chartFile(entry.ticker),toB64(JSON.stringify(UPCHART.data))]);
     setStatus('busy','Uploading '+files.length+' files…');
     return Promise.all(files.map(function(f){
       return gh(tok,'POST','git/blobs',{content:f[1],encoding:'base64'}).then(function(b){
@@ -578,7 +580,7 @@ function upPush(){
   if(UPCHART.err){setStatus('err','✗ Upload refused — '+UPCHART.err);return;}
   if(UPCHART.data&&String(UPCHART.data.ticker).toUpperCase()!==String(entry.ticker).toUpperCase()){
     setStatus('err','✗ Upload refused — drift-chart is for '+UPCHART.data.ticker+' but the entry is for '+entry.ticker+'.');return;}
-  if(UPCHART.data)entry.chart='charts/'+entry.ticker+'.json?v='+UPCHART.data.v;
+  if(UPCHART.data)entry.chart=chartFile(entry.ticker)+'?v='+UPCHART.data.v;
   else delete entry.chart;
   var expectedName=(entry.url&&/^[A-Za-z0-9._-]+\.html$/.test(entry.url))?entry.url:entry.ticker+'.html';
   if(UPFILE.name!==expectedName){
