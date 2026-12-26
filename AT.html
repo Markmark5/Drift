@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -410,58 +410,8 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 <p class="note"><b>Watch, not scored.</b> <b>Rental share of revenue</b> — H1 26 <b>71.3%</b> against 75.0% · FY25 <b>74.9%</b>, the third yearly fall from 83.6%. This was Rank 2 on the old page. The company printed the half-year split only once, in September 2026, so it cannot be scored across the record.</p>
 <p class="note"><b>Watch, not scored.</b> <b>Organic growth</b> — H1 23 <b>40.5%</b>, H1 24 16%, H1 25 1.3%, H1 26 +1.7% at constant exchange rates. <b>Return on capital</b> — 27.6% in FY23, 20.5% at H1 26. Both are company figures; the tables are in the drawer below.</p>
 <p class="note"><b>Watch, not scored.</b> <b>Regions, H1 26</b> — Europe <b>£70.5m</b>, +7.5% · Americas £14.4m, +1.8% · Asia Pacific £8.1m, −30.4% · Middle East £7.2m, −7.3%. Five first halves and the market forecasts are in the drawer below.</p>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H1 22</td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td></tr><tr><td class="rl">R1</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-x"></td><td class="sc s-x"></td><td class="sc s-x"></td><td class="sc s-x bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "AT.",
- "company": "Ashtead Technology Holdings",
- "kind": "ticker",
- "direction": "down",
- "headline": "First-half profit fell 7.3% after August’s guide cut. Ember then bought the company at 615p; the shares left the market on 17 December 2026.",
- "trigger": "3 of 3 fired: guide cut with two margin ranks red; three conditional prints, then a cut; cost utilisation withheld since March 2025. Final read, company now private",
- "alert": true,
- "fired": 3,
- "fired_of": 3,
- "lights": "rrr",
- "rns_type": "H1 Results",
- "rns_date": "2026-09-01",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "None. Ember’s 615p cash offer took effect on 16 December 2026 and the listing was cancelled the next day. No further results will reach the market.",
- "url": "AT.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H1 22",
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26"
-  ],
-  "rows": [
-   "ggggrarrr",
-   "gggarxxxx",
-   "ggggrraar",
-   "--gggarrr",
-   "--ggrrrrr"
-  ],
-  "note": "R1 margin after outside costs · R2 cost utilisation · R3 adjusted EBITA margin · R4 revenue · R5 adjusted EBITA; rightmost = Buy/Sell half-year results, 1 Sep 2026"
- },
- "chart": "charts/AT..json?v=2026-12-24.4d7e"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> Here the quality of each pound of sales turns before the profit does. Revenue was still growing 61% in the report where both margins and utilisation first fell.</p><table class="t3"><thead><tr><th>Rank</th><th>Metric</th><th>What it is, plainly</th><th>How measured</th><th>Grain &amp; basis</th><th>Role</th><th>Why chosen</th></tr></thead><tbody><tr><td><b>1</b></td><td><b>Margin after outside costs</b></td><td>What is left of each £100 of sales after paying suppliers and subcontractors</td><td>Gross profit ÷ revenue to FY24; revenue less external costs from H1 25. Same line, new name</td><td>Half · points move year-on-year</td><td>LEAD</td><td>Red 10 months before the 2025 cut and 5 months before the 2026 cut</td></tr><tr><td><b>2</b></td><td><b>Cost utilisation</b></td><td>How much of the hire fleet, by cost, is out working</td><td>Company figure, twelve-month average</td><td>Half · points move year-on-year</td><td>LEAD</td><td>Peaked June 2023, first fall September 2024, then withheld</td></tr><tr><td><b>3</b></td><td><b>Adjusted EBITA margin</b></td><td>Profit from each £100 of sales after all running costs and wear and tear</td><td>Adjusted EBITA ÷ revenue</td><td>Half · points move year-on-year</td><td>LEAD</td><td>Red 10 months before the 2025 cut; only five weeks before the 2026 cut</td></tr><tr><td><b>4</b></td><td><b>Revenue</b></td><td>Total sales</td><td>Income statement, £m</td><td>Half · year-on-year, banded change in growth</td><td>CONFIRM</td><td>Turned red only after the first cut</td></tr><tr><td><b>5</b></td><td><b>Adjusted EBITA</b></td><td>The profit line the company guides</td><td>Company figure, £m</td><td>Half · year-on-year, banded change in growth</td><td>CONFIRM</td><td>It is the guided line. It also ran red through a raise</td></tr></tbody></table><p>Ranks 1 and 3 share the same cost line and Rank 5 is Rank 3 times Rank 4, so agreement between them is not independent proof.</p><p><strong>Not used:</strong> book-to-bill, because the company prints no order intake.</p></div></details>
 <details class="sub"><summary>Backtest — every rank, and every metric rejected in favour of one, against each turn</summary>

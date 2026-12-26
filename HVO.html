@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -441,65 +441,8 @@ Old page faults fixed
 <div class="gridwrap"><table class="grid" style="--n:11"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><thead><tr class="yband"><th class="lab"></th><th colspan="2">FY21</th><th colspan="2">FY22</th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="1">FY26</th></tr><tr><th class="lab">Rank</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead bs-col" data-p="H1">⭐ H1 R · Sep-26</th></tr></thead><tbody><tr class="secbar"><td colspan="12"><span class="sec">Rank 1 — Deferred income £m <span class="nat">· client money received before the work is done · arrow = up or down since the last print · band £2.5m</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td></tr><tr class="vrow"><td class="lab">£m · change since the last print</td><td><span class="val">—</span></td><td><span class="val">13.2</span><span class="delta">—</span></td><td><span class="val">17.2</span><span class="delta">+4.0 🟢↗</span></td><td><span class="val">20.8</span><span class="delta">+3.6 🟢↗</span></td><td><span class="val">19.4</span><span class="delta">−1.4 🟡→</span></td><td><span class="val">24.9</span><span class="delta">+5.5 🟢↗</span></td><td><span class="val">21.6</span><span class="delta neg">−3.3 🔴↘</span></td><td><span class="val">19.6</span><span class="delta">−2.1 🟡→</span></td><td><span class="val">12.0</span><span class="delta neg">−7.6 🔴↘</span></td><td><span class="val">4.3</span><span class="delta neg">−7.7 🔴↘</span></td><td class="bs-col"><span class="val">11.1</span><span class="delta">+6.8 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">13.2</span><span class="anote"></span></td><td colspan="2"><span class="aval">20.8</span><span class="anote"></span></td><td colspan="2"><span class="aval">24.9</span><span class="anote"></span></td><td colspan="2"><span class="aval">19.6</span><span class="anote"></span></td><td colspan="2"><span class="aval">4.3</span><span class="anote"></span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 2 — Contracted order book £m <span class="nat">· arrow = up or down since the last print · band £8m · stricter count from Dec-25</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td></tr><tr class="vrow"><td class="lab">£m · change since the last print</td><td><span class="val">25</span><span class="delta">—</span></td><td><span class="val">46</span><span class="delta">+21 🟢↗</span></td><td><span class="val">c.70</span><span class="delta">+24 🟢↗</span></td><td><span class="val">76</span><span class="delta">+6 🟡→</span></td><td><span class="val">78</span><span class="delta">+2 🟡→</span></td><td><span class="val">80</span><span class="delta">+2 🟡→</span></td><td><span class="val">71</span><span class="delta neg">−9 🔴↘</span></td><td><span class="val">67ʳ</span><span class="delta">−4 🟡→</span></td><td><span class="val">40</span><span class="delta neg">−27 🔴↘</span></td><td><span class="val">30ʳ</span><span class="delta neg">−13.5 🔴↘</span></td><td class="bs-col"><span class="val">65</span><span class="delta">+35 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">46</span><span class="anote"></span></td><td colspan="2"><span class="aval">76</span><span class="anote"></span></td><td colspan="2"><span class="aval">80</span><span class="anote"></span></td><td colspan="2"><span class="aval">67ʳ</span><span class="anote">43.5 on new count</span></td><td colspan="2"><span class="aval">30ʳ</span><span class="anote"></span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 3 — Share of guided revenue already contracted % <span class="nat">· June = this year’s guide, December = next year’s · arrow versus same period last year · band 10 points</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td></tr><tr class="vrow"><td class="lab">% of guide · versus same period last year</td><td><span class="val">—</span></td><td><span class="val">—</span></td><td><span class="val">—</span></td><td><span class="val">>95</span><span class="delta">—</span></td><td><span class="val">100</span><span class="delta">—</span></td><td><span class="val">90</span><span class="delta">🟡→</span></td><td><span class="val">100</span><span class="delta">🟡→</span></td><td><span class="val">70</span><span class="delta neg">−20 🔴↘</span></td><td><span class="val">❌</span></td><td><span class="val">❌</span></td><td class="bs-col"><span class="val">❌</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">—</span><span class="anote"></span></td><td colspan="2"><span class="aval">>95%</span><span class="anote"></span></td><td colspan="2"><span class="aval">90%</span><span class="anote"></span></td><td colspan="2"><span class="aval">70%</span><span class="anote"></span></td><td colspan="2"><span class="aval">❌</span><span class="anote"></span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 4 — Revenue from contracts £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking faster or clearly slowing · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">£m · versus same half last year</td><td><span class="val">21.9</span><span class="delta">—</span></td><td><span class="val">14.9†</span><span class="delta">—</span></td><td><span class="val">18.0</span><span class="delta">−17.9%</span></td><td><span class="val">30.5†</span><span class="delta">+104.2%</span></td><td><span class="val">27.3</span><span class="delta">+51.6% 🟢↗</span></td><td><span class="val">28.7†</span><span class="delta neg">−5.6% 🔴↘</span></td><td><span class="val">35.6</span><span class="delta neg">+30.6% 🔴↘</span></td><td><span class="val">27.1†</span><span class="delta">−5.8% 🟡→</span></td><td><span class="val">24.2</span><span class="delta neg">−32.1% 🔴↘</span></td><td><span class="val">22.6†</span><span class="delta neg">−16.6% 🔴↘</span></td><td class="bs-col"><span class="val">16.3</span><span class="delta">−32.7% 🟡→</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">36.9</span><span class="anote">—</span></td><td colspan="2"><span class="aval">48.5</span><span class="anote">+31.5%</span></td><td colspan="2"><span class="aval">56.0</span><span class="anote">+15.6%</span></td><td colspan="2"><span class="aval">62.7</span><span class="anote">+11.9%</span></td><td colspan="2"><span class="aval">46.8</span><span class="anote">−25.4%</span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 5 — Adjusted EBITDA margin % <span class="nat">· arrow = up or down versus the same half last year · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">% of contract revenue · versus same half last year</td><td><span class="val">9.4</span><span class="delta">—</span></td><td><span class="val">5.5†</span><span class="delta">—</span></td><td><span class="val">12.6</span><span class="delta">🟢↗</span></td><td><span class="val">22.3†</span><span class="delta">🟢↗</span></td><td><span class="val">19.1</span><span class="delta">🟢↗</span></td><td><span class="val">27.2†</span><span class="delta">🟢↗</span></td><td><span class="val">24.5</span><span class="delta">🟢↗</span></td><td><span class="val">28.4†</span><span class="delta">🟡→</span></td><td><span class="val">12.5</span><span class="delta neg">🔴↘</span></td><td><span class="val">−7.1†</span><span class="delta neg">🔴↘</span></td><td class="bs-col"><span class="val">−27.4</span><span class="delta neg">🔴↘</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">7.8%</span><span class="anote"></span></td><td colspan="2"><span class="aval">18.7%</span><span class="anote"></span></td><td colspan="2"><span class="aval">23.3%</span><span class="anote"></span></td><td colspan="2"><span class="aval">26.2%</span><span class="anote"></span></td><td colspan="2"><span class="aval">3.0%</span><span class="anote"></span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar unsc"><td colspan="12"><span class="sec">Not scored — Book-to-bill, our estimate <span class="nat">· new orders ÷ revenue · above 1.0x the order book is growing · workings below</span></span></td></tr><tr class="vrow"><td class="lab">orders ÷ revenue, estimated</td><td><span class="val">—</span></td><td><span class="val">≈2.41x†</span><span class="delta">estimated</span></td><td><span class="val">≈2.33x</span><span class="delta">estimated</span></td><td><span class="val">≈1.20x†</span><span class="delta">estimated</span></td><td><span class="val">≈1.07x</span><span class="delta">estimated</span></td><td><span class="val">≈1.07x†</span><span class="delta">estimated</span></td><td><span class="val">≈0.75x</span><span class="delta">estimated</span></td><td><span class="val">≈0.85x†</span><span class="delta">estimated<br>with CRS</span></td><td><span class="val">≈−0.12x</span><span class="delta">estimated</span></td><td><span class="val">—</span><span class="delta">recount</span></td><td class="bs-col"><span class="val">≈3.15x</span><span class="delta">estimated<br>ex Berlin</span></td></tr></tbody></table></div>
 <p class="note"><b>Watch, not scored.</b> The company prints no ratio. Estimated as closing order book, less opening order book, plus revenue, all divided by revenue.</p>
 <p class="note"><b>Watch, not scored.</b> Cash was dropped from the ranks because it rose to a record £44.2m five months before the May 2025 cut.</p>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H1 22</td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td></tr><tr><td class="rl">R1</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-x"></td><td class="sc s-x"></td><td class="sc s-x bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "HVO",
- "company": "hVIVO plc",
- "kind": "ticker",
- "direction": "watch",
- "headline": "FY26 guide cut to about £47m, or £44m without Berlin. The order book has more than doubled, but clients keep moving the start dates.",
- "trigger": "3 of 3 fired: FY26 guide cut to about £47m, or £44m without CRS Berlin; language −1, −2, −3; share of guide contracted missing since April 2025. Against that, order book and client deposits both turned up",
- "alert": true,
- "fired": 3,
- "fired_of": 3,
- "lights": "rrr",
- "rns_type": "Interim Results",
- "rns_date": "2026-09-15",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "Late January 2027 trading update (last year: 29 January): FY26 revenue against £47m, adjusted EBITDA against a low single-digit loss, and cash against £13.0m.",
- "url": "HVO.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H1 22",
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26"
-  ],
-  "rows": [
-   "ggagrarrg",
-   "gaaararrg",
-   "---aarxxx",
-   "--grrarra",
-   "gggggarrr"
-  ],
-  "note": "R1 deferred income · R2 contracted order book · R3 share of guide contracted · R4 revenue · R5 adjusted EBITDA margin; rightmost = Buy/Sell interim results, 15 Sep 2026"
- },
- "prev": {
-  "direction": "watch",
-  "fired": 3,
-  "lights": "rrr",
-  "rns_date": "2026-07-23",
-  "rns_type": "H1 TU"
- },
- "chart": "charts/HVO.json?v=2026-12-24.93de"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> hVIVO's clients pay before the work is done, so the money held in advance falls before revenue does. It fell before both guide cuts. Revenue and margin set records in the year before the first one.</p>
 <table class="t3"><thead><tr><th>Rank</th><th>Metric</th><th>What it is, plainly</th><th>How measured</th><th>Grain and comparison</th><th>Role</th><th>Why chosen</th></tr></thead><tbody>

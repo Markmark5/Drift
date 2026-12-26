@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -445,65 +445,8 @@ Old page faults fixed
 <div class="gridwrap"><table class="grid" style="--n:10"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><thead><tr class="yband"><th class="lab"></th><th colspan="2">FY22</th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="2">FY26</th></tr><tr><th class="lab">Rank</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead bs-col" data-p="H2">⭐ FY R · Sep-26</th></tr></thead><tbody><tr class="secbar"><td colspan="11"><span class="sec">Rank 1 — Adjusted EBITDA margin % <span class="nat">· arrow = up or down versus the same half last year · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr><tr class="vrow"><td class="lab">% of revenue · points versus same half last year</td><td><span class="val">10.1</span><span class="delta">+7.1 🟢↗</span></td><td><span class="val">8.3†</span><span class="delta">+16.4 🟢↗</span></td><td><span class="val">2.5</span><span class="delta neg">−7.6 🔴↘</span></td><td><span class="val">5.2†</span><span class="delta neg">−3.2 🔴↘</span></td><td><span class="val">7.2</span><span class="delta">+4.7 🟢↗</span></td><td><span class="val">5.1†</span><span class="delta">0.0 🟡→</span></td><td><span class="val">8.2</span><span class="delta">+1.0 🟡→</span></td><td><span class="val">6.8†</span><span class="delta">+1.7 🟡→</span></td><td><span class="val">8.7</span><span class="delta">+0.5 🟡→</span></td><td class="bs-col"><span class="val">11.1†</span><span class="delta">+4.3 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">9.0%</span><span class="anote"></span></td><td colspan="2"><span class="aval">3.8%</span><span class="anote"></span></td><td colspan="2"><span class="aval">6.2%</span><span class="anote"></span></td><td colspan="2"><span class="aval">7.5%</span><span class="anote"></span></td><td colspan="2"><span class="aval">10.0%</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="11"><span class="sec">Rank 2 — Net cash £m <span class="nat">· arrow = up or down since the last print · band £1.0m</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Nov-21</td><td>May-22</td><td>Nov-22</td><td>May-23</td><td>Nov-23</td><td>May-24</td><td>Nov-24</td><td>May-25</td><td>Nov-25</td><td>May-26</td></tr><tr class="vrow"><td class="lab">£m · change since the last print</td><td><span class="val">11.1</span><span class="delta">IPO cash</span></td><td><span class="val">12.3</span><span class="delta">+1.2 🟢↗</span></td><td><span class="val">9.0</span><span class="delta neg">−3.4 🔴↘</span></td><td><span class="val">8.5</span><span class="delta">−0.5 🟡→</span></td><td><span class="val">7.9</span><span class="delta">−0.6 🟡→</span></td><td><span class="val">7.6</span><span class="delta">−0.2 🟡→</span></td><td><span class="val">9.1</span><span class="delta">+1.5 🟢↗</span></td><td><span class="val">10.4</span><span class="delta">+1.3 🟢↗</span></td><td><span class="val">11.9</span><span class="delta">+1.4 🟢↗</span></td><td class="bs-col"><span class="val">14.5</span><span class="delta">+2.6 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">£12.3m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£8.5m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£7.6m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£10.4m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£14.5m</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="11"><span class="sec">Rank 3 — Sales bookings £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr><tr class="vrow"><td class="lab">£m · versus same half last year</td><td><span class="val">26.5</span><span class="delta">+148%</span></td><td><span class="val">24.6†</span><span class="delta">+88%</span></td><td><span class="val">32.6</span><span class="delta neg">+23% 🔴↘</span></td><td><span class="val">37.3†</span><span class="delta neg">+52% 🔴↘</span></td><td><span class="val">12.6</span><span class="delta neg">−61% 🔴↘</span></td><td><span class="val">23.4†</span><span class="delta neg">−37% 🔴↘</span></td><td><span class="val">42.0‡</span><span class="delta">+29.4 🟢↗</span></td><td><span class="val">39.3ʳ</span><span class="delta">+68% 🟢↗</span></td><td><span class="val">13.4</span><span class="delta neg">−68% 🔴↘</span></td><td class="bs-col"><span class="val">37.3ʳ</span><span class="delta neg">−5% 🔴↘</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">£51.1m</span><span class="anote">+115%</span></td><td colspan="2"><span class="aval">£69.9m</span><span class="anote">+37%</span></td><td colspan="2"><span class="aval">£36.0m</span><span class="anote">−48%</span></td><td colspan="2"><span class="aval">£81.3mʳ</span><span class="anote">+126%</span></td><td colspan="2"><span class="aval">£50.7m</span><span class="anote">−38%</span></td></tr><tr class="secbar"><td colspan="11"><span class="sec">Rank 4 — Revenue £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td></tr><tr class="vrow"><td class="lab">£m · versus same half last year</td><td><span class="val">11.7</span><span class="delta">+131.3%</span></td><td><span class="val">17.6†</span><span class="delta">+112.6%</span></td><td><span class="val">20.6</span><span class="delta neg">+75.4% 🔴↘</span></td><td><span class="val">19.6†</span><span class="delta neg">+11.8% 🔴↘</span></td><td><span class="val">19.1</span><span class="delta neg">−6.9% 🔴↘</span></td><td><span class="val">19.4†</span><span class="delta neg">−1.1% 🔴↘</span></td><td><span class="val">21.8</span><span class="delta">+13.7% 🟢↗</span></td><td><span class="val">24.7†</span><span class="delta">+27.0% 🟢↗</span></td><td><span class="val">27.8</span><span class="delta">+27.8% 🟢↗</span></td><td class="bs-col"><span class="val">31.1†</span><span class="delta">+25.9% 🟡→</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">£29.3m</span><span class="anote">+119.7%</span></td><td colspan="2"><span class="aval">£40.2m</span><span class="anote">+37.2%</span></td><td colspan="2"><span class="aval">£38.6m</span><span class="anote">−4.0%</span></td><td colspan="2"><span class="aval">£46.4m</span><span class="anote">+20.4%</span></td><td colspan="2"><span class="aval">£58.9m</span><span class="anote">+26.8%</span></td></tr><tr class="secbar"><td colspan="11"><span class="sec">Rank 5 — Contracted backlog £m <span class="nat">· signed work not yet delivered · arrow = up or down since the last print · band £5m</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Nov-21</td><td>May-22</td><td>Nov-22</td><td>May-23</td><td>Nov-23</td><td>May-24</td><td>Nov-24</td><td>May-25</td><td>Nov-25</td><td>May-26</td></tr><tr class="vrow"><td class="lab">£m · change since the last print</td><td><span class="val">31.3</span><span class="delta">+14.9 🟢↗</span></td><td><span class="val">38.2</span><span class="delta">+6.9 🟢↗</span></td><td><span class="val">47.8</span><span class="delta">+9.6 🟢↗</span></td><td><span class="val">67.9</span><span class="delta">+20.1 🟢↗</span></td><td><span class="val">61.3</span><span class="delta neg">−6.6 🔴↘</span></td><td><span class="val">60.6ʳ</span><span class="delta">+4.3 🟡→</span></td><td><span class="val">80.8</span><span class="delta">+20.2 🟢↗</span></td><td><span class="val">93.4ʳ</span><span class="delta">+12.6 🟢↗</span></td><td><span class="val">74.4</span><span class="delta neg">−19.0 🔴↘</span></td><td class="bs-col"><span class="val">83.5</span><span class="delta">+9.1 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">£38.2m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£67.9m</span><span class="anote"></span></td><td colspan="2"><span class="aval">£60.6mʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">£93.4mʳ</span><span class="anote"></span></td><td colspan="2"><span class="aval">£83.5m</span><span class="anote"></span></td></tr><tr class="secbar unsc"><td colspan="11"><span class="sec">Not scored — Book-to-bill, calculated <span class="nat">· sales bookings ÷ revenue · above 1.0x more work is signed than delivered · workings below</span></span></td></tr><tr class="vrow"><td class="lab">bookings ÷ revenue</td><td><span class="val">≈2.26x</span><span class="delta">estimated</span></td><td><span class="val">≈1.40x†</span><span class="delta">estimated</span></td><td><span class="val">≈1.59x</span><span class="delta">estimated</span></td><td><span class="val">≈1.90x†</span><span class="delta">estimated</span></td><td><span class="val">≈0.66x</span><span class="delta">estimated</span></td><td><span class="val">≈1.20x†</span><span class="delta">estimated</span></td><td><span class="val">≈1.93x</span><span class="delta">estimated</span></td><td><span class="val">≈1.59x†</span><span class="delta">estimated</span></td><td><span class="val">≈0.48x</span><span class="delta">estimated<br>net 0.36x</span></td><td class="bs-col"><span class="val">≈1.20x†</span><span class="delta">estimated<br>or 1.31x</span></td></tr></tbody></table></div>
 <p class="note"><b>Watch, not scored.</b> The company prints no ratio. Each half is sales bookings divided by revenue, both printed.</p>
 <p class="note"><b>Watch, not scored.</b> Gross margin has fallen from 38.4% in FY22 to 30.4% in FY26, about two points of it from a change in what is counted. It is watched, not ranked, because EBITDA rose as it fell.</p>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td><td class="ph">H2 26</td></tr><tr><td class="rl">R1</td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s--"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s--"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-g bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "MTEC",
- "company": "Made Tech Group plc",
- "kind": "ticker",
- "direction": "up",
- "headline": "FY27 guide held at £63m to £66m. EBITDA margin has reached 10% and the backlog is refilling, but growth slows sharply from here.",
- "trigger": "2 of 3 fired: EBITDA margin 10.0%, up 2.5 points, after the 18 August guide raise; bookings and backlog back in print after June left them out. Language is back to 0, and bookings fell 38% in FY26",
- "alert": true,
- "fired": 2,
- "fired_of": 3,
- "lights": "g-g",
- "rns_type": "Final Results",
- "rns_date": "2026-09-29",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "First-half update for June to November 2026, expected by late February 2027. Record bookings above £42.0m, backlog against about £115m, FY27 range held, and cash after £3.0m paid for CX Feedback.",
- "url": "MTEC_drift_tracker.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26",
-   "H2 26"
-  ],
-  "rows": [
-   "grrgaaaag",
-   "graaagggg",
-   "-rrrrggrr",
-   "-rrrrggga",
-   "gggraggrg"
-  ],
-  "note": "R1 adjusted EBITDA margin · R2 net cash · R3 sales bookings · R4 revenue · R5 contracted backlog; rightmost = Buy/Sell full-year results, 29 Sep 2026"
- },
- "prev": {
-  "direction": "up",
-  "fired": 2,
-  "lights": "g-g",
-  "rns_date": "2026-08-18",
-  "rns_type": "Contract Award &amp; FY27 Guidance Upgrade"
- },
- "chart": "charts/MTEC.json?v=2026-12-24.df4e"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> Made Tech's staff cost the same whether or not projects start, so trouble shows first in margin and cash. Orders point the wrong way at turns: they hit records just before the 2023 cut and collapsed before two sets of raises.</p>
 <table class="t3"><thead><tr><th>Rank</th><th>Metric</th><th>What it is, plainly</th><th>How measured</th><th>Grain and comparison</th><th>Role</th><th>Why chosen</th></tr></thead><tbody>

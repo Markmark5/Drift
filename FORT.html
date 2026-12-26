@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -612,65 +612,8 @@ Energy coverage: often quantified, but absent from Jul-23 TU, Oct-23, Jan-24, Ma
 <h2>§2 · The grid — five ranks, twelve halves<span class="stamp">⭐ Nov TU · 11 Nov 2026</span>
 <span class="sub">Click any period header to highlight every column of that type. The starred column is the Buy/Sell RNS.</span></h2>
 <div class="gridwrap"><table class="grid" style="--n:12"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><thead><tr class="yband"><th class="lab"></th><th colspan="2">FY21</th><th colspan="2">FY22</th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="2">FY26</th></tr><tr><th class="lab">Rank</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead bs-col" data-p="H2">⭐ Nov TU · Nov-26</th></tr></thead><tbody><tr class="secbar"><td colspan="13"><span class="sec">Rank 1 — Inventories £m <span class="nat">· 🔴↘ stock rising · 🟢↗ stock falling · band 3%</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td><td>Nov-26</td></tr><tr class="vrow"><td class="lab">£m · Δ vs prior print</td><td><span class="val">35.0</span><span class="delta neg">+2.0 (+6.1%) 🔴↘</span></td><td><span class="val">32.8</span><span class="delta">−2.2 (−6.3%) 🟢↗</span></td><td><span class="val">36.3</span><span class="delta neg">+3.5 (+10.7%) 🔴↘</span></td><td><span class="val">43.0</span><span class="delta neg">+6.7 (+18.5%) 🔴↘</span></td><td><span class="val">72.6</span><span class="delta neg">+29.6 (+68.8%) 🔴↘</span></td><td><span class="val">95.8</span><span class="delta neg">+23.2 (+32.0%) 🔴↘</span></td><td><span class="val">97.1</span><span class="delta">+1.3 (+1.4%) 🟡→</span></td><td><span class="val">82.0</span><span class="delta">−15.1 (−15.6%) 🟢↗</span></td><td><span class="val">76.1</span><span class="delta">−5.9 (−7.2%) 🟢↗</span></td><td><span class="val">78.6</span><span class="delta neg">+2.5 (+3.3%) 🔴↘</span></td><td><span class="val">82.3</span><span class="delta neg">+3.7 (+4.7%) 🔴↘</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">32.8</span><span class="anote">−0.6%</span></td><td colspan="2"><span class="aval">43.0</span><span class="anote">+31.1%</span></td><td colspan="2"><span class="aval">95.8</span><span class="anote">+122.8%</span></td><td colspan="2"><span class="aval">82.0</span><span class="anote">−14.4%</span></td><td colspan="2"><span class="aval">78.6</span><span class="anote">−4.1%</span></td><td colspan="2"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="13"><span class="sec">Rank 2 — Cash conversion % <span class="nat">· arrow = up or down versus the same period last year, band 10 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>Nov-26</td></tr><tr class="vrow"><td class="lab">% · vs same period last year</td><td><span class="val">85.4</span><span class="delta">—</span></td><td><span class="val">148.5†</span><span class="delta">—</span></td><td><span class="val">81.3</span><span class="delta">🟡→</span></td><td><span class="val">119.5†</span><span class="delta neg">🔴↘</span></td><td><span class="val">−52.4</span><span class="delta neg">🔴↘</span></td><td><span class="val">40.7†</span><span class="delta neg">🔴↘</span></td><td><span class="val">54.7</span><span class="delta">🟢↗</span></td><td><span class="val">169.0†</span><span class="delta">🟢↗</span></td><td><span class="val">100.3</span><span class="delta">🟢↗</span></td><td><span class="val">122.1†</span><span class="delta neg">🔴↘</span></td><td><span class="val">31.5</span><span class="delta neg">🔴↘</span></td><td class="bs-col"><span class="val">—</span><span class="delta">outside cadence</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">115.3%</span><span class="anote"></span></td><td colspan="2"><span class="aval">99.8%</span><span class="anote"></span></td><td colspan="2"><span class="aval">−9.1%</span><span class="anote"></span></td><td colspan="2"><span class="aval">115.6%</span><span class="anote"></span></td><td colspan="2"><span class="aval">111.5%</span><span class="anote"></span></td><td colspan="2"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="13"><span class="sec">Rank 3 — Net cash / (net debt) before leases £m <span class="nat">· 🔴↘ debt rising · 🟢↗ debt falling · band £10m ‡</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td><td>Nov-26</td></tr><tr class="vrow"><td class="lab">£m · Δ vs prior print</td><td><span class="val">+26.3‡</span><span class="delta">+10.3 🟢↗</span></td><td><span class="val">+40.9‡</span><span class="delta">+14.6 🟢↗</span></td><td><span class="val">+24.1‡</span><span class="delta neg">−16.8 🔴↘</span></td><td><span class="val">(5.9)‡</span><span class="delta neg">−30.0 🔴↘</span></td><td><span class="val">(50.1)‡</span><span class="delta neg">−44.2 🔴↘</span></td><td><span class="val">(93.2)‡</span><span class="delta neg">−43.1 🔴↘</span></td><td><span class="val">(101.2)‡</span><span class="delta">−8.0 🟡→</span></td><td><span class="val">(84.9)‡</span><span class="delta">+16.3 🟢↗</span></td><td><span class="val">(69.4)‡</span><span class="delta">+15.5 🟢↗</span></td><td><span class="val">(55.7)‡</span><span class="delta">+13.7 🟢↗</span></td><td><span class="val">(74.5)‡</span><span class="delta neg">−18.8 🔴↘</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">+40.9</span><span class="anote">Δ+24.9</span></td><td colspan="2"><span class="aval">(5.9)</span><span class="anote">Δ−46.8</span></td><td colspan="2"><span class="aval">(93.2)</span><span class="anote">Δ−87.3</span></td><td colspan="2"><span class="aval">(84.9)</span><span class="anote">Δ+8.3</span></td><td colspan="2"><span class="aval">(55.7)</span><span class="anote">Δ+29.2</span></td><td colspan="2"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="13"><span class="sec">Rank 4 — Adjusted EBITDA £m <span class="nat">· 🟢↗ growing faster than last year · 🟡→ about the same pace · 🔴↘ shrinking or clearly slowing</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>Nov-26</td></tr><tr class="vrow"><td class="lab">£m · vs same period last year</td><td><span class="val">37.0</span><span class="delta">—</span></td><td><span class="val">33.4†</span><span class="delta">—</span></td><td><span class="val">46.1 (+24.6%)</span><span class="delta">—</span></td><td><span class="val">43.1† (+29.0%)</span><span class="delta">—</span></td><td><span class="val">31.1 (−32.5%)</span><span class="delta neg">🔴↘</span></td><td><span class="val">27.0† (−37.4%)</span><span class="delta neg">🔴↘</span></td><td><span class="val">24.3 (−21.9%)</span><span class="delta">🟢↗</span></td><td><span class="val">27.7† (+2.6%)</span><span class="delta">🟢↗</span></td><td><span class="val">29.9 (+23.0%)</span><span class="delta">🟢↗</span></td><td><span class="val">31.7† (+14.4%)</span><span class="delta">🟢↗</span></td><td><span class="val">27.0 (−9.7%)</span><span class="delta neg">🔴↘</span></td><td class="bs-col"><span class="val">🟡</span><span class="delta">qualitative</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">70.4</span><span class="anote"></span></td><td colspan="2"><span class="aval">89.2</span><span class="anote">+26.7%</span></td><td colspan="2"><span class="aval">58.1</span><span class="anote">−34.9%</span></td><td colspan="2"><span class="aval">52.0</span><span class="anote">−10.5%</span></td><td colspan="2"><span class="aval">61.6</span><span class="anote">+18.5%</span></td><td colspan="2"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="13"><span class="sec">Rank 5 — Adjusted EBITDA margin % <span class="nat">· arrow = up or down versus the same period last year, band 1 point</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>Nov-26</td></tr><tr class="vrow"><td class="lab">% · vs same period last year</td><td><span class="val">20.5</span><span class="delta">—</span></td><td><span class="val">17.6†</span><span class="delta">—</span></td><td><span class="val">20.7</span><span class="delta">🟡→</span></td><td><span class="val">18.5†</span><span class="delta">🟡→</span></td><td><span class="val">17.0</span><span class="delta neg">🔴↘</span></td><td><span class="val">16.5†</span><span class="delta neg">🔴↘</span></td><td><span class="val">15.0</span><span class="delta neg">🔴↘</span></td><td><span class="val">15.2†</span><span class="delta neg">🔴↘</span></td><td><span class="val">15.3</span><span class="delta">🟡→</span></td><td><span class="val">16.6†</span><span class="delta">🟢↗</span></td><td><span class="val">16.0</span><span class="delta">🟡→</span></td><td class="bs-col"><span class="val">—</span><span class="delta">outside cadence</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">19.0%</span><span class="anote"></span></td><td colspan="2"><span class="aval">19.6%</span><span class="anote"></span></td><td colspan="2"><span class="aval">16.8%</span><span class="anote"></span></td><td colspan="2"><span class="aval">15.1%</span><span class="anote"></span></td><td colspan="2"><span class="aval">16.0%</span><span class="anote"></span></td><td colspan="2"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr></tbody></table></div>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td><td class="ph">H2 26</td></tr><tr><td class="rl">R1</td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-- bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s--"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-- bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "FORT",
- "company": "Forterra plc",
- "kind": "ticker",
- "direction": "down",
- "headline": "Third guide cut of 2026: full-year EBITDA now c.£50m against £54.8m consensus, with year-end leverage lifted from about 1.5x to c.1.9x.",
- "trigger": "2 of 3 fired: guide cut to c.£50m with stock and cash conversion red two halves running; language at −3 after three prints at −2. Disclosure amber, not counted",
- "alert": true,
- "fired": 2,
- "fired_of": 3,
- "lights": "rra",
- "rns_type": "Trading Update",
- "rns_date": "2026-11-11",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "Late January 2027 (usual slot, date not announced): EBITDA against c.£50m, leverage against c.1.9x, net debt against £74.5m, and whether the £12m land cash arrived.",
- "url": "FORT.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26",
-   "H2 26"
-  ],
-  "rows": [
-   "rrraggrra",
-   "rrrgggrr-",
-   "rrragggra",
-   "-rrggggra",
-   "arrrraga-"
-  ],
-  "note": "R1 inventories · R2 cash conversion · R3 net debt before leases · R4 adjusted EBITDA · R5 adjusted EBITDA margin; rightmost = Buy/Sell trading update, 11 Nov 2026"
- },
- "prev": {
-  "direction": "down",
-  "fired": 3,
-  "lights": "rrr",
-  "rns_date": "2026-07-28",
-  "rns_type": "H1 Results"
- },
- "chart": "charts/FORT.json?v=2026-12-24.857f"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> At Forterra the balance sheet turns before the profit line, every
 time, and revenue actively misleads. In FY22 the company printed revenue +23.0% and adjusted EBITDA +26.7% and

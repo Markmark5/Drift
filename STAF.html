@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -422,58 +422,8 @@ Context · added 24 Dec 2026 from the old page. RNS figures re-checked; market a
 <h2>§2 · The grid — five ranks, eleven halves<span class="stamp">⭐ H1 R · 28 Jul 2026</span>
 <span class="sub">Click any period header to highlight every column of that type. The starred column is the Buy/Sell RNS.</span></h2>
 <div class="gridwrap"><table class="grid" style="--n:11"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><thead><tr class="yband"><th class="lab"></th><th colspan="2">FY21</th><th colspan="2">FY22</th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="1">FY26</th></tr><tr><th class="lab">Rank</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead bs-col" data-p="H1">⭐ H1 R · Jul-26</th></tr></thead><tbody><tr class="secbar"><td colspan="12"><span class="sec">Rank 1 — Recruitment GB temporary hours, millions <span class="nat">· arrow = growth speeding up or slowing versus the half before · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">m hours · versus same half last year</td><td><span class="val">26.1</span><span class="delta">—</span></td><td><span class="val">25.0†</span><span class="delta">—</span></td><td><span class="val">21.4</span><span class="delta">−18.0%</span></td><td><span class="val">22.6†</span><span class="delta">−9.6% 🟢↗</span></td><td><span class="val">18.8</span><span class="delta neg">−12.1% 🔴↘</span></td><td><span class="val">22.6†</span><span class="delta">0.0% 🟢↗</span></td><td><span class="val">20.6</span><span class="delta">+9.2% 🟢↗</span></td><td><span class="val">25.0†</span><span class="delta">+10.6% 🟡→</span></td><td><span class="val">21.5</span><span class="delta neg">+4.4% 🔴↘</span></td><td><span class="val">27.2†</span><span class="delta">+8.8% 🟢↗</span></td><td class="bs-col"><span class="val">23.8</span><span class="delta">+10.7% ◊ 🟡→</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">51.1</span><span class="anote">−8.1%</span></td><td colspan="2"><span class="aval">44.0</span><span class="anote">−13.9%</span></td><td colspan="2"><span class="aval">41.4</span><span class="anote">−5.9%</span></td><td colspan="2"><span class="aval">45.6</span><span class="anote">+10.1%</span></td><td colspan="2"><span class="aval">48.7</span><span class="anote">+6.8%</span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 2 — Profit conversion %, recruitment only <span class="nat">· operating profit ÷ gross profit · arrow versus same half last year · band 1 point</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">% · versus same half last year</td><td><span class="val">9.1</span><span class="delta">—</span></td><td><span class="val">10.8†</span><span class="delta">—</span></td><td><span class="val">7.8</span><span class="delta neg">🔴↘</span></td><td><span class="val">17.1†</span><span class="delta">🟢↗</span></td><td><span class="val">4.1</span><span class="delta neg">🔴↘</span></td><td><span class="val">17.3†</span><span class="delta">🟡→</span></td><td><span class="val">7.7</span><span class="delta">🟢↗</span></td><td><span class="val">19.4†</span><span class="delta">🟢↗</span></td><td><span class="val">11.2</span><span class="delta">🟢↗</span></td><td><span class="val">21.5†</span><span class="delta">🟢↗</span></td><td class="bs-col"><span class="val">13.9</span><span class="delta">🟢↗</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">10.0%</span><span class="anote"></span></td><td colspan="2"><span class="aval">12.6%</span><span class="anote"></span></td><td colspan="2"><span class="aval">11.2%</span><span class="anote"></span></td><td colspan="2"><span class="aval">14.3%</span><span class="anote"></span></td><td colspan="2"><span class="aval">16.6%</span><span class="anote"></span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 3 — Recruitment gross profit £m <span class="nat">· arrow = growth speeding up or slowing versus the half before · band 2 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">£m · versus same half last year</td><td><span class="val">29.6</span><span class="delta">—</span></td><td><span class="val">32.4†</span><span class="delta">—</span></td><td><span class="val">30.9</span><span class="delta">+4.4%</span></td><td><span class="val">34.0†</span><span class="delta">+4.9% 🟡→</span></td><td><span class="val">29.6</span><span class="delta neg">−4.2% 🔴↘</span></td><td><span class="val">34.6†</span><span class="delta">+1.8% 🟢↗</span></td><td><span class="val">31.2</span><span class="delta">+5.4% 🟢↗</span></td><td><span class="val">39.6†</span><span class="delta">+14.5% 🟢↗</span></td><td><span class="val">33.1</span><span class="delta neg">+6.1% 🔴↘</span></td><td><span class="val">45.2†</span><span class="delta">+14.1% 🟢↗</span></td><td class="bs-col"><span class="val">37.5</span><span class="delta">+13.3% 🟡→</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">62.0</span><span class="anote">—</span></td><td colspan="2"><span class="aval">64.9</span><span class="anote">+4.7%</span></td><td colspan="2"><span class="aval">64.2</span><span class="anote">−1.1%</span></td><td colspan="2"><span class="aval">70.8</span><span class="anote">+10.3%</span></td><td colspan="2"><span class="aval">78.3</span><span class="anote">+10.6%</span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 4 — Ireland permanent fees £m <span class="nat">· arrow = growth speeding up or slowing versus the half before · band 15 points</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">£m · versus same half last year</td><td><span class="val">0.6</span><span class="delta">—</span></td><td><span class="val">0.9†</span><span class="delta">—</span></td><td><span class="val">1.3</span><span class="delta">+117%</span></td><td><span class="val">0.9†</span><span class="delta neg">0% 🔴↘</span></td><td><span class="val">1.0</span><span class="delta neg">−23.1% 🔴↘</span></td><td><span class="val">1.0†</span><span class="delta">+11% 🟢↗</span></td><td><span class="val">1.3</span><span class="delta">+30.0% 🟢↗</span></td><td><span class="val">1.6†ʳ</span><span class="delta">+45% ◊ 🟡→</span></td><td><span class="val">1.6</span><span class="delta neg">+23.1% 🔴↘</span></td><td><span class="val">1.6†</span><span class="delta neg">0% 🔴↘</span></td><td class="bs-col"><span class="val">2.1†</span><span class="delta">+33.3% 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY aggregate</td><td colspan="2"><span class="aval">1.5</span><span class="anote">+87%</span></td><td colspan="2"><span class="aval">2.2</span><span class="anote">+45%</span></td><td colspan="2"><span class="aval">2.0</span><span class="anote">−12%</span></td><td colspan="2"><span class="aval">2.9</span><span class="anote">+38%</span></td><td colspan="2"><span class="aval">3.2</span><span class="anote">+10.3%</span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 5 — Net cash / (net debt) before leases £m <span class="nat">· compared with the same date a year earlier · band £2.1m ‡</span></span></td></tr><tr class="strip"><td class="lab">Position at</td><td>Jun-21</td><td>Dec-21</td><td>Jun-22</td><td>Dec-22</td><td>Jun-23</td><td>Dec-23</td><td>Jun-24</td><td>Dec-24</td><td>Jun-25</td><td>Dec-25</td><td>Jun-26</td></tr><tr class="vrow"><td class="lab">£m · change on a year earlier</td><td><span class="val">+20.9‡</span><span class="delta">—</span></td><td><span class="val">+6.9‡</span><span class="delta">+15.7 🟢↗</span></td><td><span class="val">(9.7)‡</span><span class="delta neg">−30.6 🔴↘</span></td><td><span class="val">+5.0‡</span><span class="delta">−1.9 🟡→</span></td><td><span class="val">(3.5)‡</span><span class="delta">+6.2 🟢↗</span></td><td><span class="val">+3.8‡</span><span class="delta">−1.2 🟡→</span></td><td><span class="val">(9.2)‡</span><span class="delta neg">−5.7 🔴↘</span></td><td><span class="val">+9.6‡</span><span class="delta">+5.8 🟢↗</span></td><td><span class="val">(5.7)‡</span><span class="delta">+3.5 🟢↗</span></td><td><span class="val">+1.5‡</span><span class="delta neg">−8.1 🔴↘</span></td><td class="bs-col"><span class="val">(14.6)‡</span><span class="delta neg">−8.9 🔴↘</span></td></tr><tr class="agg"><td class="lab">FY-end position</td><td colspan="2"><span class="aval">+6.9</span><span class="anote">Δ+15.7</span></td><td colspan="2"><span class="aval">+5.0</span><span class="anote">Δ−1.9</span></td><td colspan="2"><span class="aval">+3.8</span><span class="anote">Δ−1.2</span></td><td colspan="2"><span class="aval">+9.6</span><span class="anote">Δ+5.8</span></td><td colspan="2"><span class="aval">+1.5</span><span class="anote">Δ−8.1</span></td><td colspan="1"><span class="aval">—</span><span class="anote"></span></td></tr></tbody></table></div>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H1 22</td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td></tr><tr><td class="rl">R1</td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s--"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s--"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "STAF",
- "company": "Staffline Group plc",
- "kind": "ticker",
- "direction": "up",
- "headline": "Guide raised to the top of an £8.7m to £9.2m profit range. Growth and profit conversion are strong, but June debt more than doubled.",
- "trigger": "1 of 3 fired: guide raised to the top of a printed £8.7m to £9.2m profit range, with profit conversion green five halves running. Language is up one step, not two; disclosure unlit",
- "alert": false,
- "fired": 1,
- "fired_of": 3,
- "lights": "g--",
- "rns_type": "H1 Results",
- "rns_date": "2026-07-28",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "January 2027 trading update (last year: 20 January): FY26 profit before tax against £9.2m, Q4 hours against +11.1%, year-end net cash against £1.5m.",
- "url": "STAF.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H1 22",
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26"
-  ],
-  "rows": [
-   "-grggarga",
-   "rgraggggg",
-   "-argggrga",
-   "-rrggarrg",
-   "ragarggrr"
-  ],
-  "note": "R1 GB temporary hours · R2 profit conversion · R3 recruitment gross profit · R4 Ireland permanent fees · R5 net debt before leases; rightmost = Buy/Sell H1 results, 28 Jul 2026"
- },
- "chart": "charts/STAF.json?v=2026-12-24.2f32"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> The cost line, not the sales line, has given the cleanest early signal since 2024. Hours and gross profit slowed in H1 25, just before the biggest beat in the record; conversion did not.</p>
 <table class="t3"><thead><tr><th>Rank</th><th>Metric</th><th>What it is, plainly</th><th>How measured</th><th>Grain and comparison</th><th>Role</th><th>Why chosen</th></tr></thead><tbody>

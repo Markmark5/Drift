@@ -46,11 +46,11 @@ padding:16px 6px;gap:12px;position:relative}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
 /* trigger lights */
-.lights{background:#2b2a26;border-radius:12px;padding:12px 13px;
+.lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
-.lamp{flex:1 1 200px;background:#3b3934;border-radius:9px;padding:10px 11px;
+.lamp{flex:1 1 200px;background:var(--paper);border-radius:9px;padding:10px 11px;
 position:relative;min-width:190px}
-.lamp.off,.lamp.amb{background:#333129}
+.lamp.off,.lamp.amb{background:#1e1d1a}
 .bulb{width:28px;height:28px;border-radius:50%;margin-bottom:7px;
 border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07)}
 .b-r{background:#ff3b30} .b-g{background:#21d05e} .b-a{background:#ffb020} .b-o{background:#57544c}
@@ -63,7 +63,7 @@ border:2px solid rgba(255,255,255,.28);box-shadow:0 0 0 4px rgba(255,255,255,.07
 .tally b{font-size:26px;font-weight:700;color:#fff;line-height:1}
 .tally span{font-size:10.5px;letter-spacing:.14em;color:#c9c6bd;margin-top:4px}
 /* balance-sheet strip */
-.bstrip{margin-top:10px;border:1px dashed #57544c;border-radius:9px;padding:9px 11px;
+.bstrip{margin-top:10px;border:1px dashed var(--line);border-radius:9px;padding:9px 11px;
 display:flex;align-items:stretch;gap:10px}
 .bsweep{flex:1;display:flex;align-items:center;gap:10px;padding-right:14px;min-width:230px}
 .bbulb{width:20px;height:20px;border-radius:50%;flex:0 0 20px;border:2px solid rgba(255,255,255,.25)}
@@ -71,7 +71,7 @@ display:flex;align-items:stretch;gap:10px}
 .bstrip .s{font-size:11px;color:#c9c6bd;margin-top:2px}
 /* company-guide drawer — part of the card, not one of the page's five */
 details.guide{margin:14px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-details.guide>summary{background:#2b2a26;color:#fff;padding:8px 15px;cursor:pointer;
+details.guide>summary{background:var(--panel);color:#fff;padding:8px 15px;cursor:pointer;
 list-style:none;font-family:'Caveat',"Comic Sans MS",cursive;font-weight:700;font-size:24px}
 details.guide>summary::-webkit-details-marker{display:none}
 details.guide>summary .em{font-size:22px;margin-right:6px}
@@ -121,7 +121,7 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bsweep{min-width:0;padding-right:0}
 }
 /* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:8px 12px;
+.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
 display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
@@ -133,14 +133,14 @@ font-weight:700;flex:none}
 .mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
 /* Sits inside .lights, after .bstrip and before .mvrow */
-.hist{margin-top:9px;border:1px dashed #57544c;border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
+.hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
 .htab tr>th:first-child{text-align:left;padding-left:0;color:#fff;font-weight:600;width:88px}
 .htab th span,.hsc span{font-size:10px;color:#a8a49a}
-.htab tr+tr>*{border-top:1px solid #3f3c36}
+.htab tr+tr>*{border-top:1px solid #35332d}
 .htab .hrb{border-left:2px dashed #7fb2ff}
-.htab .hbs{background:#3b3934}
+.htab .hbs{background:var(--paper)}
 .hem{display:flex;justify-content:center;align-items:center;gap:1px}
 .hem i{font-style:normal}
 .hem u{text-decoration:none;margin-left:3px}
@@ -472,65 +472,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="gridwrap"><table class="grid" style="--n:11"><colgroup><col class="lab"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"><col class="per"></colgroup><thead><tr class="yband"><th class="lab"></th><th colspan="2">FY21</th><th colspan="2">FY22</th><th colspan="2">FY23</th><th colspan="2">FY24</th><th colspan="2">FY25</th><th colspan="1">FY26</th></tr><tr><th class="lab">Rank</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead" data-p="H1">H1</th><th class="phead" data-p="H2">H2</th><th class="phead bs-col" data-p="H1">⭐ H1 R · Sep-26</th></tr></thead><tbody><tr class="secbar"><td colspan="12"><span class="sec">Rank 1 — Underlying revenue growth % <span class="nat">· 🟢↗ up on last year · 🟡→ within 1.5 points · 🔴↘ down on last year</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>Full yr</td><td>H1</td><td>Full yr</td><td>H1</td><td>Full yr</td><td>H1</td><td>Full yr</td><td>H1</td><td>Full yr</td><td>H1</td></tr><tr class="vrow"><td class="lab">% · points vs same period last year</td><td><span class="val">—</span><span class="delta">not printed</span></td><td><span class="val">8%</span><span class="delta">—</span></td><td><span class="val">10%</span><span class="delta">—</span></td><td><span class="val">10%</span><span class="delta">+2pp 🟢↗</span></td><td><span class="val">8%</span><span class="delta neg">−2pp 🔴↘</span></td><td><span class="val">7%</span><span class="delta neg">−3pp 🔴↘</span></td><td><span class="val">5%</span><span class="delta neg">−3pp 🔴↘</span></td><td><span class="val">4%</span><span class="delta neg">−3pp 🔴↘</span></td><td><span class="val">1%</span><span class="delta neg">−4pp 🔴↘</span></td><td><span class="val">1%</span><span class="delta neg">−3pp 🔴↘</span></td><td class="bs-col"><span class="val">1%</span><span class="delta">0pp 🟡→</span></td></tr><tr class="agg"><td class="lab">FY growth</td><td colspan="2"><span class="aval">8%</span><span class="anote"></span></td><td colspan="2"><span class="aval">10%</span><span class="anote">+2pp</span></td><td colspan="2"><span class="aval">7%</span><span class="anote">−3pp</span></td><td colspan="2"><span class="aval">4%</span><span class="anote">−3pp</span></td><td colspan="2"><span class="aval">1%</span><span class="anote">−3pp</span></td><td colspan="1"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 2 — Value renewal rate, clients over £20k % <span class="nat">· 🟢↗ up on last year · 🟡→ within 1.5 points · 🔴↘ down on last year</span></span></td></tr><tr class="strip"><td class="lab">12 months to</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td></tr><tr class="vrow"><td class="lab">% · points vs a year earlier</td><td><span class="val">—</span><span class="delta">not printed</span></td><td><span class="val">97%</span><span class="delta">—</span></td><td><span class="val">100%</span><span class="delta">—</span></td><td><span class="val">101%</span><span class="delta">+4pp 🟢↗</span></td><td><span class="val">99%</span><span class="delta">−1pp 🟡→</span></td><td><span class="val">94%</span><span class="delta neg">−7pp 🔴↘</span></td><td><span class="val">93%ʳ</span><span class="delta neg">−6pp 🔴↘</span></td><td><span class="val">93%</span><span class="delta">−1pp 🟡→</span></td><td><span class="val">93%</span><span class="delta">0pp 🟡→</span></td><td><span class="val">89%</span><span class="delta neg">−4pp 🔴↘</span></td><td class="bs-col"><span class="val">91%</span><span class="delta neg">−2pp 🔴↘</span></td></tr><tr class="agg"><td class="lab">Year end</td><td colspan="2"><span class="aval">97%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">101%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">94%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">93%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">89%</span><span class="anote">at year end</span></td><td colspan="1"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 3 — Underlying growth in forward revenue % <span class="nat">· 🟢↗ up on last year · 🟡→ within 1.5 points · 🔴↘ down on last year</span></span></td></tr><tr class="strip"><td class="lab">At</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td><td>Dec</td><td>June</td></tr><tr class="vrow"><td class="lab">% · points vs a year earlier</td><td><span class="val">—</span><span class="delta">not printed</span></td><td><span class="val">10%</span><span class="delta">—</span></td><td><span class="val">13%</span><span class="delta">—</span></td><td><span class="val">12%</span><span class="delta">+2pp 🟢↗</span></td><td><span class="val">9%</span><span class="delta neg">−4pp 🔴↘</span></td><td><span class="val">4%</span><span class="delta neg">−8pp 🔴↘</span></td><td><span class="val">3%</span><span class="delta neg">−6pp 🔴↘</span></td><td><span class="val">4%ʳ</span><span class="delta">0pp 🟡→</span></td><td><span class="val">3%</span><span class="delta">0pp 🟡→</span></td><td><span class="val">3%</span><span class="delta">−1pp 🟡→</span></td><td class="bs-col"><span class="val">1%</span><span class="delta neg">−2pp 🔴↘</span></td></tr><tr class="agg"><td class="lab">Year end</td><td colspan="2"><span class="aval">10%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">12%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">4%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">4%</span><span class="anote">at year end</span></td><td colspan="2"><span class="aval">3%</span><span class="anote">at year end</span></td><td colspan="1"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 4 — Adjusted EBITDA margin % <span class="nat">· 🟢↗ up on last year · 🟡→ within 1.0 points · 🔴↘ down on last year</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">% · points vs same period last year</td><td><span class="val">33.7%</span><span class="delta">—</span></td><td><span class="val">34.3%†</span><span class="delta">—</span></td><td><span class="val">34.9%</span><span class="delta">+1.2pp 🟢↗</span></td><td><span class="val">36.1%†</span><span class="delta">+1.8pp 🟢↗</span></td><td><span class="val">39.4%</span><span class="delta">+4.5pp 🟢↗</span></td><td><span class="val">41.8%†</span><span class="delta">+5.7pp 🟢↗</span></td><td><span class="val">41.4%</span><span class="delta">+2.0pp 🟢↗</span></td><td><span class="val">40.4%†</span><span class="delta neg">−1.3pp 🔴↘</span></td><td><span class="val">33.3%</span><span class="delta neg">−8.1pp 🔴↘</span></td><td><span class="val">35.1%†</span><span class="delta neg">−5.4pp 🔴↘</span></td><td class="bs-col"><span class="val">33.6%</span><span class="delta">+0.3pp 🟡→</span></td></tr><tr class="agg"><td class="lab">FY margin</td><td colspan="2"><span class="aval">34.0%</span><span class="anote"></span></td><td colspan="2"><span class="aval">35.5%</span><span class="anote">+1.5pp</span></td><td colspan="2"><span class="aval">40.6%</span><span class="anote">+5.0pp</span></td><td colspan="2"><span class="aval">40.9%</span><span class="anote">+0.3pp</span></td><td colspan="2"><span class="aval">34.2%</span><span class="anote">−6.7pp</span></td><td colspan="1"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar"><td colspan="12"><span class="sec">Rank 5 — Adjusted EBITDA £m <span class="nat">· 🟢↗ growth faster than a year earlier · 🟡→ within 2 points · 🔴↘ growth slower</span></span></td></tr><tr class="strip"><td class="lab">Period</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td><td>H2†</td><td>H1</td></tr><tr class="vrow"><td class="lab">£m · growth on same period last year</td><td><span class="val">30.7</span><span class="delta">—</span></td><td><span class="val">33.7†</span><span class="delta">—</span></td><td><span class="val">39.0</span><span class="delta">+27.0%</span></td><td><span class="val">47.4†</span><span class="delta">+40.7%</span></td><td><span class="val">53.5</span><span class="delta">+37.2% 🟢↗</span></td><td><span class="val">57.3†</span><span class="delta neg">+20.9% 🔴↘</span></td><td><span class="val">57.8</span><span class="delta neg">+8.0% 🔴↘</span></td><td><span class="val">59.0†</span><span class="delta neg">+3.0% 🔴↘</span></td><td><span class="val">52.1</span><span class="delta neg">−9.9% 🔴↘</span></td><td><span class="val">58.1†</span><span class="delta neg">−1.5% 🔴↘</span></td><td class="bs-col"><span class="val">54.8</span><span class="delta">+5.2% 🟢↗</span></td></tr><tr class="agg"><td class="lab">FY £m</td><td colspan="2"><span class="aval">64.4</span><span class="anote"></span></td><td colspan="2"><span class="aval">86.4</span><span class="anote">+34.2%</span></td><td colspan="2"><span class="aval">110.8</span><span class="anote">+28.2%</span></td><td colspan="2"><span class="aval">116.8</span><span class="anote">+5.4%</span></td><td colspan="2"><span class="aval">110.2</span><span class="anote">−5.7%</span></td><td colspan="1"><span class="aval">—</span><span class="anote">FY in progress</span></td></tr><tr class="secbar unsc"><td colspan="12"><span class="sec">Not scored — Book-to-bill, our estimate <span class="nat">· over 1.00x means new orders beat sales · one figure a year · last column is the 12 months to June 2026</span></span></td></tr><tr class="vrow"><td class="lab">orders ÷ revenue</td><td colspan="2"><span class="val">≈1.05x</span><span class="delta">estimated</span></td><td colspan="2"><span class="val">≈1.05x</span><span class="delta">estimated</span></td><td colspan="2"><span class="val">≈1.02x</span><span class="delta">estimated</span></td><td colspan="2"><span class="val">≈1.02x</span><span class="delta">estimated</span></td><td colspan="2"><span class="val">≈1.02x</span><span class="delta">estimated</span></td><td class="bs-col"><span class="val">≈1.00x</span><span class="delta">estimated</span></td></tr></tbody></table></div>
 <p class="note"><b>Watch, not scored.</b> Forward revenue was £163.3m at June, up 4%. Without takeovers and exchange rates it was up 1%.</p>
 <p class="note"><b>Watch, not scored.</b> Cash from operations was 93% of adjusted EBITDA in the first half, the lowest first half in this record.</p>
-<details class="top"><summary>§2 workings — card strip, metric ledger, backtest, rank notes, turn methodology</summary>
+<details class="top"><summary>§2 workings — metric ledger, backtest, rank notes, turn methodology</summary>
 <div class="tbody">
-<details class="sub"><summary>🔲 Card strip — wall preview &amp; index entry</summary>
-<div class="sbody"><table class="cstrip"><tr><td></td><td class="ph">H1 22</td><td class="ph">H2 22</td><td class="ph">H1 23</td><td class="ph">H2 23</td><td class="ph">H1 24</td><td class="ph">H2 24</td><td class="ph">H1 25</td><td class="ph">H2 25</td><td class="ph">H1 26</td></tr><tr><td class="rl">R1</td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R2</td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-r"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R3</td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-a"></td><td class="sc s-r bsc"></td></tr><tr><td class="rl">R4</td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-a bsc"></td></tr><tr><td class="rl">R5</td><td class="sc s--"></td><td class="sc s--"></td><td class="sc s-g"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-r"></td><td class="sc s-g bsc"></td></tr></table>
-<p>Nine cells, ending on the Buy/Sell column (outlined). Rank order top to bottom. Green = 🟢↗, amber = 🟡→, red = 🔴↘, dark = ❌ withheld, grey = no score in that slot.</p>
-<pre class="entry">{
- "ticker": "DATA",
- "company": "GlobalData Plc",
- "kind": "ticker",
- "direction": "down",
- "headline": "Second profit cut in ten weeks: FY26 EBITDA is now guided below a range already lowered, with underlying growth stuck at 1%.",
- "trigger": "2 of 3 fired: FY26 EBITDA guide cut in July and September with renewals and forward growth down on last year; language at −1 or lower for seven updates",
- "alert": true,
- "fired": 2,
- "fired_of": 3,
- "lights": "rr-",
- "rns_type": "Half-Year Results",
- "rns_date": "2026-09-14",
- "build_date": "2026-12-24",
- "spec_version": "v5.9",
- "next_test": "January 2027, FY26 trading update (usual slot): EBITDA against about £109m to £113m, forward revenue growth against 1%, and whether 2027 gets a margin figure.",
- "url": "DATA.html",
- "grid": {
-  "labels": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5"
-  ],
-  "periods": [
-   "H1 22",
-   "H2 22",
-   "H1 23",
-   "H2 23",
-   "H1 24",
-   "H2 24",
-   "H1 25",
-   "H2 25",
-   "H1 26"
-  ],
-  "rows": [
-   "-grrrrrra",
-   "-garraarr",
-   "-grrraaar",
-   "gggggrrra",
-   "--grrrrrg"
-  ],
-  "note": "R1 underlying revenue growth (H2 slots hold the full year) · R2 value renewal rate, clients over £20k · R3 underlying growth in forward revenue · R4 adjusted EBITDA margin · R5 adjusted EBITDA; rightmost = Buy/Sell half-year results, 14 Sep 2026"
- },
- "prev": {
-  "direction": "down",
-  "fired": 2,
-  "lights": "rra",
-  "rns_date": "2026-07-09",
-  "rns_type": "H1 TU"
- },
- "chart": "charts/DATA.json?v=2026-12-24.f47d"
-}</pre></div></details>
 <details class="sub"><summary>§1 · Metric ledger: what is scored, and why</summary>
 <div class="sbody"><p><b>The finding that drives the ledger.</b> Most costs here are fixed people and data costs. When underlying sales growth fades, profit holds for a while and then drops quickly. So the ledger starts with growth and renewals, and leaves reported revenue out.</p>
 <table class="t3"><thead><tr><th>Rank</th><th>Metric</th><th>What it is, plainly</th><th>How measured</th><th>Grain</th><th>Role</th><th>Why chosen</th></tr></thead><tbody>
