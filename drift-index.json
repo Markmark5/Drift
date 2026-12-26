@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "tickers": [
   {
    "ticker": "STAF",
@@ -4931,17 +4931,17 @@
    "company": "Brave Bison Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Guide gone quiet: ‘exceed consensus’ became ‘in line with the Board’ mid-takeover, while bought-in revenue doubles everything.",
-   "trigger": "0/3 fired — all three amber: G CUT (guide gone qualitative) and Board's-expectations language discounted for the System1 offer period; Adj PBT dropped from H1 TU then restored",
+   "headline": "Guide went quiet during a takeover bid that has since lapsed: ‘exceed consensus’ became ‘in line with the Board’. Purchases doubled everything else.",
+   "trigger": "0 of 3 fired, all amber: guide lost its consensus reference and (discounted, bid running), Board's-expectations wording twice (preceded beats before); adjusted PBT dropped in July, back in August",
    "alert": false,
    "fired": 0,
    "fired_of": 3,
    "lights": "aaa",
-   "rns_type": "H1 R",
+   "rns_type": "Interim Results",
    "rns_date": "2026-08-26",
-   "build_date": "2026-10-17",
-   "spec_version": "5.8",
-   "next_test": "Jan 2027 YE-TU: FY26 Adj EBITDA ≥ £9.4m needs H2 ≥ £4.95m (+9% vs £4.54m) after acquisitions lapse.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 year-end update: FY26 adjusted EBITDA of £9.4m needs H2 of £4.95m (+9% on £4.54m), and whether consensus is named again.",
    "url": "20261017_BBSN_Drift_Tracker_v6.html",
    "grid": {
     "labels": [
@@ -4969,9 +4969,9 @@
      "-ragrrggg",
      "-argrragg"
     ],
-    "note": "R1 Services net rev · R2 Group net rev · R3 Turnover · R4 Adj EBITDA · R5 Adj PBT — YoY Δrate, ±5pp"
+    "note": "R1 Services net revenue · R2 Group net revenue · R3 Turnover · R4 Adjusted EBITDA · R5 Adjusted PBT; growth on the same half last year, band 5 points; rightmost = Buy/Sell interims, 26 Aug 2026"
    },
-   "chart": "charts/BBSN.json?v=2026-10-17.8e39"
+   "chart": "charts/BBSN.json?v=2026-12-26.fe87"
   },
   {
    "ticker": "NFG",
