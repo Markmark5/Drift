@@ -367,16 +367,25 @@ function render(){
 /* ── price overlay (chart.js, dark theme, no snapshot tail on the wall) ── */
 var HASDC=typeof window.DriftChart==='object';
 var CHARTS={};
+function loadChart(url,tries){
+  return fetch(url).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .catch(function(e){if(!tries)throw e;
+      return new Promise(function(ok){setTimeout(ok,1500*(4-tries));}).then(function(){return loadChart(url,tries-1);});});
+}
 function getChart(url){
-  if(!CHARTS[url])CHARTS[url]=fetch(url).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-    .catch(function(e){delete CHARTS[url];throw e;});
+  if(!CHARTS[url])CHARTS[url]=loadChart(url,3).catch(function(e){delete CHARTS[url];throw e;});
   return CHARTS[url];
 }
+/* The card strip is only for tickers with no chart. A chart that fails to load is retried, then offers a tap to try again. */
 function drawChart(x,el){
   getChart(x.chart).then(function(d){
     if(!el.isConnected)return;
     DriftChart.render(el,d,{theme:'dark',size:'card'});
-  }).catch(function(){if(el.isConnected)el.parentNode.outerHTML=gridHTML(x);});
+  }).catch(function(){
+    if(!el.isConnected)return;
+    el.innerHTML='<div class="pxmsg" style="cursor:pointer">chart did not load · tap to retry</div>';
+    el.firstChild.onclick=function(ev){ev.stopPropagation();el.innerHTML='<div class="pxmsg">loading price…</div>';drawChart(x,el);};
+  });
 }
 document.getElementById('q').addEventListener('input',function(e){
   Q=(e.target.value||'').trim().toUpperCase();
