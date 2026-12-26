@@ -443,17 +443,18 @@
    "company": "discoverIE Group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Guide raised again — earnings now ahead of an already-upgraded bar; Q2 organic sales +11%, order book £201m, but margin up only 0.3pp",
-   "trigger": "2-of-3: Condition 1 (G-RAISE on Buy/Sell RNS, ahead of upgraded expectations; LEAD metrics printed) + Condition 2 (Text rising run to +3)",
+   "headline": "Third raise this year, now above a forecast the Board had already lifted. First-half orders rose 22%, but margin gained only 0.3 points.",
+   "trigger": "2 of 3 fired, both green: the FY27 guide was raised in July, October and December, and the wording rose from 0 to +2 to +3. Every ranked figure was given, so disclosure is unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "gg-",
-   "rns_type": "H1 R",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-12-02",
-   "build_date": "2026-12-02",
-   "spec_version": "5.8",
-   "next_test": "Early Feb 2027 — Q3 trading update: organic sales holding near +10%, orders still ahead of sales, and \"ahead of expectations\" kept.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Early February 2027 (last year: 2 February): third-quarter update. Organic sales growth of 6% or more, orders still ahead of sales, and “ahead” kept in the guide.",
+   "url": "DSCV.html",
    "grid": {
     "labels": [
      "R1",
@@ -474,15 +475,14 @@
      "Q2 27"
     ],
     "rows": [
-     "rrgrggggg",
-     "rrgrgaggr",
-     "rrr-rrgag",
-     "ggrggaggg",
-     "gggggrraa"
+     "gr-rggagg",
+     "rgr-r-g-g",
+     "rgrgggggg",
+     "g-g-a-r-a",
+     "r-a-g-r-g"
     ],
-    "note": "One row per ledger rank at quarter grain; rightmost cell is the 2 Dec 2026 H1 results."
+    "note": "R1 organic orders · R2 order book · R3 organic sales · R4 operating margin · R5 operating profit; rightmost = Q2 FY27, from the half-year results of 2 Dec 2026"
    },
-   "url": "DSCV.html",
    "prev": {
     "direction": "up",
     "fired": 2,
@@ -490,25 +490,7 @@
     "rns_date": "2026-10-14",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a-a",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 1.8
-     }
-    ]
-   },
-   "chart": "charts/DSCV.json?v=2026-12-02.ddd0"
+   "chart": "charts/DSCV.json?v=2026-12-26.7369"
   },
   {
    "ticker": "TUNE",
