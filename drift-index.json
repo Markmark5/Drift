@@ -2400,17 +2400,17 @@
    "company": "Cohort plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "FY27 guide cut ten weeks after the AGM held it: £7.3m of legacy SEA sonar costs, £18.5m goodwill written off, EPS guided below last year.",
-   "trigger": "2 of 3 fired, deterioration: Numbers & guide red (G CUT Dec-26), Language red (🟢🟢 to 🔴🔴🔴); Disclosure unlit",
+   "headline": "Profit guide cut to £38m after old sonar jobs cost £7.3m extra. The order book is a record, but only thanks to one Polish contract.",
+   "trigger": "2 of 3 fired, down: the FY27 guide was cut and Sensors & Effectors made a loss, and the wording went from “consistent” to “disappointing” with no warning between. Disclosure is unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
-   "rns_type": "H1 R",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-12-09",
-   "build_date": "2026-12-09",
-   "spec_version": "5.8",
-   "next_test": "YE-TU ~May-27: delivery of c.£38m/£325m/60p, FY28/29 'unchanged' surviving, H2 intake ex-ORKA above revenue",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late May 2027 (last year: 27 May): year-end trading update. Did adjusted operating profit reach about £38m on £325m of revenue, with net cash, and is FY28 still “unchanged”?",
    "url": "CHRT.html",
    "grid": {
     "labels": [
@@ -2422,24 +2422,25 @@
     ],
     "periods": [
      "H1 23",
-     "FY 23",
+     "H2 23",
      "H1 24",
-     "FY 24",
+     "H2 24",
      "H1 25",
-     "FY 25",
+     "H2 25",
      "H1 26",
-     "FY 26",
+     "H2 26",
      "H1 27"
     ],
     "rows": [
-     "-rggrrrag",
-     "--grgrgrg",
-     "-aaagrrar",
-     "---rggrrr",
-     "--aagaaar"
+     "graggrrar",
+     "agggagaag",
+     "graaaaagg",
+     "ggrrggrrr",
+     "graagragr"
     ],
-    "note": "Ranks 1-5, H1/FY reduced-grain columns FY23-H1 FY27, right-anchored on the H1 FY27 results"
+    "note": "R1 Sensors & Effectors margin · R2 order book · R3 Communications & Intelligence margin · R4 revenue · R5 group margin; rightmost = the half to October 2026"
    },
+   "tier1": true,
    "prev": {
     "direction": "watch",
     "fired": 1,
@@ -2447,25 +2448,7 @@
     "rns_date": "2026-09-24",
     "rns_type": "AGM"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "r-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -2.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -68.4
-     }
-    ]
-   },
-   "chart": "charts/CHRT.json?v=2026-12-09.21b2"
+   "chart": "charts/CHRT.json?v=2026-12-26.7d4c"
   },
   {
    "ticker": "SOM",
