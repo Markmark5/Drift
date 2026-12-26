@@ -983,17 +983,17 @@
    "company": "Synectics plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "FY26 EBITDA beats at £4.3m on margin; revenue misses at £54m. Order book falls to £24.0m, cash to £8.9m.",
-   "trigger": "2 of 3, green-shoot mirror — Numbers & guide (G RAISE, Dec-26: £4.3m beats range top and consensus) · Disclosure (order book re-quantified Aug-26, held since). Language amber (+1 then flat; mirror needs two rises). Direction held watch against the count.",
-   "alert": true,
-   "fired": 2,
+   "headline": "Profit beat its guide at about £4.3m on better margins. But sales fell short, orders fell again, and the finance chief left the same day.",
+   "trigger": "0 of 3 counted, all three amber. Numbers point both ways: the profit guide was beaten, but sales missed and the order book fell 9%. Language scored −2 in May and August, then recovered to +1. Disclosure: the order book went unmentioned in May and the June update was skipped, but December gave every key figure.",
+   "alert": false,
+   "fired": 0,
    "fired_of": 3,
-   "lights": "gag",
+   "lights": "aaa",
    "rns_type": "Full Year Trading Update",
    "rns_date": "2026-12-18",
-   "build_date": "2026-12-18",
-   "spec_version": "v5.8",
-   "next_test": "FY results, Mar 2027 — the first FY27 guide since the cut cycle, audited margin, and whether “significant pipeline” becomes order book.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Early March 2027 (last year: 3 March): full-year results. First numbers for FY27, whether Energy orders have arrived, gross margin for the second half, and the final dividend.",
    "url": "SNX.html",
    "grid": {
     "labels": [
@@ -1015,40 +1015,22 @@
      "H2 26"
     ],
     "rows": [
-     "gggggrrar",
-     "-rggggarr",
-     "---ggggrr",
-     "rrgggggrr",
-     "-----rrr-"
+     "agaggrrar",
+     "---grggrr",
+     "---gaagrr",
+     "aagggggrr",
+     "-rragrgga"
     ],
-    "note": "Five ranked metrics, oldest left, Buy/Sell H2 FY26† (YE-TU c. figures) rightmost."
+    "note": "R1 order book · R2 group sales · R3 adjusted EBITDA margin · R4 net cash · R5 gross margin; rightmost = second half of FY26, worked out from the update of 18 Dec 2026"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "rr-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -31.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": -86.1
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/SNX.json?v=2026-12-18.c0a9",
    "prev": {
     "direction": "watch",
     "fired": 1,
     "lights": "aag",
     "rns_date": "2026-10-06",
     "rns_type": "Trading Update"
-   }
+   },
+   "chart": "charts/SNX.json?v=2026-12-26.3fef"
   },
   {
    "ticker": "AJB",
