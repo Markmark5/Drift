@@ -2716,36 +2716,18 @@
    "company": "Galliford Try Holdings",
    "kind": "ticker",
    "direction": "up",
-   "headline": "First AGM in the record trading ahead — slightly ahead of the Board's expectations — after FY26 beat its own top end.",
-   "trigger": "Green-shoot fire on condition 1: printed margin run plus a G RAISE at the Nov-26 AGM; conditions 2 and 3 unlit",
+   "headline": "Trading is “slightly ahead of Board expectations” for FY27, up from “in line” in September. Margins reached 3.5%, but bookings for FY28 are thinner.",
+   "trigger": "1 of 3 fired: guidance raised to “slightly ahead of Board expectations” on 12 November 2026, with margins up in the last three halves. Language and disclosure unlit",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
    "rns_type": "AGM",
    "rns_date": "2026-11-12",
-   "build_date": "2026-11-12",
-   "spec_version": "5.8",
-   "next_test": "H1 FY27 trading update, Jan-27: is \"ahead\" re-anchored to market expectations, and do Building's delayed public-sector awards convert into FY27 revenue?",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 21 January), half-year trading update: is trading ahead of the market’s forecasts, not only the Board’s, and has the order book passed £4.3bn?",
    "url": "GFRD.html",
-   "trend": {
-    "mode": "growth",
-    "cells": "a-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 1.3
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 8
-     }
-    ]
-   },
    "grid": {
     "labels": [
      "R1",
@@ -2755,6 +2737,7 @@
      "R5"
     ],
     "periods": [
+     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -2762,17 +2745,16 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26",
-     "FY 26"
+     "H2 26"
     ],
     "rows": [
-     "--gagggag",
-     "--rgrgrgr",
-     "---a-g-g-",
-     "--rggrrrg",
-     "-gaaagrgg"
+     "aaaaaaggg",
+     "aagagggaa",
+     "aaagaaaaa",
+     "-gaggrrrg",
+     "g-r-ggggg"
     ],
-    "note": "Five ranks at half grain, right-anchored on the Sep-26 final results; the Nov-26 AGM adds no grid period."
+    "note": "R1 divisional margin · R2 Infrastructure order book · R3 share of next year’s revenue secured · R4 revenue · R5 average month-end cash; rightmost = half-year to June 2026. The 12 Nov 2026 AGM update gives no new figures, so it adds no column"
    },
    "prev": {
     "direction": "up",
@@ -2781,7 +2763,7 @@
     "rns_date": "2026-09-17",
     "rns_type": "FY R"
    },
-   "chart": "charts/GFRD.json?v=2026-11-12.720c"
+   "chart": "charts/GFRD.json?v=2026-12-26.e4a1"
   },
   {
    "ticker": "CCC",
