@@ -3545,17 +3545,17 @@
    "company": "Diageo plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "First growth print in five quarters — +1.4% organic, price/mix positive — but EABL supplies most of it and North America still falls; guide held.",
-   "trigger": "Language fired (three prints ≤ −1 in trailing year); Numbers & guide amber (green-shoot discounted, EABL-flattered); Disclosure amber.",
+   "headline": "Sales grew 1.4%, its best quarter since early 2025, but over half came from a business being sold and America is still shrinking.",
+   "trigger": "1 of 3 fired: language red on the November 2025 and February 2026 cuts; numbers amber (first positive price/mix since early 2025, one print); disclosure amber (targets back, market-share figure missing).",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ara",
-   "rns_type": "Q1 TU",
+   "rns_type": "Q1 Trading Statement",
    "rns_date": "2026-11-05",
-   "build_date": "2026-11-05",
-   "spec_version": "v5.8",
-   "next_test": "Feb 2027 — H1 FY27 results: ex-EABL organic sign, NAM vs mid-single-digit-decline assumption, first savings print",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "H1 FY27 results, February 2027: sales growth without East Africa, North America against a mid-single-digit fall, and how much of the savings has arrived.",
    "url": "DGE.html",
    "grid": {
     "labels": [
@@ -3577,13 +3577,13 @@
      "Q1 27"
     ],
     "rows": [
-     "------r-g",
-     "grg-a-r-a",
-     "rgrgrgrgg",
+     "grgrrarag",
+     "grg-rrr-a",
+     "grgaarraa",
      "-g-g-a-g-",
      "-r-r-r-g-"
     ],
-    "note": "Rank rows R1 price/mix, R2 organic net sales growth, R3 net sales sequential, R4 organic op profit (H1 on Q2 slot, FY on Q4 slot), R5 free cash flow (same mapping)."
+    "note": "R1 price/mix · R2 North America organic sales growth · R3 group organic sales growth · R4 organic operating profit (H1 on the Q2 slot, FY on Q4) · R5 free cash flow (same); rightmost = Buy/Sell Q1 trading statement, 5 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -3592,17 +3592,7 @@
     "rns_date": "2026-08-06",
     "rns_type": "FY R"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 1.1
-     }
-    ]
-   },
-   "chart": "charts/DGE.json?v=2026-11-05.6dd6"
+   "chart": "charts/DGE.json?v=2026-12-26.5dc0"
   },
   {
    "ticker": "ECEL",
