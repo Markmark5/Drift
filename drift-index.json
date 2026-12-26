@@ -1073,17 +1073,17 @@
    "company": "AJ Bell plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY27 guide cut #3 — PBT margin to moderate — but the last two December cuts reversed by May, and FY26 beat its own guide on record everything.",
-   "trigger": "No conditions counted: latest-RNS G CUT context-discounted as serial-sandbag #3 with an explicit floor — amber; Language single −1 print, sandbag-calibrated — amber; Disclosure unlit. Third December on the same explanation: a fourth CUT gets counted.",
+   "headline": "Record year: 152,000 new customers, £9.7bn of new money, profit up 18%. But AJ Bell says its profit margin will slip next year.",
+   "trigger": "1 of 3 fired: Language, down, on the first announcement to say the full-year profit margin will fall. Numbers are mixed and not counted: dealing growth slowed again while income on money held had its best year. Disclosure is clean",
    "alert": false,
-   "fired": 0,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "aa-",
-   "rns_type": "FY R",
+   "lights": "ar-",
+   "rns_type": "Full-Year Results",
    "rns_date": "2026-12-03",
-   "build_date": "2026-12-03",
-   "spec_version": "v5.8",
-   "next_test": "Late Jan-27 Q1 TU: the D2C inflow print net of the 2-Nov £1.6bn SIPP migration, and whether an 'in line / ahead' anchor appears.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (last year: 22 January): first-quarter update. New money from private investors without the £1.6bn moved across in November, and whether dealing has cooled. The AGM follows on 2 February.",
    "url": "AJB.html",
    "grid": {
     "labels": [
@@ -1094,24 +1094,24 @@
      "R5"
     ],
     "periods": [
-     "Q4 24",
-     "Q1 25",
-     "Q2 25",
-     "Q3 25",
-     "Q4 25",
-     "Q1 26",
-     "Q2 26",
-     "Q3 26",
-     "Q4 26"
+     "H2 22",
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "rrggrrggr",
-     "a-a-a-a-a",
-     "ggggggggg",
-     "ggggggggg",
-     "ggggggggg"
+     "-rgggggrr",
+     "aggggaggg",
+     "-raggrrgg",
+     "-gggggrrg",
+     "gggggrara"
     ],
-    "note": "One row per ledger rank in rank order; rightmost cell is the Buy/Sell Q4 FY26 column, re-stamped ⭐ FY R 3-Dec-26."
+    "note": "R1 dealing income · R2 earned on each £10,000 held · R3 new money in · R4 new customers · R5 profit margin; R2 shows H1 then full year; rightmost = second half of FY26, from the full-year results of 3 Dec 2026"
    },
    "prev": {
     "direction": "up",
@@ -1120,25 +1120,7 @@
     "rns_date": "2026-10-22",
     "rns_type": "YE-TU"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "g-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 10.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 13.3
-     }
-    ]
-   },
-   "chart": "charts/AJB.json?v=2026-12-03.6da5"
+   "chart": "charts/AJB.json?v=2026-12-26.9d4e"
   },
   {
    "ticker": "CHH",
