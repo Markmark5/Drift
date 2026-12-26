@@ -3942,17 +3942,17 @@
    "company": "Eagle Eye Solutions",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY27 guided in line with market expectations after a 40% FY26 profit beat; recurring revenue is still rising, but most growth came in H1",
-   "trigger": "Numbers & guide green (ARR up two prints, guide raised January and beaten in July); Language and Disclosure unlit",
+   "headline": "FY27 is guided in line, with revenue and profit growing 10% or more. But most of FY26’s new recurring revenue came early.",
+   "trigger": "1 of 3 fired: numbers are green, with recurring revenue up two halves running and the last move in the guide a raise. Tone and disclosure are unlit",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
-   "rns_type": "AGM",
+   "rns_type": "AGM Trading Statement",
    "rns_date": "2026-11-19",
-   "build_date": "2026-12-24",
-   "spec_version": "v5.8",
-   "next_test": "Jan-27 — H1 FY27 trading update: ARR above £44.5m, revenue above £25.3m for double-digit growth, and EBITDA margin against last year's 18%.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 20 January), half-year trading update: is recurring revenue above £44.5m, is revenue above £25.3m, which is 10% growth, and how far does the EBITDA margin slip from last year’s 18%?",
    "url": "EYE.html",
    "grid": {
     "labels": [
@@ -3963,7 +3963,6 @@
      "R5"
     ],
     "periods": [
-     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -3971,16 +3970,17 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26"
+     "H2 26",
+     "H1 27"
     ],
     "rows": [
-     "ggggggrgg",
-     "garrrraga",
-     "-rrggrrrg",
-     "-arrgrrrr",
-     "-rgrrrgrr"
+     "arrrraga-",
+     "gggggrgg-",
+     "rgrrrgrr-",
+     "rarrrarr-",
+     "arrgrrrr-"
     ],
-    "note": "Rows = ledger ranks R1 ARR, R2 NRR, R3 PS revenue, R4 Adj EBITDA, R5 Sub&Txn; rightmost = H2 FY26, latest figures at the Nov-26 AGM"
+    "note": "R1 net revenue retention · R2 annual recurring revenue · R3 subscription and usage revenue · R4 group revenue · R5 adjusted EBITDA; rightmost = the half to December 2026, still open, as the November AGM gave no figures"
    },
    "prev": {
     "direction": "up",
@@ -3989,7 +3989,7 @@
     "rns_date": "2026-03-17",
     "rns_type": "H1 R"
    },
-   "chart": "charts/EYE.json?v=2026-12-24.4be8"
+   "chart": "charts/EYE.json?v=2026-12-26.d895"
   },
   {
    "ticker": "CURY",
