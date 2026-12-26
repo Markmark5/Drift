@@ -4032,17 +4032,17 @@
    "company": "Impax Asset Management",
    "kind": "ticker",
    "direction": "down",
-   "headline": "FY26 lands at the top of its own guide — but H2 adjusted pre-tax profit annualises at £12.2m against a consensus needing £15.5m next year.",
-   "trigger": "2/3 fired: Numbers & guide (margin 23.7%→14.6%, H2 outflows 18.6% of opening AUM, lead-metric red, no bounded event; April/May CUTs in window), Disclosure (run-rate profit withheld four results, run-rate revenue three, since May-25). Language unlit: third consecutive neutral print retired the amber.",
+   "headline": "Profit halved to £16.6m as clients took out another £7.8bn. Revenue hit the top of its guide, but second-half margin was just 9.7%.",
+   "trigger": "2 of 3 fired, both downward: second-half margin halved to 9.7% as clients took out 18.6% of assets, and the yearly profit and fee pace figures are still withheld. Language is unlit after three neutral updates",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "r-r",
-   "rns_type": "FY R",
+   "rns_type": "Full-Year Results",
    "rns_date": "2026-11-25",
-   "build_date": "2026-12-02",
-   "spec_version": "5.8",
-   "next_test": "Jan-27 — Q1 FY27 AUM update: quarterly outflows inside ~£1.9bn (half the H2 run), first US conversion evidence, and FY27 revenue tracking against £98.6m consensus.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Mid January 2027 (last year: 12 January): first-quarter assets update. Do clients take out less than last year’s £1.6bn, does American money turn first, and is there any view on FY27 revenue?",
    "url": "IPX.html",
    "grid": {
     "labels": [
@@ -4070,25 +4070,7 @@
      "rrrarrrrr",
      "rrgrrrrag"
     ],
-    "note": "Ranks R1-R5 value rows; rightmost = FY R Nov-26 (Buy/Sell)"
-   },
-   "trend": {
-    "mode": "growth",
-    "cells": "r-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -4.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -37.4
-     }
-    ]
+    "note": "R1 client money in or out · R2 yearly profit pace · R3 yearly fee pace · R4 margin · R5 revenue; rightmost = H2 FY26, from the full-year results of 25 Nov 2026"
    },
    "prev": {
     "direction": "down",
@@ -4097,7 +4079,7 @@
     "rns_date": "2026-10-13",
     "rns_type": "Q4 OPS"
    },
-   "chart": "charts/IPX.json?v=2026-12-02.4203"
+   "chart": "charts/IPX.json?v=2026-12-26.c22e"
   },
   {
    "ticker": "Housebuilders Sector",
