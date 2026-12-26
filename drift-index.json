@@ -4204,17 +4204,17 @@
    "company": "Kier Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Guide held at September's raised bar, but the order book dipped for the first time in 24 prints and secured revenue went unreported.",
-   "trigger": "1 of 3 — Disclosure red: secured-revenue % withheld after 23 quantified prints; Numbers & guide amber: first order-book dip, context-discounted",
+   "headline": "FY27 is “in line” after September’s raise. But the order book fell for the first time, and Kier stopped saying how much revenue is secured.",
+   "trigger": "1 of 3 fired: the share of FY27 revenue already secured was left out after 23 updates running. Numbers amber, not counted: the order book fell for the first time, and Kier gives a reason that January can test",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "a-r",
-   "rns_type": "AGM TU",
+   "rns_type": "AGM Trading Statement",
    "rns_date": "2026-11-12",
-   "build_date": "2026-11-12",
-   "spec_version": "v5.8",
-   "next_test": "H1 TU Jan 2027 — December order book above £11.7bn and FY27 secured % reported again",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Half-year trading update, January 2027: is the December order book above £11.7bn, and is the share of FY27 revenue secured back?",
    "url": "KIE.html",
    "grid": {
     "labels": [
@@ -4236,13 +4236,13 @@
      "H1 27"
     ],
     "rows": [
-     "-agggaggr",
-     "--ggggrgx",
-     "--ggrrrg-",
-     "-argrgaa-",
-     "--grrrrg-"
+     "gagagaggr",
+     "aaagaargx",
+     "aargagaa-",
+     "ggggrrrg-",
+     "gggrrrrg-"
     ],
-    "note": "R1 Group order book · R2 secured % vs same position LY · R3 Group revenue Δrate · R4 Construction order book · R5 Construction revenue Δrate; H1 27 open (snapshots only)"
+    "note": "R1 order book · R2 revenue already secured · R3 Construction order book · R4 group revenue · R5 Construction revenue; rightmost = the half to December 2026, still open, so it holds only the September order book and the missing secured figure"
    },
    "prev": {
     "direction": "up",
@@ -4251,25 +4251,7 @@
     "rns_date": "2026-09-15",
     "rns_type": "FY R"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "g-a",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 6.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 0.3
-     }
-    ]
-   },
-   "chart": "charts/KIE.json?v=2026-11-12.1e90"
+   "chart": "charts/KIE.json?v=2026-12-26.7d60"
   },
   {
    "ticker": "IPX",
