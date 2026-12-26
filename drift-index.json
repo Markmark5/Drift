@@ -893,18 +893,18 @@
    "company": "Genus plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Royalty direction dropped at AGM after four straight years; FY27 held in line but ABS ‘challenging’ and £3–4m FX hit.",
-   "trigger": "deterioration 2-of-3: Text fallen two prints to −1; Rank 1 royalty direction withheld at AGM. Numbers & guide still green on Sep-26 prints.",
+   "headline": "FY27 is “in line” for a second time. But Genus has stopped saying whether pig royalties are growing, and calls cattle trading “challenging”.",
+   "trigger": "2 of 3 fired: the tone has slipped twice, from +2 to 0 to −1, and royalty direction was left out after five November updates running. Numbers amber, not counted: ABS cattle growth slowed in H2 FY26, but only by subtraction",
    "alert": true,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "arr",
    "rns_type": "AGM Trading Update",
    "rns_date": "2026-11-18",
-   "build_date": "2026-11-18",
-   "spec_version": "5.8",
-   "next_test": "H1 trading update (~Jan 2027): 'in line' held after FX; royalty direction restated; ABS first-half profit quantified.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 16 January), half-year trading update if Genus gives one, otherwise the interims on 25 February 2027: is “in line” held after the currency hit? The interims should also show whether pig royalties are growing and ABS is recovering",
    "url": "GNS.html",
-   "fired": 3,
-   "fired_of": 3,
-   "lights": "grr",
    "grid": {
     "labels": [
      "R1",
@@ -914,7 +914,6 @@
      "R5"
     ],
     "periods": [
-     "H2 22",
      "H1 23",
      "H2 23",
      "H1 24",
@@ -922,21 +921,17 @@
      "H1 25",
      "H2 25",
      "H1 26",
-     "H2 26"
+     "H2 26",
+     "H1 27"
     ],
     "rows": [
-     "---rrgaga",
-     "---a-ggxx",
-     "--graagag",
-     "---rrgggr",
-     "---raaaa-"
+     "aaraagag-",
+     "rgrrgggr-",
+     "ggragggg-",
+     "ggrrgaaax",
+     "grrggggr-"
     ],
-    "note": "Five ranked metrics at half-year grain; Rank 1 renders full-year in each second slot (reduced-grain rule)."
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "---",
-    "rows": []
+    "note": "R1 net debt ÷ EBITDA · R2 ABS cattle profit · R3 PIC pig volume growth · R4 PIC pig royalty growth · R5 group profit before tax; rightmost = the half to December 2026, still open, so it holds only the missing royalty direction"
    },
    "prev": {
     "direction": "up",
@@ -945,7 +940,7 @@
     "rns_date": "2026-09-10",
     "rns_type": "FY26 Preliminary Results"
    },
-   "chart": "charts/GNS.json?v=2026-11-18.9f88"
+   "chart": "charts/GNS.json?v=2026-12-26.3682"
   },
   {
    "ticker": "CML",
