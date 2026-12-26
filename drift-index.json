@@ -695,17 +695,17 @@
    "company": "Warpaint London plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Profit warning: FY26 revenue ~£97m and EBITDA ~£18m land below the market range — the second straight year Warpaint has missed its own guide.",
-   "trigger": "Numbers & guide — explicit CUT below the market range on the latest RNS (FY26 ~£97m / ~£18m vs £103.3m / £22.4m floors), organic revenue red for a sixth straight half; Language — −3 “below current market expectations”, second negative print running. Disclosure — Jun-26 AGM H1-sales withhold, context-discounted (halves and Q3 since printed).",
+   "headline": "Profit warning: 2026 sales of about £97m and profit of about £18m, below every forecast. The second half grew, but less than Warpaint expected.",
+   "trigger": "2 of 3 fired. Numbers: the 2026 guide was cut below every forecast, to about £97m of sales and £18m of profit, after own-brand sales fell for three halves running. Language: “below current market expectations”. Disclosure is amber: June’s AGM left out first-half sales, since given",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rra",
    "rns_type": "Trading Update",
    "rns_date": "2026-12-17",
-   "build_date": "2026-12-19",
-   "spec_version": "v5.8",
-   "next_test": "FY26 results (Apr-27) must confirm ~£97m / ~£18m, split organic H2 from Barry M, and give an FY27 view against £110m / £23.5m consensus.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 29 April): full-year results. Look for own-brand sales without Barry M, a first figure for 2027, and whether forecasts of £110m have come down.",
    "url": "W7L.html",
    "grid": {
     "labels": [
@@ -728,12 +728,12 @@
     ],
     "rows": [
      "-ggrrrrr-",
-     "ggrrraaa-",
      "-rgrrrrra",
      "-rgrrrrr-",
-     "ggggarrra"
+     "ggggarrra",
+     "ggrrraaa-"
     ],
-    "note": "R1 revenue LFL · R2 inventory gap · R3 adj EBITDA · R4 Europe sales · R5 EBITDA margin"
+    "note": "R1 own-brand sales · R2 adjusted EBITDA · R3 sales in Europe · R4 profit margin · R5 stock growth against sales growth; rightmost = second half of FY26, from the trading update of 17 Dec 2026"
    },
    "prev": {
     "direction": "down",
@@ -742,25 +742,7 @@
     "rns_date": "2026-09-23",
     "rns_type": "Interim Results"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "rr-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -12.5
-     },
-     {
-      "m": "EBITDA",
-      "gap": -25.0
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/W7L.json?v=2026-12-19.05ea"
+   "chart": "charts/W7L.json?v=2026-12-26.97df"
   },
   {
    "ticker": "SFR",
