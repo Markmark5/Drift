@@ -4137,17 +4137,17 @@
    "company": "Fevara plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "The September upgrade held — £6.1m delivered, margins up five points — but UK block growth halved and the FY27 outlook drops the market anchor.",
-   "trigger": "Numbers & guide green (gross margin +5.5pp both halves); Language amber (our expectations at year-end, habit); Disclosure unlit.",
+   "headline": "Profit rose 67% to £6.1m, as September promised. But partner companies supplied over half the rise, and UK block growth halved to 7.3%.",
+   "trigger": "1 of 3 fired: gross margin rose 5.6 then 5.5 points on the year. Language is amber, back to “our expectations” with no forecast named. Nothing habitual is missing",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ga-",
    "rns_type": "Preliminary Results",
    "rns_date": "2026-12-03",
-   "build_date": "2026-12-03",
-   "spec_version": "5.8",
-   "next_test": "Apr 2027 — H1 FY27: gross margin holding above 28%, UK volume back above +7%, and whether the market anchor returns.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 22 April): half-year results. Does gross margin hold above 28%, does UK block volume grow faster than 7%, and does Fevara’s own business grow without its partners?",
    "url": "FVA.html",
    "grid": {
     "labels": [
@@ -4170,12 +4170,12 @@
     ],
     "rows": [
      "-----gagg",
-     "---ggaaar",
+     "-rrggaaar",
      "-rrg-gara",
      "-raaggrrg",
      "-----grgg"
     ],
-    "note": "Ranks 3-4 on the Agriculture segment from H1 FY22; R1/R5 early blanks are the disposals."
+    "note": "R1 gross margin · R2 UK block volume · R3 own farm profit · R4 head-office costs · R5 profit margin; rightmost = second half of FY26, from the results of 3 Dec 2026"
    },
    "prev": {
     "direction": "up",
@@ -4184,25 +4184,7 @@
     "rns_date": "2026-09-30",
     "rns_type": "Trading Update"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "g--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 21.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/FVA.json?v=2026-12-03.dc9c"
+   "chart": "charts/FVA.json?v=2026-12-26.96f0"
   },
   {
    "ticker": "AVON",
