@@ -658,6 +658,28 @@ document.querySelectorAll('#drift .dhead').forEach(function(th){
   });
  });
 })();
+// §2 grid and §4 drift: open scrolled to the newest column (far right); the metric column stays put.
+// Set again when a drawer opens, fonts load or the window resizes, until the reader scrolls that table.
+document.querySelectorAll('table.grid, table.drift').forEach(function(t){
+ var w=t.closest('.gridwrap'), set=-1, moved=false;
+ if(!w) return;
+ function newest(){
+  if(moved||!w.clientWidth) return;
+  w.scrollLeft=w.scrollWidth;
+  set=w.scrollLeft;
+ }
+ ['wheel','touchstart','pointerdown','keydown'].forEach(function(e){
+  w.addEventListener(e,function(){w.dataset.touched='1';},{passive:true});
+ });
+ w.addEventListener('scroll',function(){
+  if(w.dataset.touched&&Math.abs(w.scrollLeft-set)>2) moved=true;
+ });
+ newest();
+ window.addEventListener('load',newest);
+ window.addEventListener('resize',newest);
+ if(document.fonts&&document.fonts.ready) document.fonts.ready.then(newest);
+ for(var d=w.closest('details');d;d=d.parentElement&&d.parentElement.closest('details')) d.addEventListener('toggle',newest);
+});
 </script>
 <script>
 /* ==== DRIFT PRICE OVERLAY — chart.js — master copy (Drift repo) ====
