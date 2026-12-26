@@ -2554,17 +2554,17 @@
    "company": "Debenhams Group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "H1 results confirm the turn: adjusted EBITDA £24.0m (+14.6%), first positive PBT since 2021, and the £59m floor held.",
-   "trigger": "Green-shoot 2-of-3 met — all three conditions fired green, undiscounted",
-   "alert": true,
-   "fired": 3,
+   "headline": "Half-year EBITDA rose 14.6% to £24.0m, customer orders grew again and the £59m floor held. But stock is building faster than sales.",
+   "trigger": "1 of 3 fired: gross margin up 2.2 points and orders back to growth, £59m floor held. Language steady, disclosure amber, stock red two halves but part-explained",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "ggg",
-   "rns_type": "H1 R",
+   "lights": "g-a",
+   "rns_type": "H1 Results",
    "rns_date": "2026-10-23",
-   "build_date": "2026-10-23",
-   "spec_version": "v5.8",
-   "next_test": "January trading update: peak season quantified, the £59m floor beaten rather than met, net debt actually negligible, GXO costs at parity.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (no date announced): Christmas GMV growth against 2.9% in Q2, the £59m floor, stock, and net debt on course for negligible.",
    "url": "DEBS.html",
    "grid": {
     "labels": [
@@ -2576,23 +2576,23 @@
     ],
     "periods": [
      "H1 23",
-     "FY 23",
+     "H2 23",
      "H1 24",
-     "FY 24",
+     "H2 24",
      "H1 25",
-     "FY 25",
+     "H2 25",
      "H1 26",
-     "FY 26",
+     "H2 26",
      "H1 27"
     ],
     "rows": [
-     "a--aagrrg",
-     "----gggar",
-     "-rra-aagg",
-     "-raa-a-ag",
-     "rgrrrgrgr"
+     "raaaaagga",
+     "rggrrggrr",
+     "rragragag",
+     "------rag",
+     "agrrrgrga"
     ],
-    "note": "Five ranked metrics at H-grain; full record, no padding — nine sub-period columns."
+    "note": "R1 gross profit ÷ operating costs · R2 stock ÷ revenue · R3 gross margin · R4 GMV · R5 net debt; rightmost = Buy/Sell half-year results, 23 Oct 2026"
    },
    "prev": {
     "direction": "up",
@@ -2601,25 +2601,7 @@
     "rns_date": "2026-09-17",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "aa-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0.1
-     },
-     {
-      "m": "EBITDA",
-      "gap": 0.7
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/DEBS.json?v=2026-10-23.22d1"
+   "chart": "charts/DEBS.json?v=2026-12-26.a995"
   },
   {
    "ticker": "KNOS",
