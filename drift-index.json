@@ -551,17 +551,17 @@
    "company": "Focusrite plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Profit, margin and the balance sheet all delivered — while the lead indicator printed a second red half, and the forecasts now lean on a bigger H2.",
-   "trigger": "Deterioration 1 of 3 — Rank 1 Content Creation (LEAD) red two consecutive halves, now fully print-corroborated (Aug-26 +5.2% against +12.2%, Δrate −7.0pp; Group −5.1pp); the derived-† watch-flag is cleared. Language flat, fifth consecutive print, anchor back to market expectations. Disclosure expanded, not withheld: book-to-bill 1.09 first quantified. Green-shoot mirror 1 of 3 (margin up a third straight half; wedge closed). No alert.",
+   "headline": "Half-year EBITDA rose 11% and debt fell to £1.5m, but the main division’s growth slowed and forecasts need only a flat second-half profit.",
+   "trigger": "1 of 3 fired: Content Creation sales growth red two halves running, 12.1% to −7.7% to 5.2%. Language flat for seven updates. Sales by brand dropped in November; amber, not counted",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
-   "lights": "r--",
+   "lights": "r-a",
    "rns_type": "Interim Results",
    "rns_date": "2026-11-03",
-   "build_date": "2026-11-03",
-   "spec_version": "5.8",
-   "next_test": "Year-end TU ~Mar 2027: H2 revenue £79.8m or better, margins held ‘broadly stable’ through the promotional season, and the first FY28 language.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (usual slot, date not announced): second-half sales of £79.8m to £83.4m, EBITDA of £9.4m to £11.6m, gross margin near 46.6%, and the first FY28 words.",
    "url": "TUNE.html",
    "grid": {
     "labels": [
@@ -572,42 +572,24 @@
      "R5"
     ],
     "periods": [
-     "Aug 22",
-     "Feb 23",
-     "Aug 23",
-     "Feb 24",
-     "Aug 24",
-     "Feb 25",
-     "Aug 25",
-     "Feb 26",
-     "Aug 26"
+     "H2 22",
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "I1 26",
+     "I2 26",
+     "I3 26",
+     "H1 27"
     ],
     "rows": [
-     "---rrggrr",
-     "---rrrrga",
-     "-agrrrggg",
-     "---rrggrr",
-     "---rrggga"
+     "-rrrrggrr",
+     "-grrrrrga",
+     "ragrrrggg",
+     "-rrrrggrr",
+     "-garrggga"
     ],
-    "note": "One row per ledger rank, half-grain, right-anchored on the Aug-26 Buy/Sell half (Interim Results, Nov-26). Feb-22 has aged off the left edge."
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "aa-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 0
-     },
-     {
-      "m": "EBITDA",
-      "gap": 0
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
+    "note": "R1 Content Creation revenue · R2 Audio Reproduction revenue · R3 gross margin · R4 group revenue · R5 adjusted EBITDA; rightmost = Buy/Sell interim results, 3 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -616,7 +598,7 @@
     "rns_date": "2026-09-16",
     "rns_type": "Trading Update"
    },
-   "chart": "charts/TUNE.json?v=2026-11-03.e49f"
+   "chart": "charts/TUNE.json?v=2026-12-26.776b"
   },
   {
    "ticker": "QTX",
