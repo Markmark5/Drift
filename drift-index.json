@@ -3851,17 +3851,17 @@
    "company": "Motorpoint Group",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Interims land exactly on the TU — PBT £6.5m, record £1,431 GPU, guide held with October at +9.7% — while net debt triples to £14.3m, explained.",
-   "trigger": "2 of 3 fired, both green-shoot: PBT green six halves with LEAD-rank GPU outside band and the Sep-26 RAISE in window; Text run from 0 to +3 stands. Disclosure amber — Oct TU cash withholding resolved at the interims with causes.",
-   "alert": true,
-   "fired": 2,
+   "headline": "Profit guide of £9.8m to £10.8m held after September’s raise. First-half profit rose 81%, while net debt reached £14.3m.",
+   "trigger": "1 of 3 fired: September’s profit raise was held, first-half profit rose 81% and profit per car rose £82. Language is steady at +1. Disclosure is amber: two trading updates left out net debt",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gga",
-   "rns_type": "H1 R",
+   "lights": "g-a",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-11",
-   "build_date": "2026-11-11",
-   "spec_version": "v5.8",
-   "next_test": "c.8 Apr 2027 YE-TU: FY27 PBT at or above the £10.3m midpoint, Mar-27 net debt direction, and first prints against the 120k-unit / 30-35-store targets.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "About 8 April 2027, full-year trading update. FY27 profit at or above £10.3m, net debt printed and no higher than £14.3m, volumes still growing.",
    "url": "MOTR.html",
    "grid": {
     "labels": [
@@ -3873,23 +3873,23 @@
     ],
     "periods": [
      "H1 23",
-     "H2 23",
+     "H2† 23",
      "H1 24",
-     "H2 24",
+     "H2† 24",
      "H1 25",
-     "H2 25",
+     "H2† 25",
      "H1 26",
-     "H2 26",
+     "H2† 26",
      "H1 27"
     ],
     "rows": [
-     "r-rgggrra",
-     "arrragaag",
      "rraggaaaa",
+     "rrrgggrra",
+     "arraagaag",
      "rrraggggg",
      "gagaarrrr"
     ],
-    "note": "R1 retail volumes · R2 retail GPU (H1/FY) · R3 gross margin · R4 PBT · R5 net cash. Rightmost = ⭐ H1 FY27 (H1 R 11 Nov 26): all five printed; net debt −£14.3m fills the Oct ❌."
+    "note": "R1 gross margin · R2 retail cars sold · R3 gross profit per car · R4 profit before tax · R5 net cash or debt; rightmost = Buy/Sell half-year results, 11 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -3898,25 +3898,7 @@
     "rns_date": "2026-10-09",
     "rns_type": "H1 TU"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "a--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.5
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/MOTR.json?v=2026-11-11.e4ae"
+   "chart": "charts/MOTR.json?v=2026-12-26.b47d"
   },
   {
    "ticker": "TTG",
