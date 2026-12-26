@@ -4431,17 +4431,17 @@
    "company": "everplay group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Two raises in 15 days put FY26 materially ahead of £57.2m; H1 margins and development spend still echo 2023.",
-   "trigger": "2 of 3 fired, green-shoot mirror: Numbers & guide (G RAISE 15-Sep-26 and 30-Sep-26) and Language (−1 → +3 → +3). Condition-1 deterioration technically met (R2 three 🔴, R3 −10.9pp, R4 −52%) but context-discounted to disclosed H2 launch timing; not counted.",
-   "alert": false,
+   "headline": "Two hit games brought two guide raises in fifteen days. But the first half was poor, and spending on new games keeps climbing.",
+   "trigger": "2 of 3 fired, both up: the FY26 guide was raised on 15 and 30 September 2026, and the wording rose twice running to “materially ahead”. First-half profit, gross margin and spending on new games all went the wrong way, explained by launches falling in the second half",
+   "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "gg-",
-   "rns_type": "TU (ad hoc)",
+   "rns_type": "Trading Update",
    "rns_date": "2026-09-30",
-   "build_date": "2026-12-18",
-   "spec_version": "5.8",
-   "next_test": "Late Jan 2027: the YE-TU must confirm FY26 adj EBITDA above £57.2m. Any slide to \"in line\" is a cut. Watch for title impairments in the FY26 results.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (last year: 21 January): year-end update. Profit must beat £57.2m, and the forecast it quotes should be nearer £66m by then. “In line” with a much higher forecast is still a raise. Any write-offs on new games matter most.",
    "url": "EVPL.html",
    "grid": {
     "labels": [
@@ -4469,9 +4469,9 @@
      "-rrggrrra",
      "-a-rrrgra"
     ],
-    "note": "§2 value-row scores, Ranks 1–5 (back catalogue, dev intensity, gross margin, adj EBITDA, revenue), H2 22 → ⭐ TU Sep-26 (H2 26)"
+    "note": "R1 older games’ sales · R2 spending on new games · R3 gross margin · R4 adjusted EBITDA · R5 total sales; rightmost = second half of FY26 so far, from the trading update of 30 Sep 2026"
    },
-   "chart": "charts/EVPL.json?v=2026-12-18.7c5f"
+   "chart": "charts/EVPL.json?v=2026-12-26.4cb2"
   }
  ]
 }
