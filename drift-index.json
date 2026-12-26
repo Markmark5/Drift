@@ -1199,17 +1199,17 @@
    "company": "Churchill China plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "Guide CUT ~21% to £4.8m PBT — the Q4 the September guide leaned on failed, completing the Nov-24 sequence. Second November warning in three years.",
-   "trigger": "2-of-3 FIRED undiscounted: G-column CUT at the latest RNS (£4.8m vs £6.05m consensus, −20.7%) + Language warning print, fifth consecutive negative. Disclosure not fired. ALERT.",
+   "headline": "Second November profit warning in three years. 2026 profit is now expected at about £4.8m, a fifth below forecasts, as European sales fell short.",
+   "trigger": "2 of 3 fired. Numbers red: 2026 profit cut to about £4.8m from forecasts of £6.05m. Language red: five updates running below neutral. Disclosure unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
-   "rns_type": "TU",
+   "rns_type": "Trading Update",
    "rns_date": "2026-11-27",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "YE-TU ~Feb / FY R ~Apr 2027: does £4.8m hold — the company has never missed a numeric anchor — and does a hard pipeline number return.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Early February 2027 (last year: 2 February): year-end update. Whether £4.8m was reached, cash above June’s £8.5m, a figure for orders, and any first number for 2027.",
    "url": "CHH.html",
    "grid": {
     "labels": [
@@ -1231,13 +1231,13 @@
      "H1 26"
     ],
     "rows": [
-     "aaaa-a-aa",
-     "--gaarrra",
-     "--rrrggag",
-     "--rrrrrgg",
-     "-rrrrrrgg"
+     "gaggarrra",
+     "grrraraaa",
+     "grrrgrrgr",
+     "grrrrggag",
+     "gggrrrrgg"
     ],
-    "note": "One row per ledger rank at half grain; rightmost = Buy/Sell H1 R 7 Sep 2026; H2 cells derived."
+    "note": "R1 profit margin · R2 stock as % of sales · R3 UK revenue · R4 revenue · R5 pre-tax profit; rightmost = H1 FY26, from the half-year results of 7 Sep 2026. November’s update gave no half-year figures"
    },
    "prev": {
     "direction": "watch",
@@ -1246,25 +1246,7 @@
     "rns_date": "2026-09-07",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ra-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -2.4
-     },
-     {
-      "m": "EBITDA",
-      "gap": -1.9
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/CHH.json?v=2026-12-02.19f8"
+   "chart": "charts/CHH.json?v=2026-12-26.515c"
   },
   {
    "ticker": "FNX",
