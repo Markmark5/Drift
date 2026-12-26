@@ -2811,20 +2811,20 @@
   },
   {
    "ticker": "CLBS",
-   "company": "Celebrus Technologies",
+   "company": "Celebrus Technologies plc",
    "kind": "ticker",
    "direction": "down",
-   "headline": "ARR has fallen three halves running — $13.6m by November after a second customer loss — and the dividend is gone; FY27 holds only “broadly”.",
-   "trigger": "Numbers & guide fired (three consecutive sequential Celebrus ARR falls, additions -71% y-o-y, $13.6m post-period); Language fired (broadly in line, -1, continuing run from Jul-25); Disclosure amber, not counted",
+   "headline": "Subscriptions have shrunk from $15.6m to $13.6m in 14 months, and the interim dividend has gone. FY27 is held only “broadly”, at October’s low end.",
+   "trigger": "2 of 3 fired, down: subscriptions (Celebrus ARR) fell for a second half and then to $13.6m, with new sales down 71%. Wording has scored below zero in all three updates since July 2026. Disclosure is amber for two missing AGM updates and is not counted",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rra",
-   "rns_type": "H1 R",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-12-08",
-   "build_date": "2026-12-08",
-   "spec_version": "v5.8",
-   "next_test": "Apr-27 YE-TU: Celebrus ARR at or above $13.8m ($13.6m + $0.2m contracted uplifts), the remaining $2.6m of renewals closed clean, and the FY27 range floor ($20.0m / -$2.8-3.0m loss) surviving",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 9 April): year-end trading update. Is Celebrus ARR $13.8m or more, have the last $2.6m of renewals signed, and is the loss no worse than $3.0m on $20.0m of revenue?",
    "url": "CLBS.html",
    "grid": {
     "labels": [
@@ -2847,39 +2847,21 @@
     ],
     "rows": [
      "gggg-ggrr",
-     "r--g---rr",
-     "------rgg",
-     "-------rr",
-     "rggagarra"
+     "--------r",
+     "rggrgrrgg",
+     "--------r",
+     "rggggarra"
     ],
-    "note": "Ranks 1-5 half-grain scores, right-anchored on the Dec-26 H1 FY27 results; R2/R4 FY-grain figures sit in H2 slots"
+    "note": "R1 Celebrus ARR · R2 new ARR won · R3 software revenue · R4 net revenue retention · R5 adjusted profit before tax; rightmost = the half to September 2026"
    },
    "prev": {
     "direction": "down",
     "fired": 2,
     "lights": "rra",
     "rns_date": "2026-10-06",
-    "rns_type": "H1 TU"
+    "rns_type": "H1 Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "g--",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 4.4
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/CLBS.json?v=2026-12-08.0aed"
+   "chart": "charts/CLBS.json?v=2026-12-26.3468"
   },
   {
    "ticker": "GRG",
