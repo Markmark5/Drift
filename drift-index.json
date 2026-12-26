@@ -3238,17 +3238,17 @@
    "company": "Volex plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Record H1: organic +23.6%, margin 11.1% — but H2 revenue is guided flat and the profit view only held as consensus rose to meet it.",
-   "trigger": "Condition 1 fired green (R1 H1 organic 23.6%, +9.4pp; Consumer back to sequential growth; margin +1.3pp) — R3 Data Centre slip watch-flagged and context-discounted. Condition 2 technically met, not counted (Language +2 → +1 → 0 as consensus rose onto an unchanged view). Condition 3 unfired. Single-condition green — no 2-of-3.",
+   "headline": "Record first half: organic growth 23.6%, margin 11.1%. But second-half sales are guided flat and data centre sales have dipped.",
+   "trigger": "1 of 3 fired: organic growth jumped to 23.6% and margin to 11.1% (green). The wording cooled from August to November but is not counted. Nothing has gone quiet",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ga-",
-   "rns_type": "H1 R",
+   "rns_type": "H1 Results",
    "rns_date": "2026-11-12",
-   "build_date": "2026-11-12",
-   "spec_version": "v5.8",
-   "next_test": "Jan 2027 Q3 TU: does 9M organic hold double digits, and does the profit view move back above consensus.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 21 January): third-quarter trading update. Nine-month organic growth in the high teens, and a profit view above $153.9m rather than level with it.",
    "url": "VLX.html",
    "grid": {
     "labels": [
@@ -3270,31 +3270,13 @@
      "H1 27"
     ],
     "rows": [
-     "-rrrggggg",
-     "--raggrrg",
-     "--rrrrggr",
-     "--aggrrgg",
+     "--raggggg",
+     "rrraggrrg",
+     "ggrrrrggr",
+     "rraggrrgg",
      "agagaagag"
     ],
-    "note": "R1 organic CC growth (H1/FY prints mapped to half slots) · R2 Consumer Electricals · R3 CIT/Data Centre · R4 underlying operating profit · R5 underlying operating margin"
-   },
-   "trend": {
-    "mode": "share",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 5.2
-     },
-     {
-      "m": "EBITDA",
-      "gap": 7.5
-     },
-     {
-      "m": "PBT",
-      "gap": 9.3
-     }
-    ]
+    "note": "R1 organic growth · R2 Consumer Electricals · R3 Complex Industrial Technology · R4 underlying operating profit · R5 underlying operating margin; rightmost = Buy/Sell half-year results, 12 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -3303,7 +3285,7 @@
     "rns_date": "2026-10-19",
     "rns_type": "H1 TU"
    },
-   "chart": "charts/VLX.json?v=2026-11-12.9e7a"
+   "chart": "charts/VLX.json?v=2026-12-26.9038"
   },
   {
    "ticker": "RSW",
