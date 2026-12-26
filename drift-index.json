@@ -3859,17 +3859,17 @@
    "company": "Babcock International Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "Half-year profit up 13% and FY27 guide held, but growth slowed, backlog fell 8% and May's £140m frigate charge remains in window.",
-   "trigger": "2/3 — Numbers & guide: G CUT May-26 plus Rank 2 below the prior half Nov-26; Language: −2 print May-26; Disclosure unlit",
+   "headline": "Half-year profit rose 13% and the FY27 guide held. But growth has slowed two halves running, and May’s £140m frigate charge is still recent.",
+   "trigger": "2 of 3 fired: May’s £140m frigate charge plus two halves of slower profit growth, and May’s language at −2. Disclosure unlit",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "rr-",
    "rns_type": "H1 Results",
    "rns_date": "2026-11-19",
-   "build_date": "2026-12-24",
-   "spec_version": "v5.8",
-   "next_test": "January 2027: Q3 update, if it follows last January's timing: guide unchanged, no new Type 31 cost, and what Gateway does to margin.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 23 January), Q3 update: is FY27 still “unchanged”, with no new Type 31 frigate cost, and what does Gateway do to Nuclear’s margin?",
    "url": "BAB.html",
    "grid": {
     "labels": [
@@ -3891,13 +3891,13 @@
      "H1 27"
     ],
     "rows": [
-     "--arggraa",
-     "--grraggr",
-     "agggaaggg",
+     "raggggagg",
+     "aagaaggag",
+     "--grrggrr",
      "agagrgrar",
      "gggagrggr"
     ],
-    "note": "Ledger ranks R1–R5 at half grain, right-anchored on the H1 FY27 results (rightmost cell = H1 FY27)"
+    "note": "R1 Nuclear margin · R2 group margin · R3 operating profit · R4 contract backlog · R5 free cash flow; rightmost = half-year to September 2026"
    },
    "prev": {
     "direction": "watch",
@@ -3906,7 +3906,7 @@
     "rns_date": "2026-09-16",
     "rns_type": "AGM TU"
    },
-   "chart": "charts/BAB.json?v=2026-12-24.751c"
+   "chart": "charts/BAB.json?v=2026-12-26.68ca"
   },
   {
    "ticker": "AT.",
