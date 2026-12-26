@@ -2129,18 +2129,18 @@
    "company": "Intercede Group plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Profit more than doubles and operating cash nearly triples — but the renewal book is flat, so the upturn is licence-led.",
-   "trigger": "Numbers & guide fired green (Oct-26 revenue turn confirmed at Nov-26: PBT +119.7%, op cash +183.6%); Language and Disclosure unlit — single-condition fire, no alert.",
+   "headline": "Profit more than doubled and cash flow nearly tripled. But the gain was mostly one-off licences, and fees paid up front have not grown.",
+   "trigger": "1 of 3 fired: Numbers, green. All five scored measures improved in the half to September 2026. The FY27 guide is held at £21.0m revenue. Language and Disclosure are unlit, so no alert",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
    "rns_type": "H1 Results",
    "rns_date": "2026-11-24",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "Apr-27 — FY27 year-end update: revenue at or above £21.0m and no shortfall to the £5.1m adj PBT anchor.",
-   "url": "20261202_IGP_Drift_Tracker.html",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 9 April): FY27 year-end update. Is revenue at or above £21.0m, with no shortfall against the £5.1m profit forecast? Last year a warning came early, on 17 March.",
+   "url": "IGP.html",
    "grid": {
     "labels": [
      "R1",
@@ -2161,13 +2161,13 @@
      "H1 27"
     ],
     "rows": [
-     "-grgrgrgr",
-     "--agrrgrg",
-     "--gggrrag",
-     "--gggrrag",
-     "--gggrrrg"
+     "----rrrgg",
+     "aggrrrrrg",
+     "ggrggrrgg",
+     "ggagrrggg",
+     "gaggrrrgg"
     ],
-    "note": "Ranks 1-5 at half grain, H1/H2† FY23 to H1 FY27; Buy/Sell column is the H1 FY27 interim."
+    "note": "R1 adjusted EBITDA · R2 deferred revenue · R3 revenue · R4 operating cash flow · R5 profit before tax; rightmost = the half to September 2026"
    },
    "prev": {
     "direction": "up",
@@ -2176,25 +2176,7 @@
     "rns_date": "2026-10-08",
     "rns_type": "H1 Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "gg-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 7.9
-     },
-     {
-      "m": "EBITDA",
-      "gap": 23.8
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/IGP.json?v=2026-12-02.6e22"
+   "chart": "charts/IGP.json?v=2026-12-26.e1f5"
   },
   {
    "ticker": "FORT",
