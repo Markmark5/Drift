@@ -5023,20 +5023,20 @@
   },
   {
    "ticker": "BKS",
-   "company": "Beeks Financial Cloud",
+   "company": "Beeks Financial Cloud Group plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "FY26 lands a whisker above July's guide; first-ever numeric FY27 range brackets consensus, but reported-currency ACMRR added just £0.6m in H2.",
-   "trigger": "0/3 — Numbers & guide amber (revenue growth slowed two halves; margins and EBITDA rebounding, derived H2); Language amber (Mar-26 −2 on H2-weighting, audited H2 delivered it); Disclosure unlit (first numeric FY27 guide).",
+   "headline": "FY26 met July’s numbers and FY27 is guided to £43m–£48m revenue, but contracted monthly revenue barely grew in H2 and cash has drained.",
+   "trigger": "0 of 3 fired: numbers amber (revenue growth red two halves, the second derived, against record H2 profit); language amber (March’s H2-weighting warning, since delivered); disclosure clean.",
    "alert": false,
    "fired": 0,
    "fired_of": 3,
    "lights": "aa-",
-   "rns_type": "FY R",
+   "rns_type": "Final Results",
    "rns_date": "2026-10-19",
-   "build_date": "2026-10-19",
-   "spec_version": "5.8",
-   "next_test": "H1 FY27 update, Feb–Mar 2027: revenue tracking toward the £43–48m range, reported-currency ACMRR above £33.4m, net cash rebuilding from £0.6m.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "H1 FY27 trading update, about mid-February 2027: H1 revenue of at least £15.8m, contracted monthly revenue above £33.4m, net cash above £0.6m.",
    "url": "BKS.html",
    "grid": {
     "labels": [
@@ -5058,13 +5058,13 @@
      "H2 26"
     ],
     "rows": [
-     "gggggagga",
      "-rrrgrarr",
+     "gggggagga",
      "garggggra",
      "agrraaarg",
      "-grrgrgrg"
     ],
-    "note": "R1 ACMRR · R2 revenue · R3 Prox/Exch upfront revenue · R4 gross margin · R5 uEBITDA; halves H2 FY22 to H2 FY26"
+    "note": "R1 revenue · R2 contracted monthly revenue (ACMRR) · R3 Proximity and Exchange upfront revenue · R4 gross margin · R5 underlying EBITDA; rightmost = Buy/Sell final results, 19 Oct 2026"
    },
    "prev": {
     "direction": "watch",
@@ -5073,25 +5073,7 @@
     "rns_date": "2026-07-15",
     "rns_type": "YE-TU"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 12.6
-     },
-     {
-      "m": "EBITDA",
-      "gap": 41
-     },
-     {
-      "m": "PBT",
-      "gap": 70.8
-     }
-    ]
-   },
-   "chart": "charts/BKS.json?v=2026-10-19.993f"
+   "chart": "charts/BKS.json?v=2026-12-26.e389"
   },
   {
    "ticker": "GBG",
