@@ -3408,18 +3408,18 @@
    "ticker": "MACF",
    "company": "Macfarlane Group",
    "kind": "ticker",
-   "direction": "watch",
-   "headline": "The named test passed: “in line” held and 10-month profit ahead — but the full-year ask still leans on a +15% second half.",
-   "trigger": "0 of 3 fired; Numbers & guide amber (green shoot building, second print unquantified); Disclosure retired to unlit",
+   "direction": "up",
+   "headline": "Ten-month profit is back ahead of last year after 2025’s 28% fall, sales are up 4%, and the board holds to a £20.9m forecast.",
+   "trigger": "0 of 3 fired. Numbers amber: Distribution profit and gross profit growing again, one printed half only. Disclosure amber: sales and debt figures back in the November update. Language unlit",
    "alert": false,
    "fired": 0,
    "fired_of": 3,
-   "lights": "a--",
-   "rns_type": "YE-TU",
+   "lights": "a-a",
+   "rns_type": "Trading Update",
    "rns_date": "2026-11-26",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "FY26 results ~25 Feb 2027: FY adjusted operating profit ≥ £20.9m, Distribution's second consecutive green, Pitreavie delivering not recovering.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late February 2027 (last year: 26 February): full-year results. Adjusted operating profit of at least £20.9m, Distribution profit up again on H2 2025’s £6.6m, and whether the outlook brings back the word growth.",
    "url": "MACF.html",
    "grid": {
     "labels": [
@@ -3430,7 +3430,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -3438,16 +3437,17 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "----rrrrg",
-     "--agaarra",
-     "--gggarra",
-     "----rrrrg",
-     "-gagarraa"
+     "-ggrrrrg-",
+     "-rarrrag-",
+     "agggarra-",
+     "-garrrrg-",
+     "gagarraaa"
     ],
-    "note": "R1 Dist adj op profit, R2 Dist AOP margin, R3 group gross margin, R4 group adj op profit, R5 net bank debt"
+    "note": "R1 Distribution profit · R2 Distribution gross profit · R3 group gross margin · R4 group profit · R5 net bank debt; rightmost = November 2026 update"
    },
    "prev": {
     "direction": "watch",
@@ -3456,25 +3456,7 @@
     "rns_date": "2026-08-27",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "a-r",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -0.9
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": -12.2
-     }
-    ]
-   },
-   "chart": "charts/MACF.json?v=2026-12-02.c2df"
+   "chart": "charts/MACF.json?v=2026-12-26.5b50"
   },
   {
    "ticker": "GATC",
