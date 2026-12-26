@@ -605,17 +605,17 @@
    "company": "Solid State plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Fourth RAISE running and the floors are beaten: H1 £88.5m / £5.3m, margin held at 6.5%, cash conversion 115% — H2 ask is now negative growth.",
-   "trigger": "2 of 3 green-shoot: Numbers & guide (G RAISE run Apr-26 → Dec-26; H1 beat both TU floors, order book +37.8% YoY) + Language (rose twice from zero: Dec-25 0, Apr-26 +2, Jun-26 +3; Nov-26/Dec-26 ⚪ break the run, not the fire). Disclosure amber: Berenberg gone from consensus, net-debt consensus first printed — baselines, not counted. R2/R4 Δrate reds are confirmation-only + NSPA-annotated, not counted.",
-   "alert": true,
-   "fired": 2,
+   "headline": "Order book at a record £145.5m and debt still falling. But profit growth slowed to 7%, helped by a memory-chip rush that won’t repeat.",
+   "trigger": "1 of 3 fired, up: the order book and customer advances both hit records and the raised FY27 guide was held. The run of warmer wording ended in June, so Language shows amber and is not counted. Disclosure is unlit",
+   "alert": false,
+   "fired": 1,
    "fired_of": 3,
-   "lights": "gga",
-   "rns_type": "H1 Results",
+   "lights": "ga-",
+   "rns_type": "Half-Year Results",
    "rns_date": "2026-12-02",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "YE-TU (Apr 2027): FY27 'ahead of' £156.3m/£8.9m — the house's upgrade slot; net debt vs −£3.2m consensus after the CAIN stock build.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 8 April): year-end trading update. Is adjusted profit £8.9m or better on £156.3m of revenue, and how far has net debt risen towards or past £3.2m?",
    "url": "SOLI.html",
    "grid": {
     "labels": [
@@ -638,12 +638,12 @@
     ],
     "rows": [
      "garragagg",
-     "--rrrrggr",
-     "a-a-r-g-a",
-     "--rgrrggr",
-     "rggagragg"
+     "gagrragag",
+     "aaagrrgga",
+     "ggrgrrggr",
+     "ggrrrrggr"
     ],
-    "note": "R1 order book & R5 net debt: sequential position scores at own print dates; R2 revenue & R4 adj PBT: banded YoY-rate scores (H1 FY27 reds = Δrate deceleration, NSPA-annotated); R3 margin: H1-only cadence, band 1.0pp. Strip = newest nine halves."
+    "note": "R1 order book · R2 customer advances · R3 adjusted operating margin · R4 adjusted profit before tax · R5 revenue; rightmost = the half to September 2026"
    },
    "prev": {
     "direction": "up",
@@ -652,25 +652,7 @@
     "rns_date": "2026-11-16",
     "rns_type": "H1 Trading Update"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "g-g",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 3.4
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": 7.9
-     }
-    ]
-   },
-   "chart": "charts/SOLI.json?v=2026-12-02.6952"
+   "chart": "charts/SOLI.json?v=2026-12-26.aaf5"
   },
   {
    "ticker": "ALU",
