@@ -4648,20 +4648,20 @@
   },
   {
    "ticker": "AVON",
-   "company": "Avon Technologies",
+   "company": "Avon Technologies plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "FY26 beat delivered on every line — margin 17.2%, net debt $33.7m; FY27 guided mid-single-digit with margin held at 16–18%.",
-   "trigger": "1 of 3 fired, green-shoot mirror: margin expanding (12.8% to 17.2%, printed) and Team Wendy book +41% sequential, with a LEAD metric. Language amber: May–Oct rise ended at +1. Disclosure not fired. No alert.",
+   "headline": "Profit up 51% and the October raise beaten. FY27 guides to slower growth, a 16% to 18% margin and far more cash.",
+   "trigger": "1 of 3 fired: profit margin up from 12.8% to 17.2%, and the helmet order book up 41% in six months. Language eased from +3 to +1 and is amber, not counted. Disclosure is clean",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "ga-",
-   "rns_type": "FY R",
+   "rns_type": "Full-year results",
    "rns_date": "2026-11-10",
-   "build_date": "2026-11-10",
-   "spec_version": "5.8",
-   "next_test": "Late Jan 2027 — AGM & Q1 update: FY27 guide held, Avon Protection order momentum, DHS-funded commercial recovery continuing.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027, AGM and first-quarter update (last year: 30 January). FY27 guide held, mask orders growing again, helmet output steady.",
    "url": "AVON.html",
    "grid": {
     "labels": [
@@ -4689,7 +4689,7 @@
      "grrgggggr",
      "---ggaaag"
     ],
-    "note": "R1 AP order book · R2 TW order book · R3 TW production ladder · R4 AP revenue · R5 TW margin; half grain, rightmost = FY R Nov-26"
+    "note": "R1 mask order book · R2 helmet order book · R3 helmet production stage · R4 mask revenue · R5 helmet margin; rightmost = Buy/Sell full-year results, 10 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -4698,25 +4698,7 @@
     "rns_date": "2026-10-07",
     "rns_type": "YE-TU"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "ggg",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": 4.8
-     },
-     {
-      "m": "EBITDA",
-      "gap": 11.3
-     },
-     {
-      "m": "PBT",
-      "gap": 14.2
-     }
-    ]
-   },
-   "chart": "charts/AVON.json?v=2026-11-10.c01b"
+   "chart": "charts/AVON.json?v=2026-12-26.b9af"
   },
   {
    "ticker": "TPX",
