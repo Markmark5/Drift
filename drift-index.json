@@ -1650,17 +1650,17 @@
    "company": "FRP Advisory Group",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "H1 EBITDA up 9% and on track, but deals were rushed through before the Budget and consensus now needs no second-half growth.",
-   "trigger": "Condition 3 red (Q3 trading update dropped Feb-26; Partners withheld Nov-26); condition 1 met on a confirming metric only, not counted; no alert",
+   "headline": "Half-year profit rose 9% and the year is “on track”, but deals were rushed through before the Budget and headcount was left out.",
+   "trigger": "1 of 3 fired: disclosure red, the February Q3 trading update was dropped and November left out all headcount. Two-year profit growth slowed again, on a confirming measure only, so amber and not counted",
    "alert": false,
    "fired": 1,
    "fired_of": 3,
    "lights": "a-r",
-   "rns_type": "H1 TU",
+   "rns_type": "H1 Trading Update",
    "rns_date": "2026-11-20",
-   "build_date": "2026-12-24",
-   "spec_version": "v5.8",
-   "next_test": "Half-year results, 12 Jan 2027: appointments against 87, Partners against 104, unbilled work against £73.9m.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "12 January 2027, half-year results: are administration appointments above 87, Partners still at 104 or more, and unbilled work growing no faster than revenue (£73.9m last year)?",
    "url": "FRP.html",
    "grid": {
     "labels": [
@@ -1688,7 +1688,7 @@
      "rrgggrrgg",
      "arggggrax"
     ],
-    "note": "Ledger ranks 1-5 at half grain; rightmost cell is the H1 FY27 trading update."
+    "note": "R1 administration appointments · R2 share of UK administrations · R3 EBITDA growth over two years · R4 adjusted EBITDA · R5 Partners; rightmost = first half of FY27, from the 20 November 2026 update"
    },
    "prev": {
     "direction": "watch",
@@ -1697,7 +1697,7 @@
     "rns_date": "2026-09-24",
     "rns_type": "AGM"
    },
-   "chart": "charts/FRP.json?v=2026-12-24.cd7e"
+   "chart": "charts/FRP.json?v=2026-12-26.7785"
   },
   {
    "ticker": "PEB",
