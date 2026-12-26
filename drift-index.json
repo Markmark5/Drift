@@ -1913,17 +1913,17 @@
    "company": "Tracsis plc",
    "kind": "ticker",
    "direction": "watch",
-   "headline": "First numeric guide in the record — an FY27 floor set above consensus — while recurring licence growth slows to 1%.",
-   "trigger": "Numbers & guide fired green — G RAISE: first numeric forward-year guide, FY27 floor £15.5m above the £15.4m consensus mean; derived H2 EBITDA decline watch-flagged beside it.",
+   "headline": "Forecast met, and next year’s profit guided to at least £15.5m. Most of that step up was bought, while licence growth slowed to 1%.",
+   "trigger": "0 of 3 fired. Numbers are amber: second-half profit fell and licence growth has slowed twice, but one is worked out and both are supporting lines. Wording rose to +2, one step only",
    "alert": false,
-   "fired": 1,
+   "fired": 0,
    "fired_of": 3,
-   "lights": "g--",
-   "rns_type": "FY R",
+   "lights": "a--",
+   "rns_type": "Full-Year Results",
    "rns_date": "2026-11-19",
-   "build_date": "2026-11-19",
-   "spec_version": "5.8",
-   "next_test": "FY27 H1 trading update, late February 2027 — whether the £15.5m floor survives first contact, and Mistral's first printed recurring figure.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "Late February 2027 (last year: 25 February): half-year update. The £15.5m floor repeated, a first look at Mistral’s numbers, licence growth above 1%, and news on a finance chief.",
    "url": "TRCS.html",
    "grid": {
     "labels": [
@@ -1946,12 +1946,12 @@
     ],
     "rows": [
      "ggarrggra",
-     "-rg--agar",
-     "rrarrrgga",
      "-grrrgaga",
+     "rrarrrgga",
+     "---rg--rr",
      "-garrrggr"
     ],
-    "note": "One row per ledger rank, rank order, right-anchored on H2 FY26 (re-stamped from the audited FY26 results)."
+    "note": "R1 North America · R2 revenue · R3 core profit margin · R4 recurring licences · R5 core profit; rightmost = H2 FY26, from the full-year results of 19 Nov 2026"
    },
    "prev": {
     "direction": "watch",
@@ -1960,25 +1960,7 @@
     "rns_date": "2026-08-24",
     "rns_type": "FY26 Trading Update"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "ar-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -1.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": -10.4
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/TRCS.json?v=2026-11-19.c0ce"
+   "chart": "charts/TRCS.json?v=2026-12-26.0bba"
   },
   {
    "ticker": "LBG",
