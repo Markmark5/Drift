@@ -4260,20 +4260,20 @@
   },
   {
    "ticker": "BBY",
-   "company": "Balfour Beatty plc",
+   "company": "Balfour Beatty",
    "kind": "ticker",
-   "direction": "down",
-   "headline": "Guide RAISED again to 20–25% profit growth — but the year-end order book is missing for the first time, and Gammon is sold.",
-   "trigger": "2-of-3 deterioration: Hard (book-to-bill 1.05x, Support Services growth slowing two halves, lead metrics) + Drift (year-end order book withheld after a five-print YE-TU habit); Text fired green-shoot (rising two prints from 0); G RAISE on the latest RNS",
+   "direction": "up",
+   "headline": "Profit guide raised again, to 20–25% growth. But the year-end order book is missing, and it had already stopped growing without Gammon.",
+   "trigger": "3 of 3 fired: two green, one red. Guide raised twice in four months, to 20-25% profit growth. Language up from 0 to +1 to +2. But the year-end order book was left out after five year-end updates in a row gave it",
    "alert": true,
    "fired": 3,
    "fired_of": 3,
-   "lights": "rgr",
-   "rns_type": "YE-TU",
+   "lights": "ggr",
+   "rns_type": "Trading Update",
    "rns_date": "2026-11-24",
-   "build_date": "2026-12-02",
-   "spec_version": "v5.8",
-   "next_test": "FY26 results, Mar 2027 — order book restated without Gammon vs c.£20.6bn at H1 26, and the first 2027 profit guide.",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (last year: 11 March), full-year results: is the order book above about £20.6bn without Gammon, and does the first 2027 profit guide show growth?",
    "url": "BBY.html",
    "grid": {
     "labels": [
@@ -4284,7 +4284,6 @@
      "R5"
     ],
     "periods": [
-     "H1 22",
      "H2 22",
      "H1 23",
      "H2 23",
@@ -4292,16 +4291,17 @@
      "H2 24",
      "H1 25",
      "H2 25",
-     "H1 26"
+     "H1 26",
+     "H2 26"
     ],
     "rows": [
-     "garaaggga",
-     "garaggggr",
-     "rgggggarr",
-     "gaaraaagg",
-     "aaararrgg"
+     "araagggax",
+     "aggaggga-",
+     "gggggarra",
+     "aaraaagg-",
+     "aararrgg-"
     ],
-    "note": "Ranks 1-5, half-year value rows, right-anchored on H1 26 (latest printed half; Buy/Sell is the Nov-26 YE-TU)."
+    "note": "R1 group order book · R2 Support Services order book · R3 Support Services revenue · R4 contracting margin · R5 US Construction margin; rightmost = the half to December 2026, still open, so it holds only what the November update gave"
    },
    "prev": {
     "direction": "watch",
@@ -4310,25 +4310,7 @@
     "rns_date": "2026-08-12",
     "rns_type": "H1 R"
    },
-   "trend": {
-    "mode": "growth",
-    "cells": "---",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": null
-     },
-     {
-      "m": "EBITDA",
-      "gap": null
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/BBY.json?v=2026-12-02.ed52"
+   "chart": "charts/BBY.json?v=2026-12-26.0b5d"
   },
   {
    "ticker": "FVA",
