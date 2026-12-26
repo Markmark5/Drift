@@ -45,7 +45,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
   border-bottom:1px solid var(--border);background:var(--surface2);}
 .section-title{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);}
 .summary{font-size:10px;color:var(--text-dim);}
-.sortbar{display:flex;gap:6px;padding:10px 14px 0;}
+.sortbar{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px 0;}
 .sortbtn{font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;
   border-radius:3px;cursor:pointer;color:var(--text-secondary);background:transparent;border:1px solid var(--border);}
 .sortbtn.active{color:var(--text-primary);border-color:var(--border-bright);background:#ffffff08;}
@@ -79,6 +79,9 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .next{margin-top:8px;font-size:10px;color:var(--text-dim);}
 .next b{color:var(--text-secondary);font-weight:600;}
 .open{margin-top:6px;font-size:10px;color:var(--blue);}
+.mhdr{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;margin-top:6px;padding-bottom:6px;
+  border-bottom:1px solid var(--border-bright);font-size:13px;font-weight:700;}
+.mhdr span{font-size:10px;font-weight:500;color:var(--text-dim);}
 .empty{padding:30px;text-align:center;color:var(--text-dim);font-size:12px;}
 .tick.long{font-size:13px;}
 .kindtag{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
@@ -172,6 +175,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
     <div class="sortbar">
       <button class="sortbtn active" data-sort="build">Latest build</button>
       <button class="sortbtn" data-sort="ticker">A–Z</button>
+      <button class="sortbtn" data-sort="next" title="Earliest next test first">Next test</button>
       <button class="sortbtn dirbtn" data-sort="direction">Direction</button>
       <span class="srch">
         <input id="q" type="text" placeholder="Search ticker…" autocomplete="off">
@@ -319,6 +323,41 @@ function mvHTML(x,f){
 }
 var Q='';
 function qClear(){document.getElementById('q').value='';Q='';document.getElementById('qclr').className='clr';render();}
+/* ── Next test sort: the date is read from the card's own next_test text, so new builds need no extra field ──
+   Within a month: a named day, else last year's or the usual slot's day, else early/mid/late, else month end. */
+var MRE='(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
+var DAYRE='(?:(\\d{1,2})(?:\\s?[–-]\\s?\\d{1,2})?[\\s-]+)?';
+function monIdx(m){return MON.indexOf(m.slice(0,3));}
+function ntDates(s,rns){
+  var re=new RegExp('(?:\\b(early|mid|late|second half of|first half of)[\\s-]+)?\\b'+DAYRE+MRE+'\\b(?:[\\s-]+(20\\d\\d|\\d\\d)(?![\\d%]|\\.\\d)|(?=\\s*\\/))','gi');
+  var out=[],m;
+  while((m=re.exec(s))){
+    if(/\b[A-Z][a-z]+ to $/.test(s.slice(0,m.index)))continue; /* end of a period, as in "June to November 2026" */
+    var mo=monIdx(m[3].charAt(0).toUpperCase()+m[3].slice(1).toLowerCase()),y;
+    if(m[4])y=+m[4]<100?2000+(+m[4]):+m[4];
+    else{y=+rns.slice(0,4);if(mo+1<=+rns.slice(5,7))y++;} /* "Feb / Apr 2027": next one after the RNS */
+    var end=new Date(y,mo+1,0).getDate(),w=(m[1]||'').toLowerCase(),day=m[2]?+m[2]:0;
+    out.push({y:y,m:mo,day:day||({early:5,mid:15,late:25,'first half of':8,'second half of':23})[w]||end,
+      exact:!!day,last:new Date(y,mo,day||end)});
+  }
+  return out.filter(function(d){var e=d.last;
+    return e.getFullYear()+'-'+('0'+(e.getMonth()+1)).slice(-2)+'-'+('0'+e.getDate()).slice(-2)>rns;});
+}
+function nextTest(x){
+  var s=String(x.next_test||''),rns=String(x.rns_date||''),now=new Date();now.setHours(0,0,0,0);
+  var ds=ntDates(s.replace(/\([^)]*\)/g,' '),rns);
+  if(!ds.length||x.kind==='sector')ds=ntDates(s,rns);
+  if(!ds.length||/^\s*None\b/i.test(s))return {k:99999999,g:'No date'};
+  var d=ds[0];
+  if(x.kind==='sector')d=ds.filter(function(q){return q.last>=now;}).sort(function(a,b){return a.last-b.last;})[0]||d;
+  if(!d.exact){ /* "(last year: 20 January)", "(usual slot 17–20 January…)" */
+    var h=s.match(new RegExp('(?:last year:?|usual slot)\\s+(\\d{1,2})(?:\\s?[–-]\\s?\\d{1,2})?\\s+'+MRE+'\\b','i'));
+    if(h&&monIdx(h[2])===d.m)d.day=+h[1];
+  }
+  var k=d.y*10000+(d.m+1)*100+d.day;
+  if(d.last<now)return {k:70000000+k,g:'Date passed, card needs updating'};
+  return {k:k,g:['January','February','March','April','May','June','July','August','September','October','November','December'][d.m]+' '+d.y};
+}
 function render(){
   var t=DATA.tickers.slice();
   if(Q){t=t.filter(function(x){
@@ -334,13 +373,23 @@ function render(){
     return String(b.build_date||'').localeCompare(String(a.build_date||'')) || sv(b)-sv(a)
         || a.ticker.localeCompare(b.ticker);});
   if(SORT==='ticker')t.sort(function(a,b){return a.ticker.localeCompare(b.ticker);});
-  var n={up:0,down:0,watch:0};
+  var NT={},NG={};
+  if(SORT==='next'){
+    t.forEach(function(x){var q=NT[x.ticker]=nextTest(x);NG[q.g]=(NG[q.g]||0)+1;});
+    t.sort(function(a,b){return NT[a.ticker].k-NT[b.ticker].k || a.ticker.localeCompare(b.ticker);});
+  }
+  var n={up:0,down:0,watch:0},lastG='';
   t.forEach(function(x){n[x.direction]++;});
   document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+' tickers · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
   if(Q&&!t.length){document.getElementById('wall').innerHTML='<div class="empty">No ticker matching "'+Q+'"</div>';return;}
   document.getElementById('meta').textContent='index updated '+DATA.updated;
   var w=document.getElementById('wall');w.innerHTML='';
   t.forEach(function(x){
+    if(SORT==='next'&&NT[x.ticker].g!==lastG){
+      lastG=NT[x.ticker].g;
+      var h=document.createElement('div');h.className='mhdr';
+      h.innerHTML=lastG+'<span>'+NG[lastG]+(NG[lastG]===1?' ticker':' tickers')+'</span>';w.appendChild(h);
+    }
     var hasC=HASDC&&!!x.chart; /* price chart where there is one; the card strip is the fallback */
     var c=document.createElement('div');
     c.className='card '+x.direction;
