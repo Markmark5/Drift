@@ -1751,17 +1751,17 @@
    "company": "SysGroup plc",
    "kind": "ticker",
    "direction": "up",
-   "headline": "Profit 4.8x and the first pre-tax profit in four years - but the recurring base shrank 1% without the acquisition.",
-   "trigger": "2 of 3 green-shoot conditions converging",
+   "headline": "Profit nearly five times last year’s on lower costs. But contracted work shrank, and the figure that would show it has gone.",
+   "trigger": "2 of 3 fired: Managed IT gross profit growing again and EBITDA green a second half, with July’s raise standing; cash conversion printed again after a two-year gap",
    "alert": true,
    "fired": 2,
    "fired_of": 3,
    "lights": "g-g",
-   "rns_type": "H1 R",
+   "rns_type": "Half-year results",
    "rns_date": "2026-11-18",
-   "build_date": "2026-11-18",
-   "spec_version": "5.8",
-   "next_test": "Year-end update ~Apr-27 - does organic managed services revenue stop shrinking, and does H2 deliver the GBP13.5m the forecast needs?",
+   "build_date": "2026-12-26",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 13 April): year-end trading update. EBITDA of about £2.1m, Managed IT growing without Saxis, and net cash above £3.6m.",
    "url": "SYS.html",
    "grid": {
     "labels": [
@@ -1783,13 +1783,13 @@
      "H1 27"
     ],
     "rows": [
-     "ggrragarg",
-     "ggrrggrga",
-     "ggrrragaa",
-     "grrragrgg",
+     "ggrrrggrg",
+     "ggrrrrgga",
+     "ggrrrgrgg",
+     "ggrrrgrgg",
      "rraragara"
     ],
-    "note": "One row per ledger rank R1-R5 at half grain; rightmost cell is H1 FY27, the Buy/Sell half."
+    "note": "R1 Managed IT gross profit · R2 Managed IT revenue · R3 adjusted EBITDA · R4 gross profit · R5 gross margin; rightmost = Buy/Sell H1 results, 18 Nov 2026"
    },
    "prev": {
     "direction": "up",
@@ -1798,25 +1798,7 @@
     "rns_date": "2026-09-17",
     "rns_type": "AGM"
    },
-   "trend": {
-    "mode": "share",
-    "cells": "ra-",
-    "rows": [
-     {
-      "m": "REV",
-      "gap": -2.7
-     },
-     {
-      "m": "EBITDA",
-      "gap": 1.1
-     },
-     {
-      "m": "PBT",
-      "gap": null
-     }
-    ]
-   },
-   "chart": "charts/SYS.json?v=2026-11-18.9235"
+   "chart": "charts/SYS.json?v=2026-12-26.c3fe"
   },
   {
    "ticker": "BGO",
