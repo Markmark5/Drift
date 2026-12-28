@@ -1,38 +1,10 @@
 {
  "ticker": "GEM",
- "v": "2026-11-06.d763",
+ "v": "2026-12-28.bdbd",
  "ccy": "GBX",
  "src": "Yahoo GEM.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-11-05",
-   13.0
-  ],
-  [
-   "2021-11-12",
-   14.25
-  ],
-  [
-   "2021-11-19",
-   13.5
-  ],
-  [
-   "2021-11-26",
-   12.25
-  ],
-  [
-   "2021-12-03",
-   13.25
-  ],
-  [
-   "2021-12-10",
-   14.5
-  ],
-  [
-   "2021-12-17",
-   13.5
-  ],
   [
    "2021-12-24",
    13.25
@@ -1052,27 +1024,37 @@
   [
    "2026-10-30",
    3.15
+  ],
+  [
+   "2026-11-06",
+   3.15
+  ],
+  [
+   "2026-11-13",
+   3.25
+  ],
+  [
+   "2026-11-20",
+   3.15
+  ],
+  [
+   "2026-11-28",
+   3.1
+  ],
+  [
+   "2026-12-04",
+   3.0
+  ],
+  [
+   "2026-12-11",
+   3.05
+  ],
+  [
+   "2026-12-18",
+   3.2
   ]
  ],
  "marks": [
-  {
-   "d": "2021-12-07",
-   "doc": "OPS",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "As a result, the auction set new records for both the highest revenue and the highest average price per carat achieved at any Kagem auction.",
-   "file": "20211207_GEM_Emerald-Auction-Results.md"
-  },
-  {
-   "d": "2021-12-10",
-   "doc": "OPS",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "The strength of the results we've seen this week for both emeralds and rubies means that Gemfields has achieved a new record for annual gemstone auction revenues of USD 239 million, a very pleasing result for 2021.",
-   "file": "20211210_GEM_Record-Ruby-Auction-Results.md"
-  },
   {
    "d": "2022-03-22",
    "doc": "YE-TU",
@@ -1572,32 +1554,35 @@
    "s": 0,
    "q": "The lower volume reflects the year's operational challenges and the 'Trade Select' auction strategy introduced in June, under which selected grades and categories are now offered separately.",
    "file": "20261019_GEM_Auction-Results---October-Mixed-Quality-Rubies.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "OPS",
+   "fy": "FY26",
+   "g": "flat",
+   "s": 0,
+   "q": "Kagem’s 56th emerald auction has delivered an excellent result, bringing our 2026 emerald auction revenue to USD 91.7 million, the third-highest calendar-year total since our first auction in 2009.",
+   "file": "20261127_GEM_Auction-Results-Higher-Quality-Emeralds.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-10-19",
+  "rns": "2026-11-27",
   "doc": "OPS",
-  "file": "20261019_GEM_Auction-Results---October-Mixed-Quality-Rubies.md",
-  "vs": "Ruby auction Oct-25 · H1 R Sep-26 · ruby auctions Feb-26/Jun-26 · HQE May-26",
+  "file": "20261127_GEM_Auction-Results-Higher-Quality-Emeralds.md",
+  "vs": "HQ emerald auction Sep-25 · May-26 · back to Nov-24 · previous RNS Oct-26 ruby auction",
   "lines": [
    {
-    "sev": "amber",
-    "type": "Went quiet",
-    "text": "PP2 commissioning: Jun-26 “final commissioning under the fixed-price construction contract is presently expected during the third quarter of 2026” → Oct-26 ruby auction, after Q3 ended, says nothing on PP2 (Sep-26 interim only “became largely operational”)",
-    "span": "PP2 status given in ruby auction RNS Oct-25, Feb-26, Jun-26 → first gap"
-   },
-   {
     "sev": "grey",
-    "type": "Split withheld",
-    "text": "Mixed-quality series redefined: grades now sold in Trade Select (“under which selected grades and categories are now offered separately”), so the USD 564.54/carat average vs USD 279.39 in Feb-26 is not like-for-like; carats offered 102,099 vs 214,509",
-    "span": "Feb-26 → Oct-26 mixed-quality auctions"
+    "type": "Went quiet",
+    "text": "Year earlier (Sep-25) highlight: “The 52 auctions of Kagem gemstones held since July 2009 have generated USD 1,122 million in total revenues” → now no cumulative Kagem revenue figure",
+    "span": "Given in every emerald auction RNS to Dec-25; absent May-26, Sep-26, Nov-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "Auction timing back: May-26 “will maintain flexibility as to the size, frequency and timing of ruby auctions for the remainder of 2026” → Oct-26 “the next Trade Select auction, planned for December”",
-    "span": "May-26 → Oct-26"
+    "text": "New calendar-year figure: “bringing our 2026 emerald auction revenue to USD 91.7 million, the third-highest calendar-year total since our first auction in 2009”; sell-through 100% vs 97% at May-26",
+    "span": "Average price USD 160.47/ct vs USD 146.08 May-26 and USD 160.78 Sep-25"
    }
   ]
  }
