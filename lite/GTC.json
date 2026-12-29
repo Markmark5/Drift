@@ -1,6 +1,6 @@
 {
  "ticker": "GTC",
- "v": "2026-11-13.58ef",
+ "v": "2026-12-29.ec00",
  "ccy": "GBX",
  "src": "Yahoo GTC.L weekly + ShareScope snapshots",
  "adj": [],
@@ -1052,6 +1052,30 @@
   [
    "2026-11-06",
    4.35
+  ],
+  [
+   "2026-11-13",
+   4.15
+  ],
+  [
+   "2026-11-20",
+   4.1
+  ],
+  [
+   "2026-11-28",
+   3.9
+  ],
+  [
+   "2026-12-04",
+   3.95
+  ],
+  [
+   "2026-12-11",
+   3.95
+  ],
+  [
+   "2026-12-18",
+   3.8
   ]
  ],
  "marks": [
@@ -1239,34 +1263,34 @@
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-09-21",
-  "doc": "H1 R",
-  "file": "20260921_GTC_Interim-Results.md",
-  "vs": "H1 R Sep-25 · back to Sep-24 · H1 TU Jul-26 · FY R Apr-26",
+  "rns": "2026-12-29",
+  "doc": "YE-TU",
+  "file": "20261229_GTC_Major-Globe-Renewal-and-FY26-Trading-Ahead.md",
+  "vs": "YE-TU Jan-26 · back to Jan-25 · H1 TU Jul-26 · H1 R Sep-26",
   "lines": [
    {
-    "sev": "amber",
+    "sev": "red",
     "type": "Anchor softened",
-    "text": "H1 TU Jul-26 “we remain comfortably in line with market expectations for FY26” → two months later “the Group is well placed to meet current market expectations for FY26”",
-    "span": "Jul-26 → Sep-26"
+    "text": "Jan-26: “Return to Growth with EBITDA Performance Ahead of Market Expectations” → Dec-26 only “ahead of market revenue expectations”; no EBITDA figure or profit anchor for FY26",
+    "span": "Adjusted EBITDA given Jan-25, Jan-26, Jul-26, Sep-26 (“Adjusted EBITDA profit of £0.2 million”) → first year-end update without it"
    },
    {
     "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Highlight reads “Growing Annualised Recurring Revenue” but ARR at the period end was flat: “Annualised recurring revenue (ARR) at 30 June 2026 was £2.8 million (31 December 2025: £2.8 million)”; the rise to £3.0m is post-period",
-    "span": "ARR £2.8m Dec-25 = £2.8m Jun-26"
+    "type": "Went quiet",
+    "text": "Order book: Sep-26 “£4.7 million at 31 August 2026” (Jan-26 £3.8m, Jan-25 £4.1m) → no order book figure in Dec-26",
+    "span": "Given at every update Jan-25 to Sep-26"
    },
    {
-    "sev": "grey",
+    "sev": "amber",
     "type": "Number to words",
-    "text": "Full-year view: H1 R Sep-25 gave a stated target, “achieving the targets of delivering mid-to-high single digit organic revenue growth and being EBITDA positive for 2025” → H1 R Sep-26 gives no growth or EBITDA target for FY26, only the market-expectations anchor",
-    "span": "Target set May-25, repeated Jul-25 and Sep-25"
+    "text": "ARR: Sep-26 “£3.0 million at 31 August 2026” (Jan-26 £2.8m) → Dec-26 gives only one contract’s “53% ARR uplift”, no group ARR total",
+    "span": "Group ARR given Jan-25, Jan-26, Jul-26, Sep-26"
    },
    {
     "sev": "green",
     "type": "Back / new",
-    "text": "First positive interim EBITDA in the record: “Adjusted EBITDA profit of £0.2 million (H1 2025: Adjusted EBITDA loss of £0.1 million)”, with operating cash inflow of £0.9m",
-    "span": "H1 loss at Sep-24 and Sep-25 → profit Sep-26"
+    "text": "FY26 guide was “well placed to meet market expectations for FY 2026” (Sep-26), no figure → now revenue “approximately £5.6 million, ahead of current market expectations of £5.3 million”",
+    "span": "First time a consensus figure is stated in the record"
    }
   ]
  }
