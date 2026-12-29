@@ -1,46 +1,10 @@
 {
  "ticker": "SEE",
- "v": "2026-11-09.2560",
+ "v": "2026-12-29.1220",
  "ccy": "GBX",
- "src": "Yahoo SEE.L weekly + ShareScope snapshots",
+ "src": "AlphaVantage SEE.LON weekly",
  "adj": [],
  "px": [
-  [
-   "2021-10-22",
-   9.9
-  ],
-  [
-   "2021-10-29",
-   10.18
-  ],
-  [
-   "2021-11-05",
-   10.8
-  ],
-  [
-   "2021-11-12",
-   11.1
-  ],
-  [
-   "2021-11-19",
-   11.7
-  ],
-  [
-   "2021-11-26",
-   10.74
-  ],
-  [
-   "2021-12-03",
-   10.5
-  ],
-  [
-   "2021-12-10",
-   10.68
-  ],
-  [
-   "2021-12-17",
-   10.26
-  ],
   [
    "2021-12-24",
    10.2
@@ -106,7 +70,7 @@
    7.985
   ],
   [
-   "2022-04-15",
+   "2022-04-14",
    8.1
   ],
   [
@@ -134,7 +98,7 @@
    7.14
   ],
   [
-   "2022-06-03",
+   "2022-06-01",
    7.6
   ],
   [
@@ -310,7 +274,7 @@
    5.7
   ],
   [
-   "2023-04-07",
+   "2023-04-06",
    5.62
   ],
   [
@@ -514,7 +478,7 @@
    5.02
   ],
   [
-   "2024-03-29",
+   "2024-03-28",
    4.92
   ],
   [
@@ -670,6 +634,10 @@
    4.45
   ],
   [
+   "2024-12-24",
+   4.65
+  ],
+  [
    "2024-12-27",
    4.7
   ],
@@ -734,7 +702,7 @@
    1.81
   ],
   [
-   "2025-04-18",
+   "2025-04-17",
    1.9
   ],
   [
@@ -878,7 +846,7 @@
    4.85
   ],
   [
-   "2025-12-26",
+   "2025-12-24",
    5.14
   ],
   [
@@ -934,7 +902,7 @@
    2.94
   ],
   [
-   "2026-04-03",
+   "2026-04-02",
    2.94
   ],
   [
@@ -1050,41 +1018,47 @@
    3.9
   ],
   [
-   "2026-10-21",
-   3.66
-  ],
-  [
    "2026-10-23",
-   3.66
+   3.785
   ],
   [
    "2026-10-30",
-   3.71
+   3.69
   ],
   [
    "2026-11-06",
-   3.845
+   3.755
+  ],
+  [
+   "2026-11-13",
+   2.9
+  ],
+  [
+   "2026-11-20",
+   2.96
+  ],
+  [
+   "2026-11-27",
+   3.34
+  ],
+  [
+   "2026-12-04",
+   3.125
+  ],
+  [
+   "2026-12-11",
+   3.06
+  ],
+  [
+   "2026-12-18",
+   3.0
+  ],
+  [
+   "2026-12-24",
+   3.13
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-22",
-   "doc": "YE-TU",
-   "fy": "FY21",
-   "g": "flat",
-   "s": 0,
-   "q": "With Seeing Machines DMS technology now in 120,000 vehicles, the Company remains confident in post-period trading since its last trading update in August 2021 with reported revenue in FY21 expected to be approximately A$47.2m, representing an 18% increase on the previous period and in line with market consensus.",
-   "file": "20211122_SEE_Proposed-Fundraise-to-Raise-a-Minimum-of-US$40m.md"
-  },
-  {
-   "d": "2021-11-24",
-   "doc": "FY R",
-   "fy": "FY22",
-   "g": "flat",
-   "s": 1,
-   "q": "Unaudited year to date results for Q1 FY2022 revenue are ahead of budget, largely due to strong performance in Aftermarket signalling continued momentum for this industry sector.",
-   "file": "20211124_SEE_Year-End-Results.md"
-  },
   {
    "d": "2022-02-23",
    "doc": "H1 TU",
@@ -1382,38 +1356,47 @@
    "s": 0,
    "q": "We expect this run rate to continue as OEMs build GSR-compliant vehicles at scale, underpinning the ongoing royalty revenue from our Automotive business.",
    "file": "20261109_SEE_Q1-FY2027-Quarterly-KPIs.md"
+  },
+  {
+   "d": "2026-11-27",
+   "doc": "FY R",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "Current trading is in line with expectations.",
+   "file": "20261127_SEE_FY2026-Annual-Financial-Report.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-09",
-  "doc": "OPS",
-  "file": "20261109_SEE_Q1-FY2027-Quarterly-KPIs.md",
-  "vs": "Q1 KPIs Nov-25 · previous RNS Sep-26 · KPI docs Feb/May/Aug-26",
+  "rns": "2026-11-27",
+  "doc": "FY R",
+  "file": "20261127_SEE_FY2026-Annual-Financial-Report.md",
+  "vs": "FY R Oct-24 (no FY25 results RNS in folder) · back to Oct-23 · H1 R Mar-26 · YE-TU Aug-26 · Q1 KPIs Nov-26",
   "lines": [
    {
     "sev": "red",
-    "type": "Went quiet",
-    "text": "Financial guide in every recent KPI update: Nov-25 “We remain on track to achieve our cashflow break-even run rate target by the end of this calendar year.”, Feb-26 “We still expect to achieve positive adjusted EBITDA in Q3 and for the second half of FY2026”, Sep-26 “the Company continues to perform in line with expectations and with significant momentum” → now no EBITDA, cash or expectations statement for FY2027, only unit volumes",
-    "span": "Nov-25, Feb-26, May-26 KPIs and Sep-26 → first KPI update with no financial guide"
+    "type": "Anchor softened",
+    "text": "H1 R Mar-26: “The Company continues to trade in line with market expectations” with a consensus footnote (Aug-26: “Consensus market expectations for FY2026 are for revenue of US$79.7m”) → now “Current trading is in line with expectations.”, no “market”, no consensus footnote",
+    "span": "Market anchor + footnote in FY R Oct-23, Oct-24, H1 R Mar-26, YE-TU Aug-26 → none in this results RNS"
+   },
+   {
+    "sev": "red",
+    "type": "Next-year view dropped",
+    "text": "FY R Oct-24: “we are reaffirming our expectation to achieve a cash flow break-even run rate in FY2025” (Oct-23 gave an FY26 revenue floor) → this FY R gives no FY2027 target or figure",
+    "span": "Forward target in FY R Oct-23, Oct-24 → none Nov-26"
+   },
+   {
+    "sev": "amber",
+    "type": "Number to words",
+    "text": "Automotive production volumes: YE-TU Aug-26 “rose by 195% to 4,485,942 units in FY2026”; H1 R Mar-26 “Automotive production volumes during H1 FY2026 reached 1,088,530 units” → now “Increased OEM production volumes supported growth in royalty revenue”, no unit count",
+    "span": "Unit count in FY R Oct-23, H1 R Mar-26, YE-TU Aug-26"
    },
    {
     "sev": "amber",
     "type": "Pushed out",
-    "text": "Convertible loan notes: Aug-26 “The Company has agreed indicative terms and is in an exclusive negotiation period to refinance” the notes “before its maturity on 4 October 2026” → Sep-26 “The interim extension is for the period to 30 November 2026.” → now “The Company is continuing work on a longer-term extension and refinancing options for the existing Convertible Loan Notes with Magna International Inc.”",
-    "span": "Aug-26 → Sep-26 → Nov-26, three weeks before the extended maturity"
-   },
-   {
-    "sev": "amber",
-    "type": "Wording vs number",
-    "text": "Highlights say “maintaining a structurally higher run rate” while production was “down 7% from the previous quarter’s record level” (1,963,046 vs 2,112,855) and Guardian unit sales fell to 1,058 from 3,058 in Q4 FY2026",
-    "span": "Q4 FY2026 → Q1 FY2027"
-   },
-   {
-    "sev": "grey",
-    "type": "Went quiet",
-    "text": "Royalty revenue: May-26 “Q3 FY2026 Automotive royalty revenue has exceeded total H1 FY2026 Automotive royalty revenue”, Aug-26 royalty revenue “increased by 135% to US$33.9m” → now only “underpinning the ongoing royalty revenue from our Automotive business”, no royalty figure or comparison",
-    "span": "May-26, Aug-26 → Nov-26"
+    "text": "YE-TU Aug-26: “The Company expects to publish its audited year end results before the end of September 2026.” → audited report published 27 Nov 2026, after AGM postponed to 30 Nov",
+    "span": "About two months later than stated"
    }
   ]
  }
