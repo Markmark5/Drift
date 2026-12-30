@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jun-25<br><span>FY R</span></th><th>Jul-25<br><span>AGM</span></th><th class="hrb">Nov-25<br><span>H1 TU</span></th><th>Dec-25<br><span>H1 R</span></th><th>Feb-26<br><span>TU</span></th><th>Apr-26<br><span>YE-TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Jul-26<br><span>AGM</span></th><th class="hrb">Oct-26<br><span>H1 TU</span></th><th class="hbs">⭐ Dec-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jun-25 text 0: “With a strong base of recurring revenue and robust cash flow, the Board is confident in our ability to deliver earnings growth and expand strategic options in FY26 and beyond.”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td title="Jul-25 text 0: “The positive momentum reported across both divisions at the time of our Full Year results has continued, with the business making further progress in line with management's growth expectations.”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td class="hrb" title="Nov-25 text 0: “EBITDA increased by 11.6% to £1.73 million (H1 2025: £1.55 million), in line with expectations, despite a £0.14 million strategic investment in Beverage Metrics in the U.S.”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td title="Dec-25 text 0: “The Company is trading in line with achieving full-year expectations, despite cautious customer investment behaviour. …… The Board is confident in delivering year-on-year growth and maintaining long-term strategic momentum”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td title="Feb-26 text −3: “However, we expect the profit for FY2026 to align with the previous year's performance primarily due to a slower rate of deployment, ongoing strategic investments in the Beverage Metrics platform, and the discontinued ERP platform income.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Apr-26 text 0: “Net cash: £0.44 million at year end (FY25: net debt of £0.38 million), which was ahead of expectations and reflected strong cash generation and balance sheet improvement.”"><div class="hem"><i>⚪</i></div></td><td title="Jun-26 text −1: “While the wider economic environment remains uncertain, and the Board is careful not to overstate near-term expectations, Vianet is increasingly well-positioned to deliver sustainable medium-term growth.”"><div class="hem"><i>🔴</i></div></td><td title="Jul-26 text +2: “Both our Hospitality and Unattended Retail divisions have delivered recurring revenue and gross profit growth during the first quarter compared with the prior year, with trading ahead of management's expectations.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td class="hrb" title="Oct-26 text 0: “Although the wider economic environment remains uncertain, the Group benefits from contracted recurring income, established customer relationships and a healthy pipeline. The Board continues to anticipate full year results in line with its expectations.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Dec-26 text 0: “The Group has made a good start to the second half, with trading in line with expectations …… Whilst mindful of the wider economic backdrop, the Board remains confident of delivering full year results in line with its expectations.”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Jun-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Jul-25 guide: FY26 held">⚪</td><td class="hrb" title="Nov-25 guide: FY26 held">⚪</td><td title="Dec-25 guide: FY26 held">⚪</td><td title="Feb-26 guide: FY26 cut">🔴</td><td title="Apr-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: FY27 held">⚪</td><td title="Jul-26 guide: FY27 held">⚪</td><td class="hrb" title="Oct-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Dec-26 guide: FY27 held">⚪</td></tr><tr><th>H1 Rs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text 0: “our H1 2022 results provide real momentum into H2 2022, with a clear line of sight towards meeting FY2022 market estimates of £2.2 million”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-22 text 0: “Despite the challenging economic backdrop, we are on track to meet market expectations for the full year and have a clear line of sight to achieving pre-pandemic trading levels during FY 2023 and into FY24.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-23 text 0: “the Group has performed in line with management's expectations, achieving year-on-year growth in key performance indicators and that the Group is very much on track to meet management's profit expectations for the full year.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-24 text 0: “During the period the Group has traded in line with management expectations ……, and we have line of sight on the activity required to deliver management expectations for the second half.”"><span>2024</span><div class="hem"><i>⚪</i><u title="FY25 guide later cut Jan-25">🚩</u></div></div><div class="hsc hrb" title="Dec-25 text 0: “The Company is trading in line with achieving full-year expectations, despite cautious customer investment behaviour. …… The Board is confident in delivering year-on-year growth and maintaining long-term strategic momentum”"><span>2025</span><div class="hem"><i>⚪</i><u title="FY26 guide later cut Feb-26">🚩</u></div></div></div></td><td class="hbs" title="Dec-26 text 0: “The Group has made a good start to the second half, with trading in line with expectations …… Whilst mindful of the wider economic backdrop, the Board remains confident of delivering full year results in line with its expectations.”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Oct-26</span><span><em class="hln"></em>New CFO Nov-25</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING UP · 2/3</span> <span class="mvarw dn">→</span> TURNING UP · 1/3 — <span class="mvarw dn">Disclosure green → unlit</span></span>
-<span class="mvsince">measured from H1 Trading Update · 21 Oct 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>2/3 → 1/3</b> fired</span> <span>Disclosure <b class="m-up">● Green</b> → <b class="m-off">○ Unlit</b></span></span><small class="mvs">measured from H1 Trading Update · 21 Oct 2026</small></div>
 </div>
 </div>
 <details class="guide">

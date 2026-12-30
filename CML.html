@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Aug-24<br><span>AGM</span></th><th>Nov-24<br><span>H1 R</span></th><th>Mar-25<br><span>YE TU</span></th><th>Jun-25<br><span>FY R</span></th><th>Aug-25<br><span>AGM</span></th><th>Nov-25<br><span>H1 R</span></th><th>Apr-26<br><span>YE TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Aug-26<br><span>AGM</span></th><th class="hbs">⭐ Nov-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Aug-24 text 0: “operating results across the opening four months of the financial year are slightly ahead of the comparable period and are on track to meet market expectations for the year as a whole”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Nov-24">🚩</u></div></td><td title="Nov-24 text −2: “alongside the protracted US building permit process and related costs, if the current trading environment persists, it will become challenging to meet management's full year expectations for trading profitability”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Mar-25">🚩</u></div></td><td title="Mar-25 text −3: “The combined effect of product mix and temporarily elevated US running costs resulted in a second half trading period that was only marginally profitable, which is below market expectations”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Jun-25 text −2: “For the coming full financial year, we expect a marginally positive outcome but with profitability heavily weighted to the second-half period”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Apr-26">🚩</u></div></td><td title="Aug-25 text −1: “the Company is on track to meet management's expectations for the current financial year, and is therefore expecting to deliver a marginally profitable performance, weighted towards the second half period”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Apr-26">🚩</u></div></td><td title="Nov-25 text −1: “The Board currently expects the second half of the year to deliver material sequential revenue growth and a return to pre-exceptional operating profitability for that period”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Apr-26">🚩</u></div></td><td title="Apr-26 text −3: “These investments, taken alongside the timing and revenue mix effects, are expected to result in an operating loss for the second half, albeit at an improved level compared to the first half”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Jun-26 text 0: “we expect the year ahead to deliver a year of solid progress, both in terms of sales revenue and operating profitability”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text +1: “The Board remains confident in its growth strategy and a return to operational profitability now looks likely to be achieved earlier in the current financial year than previously expected”"><div class="hem"><i>🟢</i></div></td><td class="hbs" title="Nov-26 text +2: “on track to deliver continued improvements in trading in the second half, both sequentially and against the prior year, which is likely to result in a year end outcome ahead of current market expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Aug-24 guide: FY25 held">⚪</td><td title="Nov-24 guide: FY25 cut">🔴</td><td title="Mar-25 guide: FY25 cut">🔴</td><td title="Jun-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Aug-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Apr-26 guide: FY26 cut">🔴</td><td title="Jun-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Aug-26 guide: FY27 raised">🟢</td><td class="hbs" title="Nov-26 guide: FY27 raised">🟢</td></tr><tr><th>H1 Rs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text +1: “The financial performance for the six months to 30 September 2021 is ahead of management's expectations …… we are confident in both the long-term performance of the business and in meeting this year's expectations”"><span>2021</span><div class="hem"><i>🟢</i></div></div><div class="hsc" title="Nov-22 text +2: “a meaningful full year uplift in both operating and pre-tax profitability is expected meaning that current market expectations should be surpassed”"><span>2022</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Dec-23 text −1: “Profitability is expected to be in line with current market expectations, with anticipated costs relating to the incorporation of MwT likely to temper further growth this year”"><span>2023</span><div class="hem"><i>🔴</i><u title="FY24 guide later cut Mar-24">🚩</u></div></div><div class="hsc" title="Nov-24 text −2: “alongside the protracted US building permit process and related costs, if the current trading environment persists, it will become challenging to meet management's full year expectations for trading profitability”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Mar-25">🚩</u></div></div><div class="hsc" title="Nov-25 text −1: “The Board currently expects the second half of the year to deliver material sequential revenue growth and a return to pre-exceptional operating profitability for that period”"><span>2025</span><div class="hem"><i>🔴</i><u title="FY26 guide later cut Apr-26">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text +2: “on track to deliver continued improvements in trading in the second half, both sequentially and against the prior year, which is likely to result in a year end outcome ahead of current market expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">TURNING UP · 3/3 held</span>
-<span class="mvsince">measured from AGM Statement · 11 Aug 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>11 Aug 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>3/3</b> fired</span></span><small class="mvs">measured from AGM Statement · 11 Aug 2026</small></div>
 </div>
 </div>
 <details class="guide">

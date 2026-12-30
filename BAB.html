@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Feb-25<br><span>Q3 TU</span></th><th>Apr-25<br><span>YE-TU</span></th><th>Jun-25<br><span>FY R</span></th><th>Sep-25<br><span>AGM</span></th><th>Nov-25<br><span>H1 R</span></th><th>Jan-26<br><span>Q3 TU</span></th><th>May-26<br><span>YE-TU</span></th><th>Jun-26<br><span>FY R</span></th><th class="hrb">Sep-26<br><span>AGM</span></th><th class="hbs">⭐ Nov-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Feb-25 text +2: “the Board now expects both revenue and underlying operating profit to exceed the top end of the range of analyst expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Apr-25 text +2: “This has driven strong performance in all four of our divisions in the fourth quarter, resulting in full year underlying operating profit ahead of expectations.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Jun-25 text +3: “Underlying operating margin of at least 9% (previously at least 8%)……expect to achieve our previous medium term target of underlying operating margin of 8% in FY26, at least one year earlier than we anticipated.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="Sep-25 text 0: “Overall, expectations for the full year remain unchanged and we continue to progress towards the Group's medium-term guidance, which we upgraded in June 2025”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="Nov-25 text 0: “Our expectations for FY26 are unchanged. We expect to achieve an underlying operating margin of 8%, with good progress to towards the medium-term guidance we set in June 2025”"><div class="hem"><i>⚪</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="Jan-26 text +1: “With the vast majority of forecast revenue for the year now contracted, we are confident in delivering on the Board's expectations for FY26 trading, including meeting the FY26 margin target of 8%.”"><div class="hem"><i>🟢</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="May-26 text −2: “an expected charge on the contract (subject to audit) of £140 million for the revised costs to complete delivery of the Type 31 design and build contract, which is fully recognised in FY26”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Jun-26 text 0: “For FY27, we expect another year of good progress, supported by strong visibility with around 70% of revenue under contract at 1 April 2026.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Sep-26 text 0: “The Group has maintained good momentum into FY27, with trading in line and full year expectations unchanged.……We remain confident that we will achieve our medium-term guidance.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text 0: “For FY27, our expectations for another year of good progress are unchanged, supported by strong revenue visibility, with around 90% revenue under contract at 1 October 2026”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Feb-25 guide: FY25 raised">🟢</td><td title="Apr-25 guide: FY25 raised">🟢</td><td title="Jun-25 guide: FY26 raised">🟢</td><td title="Sep-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 held">⚪</td><td title="May-26 guide: FY26 cut">🔴</td><td title="Jun-26 guide: FY27 held">⚪</td><td class="hrb" title="Sep-26 guide: FY27 held">⚪</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>H1 results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text 0: “we are cautious about our ability to maintain activity levels and recover all costs in the remainder of this financial year given the uncertainty from new COVID-19 variants”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-22 text 0: “We are maintaining our overall financial expectations for the current year:……With over 90% of FY23 revenue contracted as at 30 September 2022, we have good visibility of the top line”"><span>2022</span><div class="hem"><i>⚪</i><u title="FY23 guide later cut Apr-23">🚩</u></div></div><div class="hsc" title="Nov-23 text 0: “The Board's expectations for another year of organic revenue growth, underlying operating margin expansion and positive cash flow generation are unchanged, and we continue to build momentum”"><span>2023</span><div class="hem"><i>⚪</i><u title="FY24 guide later cut Jul-24">🚩</u></div></div><div class="hsc" title="Nov-24 text 0: “Our expectations for FY25 remain unchanged, noting that full year underlying free cash flow will be significantly H1 weighted.……With c.90% of FY25 expected revenue under contract at 1 October 2024”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text 0: “Our expectations for FY26 are unchanged. We expect to achieve an underlying operating margin of 8%, with good progress to towards the medium-term guidance we set in June 2025”"><span>2025</span><div class="hem"><i>⚪</i><u title="FY26 guide later cut May-26">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text 0: “For FY27, our expectations for another year of good progress are unchanged, supported by strong revenue visibility, with around 90% revenue under contract at 1 October 2026”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Sep-26</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">STABLE — WATCH · 2/3 held</span>
-<span class="mvsince">measured from AGM TU · 16 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> held</span> <span><b>2/3</b> fired</span></span><small class="mvs">measured from AGM TU · 16 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

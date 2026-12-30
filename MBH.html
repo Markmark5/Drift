@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -331,10 +336,8 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 <table class="htab"><tr><th></th><th>May-24<br><span>AGM</span></th><th>Sep-24<br><span>H1 R</span></th><th>Nov-24<br><span>YE-TU</span></th><th>Mar-25<br><span>FY R</span></th><th>May-25<br><span>AGM</span></th><th class="hrb">Sep-25<br><span>H1 R</span></th><th>Dec-25<br><span>YE-TU</span></th><th class="hrb">Mar-26<br><span>FY R</span></th><th>May-26<br><span>AGM</span></th><th class="hbs">⭐ Sep-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="May-24 text −1: “we anticipate increased despatch volumes for the remainder of the financial year, which when combined with the strength of our balance sheet, positions the Company well for delivering full-year expectations”"><div class="hem"><i>🔴</i><u title="FY24 guide later cut Sep-24">🚩</u></div></td><td title="Sep-24 text −2: “given the current challenges in our sector and uncertainty of a market recovery the Board expect our second half outturn to be broadly reflective of our first half performance”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Nov-24 text 0: “Given the resilience of trading during the second half of the year, the Board expects revenue, profit and cash for the Group to be in line with market expectations for the 12 months ending 31 December 2024”"><div class="hem"><i>⚪</i></div></td><td title="Mar-25 text −2: “Our 2024 margin performance is reflective of our medium term expectations given the additional costs forecast in the business as a result of the increases in payroll costs”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="May-25 text 0: “Our full year expectations are unchanged, and we anticipate stable despatch volumes for the remainder of the financial year but remain watchful of the pricing environment and customer demand dynamics”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Sep-25">🚩</u></div></td><td class="hrb" title="Sep-25 text −3: “we do not expect to recover the profit shortfall in the second half……we expect our full year performance to be now broadly in line with FY24 before returning to growth in 2026”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Dec-25">🚩</u></div></td><td title="Dec-25 text −3: “the Board expects revenue for the year to be c.£69.0 million with adjusted EBITDA of approximately £12.5 million……a broadly cash neutral balance sheet as at 31 December 2025”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td class="hrb" title="Mar-26 text −1: “Whilst these headwinds create a challenging trading environment, the Directors are confident that the Company will deliver growth in 2026 relative to 2025”"><div class="hem"><i>🔴</i></div></td><td title="May-26 text 0: “while we currently expect the Company to deliver performance in line with full-year expectations, we are watchful of the continuing political instability within the UK and overseas”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Sep-26 text −1: “We continue to expect the Company to deliver performance within full-year expectations but we remain mindful of the impact from potential policy changes from the new government leadership team in the UK and overseas”"><div class="hem"><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="May-24 guide: first one for FY24, nothing earlier to compare">⚪</td><td title="Sep-24 guide: FY24 cut">🔴</td><td title="Nov-24 guide: FY24 held">⚪</td><td title="Mar-25 guide: FY25 held">⚪</td><td title="May-25 guide: FY25 held">⚪</td><td class="hrb" title="Sep-25 guide: FY25 cut">🔴</td><td title="Dec-25 guide: FY25 cut">🔴</td><td class="hrb" title="Mar-26 guide: FY26 held">⚪</td><td title="May-26 guide: FY26 held">⚪</td><td class="hbs" title="Sep-26 guide: FY26 held">⚪</td></tr><tr><th>H1 results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-21 text +1: “With our strong order book and with demand from our customers expected to continue, the Board expects to be modestly ahead of the current financial year expectations and remains confident in the strategic outlook of the business”"><span>2021</span><div class="hem"><i>🟢</i></div></div><div class="hsc" title="Sep-22 text −1: “Our well-balanced forward order book, resilient end market demand and anticipated margin improvement in the second half keeps us on track to meet full year expectations”"><span>2022</span><div class="hem"><i>🔴</i></div></div><div class="hsc" title="Sep-23 text 0: “appropriate pricing expected to support resilient demand across our diverse end market customer base and keep us on track to meet full year expectations”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc hrb" title="Sep-24 text −2: “given the current challenges in our sector and uncertainty of a market recovery the Board expect our second half outturn to be broadly reflective of our first half performance”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Sep-25 text −3: “we do not expect to recover the profit shortfall in the second half……we expect our full year performance to be now broadly in line with FY24 before returning to growth in 2026”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Dec-25">🚩</u></div></div></div></td><td class="hbs" title="Sep-26 text −1: “We continue to expect the Company to deliver performance within full-year expectations but we remain mindful of the impact from potential policy changes from the new government leadership team in the UK and overseas”"><div class="hem"><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Mar-26</span><span><em class="hln"></em>New CFO Sep-25</span><span><em class="hln"></em>New CEO Sep-25</span><span><em class="hln"></em>New CEO Mar-24</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING DOWN · 3/3</span> <span class="mvarw up">→</span> TURNING DOWN · 2/3 — <span class="mvarw up">Disclosure red → amber</span></span>
-<span class="mvsince">measured from AGM Statement · 21 May 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-down">▼ Down</b> held</span> <span><b>3/3 → 2/3</b> fired</span> <span>Disclosure <b class="m-down">● Red</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from AGM Statement · 21 May 2026</small></div>
 </div>
 </div>
 <details class="guide">

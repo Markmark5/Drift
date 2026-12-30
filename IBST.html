@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}

@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -331,10 +336,8 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 <table class="htab"><tr><th></th><th>Jan-25<br><span>YE-TU</span></th><th>Mar-25<br><span>FY R</span></th><th>May-25<br><span>AGM</span></th><th>Jul-25<br><span>H1 R</span></th><th>Nov-25<br><span>Nov TU</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Mar-26<br><span>FY R</span></th><th>May-26<br><span>AGM</span></th><th>Jul-26<br><span>H1 R</span></th><th class="hrb hbs">⭐ Nov-26<br><span>Nov TU</span></th></tr><tr><th>Text</th><td title="Jan-25 text 0: “Adjusted EBITDA is expected to be around £50m (2023: £58.1m), in line with our previous guidance …… We expect a continuation of strong operating cash generation in 2025”"><div class="hem"><i>⚪</i></div></td><td title="Mar-25 text 0: “During 2025, we anticipate a steady but modest recovery in our markets, whilst remaining mindful of wider macroeconomic conditions. We believe the Group remains well placed to capitalise as its key markets recover”"><div class="hem"><i>⚪</i></div></td><td title="May-25 text 0: “We remain mindful of the presently heightened global macro-economic uncertainty …… Accordingly, at this stage in the year, the Board's expectations for the Group's full year 2025 performance remain unchanged”"><div class="hem"><i>⚪</i></div></td><td title="Jul-25 text +2: “With H2 adjusted EBITDA expected to be modestly ahead of the H1 figure of £29.9m we now expect the Group's 2025 adjusted EBITDA to be ahead of our previous expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Nov-25 text 0: “We anticipate that H2 despatches and revenues will be at similar levels to H1. Consistent with our previous guidance, H2 adjusted EBITDA is expected to be modestly ahead of the H1 figure”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text +1: “Adjusted EBITDA is expected to be in line with market expectations* with margin progression …… adjusted PBT and adjusted EPS, both of which are expected to be ahead of market expectations”"><div class="hem"><i>🟢</i></div></td><td title="Mar-26 text −2: “without the further benefit of a meaningful recovery in demand and assuming no prolonged impacts from the situation in the Middle East, we currently expect our 2026 adjusted EBITDA to be slightly ahead of 2025”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="May-26 text −2: “forecasting how the second half of the year will evolve has become more challenging, leading to a greater range of potential full year outcomes than previously anticipated”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Jul-26 text −2: “We anticipate demand in H2 will be similar to that seen in H1, supporting the Board's expectations that the Group will deliver a full year result in line with consensus”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Nov-26">🚩</u></div></td><td class="hrb hbs" title="Nov-26 text −3: “the Board now expects full-year adjusted EBITDA to be c.£50m, compared with company compiled consensus of £54.8m, and leverage to be c.1.9x”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Jan-25 guide: FY24 held">⚪</td><td title="Mar-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="May-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 raised">🟢</td><td title="Nov-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: FY25 held">⚪</td><td title="Mar-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="May-26 guide: FY26 cut">🔴</td><td title="Jul-26 guide: FY26 cut">🔴</td><td class="hrb hbs" title="Nov-26 guide: FY26 cut">🔴</td></tr><tr><th>Nov TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text 0: “we continue to anticipate delivering a full year result in line with management's expectations, with higher than expected revenues offsetting the increased cost base”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-22 text 0: “Trading in the period has remained robust with YTD sales volumes in line with prior year …… Full year results are expected to be in line with management's expectations”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc hrb" title="Oct-23 text −3: “we are now anticipating demand to remain at the levels which we have experienced over the past quarter and accordingly expect full year EBITDA to be below previous expectations”"><span>2023*</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Nov-24 text 0: “an adjusted EBITDA in the period broadly in line with the Board's expectations. Accordingly, the Board maintains its full year expectations for adjusted EBITDA of around £50m”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text 0: “We anticipate that H2 despatches and revenues will be at similar levels to H1. Consistent with our previous guidance, H2 adjusted EBITDA is expected to be modestly ahead of the H1 figure”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hrb hbs" title="Nov-26 text −3: “the Board now expects full-year adjusted EBITDA to be c.£50m, compared with company compiled consensus of £54.8m, and leverage to be c.1.9x”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Nov-26</span><span><em class="hln"></em>New CEO May-23</span><span>🚩 guide later cut or missed</span><span>* unscheduled, 11 Oct</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING DOWN · 3/3</span> <span class="mvarw up">→</span> TURNING DOWN · 2/3 — <span class="mvarw up">Disclosure red → amber</span></span>
-<span class="mvsince">measured from H1 Results · 28 Jul 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-down">▼ Down</b> held</span> <span><b>3/3 → 2/3</b> fired</span> <span>Disclosure <b class="m-down">● Red</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from H1 Results · 28 Jul 2026</small></div>
 </div>
 </div>
 <details class="guide">

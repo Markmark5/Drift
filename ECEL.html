@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Sep-24<br><span>H1 R</span></th><th>Jan-25<br><span>YE-TU</span></th><th>Mar-25<br><span>FY R</span></th><th>May-25<br><span>AGM</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>YE-TU</span></th><th class="hrb">Mar-26<br><span>FY R</span></th><th>May-26<br><span>AGM</span></th><th>Sep-26<br><span>H1 R</span></th><th class="hrb hbs">⭐ Nov-26<br><span>TU</span></th></tr><tr><th>Text</th><td title="Sep-24 text 0: “Full year expectations unchanged, despite trading conditions remaining challenging, with continuing macroeconomic uncertainty impacting key markets”"><div class="hem"><i>⚪</i></div></td><td title="Jan-25 text 0: “notwithstanding the market environment, we expect underlying profit before tax for the year ended 31 December 2024 to be in line with market expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Mar-25 text +1: “We are confident in delivering another year of good progress in 2025, as we continue to execute on our growth strategy.”"><div class="hem"><i>🟢</i><u title="FY25 guide later cut May-25">🚩</u></div></td><td title="May-25 text −2: “recognising the potential adverse impact of macroeconomic conditions on volumes, particularly RMI, we now expect adjusted profit before tax for the year in the core business to show nominal improvement over 2024, before any impact from the Alunet acquisition.”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Sep-25">🚩</u></div></td><td title="Sep-25 text −3: “Whilst the full year outlook is below our previous expectations, the medium and long-term growth prospects for the UK construction market remain attractive and we are well positioned to drive sustainable growth in shareholder value.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Jan-26 text 0: “We expect sales and adjusted profit before tax for the year ended 31 December 2025 to be in line with expectations (subject to audit).”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Mar-26 text −1: “we are planning to deliver further progress in 2026……The potential impact of the evolving situation in the Middle East is difficult to assess at this time”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut May-26">🚩</u></div></td><td title="May-26 text −2: “However, the effect of this backdrop on consumer confidence and new build housing market activity over the near term remains difficult to assess, which is reflected in the range of analysts' forecasts for the year(1).”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Sep-26 text −1: “The momentum in Q2 sales has continued into the second half and we expect to make further progress this year.”"><div class="hem"><i>🔴</i></div></td><td class="hrb hbs" title="Nov-26 text 0: “The Group remains confident in meeting market expectations for FY26 with further opportunities to improve operational and financial performance in FY27”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY24 held">⚪</td><td title="Jan-25 guide: FY24 held">⚪</td><td title="Mar-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="May-25 guide: FY25 cut">🔴</td><td title="Sep-25 guide: FY25 cut">🔴</td><td title="Jan-26 guide: FY25 held">⚪</td><td class="hrb" title="Mar-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="May-26 guide: FY26 cut">🔴</td><td title="Sep-26 guide: FY26 held">⚪</td><td class="hrb hbs" title="Nov-26 guide: FY26 held">⚪</td></tr><tr><th>Nov TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text 0: “As a result, we remain on track to deliver profit before tax for the full year in line with market expectations(1).”"><span>2021</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hrb hbs" title="Nov-26 text 0: “The Group remains confident in meeting market expectations for FY26 with further opportunities to improve operational and financial performance in FY27”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Nov-26</span><span><em class="hln"></em>New CEO Mar-26</span><span><em class="hln"></em>New CEO May-23</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw up">→</span> TURNING UP · 2/3 — <span class="mvarw up">Numbers &amp; guide amber → green</span> · <span class="mvarw up">Language red → green</span></span>
-<span class="mvsince">measured from H1 R · 3 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>2 Dec 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>1/3 → 2/3</b> fired</span> <span>Numbers &amp; guide <b class="m-watch">● Amber</b> → <b class="m-up">● Green</b></span> <span>Language <b class="m-down">● Red</b> → <b class="m-up">● Green</b></span></span><small class="mvs">measured from H1 R · 3 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

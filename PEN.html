@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Sep-24<br><span>H1 R</span></th><th class="hrb">Dec-24<br><span>TS</span></th><th>Apr-25<br><span>FY R</span></th><th>Jul-25<br><span>BU</span></th><th>Aug-25<br><span>H1 TU</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Mar-26<br><span>FY R</span></th><th>Jul-26<br><span>H1 TU</span></th><th class="hbs">⭐ Sep-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Sep-24 text 0: “has a high level of confidence of generating revenue of not less that £0.5m in the fourth quarter, and on that basis the Board considers that the Group is currently on track to meet market expectations”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Dec-24 text 0: “expects to report trading results …… in line with market expectations, with revenues of approximately £14 million and adjusted earnings before interest, taxation and amortisation of circa £1.2 million”"><div class="hem"><i>⚪</i></div></td><td title="Apr-25 text 0: “We have made a solid start to 2025 and the Board is pleased with the buoyant bid activity to date …… The board is confident that the trading remains on track with market expectations”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Aug-25">🚩</u></div></td><td title="Jul-25 text −2: “the Group will meet market expectations for the full year, with the second half revenue weighting achievable through …… successful conversion of the GenFly contract (which is expected to contribute circa 15% of 2025 revenue)”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Aug-25">🚩</u></div></td><td title="Aug-25 text −3: “with GenFly revenues now anticipated to move into 2026 and later years, the Board expects that 2025 turnover will be commensurately lower than market expectations”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Sep-25 text 0: “the Board has a high level of confidence of generating full year revenues of not less than £10 million. The Board therefore considers that the Group is currently trading in line with current market expectations”"><div class="hem"><i>⚪</i><u title="FY25 guide later missed £9.7m">🚩</u></div></td><td title="Jan-26 text +1: “Software ARR is expected to grow to exceed £3.0 million by the end of FY26 …… management expects the Group to return to a break even adjusted PBT in FY26”"><div class="hem"><i>🟢</i></div></td><td title="Mar-26 text 0: “we anticipate a return to a break‑even adjusted PBT in FY26 and have confidence in delivering on market expectations for the year”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text 0: “The Company is on track to achieve full year 2026 market expectations …… the second half of the year is expected to be stronger than the first half”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Sep-26 text 0: “the Board has a high level of confidence of generating full year revenues of not less than £13.0 million. The Board therefore considers that the Group is currently trading in line with current market expectations”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY24 held">⚪</td><td class="hrb" title="Dec-24 guide: FY24 held">⚪</td><td title="Apr-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 held">⚪</td><td title="Aug-25 guide: FY25 cut">🔴</td><td title="Sep-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 held">⚪</td><td class="hbs" title="Sep-26 guide: FY26 held">⚪</td></tr><tr><th>H1 Rs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-21 text 0: “After a challenging First Half, we are pleased that the Company remains on course to meet expectations for the year. The Board is committed to delivering the Group Strategy”"><span>2021</span><div class="hem"><i>⚪</i><u title="FY21 guide later cut Jan-22">🚩</u></div></div><div class="hsc" title="Sep-22 text −1: “With a stable contracted order book, good forward visibility of revenues over the next three years, and a leaner, optimised organisational structure, the Board is confident about the Group's future prospects”"><span>2022</span><div class="hem"><i>🔴</i></div></div><div class="hsc" title="Sep-23 text 0: “costs remain well-controlled following the decisive restructuring in 2021 and we are confident of meeting market expectations for the year as a whole”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Sep-24 text 0: “has a high level of confidence of generating revenue of not less that £0.5m in the fourth quarter, and on that basis the Board considers that the Group is currently on track to meet market expectations”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc hrb" title="Sep-25 text 0: “the Board has a high level of confidence of generating full year revenues of not less than £10 million. The Board therefore considers that the Group is currently trading in line with current market expectations”"><span>2025</span><div class="hem"><i>⚪</i><u title="FY25 guide later missed £9.7m">🚩</u></div></div></div></td><td class="hbs" title="Sep-26 text 0: “the Board has a high level of confidence of generating full year revenues of not less than £13.0 million. The Board therefore considers that the Group is currently trading in line with current market expectations”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Dec-24</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING UP · 2/3</span> <span class="mvarw dn">→</span> STABLE — WATCH · 2/3</span>
-<span class="mvsince">measured from H1 TU · 13 Jul 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-up">▲ Up</b> → <b class="m-watch">▬ Watch</b> <small>24 Dec 2026, card re-read, no new RNS</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> → <b class="m-watch">▬ Watch</b></span> <span><b>2/3</b> fired</span></span><small class="mvs">measured from H1 TU · 13 Jul 2026</small></div>
 </div>
 </div>
 <details class="guide">

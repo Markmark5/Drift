@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th class="hrb">Feb-25<br><span>Q3 TU</span></th><th>May-25<br><span>YE TU</span></th><th>Jun-25<br><span>FY R</span></th><th>Nov-25<br><span>H1 TU</span></th><th>Dec-25<br><span>H1 R</span></th><th>Feb-26<br><span>Q3 TU</span></th><th>Apr-26<br><span>YE TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Oct-26<br><span>H1 TU</span></th><th class="hbs">⭐ Nov-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td class="hrb" title="Feb-25 text −3: “Management's expectations are that revenues for FY25 will decline 8-10% on the prior year. Despite this, Adjusted EBITDA margins for the Group are expected to improve by 1-2% year-on-year”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="May-25 text −1: “Management is focused on protecting and growing profits in FY26 and targets a FY26 Adjusted EBITDA range of £6-7m”"><div class="hem"><i>🔴</i></div></td><td title="Jun-25 text 0: “FY26 outlook unchanged. Management is focused on protecting and growing profits in FY26 and targets a FY26 adjusted EBITDA range of £6-7m”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text +1: “We remain confident in achieving the full-year guidance previously provided for Adjusted EBITDA of £6-7m. The Group continues to execute well against its three-year plan with a focus on improved profitability and cash generation.”"><div class="hem"><i>🟢</i></div></td><td title="Dec-25 text +1: “The pipeline remains healthy, and active engagements give clear revenue and adjusted EBITDA visibility for the remainder of the year and beyond.”"><div class="hem"><i>🟢</i></div></td><td title="Feb-26 text +2: “Following strong trading in Q3 and continued momentum during Q4, the Group is upgrading its outlook for the full year ending 31 March 2026”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Apr-26 text +3: “Following a strong final quarter, the Group is pleased to report that it expects to comfortably exceed the recently upgraded consensus* across all key financial metrics.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td title="Jun-26 text +2: “healthy double-digit revenue growth year on year - underpinned by excellent backlog with existing customer contracts, providing high coverage for FY27 revenue expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Oct-26 text +3: “Given the strength of trading delivered in H1, together with the visibility afforded by contracted work as well as opportunities for the remainder of this financial year, the Board is providing the following update to FY27 guidance”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td class="hbs" title="Nov-26 text +2: “Trading in October has been strong, continuing the trend seen in the year to date.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td class="hrb" title="Feb-25 guide: FY25 cut">🔴</td><td title="May-25 guide: FY26 cut">🔴</td><td title="Jun-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Dec-25 guide: FY26 held">⚪</td><td title="Feb-26 guide: FY26 raised">🟢</td><td title="Apr-26 guide: FY26 raised">🟢</td><td title="Jun-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Oct-26 guide: FY27 raised">🟢</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>H1 Rs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text +2: “we can confidently state that we will meet recently upgraded market expectations of revenue for the full year in excess of £77m accompanied by Adjusted EBITDA margin expansion”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc hrb" title="Nov-22 text −1: “TPXimpact continues to trade in line with the targets announced on 30 September 2022 of full year revenues of c.£90m and Adjusted EBITDA in the range of £7.0-7.5m”"><span>2022</span><div class="hem"><i>🔴</i><u title="FY23 guide later cut Jan-23">🚩</u></div></div><div class="hsc" title="Dec-23 text 0: “the Board reaffirmed the FY 2024 targets of 15-20% like-for-like revenue growth and Adjusted EBITDA margins of 5-6% and this guidance is maintained”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-24 text −1: “the Company is now targeting an Adjusted EBITDA margin of 9-11% in FY26 (previously 10-12%) to take account of the NIC changes that will apply from 1 April 2025”"><span>2024</span><div class="hem"><i>🔴</i><u title="FY25 guide later cut Feb-25">🚩</u></div></div><div class="hsc hrb" title="Dec-25 text +1: “The pipeline remains healthy, and active engagements give clear revenue and adjusted EBITDA visibility for the remainder of the year and beyond.”"><span>2025</span><div class="hem"><i>🟢</i></div></div></div></td><td class="hbs" title="Nov-26 text +2: “Trading in October has been strong, continuing the trend seen in the year to date.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Feb-25</span><span><em class="hln"></em>New CFO Nov-22</span><span><em class="hln"></em>New CEO Nov-22</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">TURNING UP · 3/3 held</span>
-<span class="mvsince">measured from H1 Trading Update · 15 Oct 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>3/3</b> fired</span></span><small class="mvs">measured from H1 Trading Update · 15 Oct 2026</small></div>
 </div>
 </div>
 <details class="guide">

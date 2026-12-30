@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jun-24<br><span>H1 R</span></th><th class="hrb">Oct-24<br><span>YE-TU</span></th><th>Feb-25<br><span>FY R</span></th><th>Mar-25<br><span>AGM</span></th><th>Jul-25<br><span>H1 R</span></th><th>Dec-25<br><span>YE-TU</span></th><th>Feb-26<br><span>FY R</span></th><th>Mar-26<br><span>AGM</span></th><th>Jun-26<br><span>H1 R</span></th><th class="hbs">⭐ Nov-26<br><span>YE-TU</span></th></tr><tr><th>Text</th><td title="Jun-24 text −1: “In light of recent improvements and a more positive short-term outlook, the Board believes that the Group remains positioned to deliver a full year performance in line with current market expectations, with a more second-half weighting than in FY23.”"><div class="hem"><i>🔴</i><u title="FY24 guide later cut Oct-24">🚩</u></div></td><td class="hrb" title="Oct-24 text −3: “With more challenging conditions being experienced in seasonally important months, it is now clear that results for the financial year will be materially lower than current market expectations and lower than the previous financial year.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Feb-25 text 0: “Trading in the new financial year is in line with management expectations, and we anticipate an improved performance over last year, helped by the actions we have already taken.”"><div class="hem"><i>⚪</i></div></td><td title="Mar-25 text 0: “Group trading over the first four months of the financial year has been in line with the Board's expectations and is slightly ahead of the same period last year.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-25 text 0: “The Group is trading in line with full-year market expectations and should deliver a stronger overall performance for FY25 compared to FY24, as anticipated.”"><div class="hem"><i>⚪</i></div></td><td title="Dec-25 text +1: “The Board expects underlying trading results for the year to be modestly ahead of current market expectations1 with adjusted2 profit before tax of approximately £9.0m.”"><div class="hem"><i>🟢</i></div></td><td title="Feb-26 text 0: “Early trading in FY26 is in line with the Board's expectations, and the Group remains focused on delivering further margin, cost and efficiency gains.”"><div class="hem"><i>⚪</i></div></td><td title="Mar-26 text −2: “While there remains a risk of cost inflation, including fuel and other inputs, arising from ongoing geopolitical uncertainty, the Board does not currently expect a material adverse impact on the Group and maintains its full year expectations.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Jun-26 text 0: “The Board remains confident of delivering full year results in line with current market expectations, representing a further improvement on FY25.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text +2: “The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m)”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Jun-24 guide: FY24 held">⚪</td><td class="hrb" title="Oct-24 guide: FY24 cut">🔴</td><td title="Feb-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="Mar-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 held">⚪</td><td title="Dec-25 guide: FY25 raised">🟢</td><td title="Feb-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: FY26 held">⚪</td><td class="hbs" title="Nov-26 guide: FY26 raised">🟢</td></tr><tr><th>YE-TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-22 text +3: “As a result of these factors, it is now clear that the Group's trading results for the financial year will be significantly ahead of current market forecasts.”"><span>2022*</span><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Nov-22 text +3: “Since the trading update provided on 6 September 2022……it is now clear that the Group's results for the financial year will be ahead of market forecasts issued after that announcement.”"><span>2022</span><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Nov-23 text −3: “In addition, the seasonally critical final quarter has been impacted by abnormally wet weather. As a result, the Group's results for the financial year are now expected to be below current market expectations.”"><span>2023</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Oct-24 text −3: “With more challenging conditions being experienced in seasonally important months, it is now clear that results for the financial year will be materially lower than current market expectations and lower than the previous financial year.”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Dec-25 text +1: “The Board expects underlying trading results for the year to be modestly ahead of current market expectations1 with adjusted2 profit before tax of approximately £9.0m.”"><span>2025</span><div class="hem"><i>🟢</i></div></div></div></td><td class="hbs" title="Nov-26 text +2: “The Board expects to report a further improvement in underlying trading results for the year, ahead of current market expectations¹. Adjusted² profit before taxation is expected to be c. £10.3m (2025: £9.2m)”"><div class="hem"><i>🟢</i><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Oct-24</span><span><em class="hln"></em>New CEO Mar-24</span><span><em class="hln"></em>New CFO Jan-24</span><span>🚩 guide later cut or missed</span><span>* 2022 had two year-end updates, September and November</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw up">→</span> TURNING UP · 3/3 — <span class="mvarw up">Numbers &amp; guide amber → green</span> · <span class="mvarw up">Language amber → green</span></span>
-<span class="mvsince">measured from H1 R · 29 Jun 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>30 Nov 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>1/3 → 3/3</b> fired</span> <span>Numbers &amp; guide <b class="m-watch">● Amber</b> → <b class="m-up">● Green</b></span> <span>Language <b class="m-watch">● Amber</b> → <b class="m-up">● Green</b></span></span><small class="mvs">measured from H1 R · 29 Jun 2026</small></div>
 </div>
 </div>
 <details class="guide">

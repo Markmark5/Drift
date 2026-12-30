@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Mar-25<br><span>FY R</span></th><th>May-25<br><span>20wk TU</span></th><th>Jul-25<br><span>H1 TU</span></th><th>Jul-25<br><span>H1 R</span></th><th>Oct-25<br><span>Q3 TU</span></th><th>Jan-26<br><span>YE TU</span></th><th>Mar-26<br><span>FY R</span></th><th>May-26<br><span>19wk TU</span></th><th>Jul-26<br><span>H1 R</span></th><th class="hbs">⭐ Sep-26<br><span>Q3 TU</span></th></tr><tr><th>Text</th><td title="Mar-25 text 0: “Management’s expectations for 2025 are unchanged and we are confident that Greggs can manage inflationary headwinds and deliver another year of progress in 2025.”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="May-25 text 0: “Our plans for managing the inflationary headwinds are progressing well and, whilst early in the financial year, the Board’s expectations for the full year outcome remain unchanged.”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="Jul-25 text −2: “in light of the current trading conditions the Board now anticipates that the full year operating profit could be modestly below that achieved in 2024.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Jul-25 text −1: “The Board’s expectations for the full year are consistent with the guidance provided in our last trading update on 2 July, i.e. that operating profit could be modestly below the level achieved in 2024.”"><div class="hem"><i>🔴</i></div></td><td title="Oct-25 text 0: “Operational costs have been well managed and the outlook for cost inflation in 2025 is marginally improved. The Board’s expectation for the full year outcome is unchanged and we remain clear on the strategic opportunities that lie ahead.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text −1: “in the year ahead we expect to deliver profits at a similar underlying level to 2025, with any year-on-year improvement contingent on a recovery in the consumer backdrop.”"><div class="hem"><i>🔴</i></div></td><td title="Mar-26 text 0: “management’s expectations for the year remain unchanged, with profit before tax expected to be broadly in line with 2025 and any year-on-year improvement contingent on a recovery in the consumer backdrop.”"><div class="hem"><i>⚪</i></div></td><td title="May-26 text 0: “We expect to deliver good first half profit progress, with the operational costs associated with our new Derby site primarily impacting the second half of 2026, as previously guided. The Board’s expectations for the full year outcome remain unchanged.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text 0: “the cost headwind from this increased capacity is expected to result in profits in the second half reducing year-on-year, absent a recovery in the consumer backdrop. The Board’s expectations for the full-year outcome are unchanged.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Sep-26 text +1: “As previously communicated, the associated overheads will increase costs in 2027, before contributing to profitable growth thereafter. Improved trading performance in recent months and continued strong cost control now leads us to expect a modestly improved outcome for 2026.”"><div class="hem"><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Mar-25 guide: FY25 held">⚪</td><td title="May-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 cut">🔴</td><td title="Jul-25 guide: FY25 held">⚪</td><td title="Oct-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="May-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 held">⚪</td><td class="hbs" title="Sep-26 guide: FY26 raised">🟢</td></tr><tr><th>Q3 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Oct-21 text +2: “the strong sales performance in the third quarter gives us confidence as we move into the autumn. Subject to any unexpected COVID disruption we expect the full year outcome to be ahead of our previous expectations.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc hrb" title="Oct-22 text 0: “There remains considerable uncertainty in the economy as a whole but we continue to trade in line with our plan and currently expect the full year outcome to be in line with our previous expectations.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Oct-23 text 0: “Whilst acknowledging the uncertainty in the economy as a whole and the very strong comparative performance of the business in the fourth quarter of 2022, the Board expects the full year outcome to be in line with its previous expectations.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Oct-24 text 0: “cost inflation for 2024 to be towards the lower end of the 4-5% range previously communicated. …… Whilst acknowledging ongoing economic uncertainty, the Board expects the full year outcome to be in line with its previous expectations.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Oct-25 text 0: “Operational costs have been well managed and the outlook for cost inflation in 2025 is marginally improved. The Board’s expectation for the full year outcome is unchanged and we remain clear on the strategic opportunities that lie ahead.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Sep-26 text +1: “As previously communicated, the associated overheads will increase costs in 2027, before contributing to profitable growth thereafter. Improved trading performance in recent months and continued strong cost control now leads us to expect a modestly improved outcome for 2026.”"><div class="hem"><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Aug-22</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 0/3</span> <span class="mvarw up">→</span> TURNING UP · 1/3 — <span class="mvarw up">Numbers &amp; guide amber → green</span> · <span class="mvarw ">Language unlit → amber</span></span>
-<span class="mvsince">measured from H1 Results · 29 Jul 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>24 Dec 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>0/3 → 1/3</b> fired</span> <span>Numbers &amp; guide <b class="m-watch">● Amber</b> → <b class="m-up">● Green</b></span> <span>Language <b class="m-off">○ Unlit</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from H1 Results · 29 Jul 2026</small></div>
 </div>
 </div>
 <details class="guide">

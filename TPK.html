@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th class="hrb">Oct-24<br><span>Q3 TU</span></th><th>Mar-25<br><span>TU</span></th><th>Apr-25<br><span>FY R</span></th><th>Apr-25<br><span>Q1 TU</span></th><th>Aug-25<br><span>H1 R</span></th><th>Oct-25<br><span>Q3 TU</span></th><th class="hrb">Mar-26<br><span>FY R</span></th><th>Apr-26<br><span>Q1 TU</span></th><th>Aug-26<br><span>H1 R</span></th><th class="hbs">⭐ Oct-26<br><span>Q3 TU</span></th></tr><tr><th>Text</th><td class="hrb" title="Oct-24 text −3: “Given the shortfall in the Merchanting segment, the Board now expects FY24 adjusted operating profit to be around £135m.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Mar-25 text 0: “The Board confirms that it expects adjusted operating profit for the year ended 31 December 2024 to be in line with guidance provided at the Group's Q3 trading update on 24 October 2024.”"><div class="hem"><i>⚪</i></div></td><td title="Apr-25 text −1: “In recognition of this backdrop and the operational turnaround challenges the Group currently faces, the Board expects FY25 adjusted operating profit excluding property profits to be broadly in line with FY24 (excluding property profits).”"><div class="hem"><i>🔴</i><u title="FY25 guide later cut Aug-25">🚩</u></div></td><td title="Apr-25 text 0: “In the Merchanting segment revenue was down (3.2)% on a like-for-like basis with pricing having stabilised and volumes declining modestly. Focus remains on enhancing customer service by strengthening branch and sales teams.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-25 text −2: “Given this demand backdrop, the Group expects to deliver a full year adjusted operating profit (including £8m of property profits) broadly in line with current market expectations*”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later missed £133m against £135m to £148m">🚩</u></div></td><td title="Oct-25 text −2: “In what remains a highly competitive market, we have invested in pricing and targeted promotions and will continue to do so in the near-term.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td class="hrb" title="Mar-26 text −2: “The trading environment since the start of the year has remained subdued …… the Group will remain focused on improving its customer proposition …… in readiness for when market conditions recover.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Apr-26 text 0: “Looking forward the Group remains focused on managing its overheads and identifying further operational efficiencies, whilst ongoing capital discipline and incremental cash generation opportunities are continuing to enhance the Group's financial position.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text −1: “building materials price inflation remains hard to forecast. The Group expects market conditions in the second half to be comparable to the first and as such expects a similar trading performance.”"><div class="hem"><i>🔴</i></div></td><td class="hbs" title="Oct-26 text −1: “The Group's overall performance in the third quarter continued in line with the first half year, with revenue in the quarter declining by 1.6%. UK construction output and volumes remain subdued”"><div class="hem"><i>🔴</i></div></td></tr><tr><th>Guide</th><td class="hrb" title="Oct-24 guide: FY24 cut">🔴</td><td title="Mar-25 guide: FY24 held">⚪</td><td title="Apr-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="Apr-25 guide: FY25 held">⚪</td><td title="Aug-25 guide: FY25 cut">🔴</td><td title="Oct-25 guide: FY25 held">⚪</td><td class="hrb" title="Mar-26 guide: FY26 held">⚪</td><td title="Apr-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hbs" title="Oct-26 guide: FY26 held">⚪</td></tr><tr><th>Q3 updates only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Oct-21 text +2: “Given robust underlying performance, the Board now expects that adjusted operating profit for the full year 2021 will be ahead of current market expectations* and will be at least £340m (inclusive of around £40m of property profits)”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Oct-22 text −1: “Whilst forward visibility is limited, reflecting the uncertain macroeconomic situation, the Group expects to build on the current resilient performance and deliver a full year operating profit around the middle of the current range of market expectations”"><span>2022</span><div class="hem"><i>🔴</i><u title="FY22 guide later missed £295m against £304m to £340m">🚩</u></div></div><div class="hsc" title="Oct-23 text −3: “With commodity deflation expected to continue …… the Group now expects to deliver an adjusted operating profit in the range of £175m to £195m for the full year.”"><span>2023</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Oct-24 text −3: “Given the shortfall in the Merchanting segment, the Board now expects FY24 adjusted operating profit to be around £135m.”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Oct-25 text −2: “In what remains a highly competitive market, we have invested in pricing and targeted promotions and will continue to do so in the near-term.”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i></div></div></div></td><td class="hbs" title="Oct-26 text −1: “The Group's overall performance in the third quarter continued in line with the first half year, with revenue in the quarter declining by 1.6%. UK construction output and volumes remain subdued”"><div class="hem"><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Mar-26</span><span><em class="hln"></em>New CEO Oct-24</span><span><em class="hln"></em>New CFO Aug-24</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 2/3</span> <span class="mvarw dn">→</span> STABLE — WATCH · 3/3 — <span class="mvarw dn">Numbers &amp; guide amber → red</span></span>
-<span class="mvsince">measured from H1 R · 4 Aug 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> held</span> <span><b>2/3 → 3/3</b> fired</span> <span>Numbers &amp; guide <b class="m-watch">● Amber</b> → <b class="m-down">● Red</b></span></span><small class="mvs">measured from H1 R · 4 Aug 2026</small></div>
 </div>
 </div>
 <details class="guide">

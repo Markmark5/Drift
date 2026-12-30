@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Sep-24<br><span>AGM TU</span></th><th class="hrb">Feb-25<br><span>H1 R</span></th><th>May-25<br><span>Q3 TU</span></th><th class="hrb">Aug-25<br><span>FY R</span></th><th class="hrb">Nov-25<br><span>Q1 TU</span></th><th class="hrb">Feb-26<br><span>H1 R</span></th><th>May-26<br><span>Q3 TU</span></th><th>Aug-26<br><span>FY R</span></th><th>Aug-26<br><span>CMD</span></th><th class="hbs">⭐ Nov-26<br><span>Q1 TU</span></th></tr><tr><th>Text</th><td title="Sep-24 text 0: “Our expectations are unchanged from when we reported our fiscal 24 preliminary results on 30 July 2024. The global environment remains challenging for both our industry and Diageo.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Feb-25 text −2: “Medium-term guidance has been removed due to the current macroeconomic and geopolitical uncertainty in many of our key markets impacting the pace of recovery.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="May-25 text 0: “we delivered strong organic net sales growth and are on track to deliver on our guidance of sequential improvement in organic net sales performance in the second half of fiscal 25.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Aug-25 text −1: “Organic operating profit growth expected to be mid-single-digit, skewed to the second half, and will be supported by cost savings from the Accelerate programme.”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Nov-25">🚩</u></div></td><td class="hrb" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td class="hrb" title="Feb-26 text −3: “we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness in the US. This also includes the impact of Chinese white spirits.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="May-26 text 0: “While we are mindful of continued geopolitical uncertainty, including the impact of the ongoing conflict in the Middle East on energy, supply and distribution; we are reiterating our fiscal 26 guidance.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “We are focused on recovering our competitiveness in NAM and we are working through the consequences of Government policy in Chinese white spirits.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “There is hard work ahead, particularly in North America, where improving performance is a clear priority, but we are confident we can deliver without taking a step back in operating profit.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY25 held">⚪</td><td class="hrb" title="Feb-25 guide: Mid-term cut">🔴</td><td title="May-25 guide: FY25 held">⚪</td><td class="hrb" title="Aug-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hrb" title="Nov-25 guide: FY26 cut">🔴</td><td class="hrb" title="Feb-26 guide: FY26 cut">🔴</td><td title="May-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>Q1 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Feb-26</span><span><em class="hln"></em>New CEO Feb-26</span><span><em class="hln"></em>New CFO Nov-25</span><span><em class="hln"></em>New CEO Aug-25</span><span><em class="hln"></em>New CFO Feb-25</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 2/3</span> <span class="mvarw up">→</span> STABLE — WATCH · 1/3 — <span class="mvarw up">Numbers &amp; guide red → amber</span></span>
-<span class="mvsince">measured from FY R · 6 Aug 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> held</span> <span><b>2/3 → 1/3</b> fired</span> <span>Numbers &amp; guide <b class="m-down">● Red</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from FY R · 6 Aug 2026</small></div>
 </div>
 </div>
 <details class="guide">

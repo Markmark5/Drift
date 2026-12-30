@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Sep-25<br><span>H1 R</span></th><th>Nov-25<br><span>Q3 TU</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Mar-26<br><span>FY R</span></th><th>May-26<br><span>Q1 TU</span></th><th>Jun-26<br><span>CEO exit</span></th><th>Jul-26<br><span>H1 TU</span></th><th>Aug-26<br><span>New CEO</span></th><th class="hrb">Sep-26<br><span>H1 R</span></th><th class="hbs">⭐ Oct-26<br><span>Q3 TU</span></th></tr><tr><th>Text</th><td title="Sep-25 text 0: “The Group remains firmly on track to deliver full year expectations* with a strong order book entering H2 …… Encouraging acceleration of revenue from quarter one to quarter two”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text +1: “Revenue growth achieved in the year-to-date, combined with a strong order book for Q4 2025, means full-year adjusted operating profit is now expected to be towards the upper end of market expectations”"><div class="hem"><i>🟢</i></div></td><td title="Jan-26 text +2: “Adjusted Operating Profit expected to be at least £33.5m …… The Board is increasing its revenue and Adjusted Operating Profit expectations for 2026 to comfortably exceed current market consensus”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Mar-26 text +2: “The Board now expects Adjusted Operating Profit for 2026 to exceed £37m, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="May-26 text +2: “the strength of Q1 trading and sustained Energy Transition momentum mean expectations for full-year 2026 Adjusted Operating Profit now exceed £40m, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Jun-26 text 0: “the Board continues to expect Adjusted Operating Profit to exceed £40m, with the potential for further significant outperformance dependent on Demand Flexibility.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +1: “the Board expects Adjusted Operating Profit for 2027 to exceed current market expectations, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i></div></td><td title="Aug-26 text 0: “Luceco delivered strong results in H1 2026 with continuing positive trading momentum driven by Energy Transition. The Board remains confident in achieving adjusted operating profit of more than £40m in FY26.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Sep-26 text +2: “Demand Flexibility is delivering a recurring revenue stream which will grow with our EV charger base. The Board now expects Adjusted Operating Profit for 2026 to be ahead of market expectations.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td class="hbs" title="Oct-26 text 0: “The Board remains confident that full-year 2026 Adjusted Operating Profit will be delivered in line with market expectations, which increased following the announcement of the Group's 2026 interim results five weeks ago”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-25 guide: FY25 held">⚪</td><td title="Nov-25 guide: FY25 raised">🟢</td><td title="Jan-26 guide: FY25 raised">🟢</td><td title="Mar-26 guide: FY25 raised">🟢</td><td title="May-26 guide: FY26 raised">🟢</td><td title="Jun-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 raised">🟢</td><td title="Aug-26 guide: FY26 held">⚪</td><td class="hrb" title="Sep-26 guide: FY26 raised">🟢</td><td class="hbs" title="Oct-26 guide: FY26 raised">🟢</td></tr><tr><th>Q3 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Oct-21 text +2: “We continue to expect Adjusted Operating Profit of not less than £39m, a record result for the Group, whilst recognising the potential for external supply chain factors to impact our short-term forecasts.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Oct-22 text −3: “our order book now suggests our distributor customers will destock faster in Q4 than we originally expected, resulting in Adjusted Operating Profit for 2022 in the range of £20-22m, below previous estimates.”"><span>2022</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Nov-23 text 0: “The Group continues to perform in line with our expectations. Whilst demand from energy saving professional projects continues its positive path; we are seeing some impact of reduced demand in certain of our end markets”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Oct-24 text 0: “The Group's profit expectations remain in line with full year consensus*. …… Healthy order book underpins our expectations for like-for-like revenue growth in the second half, and for full year total revenue growth to exceed 10%.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text +1: “Revenue growth achieved in the year-to-date, combined with a strong order book for Q4 2025, means full-year adjusted operating profit is now expected to be towards the upper end of market expectations”"><span>2025</span><div class="hem"><i>🟢</i></div></div></div></td><td class="hbs" title="Oct-26 text 0: “The Board remains confident that full-year 2026 Adjusted Operating Profit will be delivered in line with market expectations, which increased following the announcement of the Group's 2026 interim results five weeks ago”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Sep-26</span><span><em class="hln"></em>New CFO May-23</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING UP · 3/3</span> <span class="mvarw dn">→</span> STABLE — WATCH · 1/3 — <span class="mvarw dn">Language green → unlit</span> · <span class="mvarw dn">Disclosure green → unlit</span></span>
-<span class="mvsince">measured from H1 FY26 R · 22 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-up">▲ Up</b> → <b class="m-watch">▬ Watch</b> <small>24 Dec 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> → <b class="m-watch">▬ Watch</b></span> <span><b>3/3 → 1/3</b> fired</span> <span>Language <b class="m-up">● Green</b> → <b class="m-off">○ Unlit</b></span> <span>Disclosure <b class="m-up">● Green</b> → <b class="m-off">○ Unlit</b></span></span><small class="mvs">measured from H1 FY26 R · 22 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

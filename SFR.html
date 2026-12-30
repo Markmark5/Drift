@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Mar-25<br><span>TU</span></th><th>Apr-25<br><span>YE-TU</span></th><th>Jul-25<br><span>FY R</span></th><th>Sep-25<br><span>AGM TU</span></th><th class="hrb">Dec-25<br><span>H1 R</span></th><th>Jan-26<br><span>Modular</span></th><th class="hrb">Mar-26<br><span>YE-TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Jul-26<br><span>AGM TU</span></th><th class="hbs">⭐ Nov-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Mar-25 text −3: “the Group now expects underlying profit before tax for the full year to be in the range of £18m - £20m. …… underlying profit before tax for FY26 is now expected to be below our revised expectations for FY25.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Apr-25 text −1: “The Group expects FY25 underlying profit before tax to be in the range of £18m - £20m, in line with our expectations which were established at the time of the trading update on 3 March.”"><div class="hem"><i>🔴</i></div></td><td title="Jul-25 text −2: “Our expectations for FY26 are unchanged from those communicated at the time of the trading update on 3 March, and we anticipate that the results for FY26 will be significantly more second half weighted”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Sep-25 text −1: “our expectations for FY26 are also unchanged from those communicated at the time of the release of the FY25 results, and we continue to anticipate that the full year results for FY26 will be significantly more second half weighted.”"><div class="hem"><i>🔴</i></div></td><td class="hrb" title="Dec-25 text 0: “The Group is on track to achieve its full year earnings expectations and has good visibility over H2 revenues through orders already secured in the order book”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text 0: “The Board confirms that the decision to discontinue Modular Solutions does not change its expectations for the continuing Group's underlying profit before tax or net debt for FY26.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Mar-26 text −1: “Accordingly, the Board is adopting a cautious view of the year ahead and now expects FY27 underlying profit before tax to be in the range of £12m-£15m, reflecting increased geopolitical uncertainty”"><div class="hem"><i>🔴</i></div></td><td title="Jun-26 text 0: “FY27 is expected to be a transition year …… The Board expects FY27 underlying profit before tax to be in line with previous guidance of £12m-£15m”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text 0: “trading since the beginning of the financial year in line with the Board's expectations. The Board's guidance for FY27 is unchanged, including underlying profit before tax of £12m-£15m.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text +1: “Reflecting the strong H1 performance and progress in delivering the refreshed strategy, the Board has increased confidence in the FY27 outturn with FY27 underlying PBT now expected to be towards the upper end of the £12m–£15m range.”"><div class="hem"><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Mar-25 guide: FY25 cut">🔴</td><td title="Apr-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY26 held">⚪</td><td title="Sep-25 guide: FY26 held">⚪</td><td class="hrb" title="Dec-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 held">⚪</td><td class="hrb" title="Mar-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Jun-26 guide: FY27 held">⚪</td><td title="Jul-26 guide: FY27 held">⚪</td><td class="hbs" title="Nov-26 guide: FY27 raised">🟢</td></tr><tr><th>First-half results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text 0: “Expectations are unchanged despite ongoing supply chain and inflationary pressures for us and our clients …… Record UK and Europe order book gives us good profit visibility through FY23”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-22 text 0: “Management expectations are unchanged - high quality order books give us good profit visibility through FY24 …… and so we are maintaining our expectations for FY23”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-23 text 0: “We continue to expect to deliver further progress and a full-year performance which is in line with our previous expectations …… Our businesses remain well-positioned in markets with excellent longer-term growth opportunities”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-24 text −3: “In addition, some large project opportunities for FY25 and FY26 have been either delayed or cancelled …… As such, the Group now expects underlying profits for the full year to be below our previous expectations.”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Mar-25">🚩</u></div></div><div class="hsc hrb" title="Dec-25 text 0: “The Group is on track to achieve its full year earnings expectations and has good visibility over H2 revenues through orders already secured in the order book”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Nov-26 text +1: “Reflecting the strong H1 performance and progress in delivering the refreshed strategy, the Board has increased confidence in the FY27 outturn with FY27 underlying PBT now expected to be towards the upper end of the £12m–£15m range.”"><div class="hem"><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Mar-26</span><span><em class="hln"></em>New CFO Dec-25</span><span><em class="hln"></em>New CEO Dec-25</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw up">→</span> TURNING UP · 1/3 — <span class="mvarw up">Numbers &amp; guide amber → green</span> · <span class="mvarw up">Language red → unlit</span></span>
-<span class="mvsince">measured from AGM Trading Update · 29 Jul 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>26 Dec 2026, card re-read, no new RNS</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>1/3</b> fired</span> <span>Numbers &amp; guide <b class="m-watch">● Amber</b> → <b class="m-up">● Green</b></span> <span>Language <b class="m-down">● Red</b> → <b class="m-off">○ Unlit</b></span></span><small class="mvs">measured from AGM Trading Update · 29 Jul 2026</small></div>
 </div>
 </div>
 <details class="guide">

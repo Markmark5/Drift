@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th class="hrb">Apr-25<br><span>TU</span></th><th>Jun-25<br><span>AGM</span></th><th>Jul-25<br><span>H1 TU</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>YE TU</span></th><th>Mar-26<br><span>FY R</span></th><th>Jun-26<br><span>AGM</span></th><th>Jul-26<br><span>H1 TU</span></th><th>Sep-26<br><span>H1 R</span></th><th class="hbs">⭐ Nov-26<br><span>TU</span></th></tr><tr><th>Text</th><td class="hrb" title="Apr-25 text −3: “While customers continue to report robust bidding levels and healthy project backlogs, economic uncertainty …… are impacting capital investment decisions. As a result, trading in Q1 was weaker than expected.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="Jun-25 text 0: “The Board continues to expect full-year revenue, profitability, and cash generation to be in line with the revised guidance issued in the 24 April 2025 trading update.”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="Jul-25 text −3: “H1 2025 trading is therefore expected to be lower than the comparable period in 2024, and FY 2025 performance is expected to fall below the guidance issued on 24 April.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Sep-25 text 0: “We continue to anticipate full year 2025 revenues of c. US$ 90.0m, adjusted EBITDA of c. US$ 18.0m, and year-end net cash of c. US$ 24.0m.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text 0: “the Board expects overall trading in FY 2026 to be broadly similar to that of FY 2025, with commensurate profits and cash generation.”"><div class="hem"><i>⚪</i></div></td><td title="Mar-26 text −1: “While some broad-based indicators and customer feedback suggest conditions stabilized toward the end of 2025, we remain cautious in our expectations given the uneven nature of recovery signals across end markets.”"><div class="hem"><i>🔴</i></div></td><td title="Jun-26 text 0: “the positive trading momentum from the end of 2025 carried over with trading in the five months ended 31 May 2026 tracking well against the full year ending 31 December 2026 guidance”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +2: “assuming trading in the second half of the year is in line with management expectations, the Board now expects FY 2026 revenue to be ahead of market expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Sep-26 text +3: “the Board now expects FY 2026 revenue of approximately US$ 95m, with adjusted EBITDA of approximately US$19.5m and year-end net cash expected to be approximately US $29m”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td class="hbs" title="Nov-26 text +3: “Our momentum from the first half has continued into the second, and with customers busy and good visibility over the final weeks of the year, we’re pleased to be raising our guidance again.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td class="hrb" title="Apr-25 guide: FY25 cut">🔴</td><td title="Jun-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 cut">🔴</td><td title="Sep-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 raised">🟢</td><td title="Sep-26 guide: FY26 raised">🟢</td><td class="hbs" title="Nov-26 guide: FY26 raised">🟢</td></tr><tr><th>Unscheduled only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text +2: “The Board now expects FY 2021 annual revenues will approximate US$ 130.0m, adjusted EBITDA will approximate US$ 45.0m, and year end net cash will approximate US$ 39.0m.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc hrb" title="Jun-23 text −3: “the Company now expects FY 2023 revenues of approximately US$ 120.0m (compared to the previous market consensus estimate of US$ 132.1m), EBITDA of approximately US$ 36.0m (compared to the previous market consensus estimate of US$ 42.8m)”"><span>2023</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Apr-25 text −3: “While customers continue to report robust bidding levels and healthy project backlogs, economic uncertainty …… are impacting capital investment decisions. As a result, trading in Q1 was weaker than expected.”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Jul-25">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text +3: “Our momentum from the first half has continued into the second, and with customers busy and good visibility over the final weeks of the year, we’re pleased to be raising our guidance again.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Apr-25</span><span><em class="hln"></em>New CFO Jan-22</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">TURNING UP · 2/3 held</span>
-<span class="mvsince">measured from Interim Results · 8 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>2/3</b> fired</span></span><small class="mvs">measured from Interim Results · 8 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

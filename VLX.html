@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jun-25<br><span>FY R</span></th><th>Aug-25<br><span>AGM</span></th><th>Oct-25<br><span>H1 TU</span></th><th>Nov-25<br><span>H1 R</span></th><th>Jan-26<br><span>Q3 TU</span></th><th>Mar-26<br><span>YE TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Aug-26<br><span>AGM</span></th><th>Oct-26<br><span>H1 TU</span></th><th class="hbs">⭐ Nov-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jun-25 text +1: “FY2026 has started strongly, with good performance in the first two months of the year. We are particularly encouraged by the opportunities in FY2026 for incremental projects in Off-Highway, Electric Vehicles and for our data centre customers.”"><div class="hem"><i>🟢</i></div></td><td title="Aug-25 text 0: “The encouraging performance in the first quarter, coupled with a pipeline of commercial opportunities, underpins the Board's confidence in Volex's ability to meet its FY2026 expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Oct-25 text 0: “The Group expects second-half revenues to be broadly similar to the first half, reflecting stable trading across most end-markets. …… The Board's expectations for the full year remain unchanged.”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text 0: “Trading in the second half-to-date has been solid …… although comparatives are more demanding. …… The Board reaffirms its confidence in meeting full-year market expectations and in achieving the targets set out in the five-year strategic plan.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text +2: “The strong momentum, and good visibility through to the financial year-end provides the Board with confidence in delivering full year revenue ahead of current market consensus2. …… also driving an increase in the Board's expectations for underlying operating profit3”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Mar-26 text +3: “full year results now expected to be significantly ahead of current market expectations1. The Board now expects Group revenue for FY2026 to be at least $1,220 million.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td title="Jun-26 text +1: “Demand across our end-markets is robust, the order book provides good visibility into the months ahead, and the commercial and operational momentum we built through FY2026 has carried into the new year.”"><div class="hem"><i>🟢</i></div></td><td title="Aug-26 text +2: “As a result of the strength of trading in the opening months and the operating leverage inherent within the business model, the Board now expects FY2027 underlying operating profit1 to be ahead of current market expectations2.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Oct-26 text +1: “Second half revenues are expected to be broadly similar to the first half …… The Board expects FY2027 underlying operating profit1 to be towards the upper end of current market expectations2.”"><div class="hem"><i>🟢</i></div></td><td class="hbs" title="Nov-26 text 0: “The second half has started well. The Board’s expectations for the full year, as upgraded at the October trading update, are unchanged. We expect second-half revenue to be broadly in line with first-half revenue excluding the c.$10 million brought forward”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Jun-25 guide: FY26 held">⚪</td><td title="Aug-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Oct-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 raised">🟢</td><td title="Mar-26 guide: FY26 raised">🟢</td><td title="Jun-26 guide: FY27 held">⚪</td><td title="Aug-26 guide: FY27 raised">🟢</td><td title="Oct-26 guide: FY27 raised">🟢</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>Half-year results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text 0: “coupled with a strong forward order book, the Board remains confident in delivering on full-year consensus market expectations, absent any material disruptions to our business from the extended lead times that are impacting on global supply chains”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-22 text 0: “We are mindful of broader macroeconomic developments but remain confident …… We remain on track to deliver revenues and underlying operating profit in line with market expectations”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-23 text 0: “Whilst the Group is cognisant of short-term macroeconomic conditions …… the Board remains confident in our ability to achieve long-term objectives and meet full-year market expectations.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-24 text 0: “Trading in early H2 is encouraging, continuing H1's momentum, while recognising that second half comparatives are tougher …… The Board remains confident in the Group's ability to meet full-year expectations”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text 0: “Trading in the second half-to-date has been solid …… although comparatives are more demanding. …… The Board reaffirms its confidence in meeting full-year market expectations and in achieving the targets set out in the five-year strategic plan.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Nov-26 text 0: “The second half has started well. The Board’s expectations for the full year, as upgraded at the October trading update, are unchanged. We expect second-half revenue to be broadly in line with first-half revenue excluding the c.$10 million brought forward”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">TURNING UP · 1/3 held — <span class="mvarw ">Language unlit → amber</span></span>
-<span class="mvsince">measured from H1 TU · 19 Oct 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>1/3</b> fired</span> <span>Language <b class="m-off">○ Unlit</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from H1 TU · 19 Oct 2026</small></div>
 </div>
 </div>
 <details class="guide">

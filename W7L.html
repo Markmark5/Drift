@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Dec-24<br><span>Dec TU</span></th><th>Feb-25<br><span>YE TU</span></th><th>Apr-25<br><span>FY R</span></th><th>Jun-25<br><span>AGM</span></th><th>Sep-25<br><span>H1 R</span></th><th>Feb-26<br><span>YE TU</span></th><th>Apr-26<br><span>FY R</span></th><th>Jun-26<br><span>AGM</span></th><th>Sep-26<br><span>H1 R</span></th><th class="hbs">⭐ Dec-26<br><span>YE TU</span></th></tr><tr><th>Text</th><td title="Dec-24 text −1: “Since then, the Group has seen continued strong momentum and the board expects the results for the year ended 31 December 2024 to be in line with its expectations.”"><div class="hem"><i>🔴</i></div></td><td title="Feb-25 text +1: “We expect to see continued growth across the Group in 2025 and we look forward to completing the acquisition of Brand Architekts later this month and integrating the business into the Group.”"><div class="hem"><i>🟢</i></div></td><td title="Apr-25 text 0: “for sales and profits to grow in line with previous expectations over the remainder of 2025 and beyond. Accordingly, the board's expectations for the Group's financial performance in 2025 are unchanged”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Sep-25">🚩</u></div></td><td title="Jun-25 text −1: “Even more so than previous years, the Group expects sales for FY25 to be heavily second half weighted. …… The board therefore remains confident that the Group will meet market expectations for the year ending 31 December 2025.”"><div class="hem"><i>🔴</i><u title="FY25 guide later cut Sep-25">🚩</u></div></td><td title="Sep-25 text −3: “the board now expects the Company to achieve revenues of between £107 million and £112 million, and adjusted EBITDA of between £23.5 million and £25.5 million”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Feb-26">🚩</u></div></td><td title="Feb-26 text −2: “Group Adjusted EBITDA* for FY25 is expected to be approximately £22 million (2024: £25 million), impacted by the factors outlined above.”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later missed £21.3m against about £22m">🚩</u></div></td><td title="Apr-26 text −2: “Whilst the board is mindful of the continuing global macroeconomic uncertainty and continued subdued consumer confidence in many parts of the world, we expect the Group performance to improve in 2026, particularly in the second half.”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Sep-26">🚩</u></div></td><td title="Jun-26 text −1: “Therefore, whilst the Board is mindful of the ongoing macroeconomic headwinds and challenging trading conditions, expectations for the full year remain unchanged.”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Sep-26">🚩</u></div></td><td title="Sep-26 text −2: “The Board currently expects revenue for the year ending 31 December 2026 to be towards the lower end of the range of current market expectations** and Adjusted EBITDA to be within the current range of analyst forecasts”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Dec-26">🚩</u></div></td><td class="hbs" title="Dec-26 text −3: “However, the improvement was less than expected and therefore for the year ending 31 December 2026, the board now expects the Company to deliver revenue of approximately £97 million (2025: £105.1 million) and Adjusted EBITDA of approximately £18 million”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Dec-24 guide: FY24 held">⚪</td><td title="Feb-25 guide: FY24 held">⚪</td><td title="Apr-25 guide: FY25 held">⚪</td><td title="Jun-25 guide: FY25 held">⚪</td><td title="Sep-25 guide: FY25 cut">🔴</td><td title="Feb-26 guide: FY25 cut">🔴</td><td title="Apr-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Jun-26 guide: FY26 held">⚪</td><td title="Sep-26 guide: FY26 cut">🔴</td><td class="hbs" title="Dec-26 guide: FY26 cut">🔴</td></tr><tr><th>Year-end updates only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Feb-22 text +3: “Adjusted Profit Before Tax** (2020: £2.3 million, 2019: £5.2 million) is expected to be approximately £6.6 million, both of which are ahead of market expectations.”"><span>2022</span><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Jan-23 text +3: “both of which are ahead of current market expectations and the board's previous guidance for adjusted profit before tax**, as outlined in the interim results on 21 September 2022, of in excess of £9 million.”"><span>2023</span><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Jan-24 text +3: “the Group expects to report profit before tax of not less than £18 million (2022: £7.7 million), which is ahead of current market expectations and the board's previous guidance for profit before tax”"><span>2024</span><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Feb-25 text +1: “We expect to see continued growth across the Group in 2025 and we look forward to completing the acquisition of Brand Architekts later this month and integrating the business into the Group.”"><span>2025</span><div class="hem"><i>🟢</i></div></div><div class="hsc" title="Feb-26 text −2: “Group Adjusted EBITDA* for FY25 is expected to be approximately £22 million (2024: £25 million), impacted by the factors outlined above.”"><span>2026</span><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later missed £21.3m against about £22m">🚩</u></div></div></div></td><td class="hbs" title="Dec-26 text −3: “However, the improvement was less than expected and therefore for the year ending 31 December 2026, the board now expects the Company to deliver revenue of approximately £97 million (2025: £105.1 million) and Adjusted EBITDA of approximately £18 million”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval">TURNING DOWN · 2/3 held</span>
-<span class="mvsince">measured from Interim Results · 23 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-down">▼ Down</b> held</span> <span><b>2/3</b> fired</span></span><small class="mvs">measured from Interim Results · 23 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

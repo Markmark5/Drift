@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Sep-24<br><span>H1 R</span></th><th>Feb-25<br><span>YE-TU</span></th><th>Jun-25<br><span>FY R</span></th><th>Jul-25<br><span>H1 TU</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>12m TU</span></th><th>Mar-26<br><span>12m R</span></th><th>Jun-26<br><span>YE-TU</span></th><th>Sep-26<br><span>FY R</span></th><th class="hbs">⭐ Dec-26<br><span>H1 TU</span></th></tr><tr><th>Text</th><td title="Sep-24 text −1: “the Board remains confident in the Group's ability to achieve management's expectations for the full year and to continue the Groups' growth trajectory into 2025”"><div class="hem"><i>🔴</i></div></td><td title="Feb-25 text −2: “strong second half margin and Adjusted EBITDA broadly in line with management expectations …… Net debt at 31 December was slightly higher than anticipated due primarily to timing of revenues”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Jun-25 text 0: “With a positive start to the year and the H&amp;H integration progressing well, the Board looks forward with confidence”"><div class="hem"><i>⚪</i></div></td><td title="Jul-25 text 0: “The Group's trading performance to date, coupled with order book visibility and uplifts expected from new listings provide the Board with confidence that full year financial performance is on-course to be in line with market expectations”"><div class="hem"><i>⚪</i></div></td><td title="Sep-25 text −1: “The Board believes that the additional investments being made will underpin strong future growth, and as such, is confident in meeting management's expectations for the 17-month period ending 31 May 2026”"><div class="hem"><i>🔴</i></div></td><td title="Jan-26 text −1: “The Board remains confident in achieving management's revenue and Adjusted EBITDA expectations for the seventeen-month accounting period ending 31 May 2026”"><div class="hem"><i>🔴</i></div></td><td title="Mar-26 text −1: “the additional investments made will underpin strong future growth, and as such, is confident in meeting management's guidance for the 17-month period ending 31 May 2026”"><div class="hem"><i>🔴</i></div></td><td title="Jun-26 text 0: “The Group expects to report Adjusted EBITDA for the Period in line with market guidance …… The Board is encouraged by the Group's growth momentum and the early impact of increased A&amp;P investment”"><div class="hem"><i>⚪</i></div></td><td title="Sep-26 text 0: “We closed the Period with financial results in line with market expectations, despite the prevailing market conditions …… The Board is therefore highly confident in meeting market expectations for the year ending 31 May 2027 and beyond”"><div class="hem"><i>⚪</i><u title="FY27 guide later cut Dec-26">🚩</u></div></td><td class="hbs" title="Dec-26 text −3: “these factors mean that the Board now expects FY27 revenue and Adjusted EBITDA for FY27 to be at least £51 million and £8.0 million respectively”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY24 held">⚪</td><td title="Feb-25 guide: FY24 held">⚪</td><td title="Jun-25 guide: FY26 held">⚪</td><td title="Jul-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Sep-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 held">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: FY26 held">⚪</td><td title="Sep-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Dec-26 guide: FY27 cut">🔴</td></tr><tr><th>H1 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Aug-21 text −2: “Whilst we had expected HSG sales to be materially lower in 2021 than in 2020, actual trading so far is lower than our expectations due to significant stock still being in the channel”"><span>2021</span><div class="hem"><i>🔴</i><i>🔴</i><u title="FY21 guide later cut Dec-21">🚩</u></div></div><div class="hsc hrb" title="Jul-22 text 0: “Based on trading performance to date and visibility over second half revenue, the Board is confident the Group is on course to deliver full year financial performance in line with market expectations”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Jul-23 text 0: “enabling the Board to remain cautiously optimistic that trading for the full year financial performance is on-course to be in line with market expectations”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Aug-24 text 0: “The Board remains confident that trading for the full year financial performance is on-course to be in line with market expectation”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Jul-25 text 0: “The Group's trading performance to date, coupled with order book visibility and uplifts expected from new listings provide the Board with confidence that full year financial performance is on-course to be in line with market expectations”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Dec-26 text −3: “these factors mean that the Board now expects FY27 revenue and Adjusted EBITDA for FY27 to be at least £51 million and £8.0 million respectively”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CFO Dec-21</span><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw dn">→</span> TURNING DOWN · 2/3 — <span class="mvarw dn">Language amber → red</span> · <span class="mvarw ">Disclosure unlit → amber</span></span>
-<span class="mvsince">measured from YE-TU (17m) · 30 Jun 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-down">▼ Down</b> <small>21 Dec 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-down">▼ Down</b></span> <span><b>1/3 → 2/3</b> fired</span> <span>Language <b class="m-watch">● Amber</b> → <b class="m-down">● Red</b></span> <span>Disclosure <b class="m-off">○ Unlit</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from YE-TU (17m) · 30 Jun 2026</small></div>
 </div>
 </div>
 <details class="guide">

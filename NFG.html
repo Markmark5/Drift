@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -348,6 +353,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Jan-25<br><span>YE-TU</span></th><th>Apr-25<br><span>FY R</span></th><th class="hrb">Jun-25<br><span>AGM</span></th><th class="hrb">Aug-25<br><span>Stmt</span></th><th>Sep-25<br><span>H1 R</span></th><th>Nov-25<br><span>Stmt</span></th><th>Jan-26<br><span>YE-TU</span></th><th>May-26<br><span>FY R</span></th><th>Jul-26<br><span>AGM</span></th><th class="hbs">⭐ Oct-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jan-25 text −2: “Profits are expected to be at the bottom of analyst expectations …… we expect the headwinds that impacted a number of our businesses to remain in the short term.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Apr-25 text −2: “Trading in the new financial year is broadly in line with management expectations …… the loss of the significant Mach49 contract will have a material adverse impact on our FY26 financial performance.”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Jun-25">🚩</u></div></td><td class="hrb" title="Jun-25 text −3: “Revenue for the year is expected to be broadly in-line with market expectations for FY26 …… the Group now believes that profit for FY26 will be materially below current year expectations.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td class="hrb" title="Aug-25 text 0: “The Group's guidance for its continued operations for FY26 remains unchanged, with adjusted operating profit for the year remaining in-line with market expectations”"><div class="hem"><i>⚪</i></div></td><td title="Sep-25 text 0: “The Group expects performance for the full year to be in line with market expectations …… Consistent with performance in prior years, we expect revenues and profit to be modestly second half weighted.”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text 0: “The Group is trading in line with expectations and is well-positioned to capitalise on evolving market opportunities to deliver lasting value for all stakeholders.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text 0: “FY26 performance is anticipated to be in-line with market expectations …… the Group remains confident in delivering like-for-like revenue growth and a further improvement in operating profit and margin, before the impact of modest growth investment”"><div class="hem"><i>⚪</i></div></td><td title="May-26 text 0: “Whilst it is still early in the financial year, the Board expects to deliver like-for-like growth in revenue and operating profit and to meet market expectations for the full year.”"><div class="hem"><i>⚪</i><u title="FY27 guide later cut Oct-26">🚩</u></div></td><td title="Jul-26 text 0: “Trading is in line with expectations and the Group continues to forecast like-for-like revenue and profit growth in the year.”"><div class="hem"><i>⚪</i><u title="FY27 guide later cut Oct-26">🚩</u></div></td><td class="hbs" title="Oct-26 text −1: “the Board expects the Group to deliver LFL revenue growth for the full year, with revenue and adjusted operating profit in line with market expectations. The segmental mix is expected to differ from current market expectations”"><div class="hem"><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Jan-25 guide: FY25 cut">🔴</td><td title="Apr-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hrb" title="Jun-25 guide: FY26 cut">🔴</td><td class="hrb" title="Aug-25 guide: FY26 held">⚪</td><td title="Sep-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 held">⚪</td><td title="May-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Jul-26 guide: FY27 held">⚪</td><td class="hbs" title="Oct-26 guide: FY27 cut">🔴</td></tr><tr><th>H1 results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-22 text +1: “we are confident of delivering adjusted profit before tax for the year at least in line with management expectations as revised upwards following our AGM statement in June.”"><span>2022</span><div class="hem"><i>🟢</i></div></div><div class="hsc" title="Sep-23 text −2: “Resilient outlook; full year performance anticipated to be broadly in line with management expectations …… we remain confident of delivering full year results broadly in line with management expectations.”"><span>2023</span><div class="hem"><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Sep-24 text −1: “we expect the Group's profitability to be more second-half weighted than normal in FY25. …… we are confident of meeting the recently revised market expectations”"><span>2024</span><div class="hem"><i>🔴</i><u title="FY25 guide later cut Jan-25">🚩</u></div></div><div class="hsc hrb" title="Sep-25 text 0: “The Group expects performance for the full year to be in line with market expectations …… Consistent with performance in prior years, we expect revenues and profit to be modestly second half weighted.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Oct-26 text −1: “the Board expects the Group to deliver LFL revenue growth for the full year, with revenue and adjusted operating profit in line with market expectations. The segmental mix is expected to differ from current market expectations”"><div class="hem"><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Aug-25</span><span><em class="hln"></em>New CFO Jun-25</span><span>🚩 guide later cut or missed</span></div>
+</div>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-down">▼ Down</b> → <b class="m-watch">▬ Watch</b> <small>24 Dec 2026, card re-read, no new RNS</small></span></div>
 </div>
 </div>
 <details class="guide">

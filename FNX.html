@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jan-25<br><span>H1 TU</span></th><th>Mar-25<br><span>H1 R</span></th><th>Jul-25<br><span>YE-TU</span></th><th>Sep-25<br><span>FY R</span></th><th>Nov-25<br><span>AGM</span></th><th>Jan-26<br><span>H1 TU</span></th><th>Mar-26<br><span>H1 R</span></th><th>Jul-26<br><span>YE-TU</span></th><th>Sep-26<br><span>FY R</span></th><th class="hbs">⭐ Nov-26<br><span>AGM</span></th></tr><tr><th>Text</th><td title="Jan-25 text −1: “With high levels of existing recurring income, recent new customer wins, and advanced partnership opportunities in Portugal, the Board anticipates a stronger H2 weighting than usual and remains confident in meeting management expectations for FY25.”"><div class="hem"><i>🔴</i></div></td><td title="Mar-25 text −1: “The Board anticipates a stronger H2 weighting than usual periods, driven by our growing client base and steady demand for enterprise messaging solutions. This supports our confidence in meeting market expectations for FY25.”"><div class="hem"><i>🔴</i></div></td><td title="Jul-25 text −1: “As ever, Fonix is reliant on its partners in terms of timing and efficacy of new revenue streams and we continue to take a cautious, sustainable approach to our growth expectations.”"><div class="hem"><i>🔴</i></div></td><td title="Sep-25 text 0: “With a highly cash-generative model and proven track record of execution, the Board is confident in delivering sustained, profitable growth. …… current trading is in line with the forecast for the year.”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text 0: “Fonix continues to make strong strategic progress across its target markets and trade in line with management expectations for the financial year.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text 0: “Fonix is well positioned for the next phase of growth and the Board remains confident in meeting expectations for the full year.”"><div class="hem"><i>⚪</i></div></td><td title="Mar-26 text 0: “The Board remains confident in the Group's strategy and its ability to deliver sustainable gross profit growth and long-term value for shareholders in line with market expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +1: “Gross profit and adjusted EBITDA in FY26 have grown slightly ahead of market expectations …… the Board looks to FY27 with real confidence”"><div class="hem"><i>🟢</i></div></td><td title="Sep-26 text +1: “Fonix enters FY27 with real momentum, building on a return to double-digit growth in FY26 gross profit and adjusted EBITDA, ahead of expectations.”"><div class="hem"><i>🟢</i></div></td><td class="hbs" title="Nov-26 text 0: “Fonix has made a positive start to the financial year and is trading in line with management expectations. Momentum in the UK is strong, and the Group’s international and product expansion strategy continues to progress.”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Jan-25 guide: FY25 held">⚪</td><td title="Mar-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 held">⚪</td><td title="Sep-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: FY26 held">⚪</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 raised">🟢</td><td title="Sep-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>AGM updates only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text 0: “Fonix has had a positive start to the financial year, in line with management expectations, with highlights including new partnership agreements signed with Venntro Media Group and a global payments platform provider.”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-22 text 0: “Fonix has had a positive start to the financial year, in line with expectations, including strong income growth in the Republic of Ireland.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-23 text 0: “Fonix has had a positive start to the financial year, comfortably in line with expectations, with strong income growth from new and existing media clients in both the UK and Ireland.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-24 text 0: “Fonix has had a positive start to the financial year, in line with expectations, across both the UK and Ireland. …… the Board continues to be confident in the growth potential for Fonix”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text 0: “Fonix continues to make strong strategic progress across its target markets and trade in line with management expectations for the financial year.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Nov-26 text 0: “Fonix has made a positive start to the financial year and is trading in line with management expectations. Momentum in the UK is strong, and the Group’s international and product expansion strategy continues to progress.”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING UP · 2/3</span> <span class="mvarw dn">→</span> TURNING UP · 1/3 — <span class="mvarw dn">Disclosure green → amber</span></span>
-<span class="mvsince">measured from FY R · 22 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>2/3 → 1/3</b> fired</span> <span>Disclosure <b class="m-up">● Green</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from FY R · 22 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

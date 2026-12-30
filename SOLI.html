@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Nov-24<br><span>PW</span></th><th>Dec-24<br><span>H1 R</span></th><th>Apr-25<br><span>YE-TU</span></th><th>Jul-25<br><span>FY R</span></th><th>Nov-25<br><span>H1 TU</span></th><th>Dec-25<br><span>H1 R</span></th><th>Apr-26<br><span>YE-TU</span></th><th class="hrb">Jun-26<br><span>FY R</span></th><th>Nov-26<br><span>H1 TU</span></th><th class="hbs">⭐ Dec-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Nov-24 text −3: “The Company is confident that this is a temporary delay …… albeit that they will fall outside of the current financial period. As a result, the Company's performance for FY24/25 will be materially below current consensus expectations”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Dec-24 text −2: “of £85.5m provides confidence that current earnings guidance for this year and next is deliverable, with potential to outperform, especially in view of spending on individually large programmes that are currently in abeyance”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Apr-25 text +2: “The Directors are expecting to report revenues and adjusted profit before tax for FY 24/25 of at least £124 million and £4.25 million respectively, each ahead of consensus expectations”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Jul-25 text 0: “The strong order book underpins management's confidence in meeting market expectations for FY25/26, returning to year-on-year growth in revenue and profitability.”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text 0: “This reflects a strong trading position notwithstanding global geo-political risks and economic variables, giving the Directors further confidence in meeting expectations for the full year.”"><div class="hem"><i>⚪</i></div></td><td title="Dec-25 text 0: “Whilst order intake was slower in H1 2025/26, pleasingly we have seen order intake recover strongly at the beginning of H2 and the Directors remain confident in meeting consensus market expectations for FY25/26”"><div class="hem"><i>⚪</i></div></td><td title="Apr-26 text +2: “This strong trading means revenue is expected to be ahead of consensus market expectations and not less than £150m and adjusted profit before tax will accordingly also be ahead of consensus market expectations for FY25/26.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td class="hrb" title="Jun-26 text +3: “The Group has had a good start to the new financial year with current trading in line with the Board's expectations, and we expect to exceed current market expectations for FY26/27”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td title="Nov-26 text 0: “While mindful of the continuing geopolitical and macroeconomic uncertainties, the Board remains confident in meeting its expectations for the full year.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Dec-26 text 0: “The open order book has strengthened significantly at £120.3m at 30 September 2026, up 37.8% on the comparative period, meaning the Directors remain confident in meeting consensus market expectations for FY26/27”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Nov-24 guide: FY25 cut">🔴</td><td title="Dec-24 guide: FY26 cut">🔴</td><td title="Apr-25 guide: FY25 raised">🟢</td><td title="Jul-25 guide: FY26 held">⚪</td><td title="Nov-25 guide: FY26 held">⚪</td><td title="Dec-25 guide: FY26 held">⚪</td><td title="Apr-26 guide: FY26 raised">🟢</td><td class="hrb" title="Jun-26 guide: FY27 raised">🟢</td><td title="Nov-26 guide: FY27 raised">🟢</td><td class="hbs" title="Dec-26 guide: FY27 held">⚪</td></tr><tr><th>December H1 R only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text 0: “Whilst there is still some uncertainty as to the impacts of supply chain challenges for the remainder of our financial year, the Board is confident of meeting its expectations for the year ending 31 March 2022.”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-22 text +2: “The Board is confident of exceeding previous expectations for the year ending 31 March 2023. Whilst there is still some uncertainty as to potential impacts of component shortages and lead times, there is potential further upside in the second half”"><span>2022</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Dec-23 text 0: “Robust orderbook of £108.6m at 31 October 2023 combined with a strong prospect pipeline, gives the Directors confidence in meeting full year consensus analyst expectations.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-24 text −2: “of £85.5m provides confidence that current earnings guidance for this year and next is deliverable, with potential to outperform, especially in view of spending on individually large programmes that are currently in abeyance”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Dec-25 text 0: “Whilst order intake was slower in H1 2025/26, pleasingly we have seen order intake recover strongly at the beginning of H2 and the Directors remain confident in meeting consensus market expectations for FY25/26”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Dec-26 text 0: “The open order book has strengthened significantly at £120.3m at 30 September 2026, up 37.8% on the comparative period, meaning the Directors remain confident in meeting consensus market expectations for FY26/27”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Jun-26</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">TURNING UP · 2/3</span> <span class="mvarw dn">→</span> TURNING UP · 1/3 — <span class="mvarw dn">Language green → amber</span> · <span class="mvarw ">Disclosure amber → unlit</span></span>
-<span class="mvsince">measured from H1 Trading Update · 16 Nov 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-up">▲ Up</b> held</span> <span><b>2/3 → 1/3</b> fired</span> <span>Language <b class="m-up">● Green</b> → <b class="m-watch">● Amber</b></span> <span>Disclosure <b class="m-watch">● Amber</b> → <b class="m-off">○ Unlit</b></span></span><small class="mvs">measured from H1 Trading Update · 16 Nov 2026</small></div>
 </div>
 </div>
 <details class="guide">

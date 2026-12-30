@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jun-24<br><span>AGM</span></th><th>Sep-24<br><span>H1 R</span></th><th>Jan-25<br><span>YE-TU</span></th><th>Mar-25<br><span>FY R</span></th><th>Jun-25<br><span>AGM</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Mar-26<br><span>FY R</span></th><th>Jun-26<br><span>AGM</span></th><th class="hbs">⭐ Sep-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jun-24 text 0: “We look forward to our key summer trading period, which will include a range of marketing initiatives and activations, and remain comfortable with full year expectations”"><div class="hem"><i>⚪</i><u title="FY24 guide later cut Sep-24">🚩</u></div></td><td title="Sep-24 text −2: “We expect to deliver brand growth for the second half of c.7% to c.10%, resulting in revenue growth of c.4% to c.5% across the full year for the Fever-Tree brand”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY24 guide later missed +540bps margin against c.600bps">🚩</u></div></td><td title="Jan-25 text −2: “As we establish the partnership in the US this year, it is prudent to expect low single digit Group revenue growth for 2025 alongside a short-term EBITDA impact as we transition the business”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="Mar-25 text 0: “FY25 will be a transition year for the US business and therefore we are comfortable with consensus expectations of low single digit Group revenue growth and c.12% Group Adjusted EBITDA margin”"><div class="hem"><i>⚪</i></div></td><td title="Jun-25 text 0: “We remain comfortable with consensus expectations of low single digit Group revenue growth at constant currency and c.12% Group Adjusted EBITDA margin for FY25”"><div class="hem"><i>⚪</i></div></td><td title="Sep-25 text 0: “The Group has made a good start to the second half of the year across our regions and we remain comfortable with full year market expectations”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text +1: “Adjusted revenue1 and adjusted EBITDA2 for FY25 are expected to be marginally ahead of current market expectations3, based upon good momentum in the second half”"><div class="hem"><i>🟢</i><u title="FY25 guide later missed £42.4m against above £44.4m">🚩</u></div></td><td title="Mar-26 text 0: “Notwithstanding the current uncertain geopolitical outlook, our expectations for 2026 remain unchanged and in line with market expectations”"><div class="hem"><i>⚪</i></div></td><td title="Jun-26 text 0: “The Group has made a solid start to the year and remains confident of achieving full-year market expectations”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Sep-26 text 0: “The brand has continued to trade well post period-end, and with a well hedged cost base, the Group’s expectations for 2026 remain unchanged and in line with market expectations”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Jun-24 guide: FY24 held">⚪</td><td title="Sep-24 guide: FY24 cut">🔴</td><td title="Jan-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="Mar-25 guide: FY25 held">⚪</td><td title="Jun-25 guide: FY25 held">⚪</td><td title="Sep-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: FY25 raised">🟢</td><td title="Mar-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: FY26 held">⚪</td><td class="hbs" title="Sep-26 guide: FY26 held">⚪</td></tr><tr><th>H1 Rs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-21 text 0: “we are reiterating our increased revenue guidance of £295m - £304m for the full year …… anticipate gross margins of c.43%, delivering an EBITDA margin of c.20% for 2021”"><span>2021</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Sep-22 text 0: “our performance has remained in line with the revised guidance provided in July, and so are reiterating our revenue guidance range of £355 million to £365 million …… and an EBITDA range of c. £37.5 million to £45 million”"><span>2022</span><div class="hem"><i>⚪</i><u title="FY22 guide later missed £344.3m sales against £355–365m">🚩</u></div></div><div class="hsc" title="Sep-23 text −3: “expect overheads to be in the range £88m to £92m resulting in FY23 EBITDA guidance range of c.£30m to £36m”"><span>2023</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Sep-24 text −2: “We expect to deliver brand growth for the second half of c.7% to c.10%, resulting in revenue growth of c.4% to c.5% across the full year for the Fever-Tree brand”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i><u title="FY24 guide later missed +540bps margin against c.600bps">🚩</u></div></div><div class="hsc" title="Sep-25 text 0: “The Group has made a good start to the second half of the year across our regions and we remain comfortable with full year market expectations”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Sep-26 text 0: “The brand has continued to trade well post period-end, and with a well hedged cost base, the Group’s expectations for 2026 remain unchanged and in line with market expectations”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw up">→</span> STABLE — WATCH · 0/3 — <span class="mvarw up">Numbers &amp; guide red → amber</span></span>
-<span class="mvsince">measured from AGM Statement · 9 Jun 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> held</span> <span><b>1/3 → 0/3</b> fired</span> <span>Numbers &amp; guide <b class="m-down">● Red</b> → <b class="m-watch">● Amber</b></span></span><small class="mvs">measured from AGM Statement · 9 Jun 2026</small></div>
 </div>
 </div>
 <details class="guide">

@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Nov-24<br><span>TU</span></th><th>Dec-24<br><span>H1 R</span></th><th>May-25<br><span>YE-TU</span></th><th>Jul-25<br><span>FY R</span></th><th>Sep-25<br><span>AGM</span></th><th>Dec-25<br><span>H1 R</span></th><th>May-26<br><span>YE-TU</span></th><th>Jul-26<br><span>FY R</span></th><th>Sep-26<br><span>AGM</span></th><th class="hbs">⭐ Dec-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Nov-24 text +1: “The Board today provides the following update on H1 2024/25, which are slightly above management's previous expectation. The Board now expects Group revenue of at least £105 million”"><div class="hem"><i>🟢</i></div></td><td title="Dec-24 text 0: “In line with previous experience, we anticipate a stronger Group performance in the second half and remain on track to achieve our profit expectations for the full year, albeit on weaker revenue mix.”"><div class="hem"><i>⚪</i></div></td><td title="May-25 text 0: “Trading performance for the year ended 30 April 2025 showed strong growth in revenue and profit compared to the year ended 30 April 2024, in line with market expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-25 text +1: “We are optimistic that the Group will continue to advance in the coming 2025/26 year as demand for our products and services continue to grow, and accordingly our adjusted EPS is now likely to be ahead of our previous expectations.”"><div class="hem"><i>🟢</i></div></td><td title="Sep-25 text −1: “Our expectations for growth in FY2026 remain unchanged, with a weighting to the second half as in previous years. Trading performance in the first half is expected to be slightly behind the strong comparative period last year.”"><div class="hem"><i>🔴</i></div></td><td title="Dec-25 text 0: “our outlook for the full year remains unchanged in terms of revenue, adjusted operating profit, adjusted earnings per share and closing net funds.”"><div class="hem"><i>⚪</i></div></td><td title="May-26 text +2: “Revenue of £303m and adjusted operating profit of c.£36m, both subject to audit, ahead of market expectations. …… The high level of order cover provides confidence in a strong 2026/27 financial year.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Jul-26 text +2: “With the underpinning of our strong order book, we continue to target double-digit earnings growth in each of 2026/27 and the subsequent two years.”"><div class="hem"><i>🟢</i><i>🟢</i><u title="FY27 guide later cut Dec-26">🚩</u></div></td><td title="Sep-26 text 0: “Trading performance in the year to date has been consistent with the Board's expectations. The outlook for growth in FY2027 remains unchanged, with a weighting to the second half as in previous years.”"><div class="hem"><i>⚪</i><u title="FY27 guide later cut Dec-26">🚩</u></div></td><td class="hbs" title="Dec-26 text −3: “Our revised expectation for the full 2026/27 year is adjusted operating profit of c.£38m on revenue of £325m, adjusted EPS of c.60 pence, and closing net funds.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Nov-24 guide: FY25 held">⚪</td><td title="Dec-24 guide: FY25 held">⚪</td><td title="May-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY26 raised">🟢</td><td title="Sep-25 guide: FY26 held">⚪</td><td title="Dec-25 guide: FY26 held">⚪</td><td title="May-26 guide: FY26 raised">🟢</td><td title="Jul-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Sep-26 guide: FY27 held">⚪</td><td class="hbs" title="Dec-26 guide: FY27 cut">🔴</td></tr><tr><th>December H1 R only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Dec-21 text −3: “We anticipate a much stronger performance in the second half, but do not expect this to fully make up the shortfall. As a result, the Board now believes that Cohort's performance in 2021/22 will be materially below current market expectations.”"><span>2021</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Dec-22 text 0: “In line with previous experience we anticipate a stronger Group performance in the second half and thus remain on track to achieve our expectations for the full year.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-23 text 0: “In line with previous experience, we anticipate a stronger Group performance in the second half and thus remain on track to achieve our expectations for the full year.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-24 text 0: “In line with previous experience, we anticipate a stronger Group performance in the second half and remain on track to achieve our profit expectations for the full year, albeit on weaker revenue mix.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-25 text 0: “our outlook for the full year remains unchanged in terms of revenue, adjusted operating profit, adjusted earnings per share and closing net funds.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Dec-26 text −3: “Our revised expectation for the full 2026/27 year is adjusted operating profit of c.£38m on revenue of £325m, adjusted EPS of c.60 pence, and closing net funds.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td></tr></table>
 <div class="hkey"><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 1/3</span> <span class="mvarw dn">→</span> TURNING DOWN · 2/3 — <span class="mvarw dn">Numbers &amp; guide green → red</span> · <span class="mvarw dn">Language unlit → red</span></span>
-<span class="mvsince">measured from AGM · 24 Sep 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-down">▼ Down</b> <small>9 Dec 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-down">▼ Down</b></span> <span><b>1/3 → 2/3</b> fired</span> <span>Numbers &amp; guide <b class="m-up">● Green</b> → <b class="m-down">● Red</b></span> <span>Language <b class="m-off">○ Unlit</b> → <b class="m-down">● Red</b></span></span><small class="mvs">measured from AGM · 24 Sep 2026</small></div>
 </div>
 </div>
 <details class="guide">

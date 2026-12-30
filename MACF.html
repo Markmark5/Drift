@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -349,10 +354,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Feb-25<br><span>FY R</span></th><th>May-25<br><span>AGM</span></th><th>Jul-25<br><span>Jul TU</span></th><th>Aug-25<br><span>H1 R</span></th><th>Oct-25<br><span>Oct TU</span></th><th>Nov-25<br><span>Nov TU</span></th><th>Feb-26<br><span>FY R</span></th><th>May-26<br><span>AGM</span></th><th>Aug-26<br><span>H1 R</span></th><th class="hbs">⭐ Nov-26<br><span>Nov TU</span></th></tr><tr><th>Text</th><td title="Feb-25 text 0: “We expect 2025 to be another challenging year within the markets in which we operate …… We are well positioned to continue our profitable growth in 2025.”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="May-25 text −2: “The Group expectations for the full year are unchanged. …… Profit in Q1 2025 was behind the same period in 2024 due to lower gross margins, duplicate costs”"><div class="hem"><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Jul-25">🚩</u></div></td><td title="Jul-25 text −3: “In a year of challenge and economic uncertainty, we currently expect full year 2025 Adjusted Operating Profit to be approximately 10% below 2024.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY25 guide later cut Oct-25">🚩</u></div></td><td title="Aug-25 text 0: “Performance improvement expected in H2 2025 through seasonal trading uplift and actions the management team is taking …… The full year outlook for 2025 is in line with market expectations.”"><div class="hem"><i>⚪</i><u title="FY25 guide later cut Oct-25">🚩</u></div></td><td title="Oct-25 text −3: “key contributors to a reduction in the Group's estimated full year (&quot;FY&quot;) 2025 Adjusted Operating Profit, now expected to be 20% to 25% below market expectations.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Nov-25 text 0: “The Board anticipates the Group's performance for the year ending 31 December 2025 will be in line with full year expectations as set out in its trading update dated 22 October 2025.”"><div class="hem"><i>⚪</i></div></td><td title="Feb-26 text −1: “Management priorities for 2026, which are expected to accrue benefits weighted towards the second half of the year …… The Board is confident that effective execution of the key priorities identified will create forward momentum for the Group.”"><div class="hem"><i>🔴</i></div></td><td title="May-26 text 0: “Trading is in line with market expectations for the full year to 31 December 2026. …… The impact of events in the Middle East will present market challenges not anticipated at the start of the year.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “Trading is in line with market expectations for the full year to 31 December 2026. Performance in H2 2026 will benefit from momentum in new business growth, control of operating expenses”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text 0: “The Board anticipates the Group's performance for the year ending 31 December 2026 will be in line with full year expectations. …… Group profit in the 10 months to 31 October 2026 is ahead of the same period in 2025”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Feb-25 guide: first one for FY25, nothing earlier to compare">⚪</td><td title="May-25 guide: FY25 held">⚪</td><td title="Jul-25 guide: FY25 cut">🔴</td><td title="Aug-25 guide: FY25 held">⚪</td><td title="Oct-25 guide: FY25 cut">🔴</td><td title="Nov-25 guide: FY25 held">⚪</td><td title="Feb-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="May-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: FY26 held">⚪</td><td class="hbs" title="Nov-26 guide: FY26 held">⚪</td></tr><tr><th>Nov TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text +2: “The Group's performance since the first half has been robust in the face of continuing challenging market conditions. The Board now expects the Group will exceed its previous expectations for the full year.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Nov-22 text 0: “The Board expects the Group's results for 2022 to be ahead of last year and in line with its full year expectations.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-23 text 0: “The Board expects the Group's adjusted profit before tax for 2023 to be ahead of last year and in line with its full year expectations.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-24 text −2: “The Board anticipates the Group's performance for 2024 will be broadly in line with its full year expectations. …… Revenue year to date is 4% below the same period last year”"><span>2024</span><div class="hem"><i>🔴</i><i>🔴</i></div></div><div class="hsc" title="Nov-25 text 0: “The Board anticipates the Group's performance for the year ending 31 December 2025 will be in line with full year expectations as set out in its trading update dated 22 October 2025.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Nov-26 text 0: “The Board anticipates the Group's performance for the year ending 31 December 2026 will be in line with full year expectations. …… Group profit in the 10 months to 31 October 2026 is ahead of the same period in 2025”"><div class="hem"><i>⚪</i></div></td></tr></table>
 <div class="hkey"><span>🚩 guide later cut or missed</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 0/3</span> <span class="mvarw up">→</span> TURNING UP · 0/3</span>
-<span class="mvsince">measured from H1 R · 27 Aug 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>26 Dec 2026, card re-read, no new RNS</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>0/3</b> fired</span></span><small class="mvs">measured from H1 R · 27 Aug 2026</small></div>
 </div>
 </div>
 <details class="guide">

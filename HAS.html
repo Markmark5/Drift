@@ -120,19 +120,24 @@ details.guide>summary .em{font-size:22px;margin-right:6px}
 .bstrip{flex-direction:column}
 .bsweep{min-width:0;padding-right:0}
 }
-/* movement row — 6.3c */
-.mvrow{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:8px 12px;
-display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+/* change lines — 6.3c, colours as on the Drift wall */
 .mvlab{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8d8981;
 font-weight:700;flex:none}
-.mvval{font-size:13px;font-weight:700;color:#fff}
-.mvval .was{color:#8d8981;font-weight:600}
-.mvarw{font-weight:700}
-.mvarw.up{color:#21d05e}
-.mvarw.dn{color:#ff6b63}
-.mvsince{font-size:10px;color:#8d8981;margin-left:auto;flex:none}
+.mvbox{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:4px 12px;box-sizing:border-box;min-width:0}
+.mvl{display:flex;align-items:baseline;gap:4px 12px;padding:8px 0}
+.mvl+.mvl{border-top:1px solid #35332d}
+.mvl .mvlab{width:112px}
+.mvt{font-size:14px;line-height:1.5;color:#c9c6bd}
+.mvt b{font-weight:700;color:#fff;white-space:nowrap}
+.mvt small,.mvs{font-size:12px;color:#a8a49a}
+.mvs{margin-left:auto;flex:none}
+/* the divider sits left of each item, and is clipped off at the start of a line */
+.mvb{margin-left:-11px;clip-path:inset(0 0 0 6px)}
+.mvb>span{display:inline-block;padding:0 7px 0 11px;background:linear-gradient(#4a473f,#4a473f) 0 50%/1px 12px no-repeat}
+.mvt .m-up{color:#00d97e}.mvt .m-watch{color:#ffb347}.mvt .m-down{color:#ff4757}.mvt .m-off{color:#a8a49a}
+@media(max-width:760px){.mvl{flex-wrap:wrap}.mvl .mvlab,.mvt{width:100%}.mvs{margin-left:0;flex:1 1 100%}.mvb{width:calc(100% + 11px)}}
 /* ==== HISTORY PANEL — LOCKED v5.9 ==== */
-/* Sits inside .lights, after .bstrip and before .mvrow */
+/* Sits inside .lights, after .bstrip and before .mvbox */
 .hist{margin-top:9px;border:1px dashed var(--line);border-radius:9px;padding:9px 12px;box-sizing:border-box;min-width:0}
 .htab{border-collapse:collapse;font-size:11px;color:#c9c6bd;width:100%;table-layout:fixed}
 .htab th,.htab td{padding:4px 5px;text-align:center;font-weight:400;height:17px;white-space:nowrap}
@@ -343,10 +348,9 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <table class="htab"><tr><th></th><th>Jun-25<br><span>TU</span></th><th>Aug-25<br><span>FY R</span></th><th>Oct-25<br><span>Q1 TU</span></th><th>Jan-26<br><span>Q2 TU</span></th><th>Feb-26<br><span>H1 R</span></th><th class="hrb">Apr-26<br><span>Q3 TU</span></th><th>Jul-26<br><span>Q4 TU</span></th><th>Aug-26<br><span>FY R</span></th><th>Oct-26<br><span>Q1 TU</span></th><th class="hbs">⭐ Nov-26<br><span>TU</span></th></tr><tr><th>Text</th><td title="Jun-25 text −3: “there has been a high drop-through of lower net fees to profitability and, as a result, we currently expect FY25 pre-exceptional operating profit of c.£45m”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="Aug-25 text −1: “together with an uncertain trading outlook, the Board has proposed a reduction in the final dividend payment that more appropriately aligns to the Group's current level of profitability and affordability.”"><div class="hem"><i>🔴</i></div></td><td title="Oct-25 text 0: “Group pre-exceptional operating profit was broadly stable YoY in Q1, including YoY increases in the UK&amp;I and ANZ, and in line with our expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text 0: “we expect pre-exceptional operating profit in our first half to be c.£20m, including YoY improvement in the UK&amp;I and ANZ, and in line with consensus expectations”"><div class="hem"><i>⚪</i></div></td><td title="Feb-26 text 0: “Our Temp &amp; Contracting New Year ‘return to work’ has been solid overall and in-line with the prior year and our expectations.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Apr-26 text 0: “Although near term market conditions are likely to remain challenging, we currently expect FY26 pre-exceptional operating profit will be in line with consensus”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +1: “currently expect FY26 pre-exceptional operating profit will be at the top of the consensus range following a return to strong YoY growth in the second half.”"><div class="hem"><i>🟢</i></div></td><td title="Aug-26 text +1: “Pre-exceptional operating profit increased by 3% to £48.6 million and slightly exceeded guidance provided at our Q4 update …… Current trading in July and August has been in line with our expectations”"><div class="hem"><i>🟢</i></div></td><td title="Oct-26 text 0: “Our September net fee growth rate was minus 2% and we expect stable market conditions in the near term with greater resilience in Temp &amp; Contracting than in Perm.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text +3: “We now expect pre-exceptional operating profit in the first half of FY27 will be at least £35m, materially above current consensus(1).”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Jun-25 guide: FY25 cut">🔴</td><td title="Aug-25 guide: FY26 held">⚪</td><td title="Oct-25 guide: FY26 held">⚪</td><td title="Jan-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Feb-26 guide: FY26 held">⚪</td><td class="hrb" title="Apr-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 raised">🟢</td><td title="Aug-26 guide: FY27 held">⚪</td><td title="Oct-26 guide: FY27 held">⚪</td><td class="hbs" title="Nov-26 guide: FY27 raised">🟢</td></tr><tr><th>Unscheduled only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Jun-25 text −3: “there has been a high drop-through of lower net fees to profitability and, as a result, we currently expect FY25 pre-exceptional operating profit of c.£45m”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div></div></td><td class="hbs" title="Nov-26 text +3: “We now expect pre-exceptional operating profit in the first half of FY27 will be at least £35m, materially above current consensus(1).”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr></table>
 <div class="hkey"><span><em class="hln"></em>New CEO Apr-26</span></div>
 </div>
-<div class="mvrow" style="flex-basis:100%">
-<span class="mvlab">Since last RNS</span>
-<span class="mvval"><span class="was">STABLE — WATCH · 2/3</span> <span class="mvarw up">→</span> TURNING UP · 1/3 — <span class="mvarw up">Language red → unlit</span> · <span class="mvarw ">Disclosure amber → unlit</span></span>
-<span class="mvsince">measured from Q1 TU · 12 Oct 2026</span>
+<div class="mvbox" style="flex-basis:100%">
+<div class="mvl"><span class="mvlab">Call changed</span><span class="mvt"><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b> <small>18 Nov 2026</small></span></div>
+<div class="mvl"><span class="mvlab">Since last RNS</span><span class="mvt mvb"><span><b class="m-watch">▬ Watch</b> → <b class="m-up">▲ Up</b></span> <span><b>2/3 → 1/3</b> fired</span> <span>Language <b class="m-down">● Red</b> → <b class="m-off">○ Unlit</b></span> <span>Disclosure <b class="m-watch">● Amber</b> → <b class="m-off">○ Unlit</b></span></span><small class="mvs">measured from Q1 TU · 12 Oct 2026</small></div>
 </div>
 </div>
 <details class="guide">
