@@ -86,6 +86,9 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .tick.long{font-size:13px;}
 .kindtag{display:inline-block;font-size:8px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   background:#ffffff10;border:1px solid var(--border);color:var(--text-secondary);border-radius:2px;padding:1px 5px;margin-left:6px;vertical-align:2px;}
+.chg{font-size:11.5px;font-weight:700;margin:6px 0 0;line-height:1.5;}
+.chg .c-up{color:var(--green);} .chg .c-watch{color:var(--amber);} .chg .c-down{color:var(--red);}
+.chg small{font-size:10.5px;font-weight:400;color:var(--text-secondary);}
 .gB{margin:9px 0 4px;display:flex;flex-direction:column;gap:2px;}
 .gB .grow{display:flex;align-items:center;gap:6px;}
 .gB .lab{font-size:8px;color:var(--text-dim);font-weight:600;flex:none;letter-spacing:.02em;text-align:left;}
@@ -176,6 +179,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
       <button class="sortbtn active" data-sort="build">Latest build</button>
       <button class="sortbtn" data-sort="ticker">A–Z</button>
       <button class="sortbtn" data-sort="next" title="Earliest next test first">Next test</button>
+      <button class="sortbtn" data-sort="changed" title="Cards whose direction has changed, newest change first">Changed</button>
       <button class="sortbtn dirbtn" data-sort="direction">Direction</button>
       <span class="srch">
         <input id="q" type="text" placeholder="Search ticker…" autocomplete="off">
@@ -225,7 +229,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 <script src="chart.js"></script>
 <script>
 var OWNER='Markmark5',REPO='Drift',BRANCH='main';
-var DATA=null,SORT='build',UPFILE=null,DIRWORST=false;
+var DATA=null,CHG={},SORT='build',UPFILE=null,DIRWORST=false;
 var DIRLBL={up:'Turning Up',down:'Turning Down',watch:'Stable — Watch'};
 var DIRORD={up:0,watch:1,down:2};
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -234,7 +238,10 @@ function fmtDate(d){var p=d.split('-');return p[2]+' '+MON[+p[1]-1]+' '+p[0].sli
 function load(){
   fetch('drift-index.json?t='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-    .then(function(j){DATA=j;render();})
+    .then(function(j){
+      /* direction changes: optional, so the wall still works without the file */
+      return fetch('drift-changes.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():{};})
+        .catch(function(){return {};}).then(function(c){CHG=c||{};DATA=j;render();});})
     .catch(function(e){
       document.getElementById('wall').innerHTML=
         '<div class="empty">Could not load drift-index.json ('+e.message+').<br>'+
@@ -300,15 +307,33 @@ function pips(x,f,fo){
   out+='</div>';
   return out;
 }
+/* ── Latest direction change ── drift-changes.json is written by the phone app's build step from this repo's history (same data as the app).
+   If the index has already moved on from what that file last saw, the newer change is worked out here. */
+var CHLBL={up:'▲ Up',watch:'▬ Watch',down:'▼ Down'};
+function chg(x){
+  if(x.kind!=='ticker')return null;
+  var c=CHG[x.ticker.replace(/^\.+|\.+$/g,'')];
+  if(!c)return null;
+  if(c.now!==x.direction)return {from:c.now,at:Date.parse(x.build_date+'T12:00:00Z')/1000,why:x.rns_date>c.rns?'rns':'review'};
+  return c.from?c:null;
+}
+function chgDay(c){return new Date(c.at*1000).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'});}
+function chgHTML(x){
+  var c=chg(x);if(!c||!CHLBL[c.from])return '';
+  return '<div class="chg"><span class="c-'+c.from+'">'+CHLBL[c.from]+'</span> → <span class="c-'+x.direction+'">'+CHLBL[x.direction]+'</span> <small>'+
+    chgDay(c)+(c.why==='review'?', card re-read, no new RNS':'')+'</small></div>';
+}
 var DIRLAB={up:'up',down:'down',watch:'watch'};
 var DIRRANK={down:0,watch:1,up:2};
 function mvHTML(x,f){
   var p=x.prev;
   if(!p||typeof p!=='object')
-    return '<span class="mv new" title="No prior Buy/Sell RNS recorded">first build</span>';
+    return chg(x)?'':'<span class="mv new" title="No prior Buy/Sell RNS recorded">first build</span>';
+  var lc=chg(x),shown=lc&&new Date(lc.at*1000).toISOString().slice(0,10)>=x.rns_date; /* the coloured line already says it */
   var pd=p.direction, pf=(typeof p.fired==='number')?p.fired:null;
   var since=(p.rns_type?p.rns_type+' · ':'')+(p.rns_date||'');
   var t=' title="measured from '+since+'"';
+  if(pd&&pd!==x.direction&&shown)return '';
   if(pd&&pd!==x.direction){
     var cls=(DIRRANK[x.direction]>DIRRANK[pd])?'imp':'det';
     return '<span class="mv '+cls+'"'+t+'><span class="from">'+DIRLAB[pd]+' →</span> '+DIRLAB[x.direction]+'</span>';
@@ -319,6 +344,7 @@ function mvHTML(x,f){
   }
   if(typeof p.lights==='string'&&typeof x.lights==='string'&&p.lights!==x.lights)
     return '<span class="mv det"'+t+'>lamp changed</span>';
+  if(shown)return '';
   return '<span class="mv held"'+t+'>held</span>';
 }
 var Q='';
@@ -362,6 +388,10 @@ function render(){
   var t=DATA.tickers.slice();
   if(Q){t=t.filter(function(x){
     return (x.ticker||'').toUpperCase().indexOf(Q)>-1 || (x.company||'').toUpperCase().indexOf(Q)>-1;});}
+  if(SORT==='changed'){
+    if(!Q)t=t.filter(chg);
+    t.sort(function(a,b){var p=chg(a),q=chg(b);return (q?q.at:0)-(p?p.at:0)||a.ticker.localeCompare(b.ticker);});
+  }
   if(SORT==='direction')t.sort(function(a,b){
     var f=function(x){return (typeof x.fired==='number')?x.fired:-1;};
     var o=DIRWORST?{down:0,watch:1,up:2}:DIRORD;
@@ -378,14 +408,17 @@ function render(){
     t.forEach(function(x){var q=NT[x.ticker]=nextTest(x);NG[q.g]=(NG[q.g]||0)+1;});
     t.sort(function(a,b){return NT[a.ticker].k-NT[b.ticker].k || a.ticker.localeCompare(b.ticker);});
   }
+  var chG=function(x){var c=chg(x);return c?'Changed '+chgDay(c):'No change recorded';};
+  if(SORT==='changed')t.forEach(function(x){NT[x.ticker]={g:chG(x)};NG[NT[x.ticker].g]=(NG[NT[x.ticker].g]||0)+1;});
   var n={up:0,down:0,watch:0},lastG='';
   t.forEach(function(x){n[x.direction]++;});
-  document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+' tickers · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
+  document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+(SORT==='changed'&&!Q?' changed':'')+' tickers · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
   if(Q&&!t.length){document.getElementById('wall').innerHTML='<div class="empty">No ticker matching "'+Q+'"</div>';return;}
+  if(!t.length&&SORT==='changed'){document.getElementById('wall').innerHTML='<div class="empty">No direction changes to show. If that looks wrong, reload the page.</div>';return;}
   document.getElementById('meta').textContent='index updated '+DATA.updated;
   var w=document.getElementById('wall');w.innerHTML='';
   t.forEach(function(x){
-    if(SORT==='next'&&NT[x.ticker].g!==lastG){
+    if((SORT==='next'||SORT==='changed')&&NT[x.ticker].g!==lastG){
       lastG=NT[x.ticker].g;
       var h=document.createElement('div');h.className='mhdr';
       h.innerHTML=lastG+'<span>'+NG[lastG]+(NG[lastG]===1?' ticker':' tickers')+'</span>';w.appendChild(h);
@@ -400,6 +433,7 @@ function render(){
         '</span><span class="dir">'+DIRLBL[x.direction]+'</span></div>'+
       ((x.kind==='sector'&&!hasC)?'':'<div class="co" style="display:flex;align-items:center;justify-content:space-between">'+
         '<span>'+(x.kind==='sector'?'':x.company)+'</span></div>')+
+      chgHTML(x)+
       (hasC?'<div class="pxbox"><div class="pxc"><div class="pxmsg">loading price…</div></div>'+
         '<div class="pxleg">'+DriftChart.legend('dark')+'</div></div>':gridHTML(x))+
       pipHTML(x)+
