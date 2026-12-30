@@ -4430,6 +4430,53 @@
    },
    "tier1": true,
    "chart": "charts/BRCK.json?v=2026-12-30.66da"
+  },
+  {
+   "ticker": "SYS1",
+   "company": "System1 Group PLC",
+   "kind": "ticker",
+   "direction": "watch",
+   "headline": "Profit jumped to £2.3m from £0.3m. But revenue from new clients has stalled, forecast wording slipped, and a promised October update never came.",
+   "trigger": "3 of 3 fired, one up and two down: sales growing again with the FY27 guide raised in September; against that, “consensus” became “management expectations”, and a promised October update never came",
+   "alert": true,
+   "fired": 3,
+   "fired_of": 3,
+   "lights": "grr",
+   "rns_type": "Half-year results",
+   "rns_date": "2026-12-09",
+   "build_date": "2026-12-30",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 21 April): year-end trading update. Adjusted pre-tax profit of about £5.0m, new-client revenue above £10.7m for the year, and a retention figure above 80%.",
+   "url": "SYS1.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "-----rrga",
+     "--gagrrrg",
+     "rggggrrrg",
+     "rgggggrrg",
+     "rggaagaaa"
+    ],
+    "note": "R1 new-client revenue · R2 platform revenue · R3 total revenue · R4 adjusted pre-tax profit · R5 gross margin; rightmost = Buy/Sell H1 results, 9 Dec 2026"
+   },
+   "chart": "charts/SYS1.json?v=2026-12-30.88b9"
   }
  ]
 }
