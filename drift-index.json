@@ -4571,6 +4571,53 @@
     "note": "R1 core operating margin · R2 Trade revenue · R3 core revenue · R4 profit before tax · R5 licensing revenue; rightmost = Buy/Sell trading update, 8 Dec 2026"
    },
    "chart": "charts/GAW.json?v=2026-12-30.33af"
+  },
+  {
+   "ticker": "DPLM",
+   "company": "Diploma PLC",
+   "kind": "ticker",
+   "direction": "watch",
+   "headline": "Profit up 42% and the last guide beaten, but FY27 opens with organic growth slowing from 15% to 6% and margin slipping to 25.5%.",
+   "trigger": "1 of 3 fired, green: margin has risen for seven halves running and growth beat every guide in FY26. Language is steady at 0 on a first guide. Total sales growth went missing from two quarterly updates, but it is not a ranked figure, so it is noted and not counted",
+   "alert": false,
+   "fired": 1,
+   "fired_of": 3,
+   "lights": "g-a",
+   "rns_type": "Full-Year Results",
+   "rns_date": "2026-11-17",
+   "build_date": "2026-12-30",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 14 January): first-quarter update, expected with the AGM on 13 January. Organic growth of 10% or more, as promised, and whether the 6% growth and 25.5% margin guides move.",
+   "url": "DPLM.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "Q4 24",
+     "Q1 25",
+     "Q2 25",
+     "Q3 25",
+     "Q4 25",
+     "Q1 26",
+     "Q2 26",
+     "Q3 26",
+     "Q4 26"
+    ],
+    "rows": [
+     "agggggggg",
+     "g-g-g-g-g",
+     "aaggggggg",
+     "g-g-r-g-g",
+     "a-a-a-a-r"
+    ],
+    "note": "R1 organic growth against guide · R2 operating margin · R3 organic growth · R4 operating profit · R5 cash conversion; rightmost = full year FY26, results of 17 Nov 2026"
+   },
+   "chart": "charts/DPLM.json?v=2026-12-30.a479"
   }
  ]
 }
