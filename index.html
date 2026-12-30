@@ -176,7 +176,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
       <span class="summary" id="summary"></span>
     </div>
     <div class="sortbar">
-      <button class="sortbtn active" data-sort="build">Latest build</button>
+      <button class="sortbtn active" data-sort="build" title="Any change pushed to a card, newest first">Latest update</button>
       <button class="sortbtn" data-sort="ticker">A–Z</button>
       <button class="sortbtn" data-sort="next" title="Earliest next test first">Next test</button>
       <button class="sortbtn" data-sort="changed" title="Cards whose direction has changed, newest change first">Changed</button>
@@ -310,12 +310,19 @@ function pips(x,f,fo){
 /* ── Latest direction change ── drift-changes.json is written by the phone app's build step from this repo's history (same data as the app).
    If the index has already moved on from what that file last saw, the newer change is worked out here. */
 var CHLBL={up:'▲ Up',watch:'▬ Watch',down:'▼ Down'};
+function rec(x){return CHG[x.ticker.replace(/^\.+|\.+$/g,'')];}
 function chg(x){
   if(x.kind!=='ticker')return null;
-  var c=CHG[x.ticker.replace(/^\.+|\.+$/g,'')];
+  var c=rec(x);
   if(!c)return null;
   if(c.now!==x.direction)return {from:c.now,at:Date.parse(x.build_date+'T12:00:00Z')/1000,why:x.rns_date>c.rns?'rns':'review'};
   return c.from?c:null;
+}
+/* When the card last changed on main. A card the file has not caught up with counts as pushed at the end of its build day. */
+function pushedAt(x){
+  var c=rec(x);
+  if(c&&c.pushed&&c.now===x.direction&&c.rns===x.rns_date&&c.build===x.build_date)return c.pushed;
+  return Math.max((c&&c.pushed)||0,Date.parse(x.build_date+'T23:59:00Z')/1000);
 }
 function chgDay(c){return new Date(c.at*1000).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'});}
 function chgHTML(x){
@@ -397,11 +404,7 @@ function render(){
     var o=DIRWORST?{down:0,watch:1,up:2}:DIRORD;
     return o[a.direction]-o[b.direction] || f(b)-f(a) || a.ticker.localeCompare(b.ticker);});
   if(SORT==='build')t.sort(function(a,b){
-    var sv=function(x){var s=String(x.spec_version||'').toLowerCase().replace(/^v/,'').replace('-s','');
-      var m=s.match(/(\d+)\.(\d+)([a-z]?)/); if(!m)return 0;
-      return (+m[1])*10000+(+m[2])*100+(m[3]?m[3].charCodeAt(0)-96:0);};
-    return String(b.build_date||'').localeCompare(String(a.build_date||'')) || sv(b)-sv(a)
-        || a.ticker.localeCompare(b.ticker);});
+    return pushedAt(b)-pushedAt(a) || String(b.rns_date||'').localeCompare(String(a.rns_date||'')) || a.ticker.localeCompare(b.ticker);});
   if(SORT==='ticker')t.sort(function(a,b){return a.ticker.localeCompare(b.ticker);});
   var NT={},NG={};
   if(SORT==='next'){
@@ -410,6 +413,7 @@ function render(){
   }
   var chG=function(x){var c=chg(x);return c?'Changed '+chgDay(c):'No change recorded';};
   if(SORT==='changed')t.forEach(function(x){NT[x.ticker]={g:chG(x)};NG[NT[x.ticker].g]=(NG[NT[x.ticker].g]||0)+1;});
+  if(SORT==='build')t.forEach(function(x){var g='Updated '+chgDay({at:pushedAt(x)});NT[x.ticker]={g:g};NG[g]=(NG[g]||0)+1;});
   var n={up:0,down:0,watch:0},lastG='';
   t.forEach(function(x){n[x.direction]++;});
   document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+(SORT==='changed'&&!Q?' changed':'')+' tickers · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
@@ -418,7 +422,7 @@ function render(){
   document.getElementById('meta').textContent='index updated '+DATA.updated;
   var w=document.getElementById('wall');w.innerHTML='';
   t.forEach(function(x){
-    if((SORT==='next'||SORT==='changed')&&NT[x.ticker].g!==lastG){
+    if(SORT!=='ticker'&&SORT!=='direction'&&NT[x.ticker].g!==lastG){
       lastG=NT[x.ticker].g;
       var h=document.createElement('div');h.className='mhdr';
       h.innerHTML=lastG+'<span>'+NG[lastG]+(NG[lastG]===1?' ticker':' tickers')+'</span>';w.appendChild(h);
