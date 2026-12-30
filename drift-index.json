@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "tickers": [
   {
    "ticker": "STAF",
@@ -4382,6 +4382,54 @@
     "note": "R1 older games’ sales · R2 spending on new games · R3 gross margin · R4 adjusted EBITDA · R5 total sales; rightmost = second half of FY26 so far, from the trading update of 30 Sep 2026"
    },
    "chart": "charts/EVPL.json?v=2026-12-26.4cb2"
+  },
+  {
+   "ticker": "BRCK",
+   "company": "BRCK Group plc",
+   "kind": "ticker",
+   "direction": "down",
+   "headline": "October’s cut to £45.0m EBITDA is holding, but the dividend is suspended, net debt has jumped to £96.4m and like-for-like sales fell 4%.",
+   "trigger": "2 of 3 fired: guide cut to about £45.0m in October with stock days red four halves running; language −2 in July and −3 in October. Disclosure amber, not counted. Tier 1 flag for covenant wording",
+   "alert": true,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "rra",
+   "rns_type": "H1 Results",
+   "rns_date": "2026-11-24",
+   "build_date": "2026-12-30",
+   "spec_version": "v5.9",
+   "next_test": "Late April 2027 (last year: 23 April), pre-close trading update: EBITDA against £45.0m, net debt against £96.4m, and whether any covenant wording changes. An unscheduled update could come sooner.",
+   "url": "BRCK.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "grargrrrr",
+     "rrrrgggrr",
+     "rgrggrrgr",
+     "rgrraarar",
+     "rrrrggrrr"
+    ],
+    "note": "R1 stock days · R2 revenue · R3 cash conversion · R4 net debt · R5 adjusted EBITDA; rightmost = Buy/Sell H1 results, 24 Nov 2026"
+   },
+   "tier1": true,
+   "chart": "charts/BRCK.json?v=2026-12-30.66da"
   }
  ]
 }
