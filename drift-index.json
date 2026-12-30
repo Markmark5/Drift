@@ -4807,6 +4807,53 @@
     "note": "R1 Technical Ceramics revenue · R2 semiconductor revenue · R3 organic sales growth · R4 adjusted margin · R5 adjusted operating profit; rightmost = Buy/Sell Q3 update, 5 Nov 2026"
    },
    "chart": "charts/MGAM.json?v=2026-12-30.39fb"
+  },
+  {
+   "ticker": "DIA",
+   "company": "Dialight plc",
+   "kind": "ticker",
+   "direction": "up",
+   "headline": "Third profit raise in four months. Gross margin hit a record 48.7%, sales are growing again, and the bank debt is gone.",
+   "trigger": "2 of 3 fired green: a third raise of the year with gross margin up 13.4 points, and guidance language at +2 or +3 for five updates running. The missing order and backlog figures are noted, not counted",
+   "alert": true,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "gga",
+   "rns_type": "Half-year Results",
+   "rns_date": "2026-11-10",
+   "build_date": "2026-12-30",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (last year: 8 January): third-quarter update. Whether profit is raised again, whether gross margin stays near 48%, and whether the order backlog gets a mention.",
+   "url": "DIA.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "rg--ggggg",
+     "rg--ggggg",
+     "rr----rrg",
+     "rg--ggggg",
+     "rr----rrg"
+    ],
+    "note": "R1 gross margin · R2 stock per £100 of sales · R3 Lighting sales growth · R4 operating margin · R5 group sales growth; rightmost = Buy/Sell half-year results, 10 Nov 2026"
+   },
+   "chart": "charts/DIA.json?v=2026-12-30.9120"
   }
  ]
 }
