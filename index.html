@@ -61,6 +61,8 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;padding:14px;}
 .card{background:var(--surface2);border:1px solid var(--border);border-radius:0 6px 6px 0;padding:12px 14px;
   cursor:pointer;transition:border-color .15s;}
+.card{display:flex;flex-direction:column;}
+.card:focus-visible{outline:2px solid var(--blue);outline-offset:2px;}
 .card:hover{border-color:var(--border-bright);}
 .card.up{border-left:5px solid var(--green);}
 .card.down{border-left:5px solid var(--red);}
@@ -78,7 +80,6 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .pill.alert-down{background:var(--red-dim);border-color:var(--red-mid);color:var(--red);}
 .next{margin-top:8px;font-size:10px;color:var(--text-dim);}
 .next b{color:var(--text-secondary);font-weight:600;}
-.open{margin-top:6px;font-size:10px;color:var(--blue);}
 .mhdr{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;margin-top:6px;padding-bottom:6px;
   border-bottom:1px solid var(--border-bright);font-size:13px;font-weight:700;}
 .mhdr span{font-size:10px;font-weight:500;color:var(--text-dim);}
@@ -156,7 +157,10 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
   background:transparent;color:var(--text-dim);border:1px solid var(--border);white-space:nowrap;}
 .hint{font-size:10px;color:var(--text-dim);line-height:1.5;margin-top:5px;}
 /* price overlay */
-.pxbox{margin:9px 0 4px;background:#111;border-radius:3px;padding:4px 2px 2px;min-height:80px}
+.pxbox{margin:9px 0 4px;background:#111;border-radius:3px;padding:4px 2px 2px;flex:1 0 auto;display:flex;flex-direction:column}
+/* the chart takes whatever height the row leaves over; it is drawn to that height, never stretched */
+.pxc{position:relative;flex:1 0 auto;min-height:112px}
+.pxc>svg{position:absolute;inset:0}
 .pxbox .pxmsg{font-size:9px;color:var(--text-dim);padding:30px 0;text-align:center}
 .pxleg{font-size:8px;color:#5a5a72;margin:3px 4px 0}
 .pxleg .dc-leg{gap:8px}
@@ -226,7 +230,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
   </div>
 </div>
 
-<script src="chart.js"></script>
+<script src="chart.js?v=1.10"></script>
 <script>
 var OWNER='Markmark5',REPO='Drift',BRANCH='main';
 var DATA=null,CHG={},SORT='build',UPFILE=null,DIRWORST=false;
@@ -431,6 +435,8 @@ function render(){
     var c=document.createElement('div');
     c.className='card '+x.direction;
     c.onclick=function(){window.open(x.url+'?t='+Date.now(),'drift_'+x.ticker,'width=1500,height=950,scrollbars=yes');};
+    c.tabIndex=0;c.setAttribute('role','link');c.setAttribute('aria-label',x.ticker+', open the tracker');
+    c.onkeydown=function(ev){if(ev.target===c&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();c.onclick();}};
     c.innerHTML=
       '<div class="card-top"><span class="tick'+(x.ticker.length>6?' long':'')+'">'+x.ticker+
         (x.kind==='sector'?'<span class="kindtag">Sector</span>':'')+
@@ -445,8 +451,7 @@ function render(){
       '<div class="pills">'+
         '<span class="pill rns">'+x.rns_type+' · '+fmtDate(x.rns_date)+'</span>'+
         '<span class="pill">'+x.spec_version+'</span></div>'+
-      (x.next_test&&x.next_test!=='—'?'<div class="next"><b>Next test:</b> '+x.next_test+'</div>':'')+
-      '<div class="open">Open dashboard ↗</div>';
+      (x.next_test&&x.next_test!=='—'?'<div class="next"><b>Next test:</b> '+x.next_test+'</div>':'');
     w.appendChild(c);
     if(hasC)drawChart(x,c.querySelector('.pxc'));
   });
@@ -465,11 +470,19 @@ function getChart(url){
   if(!CHARTS[url])CHARTS[url]=loadChart(url,3).catch(function(e){delete CHARTS[url];throw e;});
   return CHARTS[url];
 }
+/* Drawn 340 units wide, so the height in units follows from the box's own shape. Redrawn when the box changes size. */
+function sizeChart(el){
+  var w=el.clientWidth,h=el.clientHeight;
+  if(!w||!h||el._wh===w+'x'+h)return;
+  el._wh=w+'x'+h;DriftChart.render(el,el._d,{theme:'dark',size:'card',h:Math.round(h*3400/w)/10});
+}
+var CHRO=typeof ResizeObserver==='function'?new ResizeObserver(function(es){es.forEach(function(e){
+  if(!e.target.isConnected)CHRO.unobserve(e.target);else if(e.target._d)sizeChart(e.target);});}):null;
 /* The card strip is only for tickers with no chart. A chart that fails to load is retried, then offers a tap to try again. */
 function drawChart(x,el){
   getChart(x.chart).then(function(d){
     if(!el.isConnected)return;
-    DriftChart.render(el,d,{theme:'dark',size:'card'});
+    el._d=d;sizeChart(el);if(CHRO)CHRO.observe(el);
   }).catch(function(){
     if(!el.isConnected)return;
     el.innerHTML='<div class="pxmsg" style="cursor:pointer">chart did not load · tap to retry</div>';
