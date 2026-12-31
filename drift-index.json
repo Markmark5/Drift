@@ -750,14 +750,14 @@
    "kind": "ticker",
    "direction": "up",
    "headline": "Profit guide lifted towards the top of £12–15m, above the £12.9m forecast. Order book hit £629m, but net debt jumped to £44.8m.",
-   "trigger": "1 of 3 fired: green. Guide raised towards the top of £12-15m, above the £12.9m market forecast, with the order book, work due in 12 months, profit and margin all better two columns running. Language is one step up, to +1, and needs two. Nothing ranked has gone quiet",
-   "alert": false,
+   "trigger": "1 of 3 fired: green. Guide raised towards the top of £12-15m, above the £12.9m market forecast, with the order book, work due in 12 months, profit and margin all better two columns running. Language is one step up, to +1, and needs two. Nothing ranked has gone quiet. Serious warning: about 11 months of borrowing room left",
+   "alert": true,
    "fired": 1,
    "fired_of": 3,
    "lights": "g--",
    "rns_type": "Interim Results",
    "rns_date": "2026-11-24",
-   "build_date": "2026-12-26",
+   "build_date": "2026-12-31",
    "spec_version": "v5.9",
    "next_test": "March 2027 (last year: 31 March), year-end update: is FY27 profit still towards £15m, is net debt back to about £28m, and is the first FY28 guide higher?",
    "url": "SFR.html",
@@ -789,6 +789,7 @@
     ],
     "note": "R1 profit before tax and one-offs · R2 order book · R3 work due in 12 months · R4 profit margin · R5 India order book; rightmost = the half to March 2027, still open, so it holds only the November order counts"
    },
+   "tier1": true,
    "prev": {
     "direction": "watch",
     "fired": 1,
@@ -796,7 +797,7 @@
     "rns_date": "2026-07-29",
     "rns_type": "AGM Trading Update"
    },
-   "chart": "charts/SFR.json?v=2026-12-26.ef71"
+   "chart": "charts/SFR.json?v=2026-12-31.ef71"
   },
   {
    "ticker": "GNS",
@@ -1723,7 +1724,7 @@
    "lights": "g--",
    "rns_type": "Q3 Commercial Update",
    "rns_date": "2026-10-14",
-   "build_date": "2026-12-24",
+   "build_date": "2026-12-31",
    "spec_version": "v5.9",
    "next_test": "January 2027 year-end update: 2026 revenue above $29.2m and EBITDA well above $3.3m, recurring revenue against $24.1m, Q4 orders against $13.9m, and cash",
    "url": "CNS.html",
@@ -1762,7 +1763,7 @@
     "rns_date": "2026-09-09",
     "rns_type": "H1 R"
    },
-   "chart": "charts/CNS.json?v=2026-12-24.432d"
+   "chart": "charts/CNS.json?v=2026-12-31.432d"
   },
   {
    "ticker": "TRCS",
