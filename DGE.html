@@ -45,6 +45,10 @@ padding:16px 6px;gap:12px;position:relative}
 .why b{color:var(--call);margin-right:4px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
+.pill.dc{font-weight:700;color:var(--ink);display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.dc.g{border-color:#4fd683;background:#16301f}.dc.a{border-color:#ffc04d;background:#33270f}.dc.r{border-color:#ff8178;background:#3a1a17}
+.dc i{width:9px;height:9px;border-radius:50%;flex:none}.dc.g i{background:#4fd683}.dc.a i{background:#ffc04d}.dc.r i{background:#ff8178}
+.dc .good{color:#4fd683}.dc .bad{color:#ff8178}.dc .lvl{color:var(--mute)}
 /* trigger lights */
 .lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
@@ -304,8 +308,20 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .raillab{white-space:nowrap;font-size:11px;letter-spacing:.08em}
  .railtkr{white-space:nowrap;font-size:17px;letter-spacing:.06em}
  .railco{white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .pill.dc{white-space:normal;border-radius:14px}
 }
 /* ==== END PHONE FIT ==== */
+/* ==== DESKTOP BANNER — coloured bar across the top, as on a phone (operator, 31 December 2026) ==== */
+@media (min-width:761px){
+ .card{flex-direction:column}
+ .rail{width:100%;box-sizing:border-box;flex:0 0 auto;flex-direction:row;padding:12px 22px;gap:14px}
+ .railtkr,.raillab,.railco{writing-mode:horizontal-tb;transform:none;max-height:none;white-space:nowrap}
+ .railtkr{font-size:21px;letter-spacing:.06em}
+ .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .railgap{display:none}
+ .tier1{position:static;margin-left:auto}
+}
+/* ==== END DESKTOP BANNER ==== */
 
 
 
@@ -341,14 +357,14 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="cbody">
 <h1 class="chead">Sales grew 1.4%, its best quarter since early 2025, but over half came from a business being sold and America is still shrinking.</h1>
 <p class="why"><b>Why this call</b> One better quarter isn’t a turn: growth is 0.6% without the business being sold, and America is still falling. But the guide held, debt is dropping and savings are lifting profit.</p>
-<div class="pills"><span class="pill">⭐ Q1 Trading Statement · 5 Nov 2026</span><span class="pill">FY-end 30 Jun</span><span class="pill">B/S: Debt falling, 3.1x</span></div>
+<div class="pills"><span class="pill">⭐ Q1 Trading Statement · 5 Nov 2026</span><span class="pill">FY-end 30 Jun</span><span class="pill dc r" title="At 30 Jun 2026. Jun-25: net debt $21.9bn, 3.4x."><i></i><span>Net debt $20.5bn · 3.1x EBITDA</span><b class="good">↓</b></span></div>
 <div class="lights">
 <div class="lamp amb"><div class="ldate">Nov-26</div><div class="bulb b-a"></div><div class="lname">Numbers &amp; guide</div><div class="lreason">Price/mix positive again; one print, easy comparison, sold business helps</div></div>
 <div class="lamp"><div class="ldate">Nov-25 · Feb-26</div><div class="bulb b-r"></div><div class="lname">Language</div><div class="lreason">Guide cut twice; tone steady in the three updates since</div></div>
 <div class="lamp amb"><div class="ldate">Aug-26</div><div class="bulb b-a"></div><div class="lname">Disclosure</div><div class="lreason">Three-year targets back, but lower; market-share figure still missing</div></div>
 <div class="tally"><b>1/3</b><span>FIRED</span></div>
 <div class="bstrip" style="flex-basis:100%">
-<div class="bsweep"><div class="bbulb b-g"></div><div><div class="t">Debt falling, 3.1x; dividend halved</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">FY R · 6 Aug 2026</span></div>
+<div class="bsweep"><div class="bbulb b-r"></div><div><div class="t">Debt falling, 3.1x; dividend halved</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">FY R · 6 Aug 2026</span></div>
 </div>
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Sep-24<br><span>AGM TU</span></th><th class="hrb">Feb-25<br><span>H1 R</span></th><th>May-25<br><span>Q3 TU</span></th><th class="hrb">Aug-25<br><span>FY R</span></th><th class="hrb">Nov-25<br><span>Q1 TU</span></th><th class="hrb">Feb-26<br><span>H1 R</span></th><th>May-26<br><span>Q3 TU</span></th><th>Aug-26<br><span>FY R</span></th><th>Aug-26<br><span>CMD</span></th><th class="hbs">⭐ Nov-26<br><span>Q1 TU</span></th></tr><tr><th>Text</th><td title="Sep-24 text 0: “Our expectations are unchanged from when we reported our fiscal 24 preliminary results on 30 July 2024. The global environment remains challenging for both our industry and Diageo.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Feb-25 text −2: “Medium-term guidance has been removed due to the current macroeconomic and geopolitical uncertainty in many of our key markets impacting the pace of recovery.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="May-25 text 0: “we delivered strong organic net sales growth and are on track to deliver on our guidance of sequential improvement in organic net sales performance in the second half of fiscal 25.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Aug-25 text −1: “Organic operating profit growth expected to be mid-single-digit, skewed to the second half, and will be supported by cost savings from the Accelerate programme.”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Nov-25">🚩</u></div></td><td class="hrb" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td class="hrb" title="Feb-26 text −3: “we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness in the US. This also includes the impact of Chinese white spirits.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="May-26 text 0: “While we are mindful of continued geopolitical uncertainty, including the impact of the ongoing conflict in the Middle East on energy, supply and distribution; we are reiterating our fiscal 26 guidance.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “We are focused on recovering our competitiveness in NAM and we are working through the consequences of Government policy in Chinese white spirits.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “There is hard work ahead, particularly in North America, where improving performance is a clear priority, but we are confident we can deliver without taking a step back in operating profit.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY25 held">⚪</td><td class="hrb" title="Feb-25 guide: Mid-term cut">🔴</td><td title="May-25 guide: FY25 held">⚪</td><td class="hrb" title="Aug-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hrb" title="Nov-25 guide: FY26 cut">🔴</td><td class="hrb" title="Feb-26 guide: FY26 cut">🔴</td><td title="May-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>Q1 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr></table>
@@ -402,7 +418,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <details class="sub"><summary>Notes — verdict</summary>
 <div class="sbody"><ul><li>Without the East African business, sales grew 0.6% and volume fell 0.1%. Price/mix was better, at +0.7 points.</li><li>Growth by region: North America −3.6%, Europe, Middle East and Africa +2.4%, Asia Pacific +4.1%, Latin America +4.8%, India +3.4%.</li><li>Asia Pacific had an easy comparison: Chinese white spirits had already slumped a year ago.</li><li>US spirits were “helped by a small phasing benefit”. Don Julio, Casamigos and Crown Royal each fell by double digits. Casamigos also had a packaging quality problem.</li><li>Profit is only printed at the half and full year, so the quarter says nothing about it.</li></ul></div></details>
 <details class="sub"><summary>Balance-sheet sweep</summary>
-<div class="sbody"><p>The sweep runs on results documents, so it rests on the FY26 results of 6 August 2026.</p>
+<div class="sbody"><p><b>Why the light is red.</b> No single test failed, but debt is above 2.5 times yearly profit. The light follows the debt pill at the top of the card.</p><p>The sweep runs on results documents, so it rests on the FY26 results of 6 August 2026.</p>
 <b>Tier 1: none</b><p>Net debt fell from $21.9bn to $20.5bn and the debt ratio from 3.4 to 3.1 times EBITDA. That is still above the company’s own 2.5 to 3.0 range, but it is improving. No going-concern or covenant warning was found in any document. From February 2025 the full accounts are outside links, so the RNS text is all that was checked.</p>
 <b>Tier 2: one condition</b><ul><li><strong>Dividend cut:</strong> the FY26 dividend is 50 cents, down from 103.48. The new policy pays 30% to 50% of earnings, with a 50 cent floor.</li></ul>
 <b>Gap between adjusted and reported profit</b><p>FY26 operating profit was $5,683m before exceptional items and $3,156m after, a $2.5bn gap ($1.4bn in FY25). Restructuring took $0.9bn and write-downs $1.5bn, mostly Türkiye and Don Papa rum. This is the second big year running.</p>
@@ -491,7 +507,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="ovl">
  <div class="oh"><span>§3 overlay — share price vs Text + G prints<span class="stamp">prices to 24 Dec 2026</span></span><span class="oleg" id="ovleg"></span></div>
  <div data-drift-chart></div>
- <div class="ocap">Source: Alpha Vantage DGE.LON weekly closes. GBX, 7 Jan 2022 to 24 Dec 2026 (261 weeks). Last close 1918.5p. Adj: none. Renderer: chart.js master v1.9, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
+ <div class="ocap">Source: Alpha Vantage DGE.LON weekly closes. GBX, 7 Jan 2022 to 24 Dec 2026 (261 weeks). Last close 1918.5p. Adj: none. Renderer: chart.js master v1.10, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
 </div>
 </section>
 
@@ -630,7 +646,8 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
    Display only: it scores nothing and fires nothing.
 
    API
-     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso})
+     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso, h:number})
+                                               h = drawing height in viewBox units, in place of the size's own (1.10)
      DriftChart.legend(theme)                  -> HTML string
      DriftChart.validate(data)                 -> [] or list of error strings
      DriftChart.parseTail(rows4, ticker, ccy, afterIso) -> [[iso,price],…] (dark theme only)
@@ -775,7 +792,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
     var LANE = (opt.scoreLane === 'top' || opt.scoreLane === 'bottom') && opt.scores && opt.scores.length ? opt.scoreLane : null;
     var BR = size === 'modal' || size === 'page' ? 9 : 5.5, laneH = LANE ? BR * 2 + 10 : 0, pt0 = S.pt, pb0 = S.pb;
     if (LANE) { S = Object.assign({}, S); if (LANE === 'top') S.pt += laneH; else S.pb += laneH; }
-    var W = S.W, H = S.H;
+    var W = S.W, H = opt.h > 0 ? opt.h : S.H;
     function X(ms) { return S.pl + (ms - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
     function Y(v) { return S.pt + (hi - v) / ((hi - lo) || 1) * (H - S.pt - S.pb); }
     var base = H - S.pb, s = '';
@@ -1103,7 +1120,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
   }
 
   root.DriftChart = { render: render, legend: legend, validate: validate, parseTail: parseTail,
-                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.9' };
+                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.10' };
 })(typeof window !== 'undefined' ? window : this);
 
 </script>

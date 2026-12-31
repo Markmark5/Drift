@@ -45,6 +45,10 @@ padding:16px 6px;gap:12px;position:relative}
 .why b{color:var(--call);margin-right:4px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
+.pill.dc{font-weight:700;color:var(--ink);display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.dc.g{border-color:#4fd683;background:#16301f}.dc.a{border-color:#ffc04d;background:#33270f}.dc.r{border-color:#ff8178;background:#3a1a17}
+.dc i{width:9px;height:9px;border-radius:50%;flex:none}.dc.g i{background:#4fd683}.dc.a i{background:#ffc04d}.dc.r i{background:#ff8178}
+.dc .good{color:#4fd683}.dc .bad{color:#ff8178}.dc .lvl{color:var(--mute)}
 /* trigger lights */
 .lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
@@ -304,8 +308,20 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .raillab{white-space:nowrap;font-size:11px;letter-spacing:.08em}
  .railtkr{white-space:nowrap;font-size:17px;letter-spacing:.06em}
  .railco{white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .pill.dc{white-space:normal;border-radius:14px}
 }
 /* ==== END PHONE FIT ==== */
+/* ==== DESKTOP BANNER — coloured bar across the top, as on a phone (operator, 31 December 2026) ==== */
+@media (min-width:761px){
+ .card{flex-direction:column}
+ .rail{width:100%;box-sizing:border-box;flex:0 0 auto;flex-direction:row;padding:12px 22px;gap:14px}
+ .railtkr,.raillab,.railco{writing-mode:horizontal-tb;transform:none;max-height:none;white-space:nowrap}
+ .railtkr{font-size:21px;letter-spacing:.06em}
+ .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .railgap{display:none}
+ .tier1{position:static;margin-left:auto}
+}
+/* ==== END DESKTOP BANNER ==== */
 
 
 
@@ -341,14 +357,14 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="cbody">
 <h1 class="chead">Third raise this year, now above a forecast the Board had already lifted. First-half orders rose 22%, but margin gained only 0.3 points.</h1>
 <p class="why"><b>Why this call</b> Orders turned first, sales followed, and now profit has. Three raises in five months rest on demand, not only on purchases. Slower cash and a thin margin gain are the price of growing, so far.</p>
-<div class="pills"><span class="pill">⭐ Half-Year Results · 2 Dec 2026</span><span class="pill">FY-end 31 Mar</span><span class="pill">B/S: debt 1.6x</span></div>
+<div class="pills"><span class="pill">⭐ Half-Year Results · 2 Dec 2026</span><span class="pill">FY-end 31 Mar</span><span class="pill dc a" title="At 30 Sep 2026. Sep-25: net debt £90.7m, 1.3x."><i></i><span>Net debt £123m · 1.6x EBITDA</span><b class="bad">↑</b></span></div>
 <div class="lights">
 <div class="lamp"><div class="ldate">Jul-26 →</div><div class="bulb b-g"></div><div class="lname">Numbers &amp; guide</div><div class="lreason">Guide raised three updates running; organic sales growth quickened to 11%</div></div>
 <div class="lamp"><div class="ldate">Jul-26 · Oct-26</div><div class="bulb b-g"></div><div class="lname">Language</div><div class="lreason">Two rises running, 0 to +2 to +3, then held</div></div>
 <div class="lamp off"><div class="bulb b-o"></div><div class="lname">Disclosure</div><div class="lreason">Every ranked figure given; design wins lost their £ figure, unranked</div></div>
 <div class="tally"><b>2/3</b><span>FIRED</span></div>
 <div class="bstrip" style="flex-basis:100%">
-<div class="bsweep"><div class="bbulb b-g"></div><div><div class="t">Clean, but cash is lagging</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">⭐ H1 R · 2 Dec 2026</span></div>
+<div class="bsweep"><div class="bbulb b-a"></div><div><div class="t">Debt 1.6x, cash is lagging</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">⭐ H1 R · 2 Dec 2026</span></div>
 </div>
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Jun-25<br><span>FY R</span></th><th>Jul-25<br><span>Q1 TU</span></th><th>Oct-25<br><span>H1 TU</span></th><th>Dec-25<br><span>H1 R</span></th><th>Feb-26<br><span>Q3 TU</span></th><th>Apr-26<br><span>YE TU</span></th><th>Jun-26<br><span>FY R</span></th><th>Jul-26<br><span>Q1 TU</span></th><th>Oct-26<br><span>H1 TU</span></th><th class="hbs">⭐ Dec-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jun-25 text −1: “With a strong pipeline of organic and inorganic opportunities, the Group is well placed to continue its resilient performance and development.”"><div class="hem"><i>🔴</i></div></td><td title="Jul-25 text 0: “The Group's performance in the Period was in line with the guidance provided at the time of the FY2024/25 results and the Board's expectations for adjusted earnings for FY2025/26 remain unchanged.”"><div class="hem"><i>⚪</i></div></td><td title="Oct-25 text 0: “The Group delivered strong operational and cash performance through the Period with improving growth trends, in line with the Board's adjusted earnings expectations for this financial year.”"><div class="hem"><i>⚪</i></div></td><td title="Dec-25 text 0: “The Group remains on track to deliver full year adjusted earnings in line with the Board's expectations and looks forward to realising the exciting potential we see for the future.”"><div class="hem"><i>⚪</i></div></td><td title="Feb-26 text 0: “The order book gives good coverage for the final quarter, and accordingly, the Group remains on track to deliver full year adjusted earnings in line with the Board's expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Apr-26 text 0: “with the Group on-track to deliver another year of growth in adjusted earnings per share in-line with consensus market expectations”"><div class="hem"><i>⚪</i></div></td><td title="Jun-26 text 0: “The outlook for the year ahead is positive with full year adjusted earnings in line with Board expectations. First quarter trading has started well with strong growth in orders”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +2: “The positive outlook continues with full year adjusted earnings tracking ahead of the Board's expectations.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Oct-26 text +3: “The positive outlook continues with full year adjusted earnings running ahead of the Board's expectations and driving strong earnings growth over last year.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td><td class="hbs" title="Dec-26 text +3: “With orders well ahead of sales …… the Group has excellent prospects. Trading momentum remains strong and we expect full-year adjusted earnings to be ahead of the Board’s recently upgraded expectations.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr><tr><th>Guide</th><td title="Jun-25 guide: FY26 held">⚪</td><td title="Jul-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td title="Oct-25 guide: FY26 held">⚪</td><td title="Dec-25 guide: FY26 held">⚪</td><td title="Feb-26 guide: FY26 held">⚪</td><td title="Apr-26 guide: FY26 held">⚪</td><td title="Jun-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td title="Jul-26 guide: FY27 raised">🟢</td><td title="Oct-26 guide: FY27 raised">🟢</td><td class="hbs" title="Dec-26 guide: FY27 raised">🟢</td></tr><tr><th>Half-year results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-21 text +2: “the Group is on track to deliver full year underlying earnings for the continuing operations ahead of the Board's previous expectations despite ongoing supply chain and foreign exchange headwinds.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Nov-22 text 0: “record order book level, which we expect to begin to normalise as it converts into sales through the second half of the year. The Group is on track to deliver full year underlying earnings in line with the Board's expectations.”"><span>2022</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-23 text 0: “The Group is well positioned to continue making good progress and remains on track to deliver full year underlying earnings in line with the Board's expectations.”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-24 text 0: “This, along with our acquisition opportunities, is our engine for growth and we remain on track to deliver full year underlying earnings in line with the Board's expectations.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Dec-25 text 0: “The Group remains on track to deliver full year adjusted earnings in line with the Board's expectations and looks forward to realising the exciting potential we see for the future.”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Dec-26 text +3: “With orders well ahead of sales …… the Group has excellent prospects. Trading momentum remains strong and we expect full-year adjusted earnings to be ahead of the Board’s recently upgraded expectations.”"><div class="hem"><i>🟢</i><i>🟢</i><i>🟢</i></div></td></tr></table>
@@ -391,7 +407,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <details class="sub"><summary>Notes — verdict</summary>
 <div class="sbody"><ul><li><strong>How much is organic.</strong> Of the £5.3m rise in operating profit, £1.0m came from the businesses owned a year ago, £3.9m from purchases and £0.4m from currency. The existing businesses made £7.6m more from higher sales and gave back £6.6m in costs, product mix and hiring.</li><li><strong>Adjusted and reported are drifting apart.</strong> Costs left out of adjusted profit were £11.2m, from £7.9m. Reported profit before tax rose 10% to £19.4m, against 20% for adjusted.</li><li><strong>October said 10%, December said 11%</strong> for second-quarter organic sales. The later figure is used. First-half book-to-bill was 1.12, then 1.13.</li><li><strong>Order book arithmetic.</strong> Orders of £280.1m less sales of £248.9m is £31.2m. The book rose £36m, so about £5m came with bought companies and currency.</li><li><strong>Trading after September</strong> has “continued”, with no figure.</li></ul></div></details>
 <details class="sub"><summary>Balance-sheet sweep</summary>
-<div class="sbody"><b>Tier 1: none</b><p>Net debt, without leases, rose £42.2m in the half to £122.7m. Disclosed purchases cost £49.9m, so it is explained. No doubt about the company’s future is raised and the going-concern wording is standard.</p><b>Tier 2: one caution, so a note and not a flag</b><ul><li><strong>Stock and customer debts are growing faster than sales.</strong> Up 19% and 23% against 15%.</li></ul><b>Room to spare</b><p>Debt is 1.6 times yearly profit against a bank limit of 3.5. The £240m bank line now runs to May 2031. The interim dividend rose 4% to 4.20p. The internal debt ceiling has gone up from 2.0 to 2.5 times, which signals more buying. Each extra point on interest rates costs about £2.1m a year.</p></div></details>
+<div class="sbody"><p><b>Why the light is amber.</b> Debt is 1.6 times yearly profit, and amber starts at 1.5. The light follows the debt pill at the top of the card.</p><b>Tier 1: none</b><p>Net debt, without leases, rose £42.2m in the half to £122.7m. Disclosed purchases cost £49.9m, so it is explained. No doubt about the company’s future is raised and the going-concern wording is standard.</p><b>Tier 2: one caution, so a note and not a flag</b><ul><li><strong>Stock and customer debts are growing faster than sales.</strong> Up 19% and 23% against 15%.</li></ul><b>Room to spare</b><p>Debt is 1.6 times yearly profit against a bank limit of 3.5. The £240m bank line now runs to May 2031. The interim dividend rose 4% to 4.20p. The internal debt ceiling has gone up from 2.0 to 2.5 times, which signals more buying. Each extra point on interest rates costs about £2.1m a year.</p></div></details>
 <details class="sub"><summary>History workings</summary>
 <div class="sbody"><p>Text and Guide are copied from §3 (31 updates, Nov-21 to Dec-26). Nothing here is scored or counted.</p>
 <b>Later cut or missed</b><p>0 of 31 updates flagged.</p>
@@ -443,7 +459,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="ovl">
  <div class="oh"><span>§3 overlay — share price vs Text + G prints<span class="stamp">prices to 18 Dec 2026</span></span><span class="oleg" id="ovleg"></span></div>
  <div data-drift-chart></div>
- <div class="ocap">Source: Alpha Vantage DSCV.LON weekly to 10 Dec 2021, then Yahoo DSCV.L. GBX, 2 Jul 2021 to 18 Dec 2026 (286 weeks). Last close 817.0p. Adj: none. Renderer: chart.js master v1.9, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
+ <div class="ocap">Source: Alpha Vantage DSCV.LON weekly to 10 Dec 2021, then Yahoo DSCV.L. GBX, 2 Jul 2021 to 18 Dec 2026 (286 weeks). Last close 817.0p. Adj: none. Renderer: chart.js master v1.10, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
 </div>
 </section>
 
@@ -575,7 +591,8 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
    Display only: it scores nothing and fires nothing.
 
    API
-     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso})
+     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso, h:number})
+                                               h = drawing height in viewBox units, in place of the size's own (1.10)
      DriftChart.legend(theme)                  -> HTML string
      DriftChart.validate(data)                 -> [] or list of error strings
      DriftChart.parseTail(rows4, ticker, ccy, afterIso) -> [[iso,price],…] (dark theme only)
@@ -720,7 +737,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
     var LANE = (opt.scoreLane === 'top' || opt.scoreLane === 'bottom') && opt.scores && opt.scores.length ? opt.scoreLane : null;
     var BR = size === 'modal' || size === 'page' ? 9 : 5.5, laneH = LANE ? BR * 2 + 10 : 0, pt0 = S.pt, pb0 = S.pb;
     if (LANE) { S = Object.assign({}, S); if (LANE === 'top') S.pt += laneH; else S.pb += laneH; }
-    var W = S.W, H = S.H;
+    var W = S.W, H = opt.h > 0 ? opt.h : S.H;
     function X(ms) { return S.pl + (ms - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
     function Y(v) { return S.pt + (hi - v) / ((hi - lo) || 1) * (H - S.pt - S.pb); }
     var base = H - S.pb, s = '';
@@ -1048,7 +1065,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
   }
 
   root.DriftChart = { render: render, legend: legend, validate: validate, parseTail: parseTail,
-                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.9' };
+                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.10' };
 })(typeof window !== 'undefined' ? window : this);
 
 </script>

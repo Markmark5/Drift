@@ -45,6 +45,10 @@ padding:16px 6px;gap:12px;position:relative}
 .why b{color:var(--call);margin-right:4px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .pill{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
+.pill.dc{font-weight:700;color:var(--ink);display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.dc.g{border-color:#4fd683;background:#16301f}.dc.a{border-color:#ffc04d;background:#33270f}.dc.r{border-color:#ff8178;background:#3a1a17}
+.dc i{width:9px;height:9px;border-radius:50%;flex:none}.dc.g i{background:#4fd683}.dc.a i{background:#ffc04d}.dc.r i{background:#ff8178}
+.dc .good{color:#4fd683}.dc .bad{color:#ff8178}.dc .lvl{color:var(--mute)}
 /* trigger lights */
 .lights{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
 display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
@@ -304,8 +308,20 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .raillab{white-space:nowrap;font-size:11px;letter-spacing:.08em}
  .railtkr{white-space:nowrap;font-size:17px;letter-spacing:.06em}
  .railco{white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .pill.dc{white-space:normal;border-radius:14px}
 }
 /* ==== END PHONE FIT ==== */
+/* ==== DESKTOP BANNER — coloured bar across the top, as on a phone (operator, 31 December 2026) ==== */
+@media (min-width:761px){
+ .card{flex-direction:column}
+ .rail{width:100%;box-sizing:border-box;flex:0 0 auto;flex-direction:row;padding:12px 22px;gap:14px}
+ .railtkr,.raillab,.railco{writing-mode:horizontal-tb;transform:none;max-height:none;white-space:nowrap}
+ .railtkr{font-size:21px;letter-spacing:.06em}
+ .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+ .railgap{display:none}
+ .tier1{position:static;margin-left:auto}
+}
+/* ==== END DESKTOP BANNER ==== */
 
 
 </style></head><body><div class="wrap">
@@ -323,7 +339,7 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 <div class="cbody">
 <h1 class="chead">Net debt jumped to £5.0m and first-half sales fell 9%. Margin recovered two points, but the full-year range needs a stronger second half.</h1>
 <p class="why"><b>Why this call</b> Sales fell 9%, cash turned into debt and stock is at a record. After three guide cuts, the profit range still needs a better second half. Margin rose on cost cuts, not demand.</p>
-<div class="pills"><span class="pill">⭐ H1 Results · 1 Sep 2026</span><span class="pill">FY-end 31 Dec</span><span class="pill">B/S: net debt rising</span></div>
+<div class="pills"><span class="pill">⭐ H1 Results · 1 Sep 2026</span><span class="pill">FY-end 31 Dec</span><span class="pill dc a" title="At 30 Jun 2026. Jun-25: net cash £1.5m. Amber: net cash became net debt."><i></i><span>Net debt £5.0m · 0.4x EBITDA</span><b class="bad">↑</b></span></div>
 <div class="lights">
 <div class="lamp"><div class="ldate">Mar-26 →</div><div class="bulb b-r"></div><div class="lname">Numbers &amp; guide</div><div class="lreason">Cash conversion red two halves running; net debt worse three running</div></div>
 <div class="lamp"><div class="ldate">Sep-26 →</div><div class="bulb b-r"></div><div class="lname">Language</div><div class="lreason">“In line with” became “within” a range, beside named risks</div></div>
@@ -503,7 +519,7 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
 <div class="ovl">
  <div class="oh"><span>§3 overlay — share price vs Text + G prints<span class="stamp">prices to 18 Dec 2026</span></span><span class="oleg" id="ovleg"></span></div>
  <div data-drift-chart></div>
- <div class="ocap">Source: Yahoo Finance MBH.L weekly closes. GBX, 7 May 2021 to 18 Dec 2026 (294 weeks). Last close 62.0p. Adj: none. Renderer: chart.js master v1.9, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
+ <div class="ocap">Source: Yahoo Finance MBH.L weekly closes. GBX, 7 May 2021 to 18 Dec 2026 (294 weeks). Last close 62.0p. Adj: none. Renderer: chart.js master v1.10, pasted at build, frozen. Display only: scores nothing, fires nothing.</div>
 </div>
 </section>
 
@@ -624,7 +640,8 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
    Display only: it scores nothing and fires nothing.
 
    API
-     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso})
+     DriftChart.render(el, data, {theme:'light'|'dark', size:'page'|'card'|'preview'|'modal', tail:[[iso,price],…], star:iso, h:number})
+                                               h = drawing height in viewBox units, in place of the size's own (1.10)
      DriftChart.legend(theme)                  -> HTML string
      DriftChart.validate(data)                 -> [] or list of error strings
      DriftChart.parseTail(rows4, ticker, ccy, afterIso) -> [[iso,price],…] (dark theme only)
@@ -769,7 +786,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
     var LANE = (opt.scoreLane === 'top' || opt.scoreLane === 'bottom') && opt.scores && opt.scores.length ? opt.scoreLane : null;
     var BR = size === 'modal' || size === 'page' ? 9 : 5.5, laneH = LANE ? BR * 2 + 10 : 0, pt0 = S.pt, pb0 = S.pb;
     if (LANE) { S = Object.assign({}, S); if (LANE === 'top') S.pt += laneH; else S.pb += laneH; }
-    var W = S.W, H = S.H;
+    var W = S.W, H = opt.h > 0 ? opt.h : S.H;
     function X(ms) { return S.pl + (ms - x0) / ((x1 - x0) || 1) * (W - S.pl - S.pr); }
     function Y(v) { return S.pt + (hi - v) / ((hi - lo) || 1) * (H - S.pt - S.pb); }
     var base = H - S.pb, s = '';
@@ -1097,7 +1114,7 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
   }
 
   root.DriftChart = { render: render, legend: legend, validate: validate, parseTail: parseTail,
-                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.9' };
+                      mountFromPage: mountFromPage, parseEps: parseEps, epsPanel: epsPanel, version: '1.10' };
 })(typeof window !== 'undefined' ? window : this);
 
 </script>
