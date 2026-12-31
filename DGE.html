@@ -319,9 +319,29 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .railtkr{font-size:21px;letter-spacing:.06em}
  .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
  .railgap{display:none}
- .tier1{position:static;margin-left:auto}
+ /* call on the left, ticker and name together in the centre, ⛔ on the right */
+ .rail{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(0,auto) minmax(0,1fr);align-items:center}
+ .rail .badge{grid-column:1;grid-row:1;justify-self:start}
+ .rail .raillab{grid-column:1;grid-row:1;padding-left:52px}
+ .rail .railtkr{grid-column:2;grid-row:1}
+ .rail .railco{grid-column:3;grid-row:1}
+ .rail .tier1{position:static;grid-column:4;grid-row:1;justify-self:end}
 }
 /* ==== END DESKTOP BANNER ==== */
+/* ==== PLAIN BALANCE-SHEET LINE and CASH DRAWER (operator, 31 December 2026) ==== */
+.bsweep .stop{font-size:19px;line-height:1;flex:0 0 auto}
+.bsweep .stamp{flex:0 0 auto;white-space:nowrap}
+.bsweep .t2{font-size:13px;line-height:1.5;margin-top:3px;color:#e8eaed}
+.bsweep .t2 b{color:#a8a49a;font-weight:600;margin-right:4px}
+.cashwrap{overflow-x:auto;direction:rtl} /* opens on the newest figures on a phone */
+table.cash{direction:ltr;border-collapse:collapse;font-size:12.5px;width:100%;max-width:820px;margin:4px 0 8px}
+table.cash th,table.cash td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.cash th:first-child,table.cash td:first-child{text-align:left;white-space:normal;min-width:104px;position:sticky;left:0;background:var(--panel)}
+table.cash small{font-weight:400;opacity:.75}
+table.cash .tot td{font-weight:700;border-top:2px solid var(--line)}
+table.cash td.neg{color:#ff8a80}
+@media (max-width:760px){.bsweep .bbulb+div:not(.stop),.bsweep .stop+div{flex:1 1 100%}.bsweep .stamp{margin-left:0}}
+/* ==== END PLAIN BALANCE-SHEET LINE ==== */
 
 
 
@@ -364,7 +384,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="lamp amb"><div class="ldate">Aug-26</div><div class="bulb b-a"></div><div class="lname">Disclosure</div><div class="lreason">Three-year targets back, but lower; market-share figure still missing</div></div>
 <div class="tally"><b>1/3</b><span>FIRED</span></div>
 <div class="bstrip" style="flex-basis:100%">
-<div class="bsweep"><div class="bbulb b-r"></div><div><div class="t">Debt falling, 3.1x; dividend halved</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">FY R · 6 Aug 2026</span></div>
+<div class="bsweep"><div class="bbulb b-r"></div><div><div class="t">Warning: debt too high, but falling</div><div class="t2"><b>Why</b> Debt is 3.1 times yearly earnings, above its own 2.5 to 3.0 range. The dividend was halved.<br><b>Room</b> Net debt fell from $21.9bn to $20.5bn. Over 12 months, $3.21bn was left after running costs and investment.</div></div><span class="stamp">FY R · 6 Aug 2026</span></div>
 </div>
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Sep-24<br><span>AGM TU</span></th><th class="hrb">Feb-25<br><span>H1 R</span></th><th>May-25<br><span>Q3 TU</span></th><th class="hrb">Aug-25<br><span>FY R</span></th><th class="hrb">Nov-25<br><span>Q1 TU</span></th><th class="hrb">Feb-26<br><span>H1 R</span></th><th>May-26<br><span>Q3 TU</span></th><th>Aug-26<br><span>FY R</span></th><th>Aug-26<br><span>CMD</span></th><th class="hbs">⭐ Nov-26<br><span>Q1 TU</span></th></tr><tr><th>Text</th><td title="Sep-24 text 0: “Our expectations are unchanged from when we reported our fiscal 24 preliminary results on 30 July 2024. The global environment remains challenging for both our industry and Diageo.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Feb-25 text −2: “Medium-term guidance has been removed due to the current macroeconomic and geopolitical uncertainty in many of our key markets impacting the pace of recovery.”"><div class="hem"><i>🔴</i><i>🔴</i></div></td><td title="May-25 text 0: “we delivered strong organic net sales growth and are on track to deliver on our guidance of sequential improvement in organic net sales performance in the second half of fiscal 25.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Aug-25 text −1: “Organic operating profit growth expected to be mid-single-digit, skewed to the second half, and will be supported by cost savings from the Accelerate programme.”"><div class="hem"><i>🔴</i><u title="FY26 guide later cut Nov-25">🚩</u></div></td><td class="hrb" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></td><td class="hrb" title="Feb-26 text −3: “we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness in the US. This also includes the impact of Chinese white spirits.”"><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></td><td title="May-26 text 0: “While we are mindful of continued geopolitical uncertainty, including the impact of the ongoing conflict in the Middle East on energy, supply and distribution; we are reiterating our fiscal 26 guidance.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “We are focused on recovering our competitiveness in NAM and we are working through the consequences of Government policy in Chinese white spirits.”"><div class="hem"><i>⚪</i></div></td><td title="Aug-26 text 0: “There is hard work ahead, particularly in North America, where improving performance is a clear priority, but we are confident we can deliver without taking a step back in operating profit.”"><div class="hem"><i>⚪</i></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-24 guide: FY25 held">⚪</td><td class="hrb" title="Feb-25 guide: Mid-term cut">🔴</td><td title="May-25 guide: FY25 held">⚪</td><td class="hrb" title="Aug-25 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hrb" title="Nov-25 guide: FY26 cut">🔴</td><td class="hrb" title="Feb-26 guide: FY26 cut">🔴</td><td title="May-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: FY26 held">⚪</td><td title="Aug-26 guide: first one for FY27, nothing earlier to compare">⚪</td><td class="hbs" title="Nov-26 guide: FY27 held">⚪</td></tr><tr><th>Q1 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Nov-25 text −3: “we expect to be flat to slightly down including the adverse impact from Chinese white spirits and a weaker US consumer environment than originally planned for.”"><span>2025</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i><u title="FY26 guide later cut Feb-26">🚩</u></div></div></div></td><td class="hbs" title="Nov-26 text 0: “In North America, we continue to focus on making our offer more competitive, and whilst this remains our biggest challenge, clear actions are underway.”"><div class="hem"><i>⚪</i></div></td></tr></table>
@@ -408,7 +428,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 </div>
 
 <section id="cur" style="margin-top:18px">
-<details class="top"><summary>Verdict workings — the four checks, notes, balance-sheet sweep, history, trigger detail &amp; audit record<span class="stamp">⭐ Q1 TU · 5 Nov 2026</span></summary>
+<details class="top"><summary>Verdict workings — the four checks, notes, balance sheet, cash, history, trigger detail &amp; audit record<span class="stamp">⭐ Q1 TU · 5 Nov 2026</span></summary>
 <div class="tbody">
 <details class="sub"><summary>The four checks — workings behind the read</summary>
 <div class="sbody"><b>1 · Sequential (Q1 FY27 against Q4 FY26)</b><p>Net sales $4,931m against $4,706m†, +4.8%. Organic growth +1.4% after about −2.1%†. Price/mix +0.3 points after about −2.2†.</p>
@@ -417,12 +437,14 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <b>4 · Guide versus prior guide</b><p>Unchanged from August: sales broadly flat, North America down mid-single digit, profit up low-to-mid single digit, cash about $2bn, debt to the middle of 2.5 to 3.0 times. One wording change: the cash figure is now “excluding cash from EABL”, the East African beer business. August did not say so.</p></div></details>
 <details class="sub"><summary>Notes — verdict</summary>
 <div class="sbody"><ul><li>Without the East African business, sales grew 0.6% and volume fell 0.1%. Price/mix was better, at +0.7 points.</li><li>Growth by region: North America −3.6%, Europe, Middle East and Africa +2.4%, Asia Pacific +4.1%, Latin America +4.8%, India +3.4%.</li><li>Asia Pacific had an easy comparison: Chinese white spirits had already slumped a year ago.</li><li>US spirits were “helped by a small phasing benefit”. Don Julio, Casamigos and Crown Royal each fell by double digits. Casamigos also had a packaging quality problem.</li><li>Profit is only printed at the half and full year, so the quarter says nothing about it.</li></ul></div></details>
-<details class="sub"><summary>Balance-sheet sweep</summary>
+<details class="sub"><summary>Balance-sheet check</summary>
 <div class="sbody"><p><b>Why the light is red.</b> No single test failed, but debt is above 2.5 times yearly profit. The light follows the debt pill at the top of the card.</p><p>The sweep runs on results documents, so it rests on the FY26 results of 6 August 2026.</p>
-<b>Tier 1: none</b><p>Net debt fell from $21.9bn to $20.5bn and the debt ratio from 3.4 to 3.1 times EBITDA. That is still above the company’s own 2.5 to 3.0 range, but it is improving. No going-concern or covenant warning was found in any document. From February 2025 the full accounts are outside links, so the RNS text is all that was checked.</p>
-<b>Tier 2: one condition</b><ul><li><strong>Dividend cut:</strong> the FY26 dividend is 50 cents, down from 103.48. The new policy pays 30% to 50% of earnings, with a 50 cent floor.</li></ul>
+<b>Serious warnings: none</b><p>Net debt fell from $21.9bn to $20.5bn and the debt ratio from 3.4 to 3.1 times EBITDA. That is still above the company’s own 2.5 to 3.0 range, but it is improving. No going-concern or covenant warning was found in any document. From February 2025 the full accounts are outside links, so the RNS text is all that was checked.</p>
+<b>Cautions: one condition</b><ul><li><strong>Dividend cut:</strong> the FY26 dividend is 50 cents, down from 103.48. The new policy pays 30% to 50% of earnings, with a 50 cent floor.</li></ul>
 <b>Gap between adjusted and reported profit</b><p>FY26 operating profit was $5,683m before exceptional items and $3,156m after, a $2.5bn gap ($1.4bn in FY25). Restructuring took $0.9bn and write-downs $1.5bn, mostly Türkiye and Don Papa rum. This is the second big year running.</p>
 <b>After the date</b><p>The Indian cricket team sale completed on 17 December 2026. The East African sale slipped on 22 December to the first half of 2027. See Context.</p></div></details>
+<details class="sub"><summary>Cash in and out</summary>
+<div class="sbody"><div class="cashwrap"><table class="cash"><thead><tr><th>$m</th><th>H1 25<br><small>to Dec-24</small></th><th>H2 25<br><small>to Jun-25</small></th><th>H1 26<br><small>to Dec-25</small></th><th>H2 26<br><small>to Jun-26</small></th><th>Last 12<br><small>months</small></th></tr></thead><tbody><tr><td>Cash from operations</td><td>2,325</td><td>1,972</td><td>2,123</td><td>2,269</td><td>4,392</td></tr><tr><td>Investment</td><td class=neg>−629</td><td class=neg>−920</td><td class=neg>−591</td><td class=neg>−590</td><td class=neg>−1,181</td></tr><tr class="tot"><td>Left over</td><td>1,696</td><td>1,052</td><td>1,532</td><td>1,679</td><td>3,211</td></tr></tbody></table></div><p>Net debt $20.5bn at 30 Jun 2026, against net debt $21.9bn a year earlier.</p><p class="small">Left over is before dividends, buying back shares and new or repaid borrowing. Investment is after anything sold. Second halves are the full year less the first half. Interest is not split out here. From the free cash flow figures in the results. Investment is the gap between the two printed totals. Leases and interest are not split out.</p></div></details>
 <details class="sub"><summary>History workings</summary>
 <div class="sbody"><p>Text and Guide are copied from §3 (19 updates, Jan-22 to Nov-26). Nothing here is scored or counted.</p>
 <b>Later cut or missed</b><p>4 of 19 updates flagged: Aug-23 (later cut Nov-23), Sep-23 (later cut Nov-23), Aug-25 (later cut Nov-25), Nov-25 (later cut Feb-26).</p>

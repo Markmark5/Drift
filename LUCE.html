@@ -319,9 +319,29 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .railtkr{font-size:21px;letter-spacing:.06em}
  .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
  .railgap{display:none}
- .tier1{position:static;margin-left:auto}
+ /* call on the left, ticker and name together in the centre, ⛔ on the right */
+ .rail{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(0,auto) minmax(0,1fr);align-items:center}
+ .rail .badge{grid-column:1;grid-row:1;justify-self:start}
+ .rail .raillab{grid-column:1;grid-row:1;padding-left:52px}
+ .rail .railtkr{grid-column:2;grid-row:1}
+ .rail .railco{grid-column:3;grid-row:1}
+ .rail .tier1{position:static;grid-column:4;grid-row:1;justify-self:end}
 }
 /* ==== END DESKTOP BANNER ==== */
+/* ==== PLAIN BALANCE-SHEET LINE and CASH DRAWER (operator, 31 December 2026) ==== */
+.bsweep .stop{font-size:19px;line-height:1;flex:0 0 auto}
+.bsweep .stamp{flex:0 0 auto;white-space:nowrap}
+.bsweep .t2{font-size:13px;line-height:1.5;margin-top:3px;color:#e8eaed}
+.bsweep .t2 b{color:#a8a49a;font-weight:600;margin-right:4px}
+.cashwrap{overflow-x:auto;direction:rtl} /* opens on the newest figures on a phone */
+table.cash{direction:ltr;border-collapse:collapse;font-size:12.5px;width:100%;max-width:820px;margin:4px 0 8px}
+table.cash th,table.cash td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.cash th:first-child,table.cash td:first-child{text-align:left;white-space:normal;min-width:104px;position:sticky;left:0;background:var(--panel)}
+table.cash small{font-weight:400;opacity:.75}
+table.cash .tot td{font-weight:700;border-top:2px solid var(--line)}
+table.cash td.neg{color:#ff8a80}
+@media (max-width:760px){.bsweep .bbulb+div:not(.stop),.bsweep .stop+div{flex:1 1 100%}.bsweep .stamp{margin-left:0}}
+/* ==== END PLAIN BALANCE-SHEET LINE ==== */
 
 
 
@@ -358,7 +378,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="lamp off"><div class="bulb b-o"></div><div class="lname">Disclosure</div><div class="lreason">Nothing withheld; Q3 profit growth printed for the first time</div></div>
 <div class="tally"><b>1/3</b><span>FIRED</span></div>
 <div class="bstrip" style="flex-basis:100%">
-<div class="bsweep"><div class="bbulb b-r"></div><div><div class="t">Tier 1: net debt still rising</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">⭐ Q3 TU · 27 Oct 2026</span></div>
+<div class="bsweep"><div class="bbulb b-r"></div><div class="stop">⛔</div><div><div class="t">Serious warning: debt keeps rising</div><div class="t2"><b>Why</b> Net debt went from £52.3m to £74.6m in nine months, with no acquisition disclosed.<br><b>Room</b> Debt is 1.4 times yearly earnings and the bank limit is 3.0. The bank facility runs to May 2029.</div></div><span class="stamp">⭐ Q3 TU · 27 Oct 2026</span></div>
 </div>
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Sep-25<br><span>H1 R</span></th><th>Nov-25<br><span>Q3 TU</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Mar-26<br><span>FY R</span></th><th>May-26<br><span>Q1 TU</span></th><th>Jun-26<br><span>CEO exit</span></th><th>Jul-26<br><span>H1 TU</span></th><th>Aug-26<br><span>New CEO</span></th><th class="hrb">Sep-26<br><span>H1 R</span></th><th class="hbs">⭐ Oct-26<br><span>Q3 TU</span></th></tr><tr><th>Text</th><td title="Sep-25 text 0: “The Group remains firmly on track to deliver full year expectations* with a strong order book entering H2 …… Encouraging acceleration of revenue from quarter one to quarter two”"><div class="hem"><i>⚪</i></div></td><td title="Nov-25 text +1: “Revenue growth achieved in the year-to-date, combined with a strong order book for Q4 2025, means full-year adjusted operating profit is now expected to be towards the upper end of market expectations”"><div class="hem"><i>🟢</i></div></td><td title="Jan-26 text +2: “Adjusted Operating Profit expected to be at least £33.5m …… The Board is increasing its revenue and Adjusted Operating Profit expectations for 2026 to comfortably exceed current market consensus”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Mar-26 text +2: “The Board now expects Adjusted Operating Profit for 2026 to exceed £37m, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="May-26 text +2: “the strength of Q1 trading and sustained Energy Transition momentum mean expectations for full-year 2026 Adjusted Operating Profit now exceed £40m, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td title="Jun-26 text 0: “the Board continues to expect Adjusted Operating Profit to exceed £40m, with the potential for further significant outperformance dependent on Demand Flexibility.”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +1: “the Board expects Adjusted Operating Profit for 2027 to exceed current market expectations, with the potential for further significant outperformance dependent on Demand Flexibility”"><div class="hem"><i>🟢</i></div></td><td title="Aug-26 text 0: “Luceco delivered strong results in H1 2026 with continuing positive trading momentum driven by Energy Transition. The Board remains confident in achieving adjusted operating profit of more than £40m in FY26.”"><div class="hem"><i>⚪</i></div></td><td class="hrb" title="Sep-26 text +2: “Demand Flexibility is delivering a recurring revenue stream which will grow with our EV charger base. The Board now expects Adjusted Operating Profit for 2026 to be ahead of market expectations.”"><div class="hem"><i>🟢</i><i>🟢</i></div></td><td class="hbs" title="Oct-26 text 0: “The Board remains confident that full-year 2026 Adjusted Operating Profit will be delivered in line with market expectations, which increased following the announcement of the Group's 2026 interim results five weeks ago”"><div class="hem"><i>⚪</i></div></td></tr><tr><th>Guide</th><td title="Sep-25 guide: FY25 held">⚪</td><td title="Nov-25 guide: FY25 raised">🟢</td><td title="Jan-26 guide: FY25 raised">🟢</td><td title="Mar-26 guide: FY25 raised">🟢</td><td title="May-26 guide: FY26 raised">🟢</td><td title="Jun-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: FY26 raised">🟢</td><td title="Aug-26 guide: FY26 held">⚪</td><td class="hrb" title="Sep-26 guide: FY26 raised">🟢</td><td class="hbs" title="Oct-26 guide: FY26 raised">🟢</td></tr><tr><th>Q3 TUs only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Oct-21 text +2: “We continue to expect Adjusted Operating Profit of not less than £39m, a record result for the Group, whilst recognising the potential for external supply chain factors to impact our short-term forecasts.”"><span>2021</span><div class="hem"><i>🟢</i><i>🟢</i></div></div><div class="hsc" title="Oct-22 text −3: “our order book now suggests our distributor customers will destock faster in Q4 than we originally expected, resulting in Adjusted Operating Profit for 2022 in the range of £20-22m, below previous estimates.”"><span>2022</span><div class="hem"><i>🔴</i><i>🔴</i><i>🔴</i></div></div><div class="hsc hrb" title="Nov-23 text 0: “The Group continues to perform in line with our expectations. Whilst demand from energy saving professional projects continues its positive path; we are seeing some impact of reduced demand in certain of our end markets”"><span>2023</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Oct-24 text 0: “The Group's profit expectations remain in line with full year consensus*. …… Healthy order book underpins our expectations for like-for-like revenue growth in the second half, and for full year total revenue growth to exceed 10%.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc" title="Nov-25 text +1: “Revenue growth achieved in the year-to-date, combined with a strong order book for Q4 2025, means full-year adjusted operating profit is now expected to be towards the upper end of market expectations”"><span>2025</span><div class="hem"><i>🟢</i></div></div></div></td><td class="hbs" title="Oct-26 text 0: “The Board remains confident that full-year 2026 Adjusted Operating Profit will be delivered in line with market expectations, which increased following the announcement of the Group's 2026 interim results five weeks ago”"><div class="hem"><i>⚪</i></div></td></tr></table>
@@ -398,7 +418,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 </div>
 
 <section id="cur" style="margin-top:18px">
-<details class="top"><summary>Verdict workings — the four checks, notes, balance-sheet sweep, history, trigger detail &amp; audit record<span class="stamp">⭐ Q3 TU · 27 Oct 2026</span></summary>
+<details class="top"><summary>Verdict workings — the four checks, notes, balance sheet, cash, history, trigger detail &amp; audit record<span class="stamp">⭐ Q3 TU · 27 Oct 2026</span></summary>
 <div class="tbody">
 <details class="sub"><summary>The four checks — workings behind the read</summary>
 <div class="sbody"><b>1 · Against the quarter before</b><p>Like-for-like growth went 12.9%, 14.9%, 17.0% over three quarters. Q3 sales in £ are not printed.</p>
@@ -410,12 +430,14 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>First-half profit rose £2.0m. Portable Power, which holds the chargers, added £2.3m. Wiring Accessories fell £0.4m and LED Lighting added £0.1m, on the new cost split.</li>
 <li>Chargers enrolled: more than 10,000 in March, more than 18,000 in May, over 30,000 on 22 September, over 31,000 at end-September.</li>
 </ul></div></details>
-<details class="sub"><summary>Balance-sheet sweep</summary>
-<div class="sbody"><b>⛔ Tier 1: net debt rising with no disclosed acquisition</b><p>Bank net debt: £52.3m (Dec-25), c.£66m (Mar-26), £69.6m (Jun-26), £74.6m (Sep-26). It is also higher than a year earlier at June and September. The flag is automatic.</p>
+<details class="sub"><summary>Balance-sheet check</summary>
+<div class="sbody"><b>⛔ Serious warnings: net debt rising with no disclosed acquisition</b><p>Bank net debt: £52.3m (Dec-25), c.£66m (Mar-26), £69.6m (Jun-26), £74.6m (Sep-26). It is also higher than a year earlier at June and September. The flag is automatic.</p>
 <p>Against it: leverage is 1.4x with a 3.0x limit, the company says the rise is in line with sales growth, and net debt fell in the final quarter of 2022, 2023 and 2025. It rose slightly in 2024.</p>
-<b>Tier 2: one, so no flag</b><p>June stock was £71.2m, up 20.3%, against sales up 13.4%.</p>
+<b>Cautions: one, so no flag</b><p>June stock was £71.2m, up 20.3%, against sales up 13.4%.</p>
 <b>Clean</b><p>Going concern had no warning at the half year. The £120m bank facility runs to May 2029. Interest is covered 16.4 times against a 4.0 minimum. The interim dividend rose 16.7%.</p>
 <b>Adjusted against statutory profit</b><p>H1 FY26 was £15.8m against £11.6m, a £4.2m gap (H1 FY25: £2.2m). £2.5m of it is the cost of changing chief executive. Without that the gap is £1.7m, so it is not widening. Check that it does not recur.</p></div></details>
+<details class="sub"><summary>Cash in and out</summary>
+<div class="sbody"><div class="cashwrap"><table class="cash"><thead><tr><th>£m</th><th>H1 24<br><small>to Jun-24</small></th><th>H2 24<br><small>to Dec-24</small></th><th>H1 25<br><small>to Jun-25</small></th><th>H2 25<br><small>to Dec-25</small></th><th>H1 26<br><small>to Jun-26</small></th><th>Last 12<br><small>months</small></th></tr></thead><tbody><tr><td>Cash from operations</td><td>2.2</td><td>12.5</td><td>17.0</td><td>28.0</td><td>4.3</td><td>32.3</td></tr><tr><td>Lease payments</td><td class=neg>−1.3</td><td class=neg>−1.4</td><td class=neg>−1.3</td><td class=neg>−1.5</td><td class=neg>−1.4</td><td class=neg>−2.9</td></tr><tr><td>Interest</td><td class=neg>−1.3</td><td class=neg>−2.8</td><td class=neg>−2.9</td><td class=neg>−3.1</td><td class=neg>−2.9</td><td class=neg>−6.0</td></tr><tr><td>Other investment</td><td class=neg>−2.8</td><td class=neg>−5.0</td><td class=neg>−3.8</td><td class=neg>−4.8</td><td class=neg>−4.9</td><td class=neg>−9.7</td></tr><tr><td>Companies bought or sold</td><td class=neg>−8.1</td><td class=neg>−29.7</td><td>0.0</td><td>1.9</td><td class=neg>−2.0</td><td class=neg>−0.1</td></tr><tr class="tot"><td>Left over</td><td class=neg>−11.3</td><td class=neg>−26.4</td><td>9.0</td><td>20.5</td><td class=neg>−6.9</td><td>13.6</td></tr></tbody></table></div><p>Net debt £74.6m at 30 Sep 2026, against net debt £68.4m a year earlier.</p><p class="small">Left over is before dividends, buying back shares and new or repaid borrowing. Investment is after anything sold. Second halves are the full year less the first half.</p></div></details>
 <details class="sub"><summary>History workings</summary>
 <div class="sbody"><p>Text and Guide are copied from §3 (33 updates, Oct-21 to Oct-26). Nothing here is scored or counted.</p>
 <b>Later cut or missed</b><p>3 of 33 updates flagged: May-22 (later cut Jul-22), Jul-22 (later cut Oct-22), Sep-22 (later cut Oct-22).</p>
@@ -439,7 +461,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>Energy Transition: c.+50% for Q4 2024 added. It was in the January 2025 update and had been left out.</li>
 <li>Lights, count and direction are unchanged.</li>
 </ul>
-<b>Reconciliation</b><p>One lit lamp, green · <code>lights</code> = "g--" · <code>fired</code> = 1 of 3. The alert is on because of the Tier 1 flag, not the count.</p>
+<b>Reconciliation</b><p>One lit lamp, green · <code>lights</code> = "g--" · <code>fired</code> = 1 of 3. The alert is on because of the serious warning, not the count.</p>
 <b>Audit, 26 December 2026</b><p>Run after the build. All 33 quotes match their RNS word for word. Grid sums, scores and derived halves are recomputed by script. §4 cells were searched against all 33 documents. Fixed: one gross margin cell marked as worked out, the two December 2021 stock figures explained, and Q3 2023 net debt added to Context.</p>
 <b>Reading</b><p>45 RNS files: 33 count, 12 are deals, bank facilities, board notices and AGM vote statements. Trading updates and CEO notices were read in full. The ten results documents: headlines, outlook, revenue and profit bridges, segment tables, income statement, balance sheet and note 1; other notes by search.</p></div></details>
 </div></details>

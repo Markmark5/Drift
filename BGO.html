@@ -319,9 +319,29 @@ table.grid tr.secbar .sec{position:sticky;left:8px;display:inline-block;max-widt
  .railtkr{font-size:21px;letter-spacing:.06em}
  .railco{font-size:16px;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
  .railgap{display:none}
- .tier1{position:static;margin-left:auto}
+ /* call on the left, ticker and name together in the centre, ⛔ on the right */
+ .rail{display:grid;grid-template-columns:minmax(max-content,1fr) auto minmax(0,auto) minmax(0,1fr);align-items:center}
+ .rail .badge{grid-column:1;grid-row:1;justify-self:start}
+ .rail .raillab{grid-column:1;grid-row:1;padding-left:52px}
+ .rail .railtkr{grid-column:2;grid-row:1}
+ .rail .railco{grid-column:3;grid-row:1}
+ .rail .tier1{position:static;grid-column:4;grid-row:1;justify-self:end}
 }
 /* ==== END DESKTOP BANNER ==== */
+/* ==== PLAIN BALANCE-SHEET LINE and CASH DRAWER (operator, 31 December 2026) ==== */
+.bsweep .stop{font-size:19px;line-height:1;flex:0 0 auto}
+.bsweep .stamp{flex:0 0 auto;white-space:nowrap}
+.bsweep .t2{font-size:13px;line-height:1.5;margin-top:3px;color:#e8eaed}
+.bsweep .t2 b{color:#a8a49a;font-weight:600;margin-right:4px}
+.cashwrap{overflow-x:auto;direction:rtl} /* opens on the newest figures on a phone */
+table.cash{direction:ltr;border-collapse:collapse;font-size:12.5px;width:100%;max-width:820px;margin:4px 0 8px}
+table.cash th,table.cash td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.cash th:first-child,table.cash td:first-child{text-align:left;white-space:normal;min-width:104px;position:sticky;left:0;background:var(--panel)}
+table.cash small{font-weight:400;opacity:.75}
+table.cash .tot td{font-weight:700;border-top:2px solid var(--line)}
+table.cash td.neg{color:#ff8a80}
+@media (max-width:760px){.bsweep .bbulb+div:not(.stop),.bsweep .stop+div{flex:1 1 100%}.bsweep .stamp{margin-left:0}}
+/* ==== END PLAIN BALANCE-SHEET LINE ==== */
 
 
 
@@ -364,7 +384,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div class="lamp off"><div class="bulb b-o"></div><div class="lname">Disclosure</div><div class="lreason">No ranked figure withheld; “zero churn” line missing, watched only</div></div>
 <div class="tally"><b>1/3</b><span>FIRED</span></div>
 <div class="bstrip" style="flex-basis:100%">
-<div class="bsweep"><div class="bbulb b-g"></div><div><div class="t">Clean: net debt down to $8.7M</div><div class="s">Sweep sits outside the 2-of-3 count</div></div><span class="stamp">⭐ H1 R · 25 Sep 2026</span></div>
+<div class="bsweep"><div class="bbulb b-g"></div><div><div class="t">Healthy: debt came down</div><div class="t2"><b>Why</b> Net debt fell from $9.2m to $8.7m in six months, and there is no going-concern warning. $10.0m of loans fall due within a year.<br><b>Cash</b> $5.2m. Over 12 months, $3.9m more went out than came in. At that pace it lasts about 16 months, before any new borrowing.</div></div><span class="stamp">⭐ H1 R · 25 Sep 2026</span></div>
 </div>
 <div class="hist" style="flex-basis:100%">
 <table class="htab"><tr><th></th><th>Jul-24<br><span>H1 TU</span></th><th>Sep-24<br><span>H1 R</span></th><th>Jan-25<br><span>YE-TU</span></th><th class="hrb">Jun-25<br><span>FY R</span></th><th>Jul-25<br><span>H1 TU</span></th><th>Sep-25<br><span>H1 R</span></th><th>Jan-26<br><span>YE-TU</span></th><th>Apr-26<br><span>FY R</span></th><th>Jul-26<br><span>H1 TU</span></th><th class="hbs">⭐ Sep-26<br><span>H1 R</span></th></tr><tr><th>Text</th><td title="Jul-24 text 0: “This growth, along with a strong sales pipeline, positions us for a successful year that meets market expectations. We remain on track to return to a positive net cash position in FY25.”"><div class="hem"><i>⚪</i></div></td><td title="Sep-24 text 0: “With the normal second half weighting of revenues driven by the likes of Amazon Prime days, …… we remain confident in producing results for the full year in-line with market expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Jan-25 text −1: “Underpinned by solid foundations in the payments business, and with growing DVM recurring revenue, Bango is in an excellent position to extend our market leadership during 2025”"><div class="hem"><i>🔴</i></div></td><td class="hrb" title="Jun-25 text +1: “Bango expects to report FY25 Adj. EBITDA in-line with consensus7 …… Further efficiencies are expected to result in a modest increase to Adj. EBITDA vs consensus7 in FY26 of $1M.”"><div class="hem"><i>🟢</i></div></td><td title="Jul-25 text 0: “A solid performance in the first six months of the year underpins the Board's continued confidence in meeting full-year market expectations.”"><div class="hem"><i>⚪</i></div></td><td title="Sep-25 text 0: “remain on track to deliver FY25 revenue and Adjusted EBITDA in line with market expectations, with timing of new DVM contract wins and the second half weighting of transactional revenues the key drivers”"><div class="hem"><i>⚪</i></div></td><td title="Jan-26 text −1: “The closing of several large DVM opportunities moved from Q4 FY25 into FY26 due to extended customer processes; the scale and quality of these contracts remain unchanged.”"><div class="hem"><i>🔴</i></div></td><td title="Apr-26 text 0: “This has not impacted Q1 however, the Board is cognizant of the potential further impact to customer processes and sales cycles. The Board remains confident in the medium-term growth prospects”"><div class="hem"><i>⚪</i></div></td><td title="Jul-26 text +1: “The Board remains confident of delivering FY26 in line with market expectations …… we have continued to see resilient customer demand and sales execution”"><div class="hem"><i>🟢</i></div></td><td class="hbs" title="Sep-26 text −1: “there may be a low-single-digit variation in reported revenue versus consensus market expectations with negligible impact on Adjusted EBITDA …… We remain cautiously optimistic about the outlook for the remainder of FY26”"><div class="hem"><i>🔴</i></div></td></tr><tr><th>Guide</th><td title="Jul-24 guide: FY24 held">⚪</td><td title="Sep-24 guide: FY24 held">⚪</td><td title="Jan-25 guide: FY24 held">⚪</td><td class="hrb" title="Jun-25 guide: FY25 raised">🟢</td><td title="Jul-25 guide: FY25 held">⚪</td><td title="Sep-25 guide: FY25 held">⚪</td><td title="Jan-26 guide: FY25 held">⚪</td><td title="Apr-26 guide: FY26 held">⚪</td><td title="Jul-26 guide: first one for FY26, nothing earlier to compare">⚪</td><td class="hbs" title="Sep-26 guide: FY26 held">⚪</td></tr><tr><th>H1 results only</th><td colspan="9"><div class="hsame"><div class="hsc" title="Sep-22 text +1: “the integration of the DOCOMO payments business, which will deliver significantly more revenue and profit in 2023 and beyond. There is work to do to integrate the businesses”"><span>2022</span><div class="hem"><i>🟢</i></div></div><div class="hsc" title="Sep-23 text 0: “Bango is on track to meet consensus market expectations for the full year …… Management confidence that Bango will exit the year with a run rate of $10M ARR”"><span>2023</span><div class="hem"><i>⚪</i><u title="FY23 guide later cut Jan-24">🚩</u></div></div><div class="hsc" title="Sep-24 text 0: “With the normal second half weighting of revenues driven by the likes of Amazon Prime days, …… we remain confident in producing results for the full year in-line with market expectations.”"><span>2024</span><div class="hem"><i>⚪</i></div></div><div class="hsc hrb" title="Sep-25 text 0: “remain on track to deliver FY25 revenue and Adjusted EBITDA in line with market expectations, with timing of new DVM contract wins and the second half weighting of transactional revenues the key drivers”"><span>2025</span><div class="hem"><i>⚪</i></div></div></div></td><td class="hbs" title="Sep-26 text −1: “there may be a low-single-digit variation in reported revenue versus consensus market expectations with negligible impact on Adjusted EBITDA …… We remain cautiously optimistic about the outlook for the remainder of FY26”"><div class="hem"><i>🔴</i></div></td></tr></table>
@@ -410,7 +430,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 </div>
 
 <section id="cur" style="margin-top:18px">
-<details class="top"><summary>Verdict workings — the four checks, notes, balance-sheet sweep, history, trigger detail &amp; audit record<span class="stamp">⭐ H1 R · 25 Sep 2026</span></summary>
+<details class="top"><summary>Verdict workings — the four checks, notes, balance sheet, cash, history, trigger detail &amp; audit record<span class="stamp">⭐ H1 R · 25 Sep 2026</span></summary>
 <div class="tbody">
 <details class="sub"><summary>The four checks — workings behind the read</summary>
 <div class="sbody"><b>1 · Against the half just before (H2 25)</b><p>Revenue $25.9M against $27.0M, −4%. Adjusted EBITDA $9.0M against $9.7M. Cash EBITDA $3.7M against $3.0M. H2 is normally the bigger half. Recurring revenue $20.4M against $18.2M. Net debt $8.7M against $9.2M.</p>
@@ -428,12 +448,14 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>Bango splits the recurring revenue growth for the first time: $3.0M from existing customers and $1.8M from new ones.</li>
 <li>Revenue from new business is behind last year, because set-up fees were lower. Eight customers have been won this year and six have signed contracts.</li>
 <li>The bridge uses the income statement. Bango puts the saving at $3.3M; the statement lines give $3.2M once investment in software is shown separately. The four rounded amounts add to $2.4M, against an exact $2.3M.</li></ul></div></details>
-<details class="sub"><summary>Balance-sheet sweep</summary>
-<div class="sbody"><b>Tier 1 — none</b><p>Net debt fell to $8.7M from $9.2M. It had risen in the two half-years before. Operating cash flow was $7.2M, from $2.8M. There is no going-concern warning, and loan tests are not discussed at all.</p>
-<b>Tier 2 — one condition to watch, not enough for amber</b><ul>
+<details class="sub"><summary>Balance-sheet check</summary>
+<div class="sbody"><b>Serious warnings — none</b><p>Net debt fell to $8.7M from $9.2M. It had risen in the two half-years before. Operating cash flow was $7.2M, from $2.8M. There is no going-concern warning, and loan tests are not discussed at all.</p>
+<b>Cautions — one condition to watch, not enough for amber</b><ul>
 <li><strong>Loans due within a year are $10.0M</strong>, up from $5.4M in December. Cash is $5.2M. The old tracker called this a loan with no refinancing plan. That was too strong. The NatWest credit line is committed for three years from June 2025. The NHN loan is repaid in eight equal quarters from December 2026 to September 2028. The report does not split the $10.0M.</li></ul>
 <b>Checked and clean</b><ul><li>Interest: adjusted EBITDA covers finance costs of $1.2M about 7 times. Those costs doubled from $0.6M.</li><li>Shares in issue are flat at 77.05 million.</li><li>Trade and other receivables fell $2.0M in six months to $17.5M. Payables fell $3.5M to $27.9M, which used cash.</li></ul>
 <b>Adjusted against statutory profit</b><p>Adjusted EBITDA $9.0M, operating profit $0.3M. The gap is $8.0M of depreciation and amortisation and $0.7M of share awards. There were no exceptional costs, against $1.8M. The gap has narrowed. Cash EBITDA is ranked because it does count the spending on software.</p></div></details>
+<details class="sub"><summary>Cash in and out</summary>
+<div class="sbody"><div class="cashwrap"><table class="cash"><thead><tr><th>$m</th><th>H1 24<br><small>to Jun-24</small></th><th>H2 24<br><small>to Dec-24</small></th><th>H1 25<br><small>to Jun-25</small></th><th>H2 25<br><small>to Dec-25</small></th><th>H1 26<br><small>to Jun-26</small></th><th>Last 12<br><small>months</small></th></tr></thead><tbody><tr><td>Cash from operations</td><td>6.99</td><td>11.89</td><td>2.81</td><td>5.39</td><td>7.22</td><td>12.61</td></tr><tr><td>Lease payments</td><td class=neg>−0.69</td><td class=neg>−0.33</td><td class=neg>−0.52</td><td class=neg>−0.53</td><td class=neg>−0.68</td><td class=neg>−1.21</td></tr><tr><td>Interest</td><td class=neg>−0.39</td><td class=neg>−0.40</td><td class=neg>−0.48</td><td class=neg>−1.24</td><td class=neg>−0.78</td><td class=neg>−2.01</td></tr><tr><td>Investment</td><td class=neg>−7.39</td><td class=neg>−8.13</td><td class=neg>−7.23</td><td class=neg>−8.02</td><td class=neg>−5.32</td><td class=neg>−13.34</td></tr><tr class="tot"><td>Left over</td><td class=neg>−1.47</td><td>3.03</td><td class=neg>−5.41</td><td class=neg>−4.39</td><td>0.45</td><td class=neg>−3.94</td></tr></tbody></table></div><p>Net debt $8.7m at 30 Jun 2026, against net debt $7.3m a year earlier.</p><p class="small">Left over is before dividends, buying back shares and new or repaid borrowing. Investment is after anything sold. Second halves are the full year less the first half.</p></div></details>
 <details class="sub"><summary>History workings</summary>
 <div class="sbody"><p>Text and Guide are copied from §3 (20 updates, Jan-22 to Sep-26). Nothing here is scored or counted.</p>
 <b>Later cut or missed</b><p>3 of 20 updates flagged: Mar-23 (later cut Jan-24), Jul-23 (later cut Jan-24), Sep-23 (later cut Jan-24).</p>
