@@ -5091,6 +5091,54 @@
     "note": "R1 weight sold · R2 foundry profit per tonne · R3 stock · R4 profit before tax · R5 machining margin; rightmost = half-year results, 11 Nov 2026"
    },
    "chart": "charts/CGS.json?v=2027-01-01.6752"
+  },
+  {
+   "ticker": "SYNT",
+   "company": "Synthomer plc",
+   "kind": "ticker",
+   "direction": "up",
+   "headline": "Full-year outlook reaffirmed after August’s upgrade. Third-quarter volume, revenue and profit all grew, but debt is still nearly five times yearly profit.",
+   "trigger": "2 of 3 fired, both green: guide raised in August and reaffirmed in October, with coatings and construction profit green two halves running; language up from −3 to +1. Serious balance-sheet warning on debt, outside the count",
+   "alert": true,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "gg-",
+   "rns_type": "Trading Update",
+   "rns_date": "2026-10-22",
+   "build_date": "2027-01-01",
+   "spec_version": "v5.9",
+   "next_test": "Late January 2027 (last year: 29 January): 2026 EBITDA above £162m, year-end debt ratio within 4.0x to 4.35x, and positive free cash flow before invoices sold early.",
+   "url": "SYNT.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H2 22",
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26"
+    ],
+    "rows": [
+     "---grrgga",
+     "agrrragra",
+     "rrgraaaaa",
+     "rrgggarga",
+     "---ggrrga"
+    ],
+    "note": "R1 coatings and construction profit · R2 free cash flow · R3 bank debt ratio · R4 group EBITDA · R5 volume sold; rightmost = Buy/Sell trading update, 22 Oct 2026"
+   },
+   "tier1": true,
+   "chart": "charts/SYNT.json?v=2027-01-01.c832"
   }
  ]
 }
