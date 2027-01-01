@@ -369,6 +369,8 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 .rkc .oh{display:flex;justify-content:space-between;align-items:center;gap:4px 10px;flex-wrap:wrap;font-size:13px;font-weight:700;margin-bottom:6px}
 .rkc .oleg{display:inline-flex;gap:10px;font-size:11.5px;font-weight:400;color:var(--mute)}
 .rkc .up{color:#4fd683}.rkc .dn{color:#ff6b63}
+.rkc .oleg{flex-wrap:wrap}.rkc .oleg>span{white-space:nowrap}
+.rkc .k{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle;background:#3987e5}
 .rkc .ocap{font-size:11px;color:var(--mute);margin-top:2px}
 /* ==== END RANK CHARTS DRAWER ==== */
 </style></head><body><div class="wrap">
@@ -508,16 +510,18 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 </div>
 <details class="top ranks"><summary>Rank charts — share price vs each grid rank<span class="stamp">prices to 18 Dec 2026</span></summary>
 <div class="tbody">
-<div class="rkc"><div class="oh"><span>Rank 1 — Finished stock cover, weeks</span><span class="oleg"><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
-<div id="rkc0"></div><div class="ocap">Each mark sits in the week the figure was first published. ▲ stock clearing; ▼ stock piling up; band 2 weeks. Moves inside the band count as little change. Here a lower figure is better. Periods first published on the same day sit side by side.</div></div>
-<div class="rkc"><div class="oh"><span>Rank 2 — Direct board units, m</span><span class="oleg"><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
-<div id="rkc1"></div><div class="ocap">Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing; band 5 points.</div></div>
-<div class="rkc"><div class="oh"><span>Rank 3 — Gross profit per board, $</span><span class="oleg"><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
-<div id="rkc2"></div><div class="ocap">Each mark sits in the week the figure was first published. Arrow = up or down versus the same period last year, band $0.50. Moves inside the band count as little change.</div></div>
-<div class="rkc"><div class="oh"><span>Rank 4 — Gross profit, $m</span><span class="oleg"><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
-<div id="rkc3"></div><div class="ocap">Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing.</div></div>
-<div class="rkc"><div class="oh"><span>Rank 5 — Adjusted EBITDA, $m</span><span class="oleg"><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
-<div id="rkc4"></div><div class="ocap">Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing.</div></div>
+<div class="rkc"><div class="oh"><span>Rank 1 — Finished stock cover, weeks</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
+<div id="rkc0"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. ▲ stock clearing; ▼ stock piling up; band 2 weeks. Moves inside the band count as little change. Here a lower figure is better. Periods first published on the same day sit side by side.</div></div>
+<div class="rkc"><div class="oh"><span>Rank 2 — Direct board units, m</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
+<div id="rkc1"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing; band 5 points.</div></div>
+<div class="rkc"><div class="oh"><span>Rank 3 — Gross profit per board, $</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
+<div id="rkc2"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. Arrow = up or down versus the same period last year, band $0.50. Moves inside the band count as little change.</div></div>
+<div class="rkc"><div class="oh"><span>Rank 4 — Gross profit, $m</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
+<div id="rkc3"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing.</div></div>
+<div class="rkc"><div class="oh"><span>Rank 5 — Adjusted EBITDA, $m</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
+<div id="rkc4"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing.</div></div>
+<div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue $m</span><span><i class="k" style="background:#c98500"></i>Adjusted EPS, cents</span></span></div>
+<div id="reveps"></div><div class="ocap">Each line has its own scale, so crossings mean nothing. Half-year figures, each held from results day until the next; EPS is adjusted, and approximate for second halves. The first half of 2024 is as later restated. <b>Forecast (dashed), due about Mar 2027:</b> second-half revenue $385.7m, EPS 6.8¢. Full year: $642.6m, 20.7¢ (analysts, 31 Dec 2026).</div></div>
 </div></details>
 </section>
 
@@ -1133,13 +1137,38 @@ document.querySelectorAll('table.grid, table.drift').forEach(function(t){
 </script>
 <script>document.getElementById('ovleg').innerHTML=DriftChart.legend('light');document.addEventListener('DOMContentLoaded',DriftChart.mountFromPage);</script>
 <script type="application/json" id="drift-chart">{"ticker":"RPI","v":"2026-12-24.f4e5","ccy":"GBX","src":"Weekly closes: Alpha Vantage to 16 Oct 2026, Yahoo Finance RPI.L from 23 Oct 2026","adj":[],"px":[["2024-06-21",373.5],["2024-06-28",400.5],["2024-07-05",424.0],["2024-07-12",400.0],["2024-07-19",378.0],["2024-07-26",393.0],["2024-08-02",367.2],["2024-08-09",369.2],["2024-08-16",385.0],["2024-08-23",422.0],["2024-08-30",401.0],["2024-09-06",375.0],["2024-09-13",337.4],["2024-09-20",348.2],["2024-09-27",389.2],["2024-10-04",366.8],["2024-10-11",386.6],["2024-10-18",364.0],["2024-10-25",365.0],["2024-11-01",344.0],["2024-11-08",333.0],["2024-11-15",332.8],["2024-11-22",332.2],["2024-11-29",363.8],["2024-12-06",383.0],["2024-12-13",478.6],["2024-12-20",588.0],["2024-12-24",598.0],["2024-12-27",640.0],["2025-01-03",653.5],["2025-01-10",588.0],["2025-01-17",678.0],["2025-01-24",664.5],["2025-01-31",766.0],["2025-02-07",739.5],["2025-02-14",691.5],["2025-02-21",671.5],["2025-02-28",595.0],["2025-03-07",600.0],["2025-03-14",580.5],["2025-03-21",511.5],["2025-03-28",497.8],["2025-04-04",450.0],["2025-04-11",421.2],["2025-04-17",438.6],["2025-04-25",421.2],["2025-05-02",473.4],["2025-05-09",468.0],["2025-05-16",517.5],["2025-05-23",525.0],["2025-05-30",523.5],["2025-06-06",476.6],["2025-06-13",480.2],["2025-06-20",458.6],["2025-06-27",459.8],["2025-07-04",482.6],["2025-07-11",462.8],["2025-07-18",466.6],["2025-07-25",447.8],["2025-08-01",408.4],["2025-08-08",424.6],["2025-08-15",399.4],["2025-08-22",410.0],["2025-08-29",422.0],["2025-09-05",417.2],["2025-09-12",404.4],["2025-09-19",384.8],["2025-09-26",415.2],["2025-10-03",426.6],["2025-10-10",384.6],["2025-10-17",375.4],["2025-10-24",369.2],["2025-10-31",362.6],["2025-11-07",340.6],["2025-11-14",335.2],["2025-11-21",308.2],["2025-11-28",325.6],["2025-12-05",326.0],["2025-12-12",309.8],["2025-12-19",304.4],["2025-12-24",306.0],["2026-01-02",298.6],["2026-01-09",292.2],["2026-01-16",299.8],["2026-01-23",280.2],["2026-01-30",268.2],["2026-02-06",271.0],["2026-02-13",283.6],["2026-02-20",382.6],["2026-02-27",373.2],["2026-03-06",308.8],["2026-03-13",292.2],["2026-03-20",310.0],["2026-03-27",291.8],["2026-04-02",487.6],["2026-04-10",502.5],["2026-04-17",665.0],["2026-04-24",595.5],["2026-05-01",652.0],["2026-05-08",721.0],["2026-05-15",703.0],["2026-05-22",749.0],["2026-05-29",815.0],["2026-06-05",1051.0],["2026-06-12",808.5],["2026-06-19",889.5],["2026-06-26",782.5],["2026-07-03",847.5],["2026-07-10",838.0],["2026-07-17",668.0],["2026-07-24",708.0],["2026-07-31",657.0],["2026-08-07",697.0],["2026-08-14",666.5],["2026-08-21",606.0],["2026-08-28",577.0],["2026-09-04",596.0],["2026-09-11",553.0],["2026-09-18",547.0],["2026-09-25",711.5],["2026-10-02",716.5],["2026-10-09",664.5],["2026-10-16",586.0],["2026-10-23",547.0],["2026-10-30",530.5],["2026-11-06",492.8],["2026-11-13",509.0],["2026-11-20",434.6],["2026-11-27",479.2],["2026-12-04",476.8],["2026-12-11",488.0],["2026-12-18",578.0]],"marks":[{"d":"2024-09-24","doc":"H1 R","fy":"FY24","g":"flat","s":0,"q":"Having previously expected performance to be weighted towards the second half of the year, this is no longer the case, with profitability in the first half ahead of internal expectations. …… Our expectations for the full year remain unchanged."},{"d":"2025-01-29","doc":"YE-TU","fy":"FY24","g":"flat","s":2,"q":"together with good cost discipline, means the Board expects to report (subject to external audit) adjusted EBITDA of not less than $36m for FY 2024."},{"d":"2025-04-02","doc":"FY R","fy":"FY25","g":"flat","s":1,"q":"The projected pace of market recovery, coupled with the timing of embedded design wins, strengthens confidence in solid and sustainable sales growth in full-year 2025. …… gross profit per unit is expected to increase year-on-year."},{"d":"2025-09-23","doc":"H1 R","fy":"FY25","g":"flat","s":0,"q":"For the full year, we remain on track with profit expectations unchanged, underpinned by strong anticipated sales volumes and unit economics in the second half."},{"d":"2026-01-13","doc":"YE-TU","fy":"FY25","g":"RAISE","s":2,"q":"The Board is pleased to confirm that it expects Adjusted FY2025 EBITDA to be ahead of market consensus forecasts, at not less than $45m[1], up over 20% on FY2024. …… Visibility beyond H1 2026 is limited."},{"d":"2026-03-31","doc":"FY R","fy":"FY26","g":"flat","s":0,"q":"While the DRAM environment limits second-half visibility, …… Against that backdrop full-year profitability is anticipated to be in-line with market estimates, with revenue materially higher."},{"d":"2026-06-05","doc":"H1 TU","fy":"FY26","g":"RAISE","s":3,"q":"Unit economics are expected to moderate in H2 …… The strong profitability delivered in the first half is expected to result in FY 2026 EBITDA being significantly ahead of current market expectations."},{"d":"2026-09-24","doc":"H1 R","fy":"FY26","g":"RAISE","s":2,"q":"The exceptional unit economics achieved in the first half have moderated as lower-cost memory inventory acquired during FY 2025 has been consumed. Notwithstanding this moderation, we expect full-year EBITDA to be ahead of market consensus."}]}</script>
-<script type="application/json" id="rank-charts">[[{"d":"2024-09-24","g":"flat","p":"H2 FY23","v":"7.9†","c":"+0.7"},{"d":"2024-09-24","g":"CUT","p":"H1 FY24","v":"14.8†","c":"+6.9"},{"d":"2025-04-02","g":"CUT","p":"H2 FY24","v":"19.2†","c":"+4.4"},{"d":"2025-09-23","g":"RAISE","p":"H1 FY25","v":"10.5†","c":"−8.7"},{"d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"5.7†","c":"−4.8"},{"d":"2026-09-24","g":"flat","p":"H1 FY26","v":"5.6†","c":"−0.1"}],[{"d":"2025-09-23","g":"RAISE","p":"H1 FY25","v":"2.7 (+13%)","c":""},{"d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"3.1 (+24%)","c":""},{"d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"3.4 (+26%)","c":""}],[{"d":"2024-09-24","g":"RAISE","p":"H1 FY24","v":"8.3","c":"+0.6"},{"d":"2025-04-02","g":"CUT","p":"H2 FY24","v":"6.4","c":"−2.8"},{"d":"2025-09-23","g":"flat","p":"H1 FY25","v":"8.0","c":"−0.3"},{"d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"9.5","c":"+3.1"},{"d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"12.2","c":"+4.2"}],[{"d":"2025-09-23","g":"CUT","p":"H1 FY25","v":"33.2 (−3%)","c":""},{"d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"44.6 (+54%)","c":""},{"d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"59.4 (+79%)","c":""}],[{"d":"2025-09-23","g":"CUT","p":"H1 FY25","v":"19.4 (−7%)","c":"margin 14.3%"},{"d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"27.0 (+66%)","c":"margin 14.4%"},{"d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"40.3 (+108%)","c":"margin 15.7%"}]]</script>
+<script type="application/json" id="rank-charts">[[{"a":7.9,"l":"7.9","d":"2024-09-24","g":"flat","p":"H2 FY23","v":"7.9†","c":"+0.7"},{"a":14.8,"l":"14.8","d":"2024-09-24","g":"CUT","p":"H1 FY24","v":"14.8†","c":"+6.9"},{"a":19.2,"l":"19.2","d":"2025-04-02","g":"CUT","p":"H2 FY24","v":"19.2†","c":"+4.4"},{"a":10.5,"l":"10.5","d":"2025-09-23","g":"RAISE","p":"H1 FY25","v":"10.5†","c":"−8.7"},{"a":5.7,"l":"5.7","d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"5.7†","c":"−4.8"},{"a":5.6,"l":"5.6","d":"2026-09-24","g":"flat","p":"H1 FY26","v":"5.6†","c":"−0.1"}],[{"a":2.7,"l":"2.7m","d":"2025-09-23","g":"RAISE","p":"H1 FY25","v":"2.7 (+13%)","c":""},{"a":3.1,"l":"3.1m","d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"3.1 (+24%)","c":""},{"a":3.4,"l":"3.4m","d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"3.4 (+26%)","c":""}],[{"a":8.3,"l":"$8.3","d":"2024-09-24","g":"RAISE","p":"H1 FY24","v":"8.3","c":"+0.6"},{"a":6.4,"l":"$6.4","d":"2025-04-02","g":"CUT","p":"H2 FY24","v":"6.4","c":"−2.8"},{"a":8.0,"l":"$8.0","d":"2025-09-23","g":"flat","p":"H1 FY25","v":"8.0","c":"−0.3"},{"a":9.5,"l":"$9.5","d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"9.5","c":"+3.1"},{"a":12.2,"l":"$12.2","d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"12.2","c":"+4.2"}],[{"a":33.2,"l":"$33.2m","d":"2025-09-23","g":"CUT","p":"H1 FY25","v":"33.2 (−3%)","c":""},{"a":44.6,"l":"$44.6m","d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"44.6 (+54%)","c":""},{"a":59.4,"l":"$59.4m","d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"59.4 (+79%)","c":""}],[{"a":19.4,"l":"$19.4m","d":"2025-09-23","g":"CUT","p":"H1 FY25","v":"19.4 (−7%)","c":"margin 14.3%"},{"a":27.0,"l":"$27.0m","d":"2026-03-31","g":"RAISE","p":"H2 FY25","v":"27.0 (+66%)","c":"margin 14.4%"},{"a":40.3,"l":"$40.3m","d":"2026-09-24","g":"RAISE","p":"H1 FY26","v":"40.3 (+108%)","c":"margin 15.7%"}]]</script>
 <script>
-/* Rank charts: the same price line as the Text + G chart, marked with each rank's grid score in the week it was published. */
+/* Rank charts: the same price line as the Text + G chart, marked with each rank's grid score in the week it was published, with the amount as a stepped line. */
 document.addEventListener('DOMContentLoaded', function () {
   var D = JSON.parse(document.getElementById('drift-chart').textContent), R = JSON.parse(document.getElementById('rank-charts').textContent);
   function e(s) { return String(s).replace(/[&<>"]/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   function day(d) { return +d.slice(8) + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+  function f1(v) { return v.toFixed(1); }
+  /* the amount holds from the week it was published until the next one; highest, lowest and latest are labelled */
+  function step(el, r) {
+    var svg = el.querySelector('svg'), pos = {}, V = []; (el._dcHits || []).forEach(function (h) { pos[h[2]] = h; });
+    r.forEach(function (m, j) { if (m.a != null) V.push({ x: pos[j][0], a: m.a, l: m.l }); });
+    if (V.length < 2) return;
+    V.sort(function (a, b) { return a.x - b.x; });
+    var v = V.map(function (q) { return q.a; }), mx = Math.max.apply(null, v), mn = Math.min.apply(null, v), top = Math.max(0, mx), sp = (top - Math.min(0, mn)) || 1, n = V.length - 1;
+    var hi = top + sp * .12, lo = mn < 0 ? mn - sp * .1 : 0, Y = function (a) { return 360 - (a - lo) / (hi - lo) * 336; }, nx = function (j) { return j < n ? V[j + 1].x : 1084; };
+    var h = mn < 0 ? '<line x1="46" x2="1084" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="#3987e5" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="50" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="#8fc0ff">0</text>' : '';
+    h += '<polyline class="amt" points="' + V.map(function (q, j) { return f1(q.x) + ',' + f1(Y(q.a)) + ' ' + f1(nx(j)) + ',' + f1(Y(q.a)); }).join(' ') + '" fill="none" stroke="#3987e5" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>';
+    var first = svg.querySelector('.dc-mk'), t = '', used = {}, box = (el._dcHits || []).map(function (q) { return [q[0] - 10, q[1] - 13, q[0] + 10, q[1] + 13]; }), labs = [];
+    function hit(b, L) { return L.some(function (o) { return o[0] < b[2] && o[2] > b[0] && o[1] < b[3] && o[3] > b[1]; }); }
+    [n, v.lastIndexOf(mx), v.lastIndexOf(mn)].forEach(function (j) {
+      if (used[j]) return; used[j] = 1;
+      var w = V[j].l.length * 3.6 + 2, cx = Math.max(46 + w, Math.min((V[j].x + nx(j)) / 2, 1096 - w)), y = Y(V[j].a), up = y - 9, dn = y + 19, c = v[j] === mn && mn !== mx ? [dn, up] : [up, dn];
+      c = c.filter(function (q) { return q > 12 && q < 357; });
+      var B = function (q) { return [cx - w, q - 10, cx + w, q + 2]; }, pick = c.filter(function (q) { return !hit(B(q), labs) && !hit(B(q), box); })[0];
+      if (pick == null) pick = c.filter(function (q) { return !hit(B(q), labs); })[0];
+      if (pick == null) return;
+      labs.push(B(pick));
+      t += '<text class="amtl" x="' + f1(cx) + '" y="' + f1(pick) + '" text-anchor="middle" font-size="12" font-weight="600" fill="#8fc0ff" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke" style="pointer-events:none">' + e(V[j].l) + '</text>';
+    });
+    first.insertAdjacentHTML('beforebegin', h); svg.insertAdjacentHTML('beforeend', t);
+  }
   R.forEach(function (r, i) {
     var el = document.getElementById('rkc' + i), n = {}, seen = {};
     DriftChart.render(el, { ticker: D.ticker, v: D.v, ccy: D.ccy, adj: D.adj, px: D.px, marks: r.map(function (m) { return { d: m.d, g: m.g, s: 0 }; }) }, { theme: 'light', size: 'page' });
@@ -1150,6 +1179,84 @@ document.addEventListener('DOMContentLoaded', function () {
       var m = r[h[2]], k = seen[m.d] = (seen[m.d] || 0) + 1, dx = (k - (n[m.d] + 1) / 2) * 22;
       if (dx) { h[0] += dx; el.querySelector('.dc-mk[data-i="' + h[2] + '"]').setAttribute('transform', 'translate(' + dx + ',0)'); }
       el._dcTips[h[2]] = '<b>' + e(m.p) + ' · ' + e(m.v) + '</b><br>' + (m.c ? e(m.c) + '<br>' : '') + 'Published ' + day(m.d);
+    });
+    step(el, r);
+  });
+});
+</script>
+<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"$","points":[{"p":"H1 FY24","d":"2024-09-24","r":144.0,"e":7.1,"h":1},{"p":"H2 FY24","d":"2025-04-02","r":115.5,"e":3.59,"h":2},{"p":"H1 FY25","d":"2025-09-23","r":135.5,"e":4.76,"h":1},{"p":"H2 FY25","d":"2026-03-31","r":187.7,"e":9.72,"h":2},{"p":"H1 FY26","d":"2026-09-24","r":256.9,"e":13.9,"h":1},{"d":"2027-03-30","about":1,"r":385.7,"e":6.8,"p":"H2 FY26","f":1,"h":2}]}</script>
+<script>
+/* Revenue and EPS over the share price: half-year figures as steps, each held from results day until the next, dashed to the forecast. Scores nothing. */
+document.addEventListener('DOMContentLoaded', function () {
+  var D = JSON.parse(document.getElementById('drift-chart').textContent), Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
+  var el = document.getElementById('reveps'), P = Q.points, n = P.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
+  var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(P[n - 1].d)) + (P[n - 1].f ? 120 : 0) * DAY;
+  function X(d) { return L + (Date.parse(d) - t0) / (t1 - t0) * (R - L); }
+  function f1(v) { return v.toFixed(1); }
+  function num(v, k) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(k).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function rev(v, s) { return v >= 1000 && s ? Q.ccy + (v / 1000).toFixed(2) + 'bn' : Q.ccy + num(v, 1) + 'm'; }
+  var big = Math.max.apply(null, P.map(function (p) { return Math.abs(p.e || 0); })), dp = big < 5 ? 2 : 1;
+  function eps(v) { return num(v, dp) + (Q.ccy === '$' ? '¢' : 'p'); }
+  function day(d) { return +d.slice(8) + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+  /* the price line, grid and hover/tap come from the same renderer as the other charts; the time axis is redrawn to fit the forecast */
+  DriftChart.render(el, { ticker: D.ticker, v: D.v, ccy: D.ccy, adj: [], px: D.px, marks: [] }, { theme: 'light', size: 'page' });
+  var svg = el.querySelector('svg'), s = '', hits = [], tips = [], boxes = [], y0 = new Date(t0).getUTCFullYear(), y1 = new Date(t1).getUTCFullYear(), k = (X(A) - L) / (R - L);
+  svg.setAttribute('aria-label', 'Weekly share price with half-year revenue and EPS');
+  svg.querySelectorAll('polygon,polyline').forEach(function (p) {
+    p.setAttribute('points', p.getAttribute('points').split(' ').map(function (q) { q = q.split(','); return f1(L + (q[0] - L) * k) + ',' + q[1]; }).join(' '));
+  });
+  svg.querySelectorAll('line,text').forEach(function (e) { if (+(e.getAttribute('y') || e.getAttribute('y1')) >= B && e.getAttribute('text-anchor') !== 'end' && e.getAttribute('x2') !== String(R)) e.remove(); });
+  for (var y = y0; y <= y1; y++) {
+    var a = Math.max(L, X(y + '-01-01')), b = Math.min(R, X((y + 1) + '-01-01'));
+    if (X(y + '-01-01') >= L) s += '<line x1="' + f1(a) + '" x2="' + f1(a) + '" y1="360" y2="365" stroke="#8d8981"/>';
+    if (b - a > 34) s += '<text x="' + f1((a + b) / 2) + '" y="382" text-anchor="middle" font-size="11" fill="#b5b1a6">' + y + '</text>';
+  }
+  function series(key, col, lab, above, head) {
+    var V = P.filter(function (p) { return p[key] != null; }); if (!V.length) return;
+    var all = V.map(function (p) { return p[key]; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
+    var hi = mx + sp * head, lo = mn < 0 ? mn - sp * .1 : 0;
+    function Y(v) { return B - (v - lo) / (hi - lo) * H; }
+    if (lo < 0) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
+    var d = '', now = X(A), prev = null;
+    V.forEach(function (p, i) {
+      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f ? now : X(q.d)) : R;
+      if (p.f) s += '<path d="M' + f1(now) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + R + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-dasharray="5 4"/>';
+      else d += (d ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
+      var tip = '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? Q.eps + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
+        (p.f ? 'Results due ' + (p.about ? 'about ' + day(p.d).replace(/^\d+ /, '') : day(p.d)) : 'Results ' + day(p.d));
+      /* the whole step answers to hover and tap */
+      for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, tips.length, 8]); }
+      tips.push(tip); later.push([(x + (p.f ? R : end)) / 2, yy, lab(p[key]), above || yy > B - 22, p.f]); prev = yy;
+    });
+    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-linejoin="round"/>';
+  }
+  /* each amount is printed on its step; if there is no clear room it is left to hover or tap */
+  var later = [], txt = '';
+  series('r', '#3987e5', function (v) { return rev(v, 1); }, true, .2); series('e', '#c98500', eps, false, .48);
+  later.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0); }).forEach(function (q) {
+    var w = q[2].length * 3.4 + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - 9, dn = q[1] + 18, done = false;
+    (q[3] ? [up, dn] : [dn, up]).forEach(function (y) {
+      if (done || y < 12 || y > B - 3) return;
+      var b = [x - w, y - 10, x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
+      if (boxes.some(function (o) { return o[0] < b[2] && o[2] > b[0] && o[1] < b[3] && o[3] > b[1]; })) return;
+      done = true; boxes.push(b);
+      txt += T(x, y, q[2]) + (q[4] ? T(x, y2, 'forecast') : '');
+    });
+  });
+  function T(x, y, t) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f2f0ea" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
+  svg.insertAdjacentHTML('beforeend', s + txt);
+  el._dcHits = hits; el._dcTips = tips;
+});
+/* phones: some browsers send "mouse left" straight after a tap, which closed the details at once. Keep them open until the next tap or scroll. */
+document.addEventListener('DOMContentLoaded', function () {
+  var on = null, touch = false;
+  function off() { if (on) { on.dispatchEvent(new MouseEvent('mouseleave')); on = null; } }
+  document.addEventListener('touchstart', function () { touch = true; off(); }, { passive: true, capture: true });
+  window.addEventListener('scroll', off, { passive: true });
+  document.querySelectorAll('[data-drift-chart],.rkc>[id]').forEach(function (el) {
+    el.addEventListener('click', function (ev) {
+      if (!touch) return; touch = false;
+      setTimeout(function () { on = el; ev.target.dispatchEvent(new MouseEvent('mousemove', { bubbles: true, clientX: ev.clientX, clientY: ev.clientY })); }, 30);
     });
   });
 });
