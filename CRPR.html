@@ -366,6 +366,10 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 .rkc .oleg{flex-wrap:wrap}.rkc .oleg>span{white-space:nowrap}
 .rkc .k{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle;background:#3987e5}
 .rkc .ocap{font-size:11px;color:var(--mute);margin-top:2px}
+#rev-eps [hidden]{display:none}
+.rsw{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 8px}
+.rsw button{font:inherit;font-size:12px;padding:7px 14px;border:0;background:none;color:var(--mute);cursor:pointer}
+.rsw button[aria-pressed=true]{background:#3987e5;color:#fff;font-weight:600}
 /* ==== END RANK CHARTS DRAWER ==== */
 </style></head><body><div class="wrap">
 
@@ -547,8 +551,10 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div id="rkc3"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. ▲ growing faster than last year; ○ about the same pace; ▼ shrinking or clearly slowing.</div></div>
 <div class="rkc"><div class="oh"><span>Rank 5 — Adjusted EBITDA margin %</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
 <div id="rkc4"></div><div class="ocap">Blue line: the amount, on its own scale from zero, so crossing the price means nothing. Each mark sits in the week the figure was first published. Profit kept from each £1 of sales, before interest, tax and wear on machines; arrow = up or down versus the same period last year, band 1 point. Moves inside the band count as little change.</div></div>
-<div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue £m</span><span><i class="k" style="background:#c98500"></i>Reported EPS, pence</span></span></div>
-<div id="reveps"></div><div class="ocap">Each line has its own scale, so crossings mean nothing. Half-year figures, each held from results day until the next; reported EPS, approximate for second halves. <b>Forecast (dashed), due about Jul 2027:</b> second-half revenue £45.6m, EPS 15.9p. Full year: £106.8m, 54.7p (analysts, 31 Dec 2026). Analysts usually forecast adjusted EPS, so it may not match the company’s figure exactly.</div></div>
+<div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue £m</span><span><i class="k" style="background:#c98500"></i>Adjusted EPS, pence</span></span></div>
+<div class="rsw" role="group" aria-label="Period"><button type="button" value="y" aria-pressed="true">Full year</button><button type="button" value="h" aria-pressed="false">Half year</button></div>
+<div data-view="y"><div id="revepsy"></div><div class="ocap">Each line has its own scale, so crossings mean nothing. Full-year figures, each held from results day until the next. <b>Forecasts (dashed):</b> FY27 £106.8m, EPS 54.7p, due about Jul 2027; FY28 £108.6m, EPS 63.6p, due about Jul 2028 (analysts, 31 Dec 2026). James Cropper only prints reported EPS, so adjusted EPS is the data provider’s, which starts in FY24. Reported EPS: FY22 14.2p, FY23 5.4p, FY24 −41.8p, FY25 −55.1p, FY26 30.8p.</div></div>
+<div data-view="h" hidden><div id="reveps"></div><div class="ocap">Each line has its own scale, so crossings mean nothing. Half-year figures, each held from results day until the next; EPS is adjusted, and approximate for second halves. James Cropper only prints reported EPS, so adjusted EPS is the data provider’s, which starts in FY24. <b>Forecast (dashed), due about Jul 2027:</b> second-half revenue £45.6m, EPS 10.5p. Full year: £106.8m, 54.7p (analysts, 31 Dec 2026).</div></div></div>
 </div></details>
 </section>
 
@@ -1211,12 +1217,12 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
-<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Reported EPS","ccy":"£","points":[{"p":"H1 FY22","d":"2021-11-09","r":49.8,"e":16.2,"h":1},{"p":"H2 FY22","d":"2022-06-21","r":55.1,"e":-2.0,"h":2},{"p":"H1 FY23","d":"2022-11-15","r":61.6,"e":-9.2,"h":1},{"p":"H2 FY23","d":"2023-08-24","r":68.1,"e":14.6,"h":2},{"p":"H1 FY24","d":"2023-11-09","r":56.5,"e":19.4,"h":1},{"p":"H2 FY24","d":"2024-07-23","r":46.5,"e":-61.2,"h":2},{"p":"H1 FY25","d":"2024-11-20","r":49.9,"e":-5.1,"h":1},{"p":"H2 FY25","d":"2025-07-17","r":49.4,"e":-50.0,"h":2},{"p":"H1 FY26","d":"2025-11-17","r":51.8,"e":21.6,"h":1},{"p":"H2 FY26","d":"2026-07-15","r":51.2,"e":9.2,"h":2},{"p":"H1 FY27","d":"2026-11-11","r":61.2,"e":38.8,"h":1},{"d":"2027-07-14","about":1,"r":45.6,"e":15.9,"p":"H2 FY27","f":1,"h":2}]}</script>
+<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"£","points":[{"p":"H1 FY22","d":"2021-11-09","r":49.8,"e":null,"h":1},{"p":"H2 FY22","d":"2022-06-21","r":55.1,"e":null,"h":2},{"p":"H1 FY23","d":"2022-11-15","r":61.6,"e":null,"h":1},{"p":"H2 FY23","d":"2023-08-24","r":68.1,"e":null,"h":2},{"p":"H1 FY24","d":"2023-11-09","r":56.5,"e":17.4,"h":1},{"p":"H2 FY24","d":"2024-07-23","r":46.5,"e":-17.5,"h":2},{"p":"H1 FY25","d":"2024-11-20","r":49.9,"e":-2.4,"h":1},{"p":"H2 FY25","d":"2025-07-17","r":49.4,"e":8.7,"h":2},{"p":"H1 FY26","d":"2025-11-17","r":51.8,"e":11.9,"h":1},{"p":"H2 FY26","d":"2026-07-15","r":51.2,"e":8.8,"h":2},{"p":"H1 FY27","d":"2026-11-11","r":61.2,"e":44.2,"h":1},{"d":"2027-07-14","about":1,"r":45.6,"e":10.5,"p":"H2 FY27","f":1,"h":2}],"years":[{"p":"FY22","d":"2022-06-21","r":104.9,"e":null},{"p":"FY23","d":"2023-08-24","r":129.7,"e":null},{"p":"FY24","d":"2024-07-23","r":103.0,"e":-0.1},{"p":"FY25","d":"2025-07-17","r":99.3,"e":6.3},{"p":"FY26","d":"2026-07-15","r":102.9,"e":20.7},{"p":"FY27","d":"2027-07-14","about":1,"r":106.8,"e":54.7,"f":1},{"p":"FY28","d":"2028-07-12","about":1,"r":108.6,"e":63.6,"f":1}],"fe":"Adjusted EPS"}</script>
 <script>
 /* Revenue and EPS over the share price: half-year figures as steps, each held from results day until the next, dashed to the forecast. Scores nothing. */
-document.addEventListener('DOMContentLoaded', function () {
+function driftRevEps(id, P, kind) {
   var D = JSON.parse(document.getElementById('drift-chart').textContent), Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
-  var el = document.getElementById('reveps'), P = Q.points, n = P.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
+  var el = document.getElementById(id), n = P.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
   var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(P[n - 1].d)) + (P[n - 1].f ? 120 : 0) * DAY;
   function X(d) { return L + (Date.parse(d) - t0) / (t1 - t0) * (R - L); }
   function f1(v) { return v.toFixed(1); }
@@ -1228,7 +1234,7 @@ document.addEventListener('DOMContentLoaded', function () {
   /* the price line, grid and hover/tap come from the same renderer as the other charts; the time axis is redrawn to fit the forecast */
   DriftChart.render(el, { ticker: D.ticker, v: D.v, ccy: D.ccy, adj: [], px: D.px, marks: [] }, { theme: 'light', size: 'page' });
   var svg = el.querySelector('svg'), s = '', hits = [], tips = [], boxes = [], y0 = new Date(t0).getUTCFullYear(), y1 = new Date(t1).getUTCFullYear(), k = (X(A) - L) / (R - L);
-  svg.setAttribute('aria-label', 'Weekly share price with half-year revenue and EPS');
+  svg.setAttribute('aria-label', 'Weekly share price with ' + kind + ' revenue and EPS');
   svg.querySelectorAll('polygon,polyline').forEach(function (p) {
     p.setAttribute('points', p.getAttribute('points').split(' ').map(function (q) { q = q.split(','); return f1(L + (q[0] - L) * k) + ',' + q[1]; }).join(' '));
   });
@@ -1246,14 +1252,14 @@ document.addEventListener('DOMContentLoaded', function () {
     if (lo < 0) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
     var d = '', now = X(A), prev = null;
     V.forEach(function (p, i) {
-      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f ? now : X(q.d)) : R;
-      if (p.f) s += '<path d="M' + f1(now) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + R + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-dasharray="5 4"/>';
+      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : R, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
+      if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-dasharray="5 4"/>';
       else d += (d ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
-      var tip = '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? Q.eps + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
+      var tip = '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? (p.f && Q.fe || Q.eps) + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
         (p.f ? 'Results due ' + (p.about ? 'about ' + day(p.d).replace(/^\d+ /, '') : day(p.d)) : 'Results ' + day(p.d));
       /* the whole step answers to hover and tap */
       for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, tips.length, 8]); }
-      tips.push(tip); later.push([(x + (p.f ? R : end)) / 2, yy, lab(p[key]), above || yy > B - 22, p.f]); prev = yy;
+      tips.push(tip); later.push([(x + end) / 2, yy, lab(p[key]), above || yy > B - 22, p.f]); prev = yy;
     });
     s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-linejoin="round"/>';
   }
@@ -1273,6 +1279,18 @@ document.addEventListener('DOMContentLoaded', function () {
   function T(x, y, t) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f2f0ea" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
   svg.insertAdjacentHTML('beforeend', s + txt);
   el._dcHits = hits; el._dcTips = tips;
+}
+document.addEventListener('DOMContentLoaded', function () {
+  var Q = JSON.parse(document.getElementById('rev-eps-data').textContent), box = document.getElementById('rev-eps');
+  driftRevEps('reveps', Q.points, 'half-year');
+  if (!Q.years) return;
+  driftRevEps('revepsy', Q.years, 'full-year');
+  box.querySelectorAll('.rsw button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      box.querySelectorAll('.rsw button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+      box.querySelectorAll('[data-view]').forEach(function (v) { v.hidden = v.dataset.view !== b.value; });
+    });
+  });
 });
 /* phones: some browsers send "mouse left" straight after a tap, which closed the details at once. Keep them open until the next tap or scroll. */
 document.addEventListener('DOMContentLoaded', function () {
