@@ -516,10 +516,11 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div data-view="y" hidden><div id="rkcy3"></div><div class="ocap">Full-year figures, each held from results day until the next. <b>Latest change, H1 FY27:</b> Less low-margin work, and last year’s profit timing on key contracts did not repeat.</div></div></div>
 <div class="rkc"><div class="oh"><span>Rank 5 — India order book ₹ crore</span><span class="oleg"><span><i class="k"></i>amount</span><span class="up">▲ better</span><span class="dn">▼ worse</span><span>○ little change</span></span></div>
 <div id="rkc4"></div><div class="ocap"><b>Latest change, H2 FY27:</b> Little changed. No reason is given. The half-owned Indian business, in rupees; arrow = up or down since the column before, band 2%.</div></div>
-<div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue £m</span><span><i class="k" style="background:#c98500"></i>Underlying EPS, pence</span></span></div>
-<div class="rsw" role="group" aria-label="Period"><button type="button" value="y" aria-pressed="true">Full year</button><button type="button" value="h" aria-pressed="false">Half year</button></div>
+<div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue £m</span><span data-key="c"><i class="k" style="background:#c98500"></i>Underlying EPS, pence</span></span></div>
+<div class="rsw" role="group" aria-label="Period"><button type="button" value="y" aria-pressed="true">Full year</button><button type="button" value="h" aria-pressed="false">Half year</button><button type="button" value="b" aria-pressed="false">Broker</button></div>
 <div data-view="y"><div id="revepsy"></div><div class="ocap"><b>EPS shown: underlying, basic.</b> <b>Forecasts (dashed):</b> FY27 £495.1m, EPS 4.1p, due about Jun 2027; FY28 £520.4m, EPS 5.6p, due about Jun 2028 (brokers’ adjusted EPS, 31 Dec 2026).</div></div>
-<div data-view="h" hidden><div id="reveps"></div><div class="ocap"><b>EPS shown: underlying, basic.</b> Second halves are the full year less the first half, so their EPS is approximate. The latest half is continuing businesses only. <b>Forecast (dashed), due about Jun 2027:</b> second-half revenue £256.0m, EPS 2.1p. Full year: £495.1m, EPS 4.1p (brokers’ adjusted EPS, 31 Dec 2026).</div></div></div>
+<div data-view="h" hidden><div id="reveps"></div><div class="ocap"><b>EPS shown: underlying, basic.</b> Second halves are the full year less the first half, so their EPS is approximate. The latest half is continuing businesses only. <b>Forecast (dashed), due about Jun 2027:</b> second-half revenue £256.0m, EPS 2.1p. Full year: £495.1m, EPS 4.1p (brokers’ adjusted EPS, 31 Dec 2026).</div></div>
+<div data-view="b" hidden><style>.bks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}.bks button{font:inherit;font-size:12.5px;color:#b5b1a6;background:none;border:1px solid #3a3833;border-radius:8px;padding:7px 11px;cursor:pointer}.bks button[aria-pressed=true]{color:#f2f0ea;border-color:#b5b1a6;background:#2a2926}</style><div class="bks" role="group" aria-label="Broker"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false"><i class="k" style="background:#e06fa0"></i>Edison</button><button type="button" aria-pressed="false"><i class="k" style="background:#56c7b5"></i>Panmure Liberum</button><button type="button" aria-pressed="false"><i class="k" style="background:#e3c04f"></i>Progressive</button><button type="button" aria-pressed="false"><i class="k" style="background:#a58bea"></i>Singer</button></div><div id="revepsb"></div><div class="ocap"><b>EPS shown: brokers’ adjusted, diluted.</b> Past years are the brokers’ own figures, not the company’s. <span data-bk="0"><b>Edison, 14 Dec 2026:</b> FY22 7.2p, FY23 8.4p, FY24 8.9p, FY25 4.3p, FY26 2.7p; forecasts (dashed) FY27 4.1p, FY28 5.7p, FY29 7.7p.<span data-was="0" hidden> Before that (faint line), 14 Sep 2026: FY27 3.5p, FY28 4.5p, FY29 5.9p.</span></span> <span data-bk="1"><b>Panmure Liberum, 26 Nov 2026:</b> FY25 4.3p, FY26 2.7p; forecasts (dashed) FY27 4.1p, FY28 5.8p, FY29 7.3p. FY25 is from its 23 Jun 2026 note.<span data-was="1" hidden> Before that (faint line), 29 Jul 2026: FY27 3.6p, FY28 4.7p, FY29 6.3p.</span></span> <span data-bk="2"><b>Progressive, 24 Nov 2026:</b> FY23 8.4p, FY24 8.9p, FY25 4.3p, FY26 2.7p; forecasts (dashed) FY27 4.0p, FY28 5.2p, FY29 6.3p.<span data-was="2" hidden> Before that (faint line), 23 Sep 2026: FY27 3.6p, FY28 4.6p, FY29 5.9p.</span></span> <span data-bk="3"><b>Singer, 24 Nov 2026:</b> FY24 8.8p, FY25 4.1p, FY26 2.7p; forecasts (dashed) FY27 4.3p, FY28 5.9p, FY29 7.9p.<span data-was="3" hidden> Before that (faint line), 29 Jul 2026: FY27 3.5p, FY28 4.6p.</span></span> Company’s own underlying EPS: FY22 7.2p, FY23 8.5p, FY24 8.9p, FY25 4.3p, FY26 2.7p. Revenue is as in the Full year view.</div></div></div>
 </div></details>
 </section>
 
@@ -1202,18 +1203,19 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
-<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Underlying EPS","ccy":"£","points":[{"p":"H1 FY22","d":"2021-11-23","r":195.9,"e":2.7,"h":1},{"p":"H2 FY22","d":"2022-06-15","r":207.7,"e":4.5,"h":2},{"p":"H1 FY23","d":"2022-11-22","r":234.9,"e":3.3,"h":1},{"p":"H2 FY23","d":"2023-06-14","r":256.9,"e":5.2,"h":2},{"p":"H1 FY24","d":"2023-11-21","r":215.3,"e":3.5,"h":1},{"p":"H2 FY24","d":"2024-06-19","r":248.2,"e":5.4,"h":2},{"p":"H1 FY25","d":"2024-11-26","r":252.3,"e":4.0,"h":1},{"p":"H2 FY25","d":"2025-07-24","r":198.6,"e":0.3,"h":2},{"p":"H1 FY26","d":"2025-12-02","r":206.0,"e":0.2,"h":1},{"p":"H2 FY26","d":"2026-06-23","r":248.3,"e":2.5,"h":2},{"p":"H1 FY27","d":"2026-11-24","r":239.1,"e":2.0,"h":1},{"d":"2027-06-22","about":1,"r":256.0,"e":2.1,"p":"H2 FY27","f":1,"h":2}],"years":[{"p":"FY22","d":"2022-06-15","r":403.6,"e":7.2},{"p":"FY23","d":"2023-06-14","r":491.8,"e":8.5},{"p":"FY24","d":"2024-06-19","r":463.5,"e":8.9},{"p":"FY25","d":"2025-07-24","r":450.9,"e":4.3},{"p":"FY26","d":"2026-06-23","r":454.3,"e":2.7},{"p":"FY27","d":"2027-06-22","about":1,"r":495.1,"e":4.1,"f":1},{"p":"FY28","d":"2028-06-20","about":1,"r":520.4,"e":5.6,"f":1}],"fe":"EPS, brokers’ adjusted"}</script>
+<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Underlying EPS","ccy":"£","points":[{"p":"H1 FY22","d":"2021-11-23","r":195.9,"e":2.7,"h":1},{"p":"H2 FY22","d":"2022-06-15","r":207.7,"e":4.5,"h":2},{"p":"H1 FY23","d":"2022-11-22","r":234.9,"e":3.3,"h":1},{"p":"H2 FY23","d":"2023-06-14","r":256.9,"e":5.2,"h":2},{"p":"H1 FY24","d":"2023-11-21","r":215.3,"e":3.5,"h":1},{"p":"H2 FY24","d":"2024-06-19","r":248.2,"e":5.4,"h":2},{"p":"H1 FY25","d":"2024-11-26","r":252.3,"e":4.0,"h":1},{"p":"H2 FY25","d":"2025-07-24","r":198.6,"e":0.3,"h":2},{"p":"H1 FY26","d":"2025-12-02","r":206.0,"e":0.2,"h":1},{"p":"H2 FY26","d":"2026-06-23","r":248.3,"e":2.5,"h":2},{"p":"H1 FY27","d":"2026-11-24","r":239.1,"e":2.0,"h":1},{"d":"2027-06-22","about":1,"r":256.0,"e":2.1,"p":"H2 FY27","f":1,"h":2}],"years":[{"p":"FY22","d":"2022-06-15","r":403.6,"e":7.2},{"p":"FY23","d":"2023-06-14","r":491.8,"e":8.5},{"p":"FY24","d":"2024-06-19","r":463.5,"e":8.9},{"p":"FY25","d":"2025-07-24","r":450.9,"e":4.3},{"p":"FY26","d":"2026-06-23","r":454.3,"e":2.7},{"p":"FY27","d":"2027-06-22","about":1,"r":495.1,"e":4.1,"f":1},{"p":"FY28","d":"2028-06-20","about":1,"r":520.4,"e":5.6,"f":1}],"fe":"EPS, brokers’ adjusted","brokers":[{"n":"Edison","col":"#e06fa0","w":5,"pts":[{"p":"FY22","d":"2022-06-15","e":7.2},{"p":"FY23","d":"2023-06-14","e":8.4},{"p":"FY24","d":"2024-06-19","e":8.9},{"p":"FY25","d":"2025-07-24","e":4.3},{"p":"FY26","d":"2026-06-23","e":2.7},{"p":"FY27","d":"2027-06-22","e":4.1,"f":1},{"p":"FY28","d":"2028-06-20","e":5.7,"f":1},{"p":"FY29","d":"2029-06-19","e":7.7,"f":1}],"was":[{"p":"FY27","d":"2027-06-22","e":3.5},{"p":"FY28","d":"2028-06-20","e":4.5},{"p":"FY29","d":"2029-06-19","e":5.9}]},{"n":"Panmure Liberum","col":"#56c7b5","w":2.2,"pts":[{"p":"FY25","d":"2025-07-24","e":4.3},{"p":"FY26","d":"2026-06-23","e":2.7},{"p":"FY27","d":"2027-06-22","e":4.1,"f":1},{"p":"FY28","d":"2028-06-20","e":5.8,"f":1},{"p":"FY29","d":"2029-06-19","e":7.3,"f":1}],"was":[{"p":"FY27","d":"2027-06-22","e":3.6},{"p":"FY28","d":"2028-06-20","e":4.7},{"p":"FY29","d":"2029-06-19","e":6.3}]},{"n":"Progressive","col":"#e3c04f","w":2.2,"pts":[{"p":"FY23","d":"2023-06-14","e":8.4},{"p":"FY24","d":"2024-06-19","e":8.9},{"p":"FY25","d":"2025-07-24","e":4.3},{"p":"FY26","d":"2026-06-23","e":2.7},{"p":"FY27","d":"2027-06-22","e":4.0,"f":1},{"p":"FY28","d":"2028-06-20","e":5.2,"f":1},{"p":"FY29","d":"2029-06-19","e":6.3,"f":1}],"was":[{"p":"FY27","d":"2027-06-22","e":3.6},{"p":"FY28","d":"2028-06-20","e":4.6},{"p":"FY29","d":"2029-06-19","e":5.9}]},{"n":"Singer","col":"#a58bea","w":2.2,"pts":[{"p":"FY24","d":"2024-06-19","e":8.8},{"p":"FY25","d":"2025-07-24","e":4.1},{"p":"FY26","d":"2026-06-23","e":2.7},{"p":"FY27","d":"2027-06-22","e":4.3,"f":1},{"p":"FY28","d":"2028-06-20","e":5.9,"f":1},{"p":"FY29","d":"2029-06-19","e":7.9,"f":1}],"was":[{"p":"FY27","d":"2027-06-22","e":3.5},{"p":"FY28","d":"2028-06-20","e":4.6}]}]}</script>
 <script>
+/* Broker version of page-reveps.js: used only on cards with rev_eps.brokers. Keep any other change the same in both files. */
 /* Revenue and EPS over the share price: full-year or half-year figures as steps, each held from results day until the next, dashed to the forecast. Scores nothing. */
-function driftRevEps(id, P, kind) {
+function driftRevEps(id, P, kind, BK, pick) { /* BK: brokers' EPS, one line each on a shared scale: [{n, col, w, pts, was}]. pick: the one singled out, the rest drawn faint */
   var D = JSON.parse(document.getElementById('drift-chart').textContent), Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
-  var el = document.getElementById(id), n = P.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
-  var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(P[n - 1].d)) + (P[n - 1].f ? 120 : 0) * DAY;
+  var el = document.getElementById(id), N = (BK || []).reduce(function (a, b) { return a.concat(b.pts, (b.was || []).map(function (w) { return { p: w.p, d: w.d, e: w.e, f: 1 }; })); }, P).sort(function (a, b) { return a.d < b.d ? -1 : 1; }), n = N.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
+  var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(N[n - 1].d)) + (N[n - 1].f ? 120 : 0) * DAY;
   function X(d) { return L + (Date.parse(d) - t0) / (t1 - t0) * (R - L); }
   function f1(v) { return v.toFixed(1); }
   function num(v, k) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(k).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function rev(v, s) { return v >= 1000 && s ? Q.ccy + (v / 1000).toFixed(2) + 'bn' : Q.ccy + num(v, 1) + 'm'; }
-  var big = Math.max.apply(null, P.map(function (p) { return Math.abs(p.e || 0); })), dp = big < 5 ? 2 : 1;
+  var big = Math.max.apply(null, N.map(function (p) { return Math.abs(p.e || 0); })), dp = big < 5 ? 2 : 1;
   function eps(v) { return num(v, dp) + (Q.ccy === '$' ? '¢' : 'p'); }
   function day(d) { return +d.slice(8) + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
   /* the price line, grid and hover/tap come from the same renderer as the other charts; the time axis is redrawn to fit the forecast */
@@ -1229,28 +1231,54 @@ function driftRevEps(id, P, kind) {
     if (X(y + '-01-01') >= L) s += '<line x1="' + f1(a) + '" x2="' + f1(a) + '" y1="360" y2="365" stroke="#8d8981"/>';
     if (b - a > 34) s += '<text x="' + f1((a + b) / 2) + '" y="382" text-anchor="middle" font-size="11" fill="#b5b1a6">' + y + '</text>';
   }
-  function series(key, col, lab, above, head) {
-    var V = P.filter(function (p) { return p[key] != null; }); if (!V.length) return;
-    var all = V.map(function (p) { return p[key]; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
+  var ghosts = [];
+  if (pick != null) { ghosts = BK.filter(function (b, i) { return i !== pick; }); BK = [Object.assign({}, BK[pick], { w: 3 })]; }
+  function series(key, col, lab, above, head, B0, ghost) {
+    var s0 = s.length;
+    var V = (B0 ? B0.pts : P).filter(function (p) { return p[key] != null; }); if (!V.length) return;
+    var all = (B0 ? N : V).map(function (p) { return p[key]; }).filter(function (v) { return v != null; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
     var hi = mx + sp * head, lo = mn < 0 ? mn - sp * .1 : 0;
     function Y(v) { return B - (v - lo) / (hi - lo) * H; }
-    if (lo < 0) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
+    if (lo < 0 && !(B0 && B0 !== BK[0])) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
     var d = '', now = X(A), prev = null;
+    /* the broker's previous forecast, faint, behind the current one */
+    if (B0 && B0.was && BK.length < 2 && !ghost) {
+      var W = B0.was, a0 = V.filter(function (p) { return !p.f; }).pop(), g = a0 ? 'M' + f1(X(W[0].d)) + ',' + f1(Y(a0.e)) : '';
+      W.forEach(function (w, i) {
+        var x = X(w.d), yy = Y(w.e), end = W[i + 1] ? X(W[i + 1].d) : R, c = V.filter(function (p) { return p.p === w.p; })[0];
+        g += (g ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
+        if (c && Math.abs(c.e / w.e - 1) >= .01) later.push([(x + end) / 2, yy, 'was ' + eps(w.e), w.e > c.e, 0, '#c2b3b9']);
+      });
+      s += '<path d="' + g + '" fill="none" stroke="' + col + '" stroke-opacity=".65" stroke-width="2" stroke-dasharray="2 4"/>';
+    }
     V.forEach(function (p, i) {
       var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : R, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
-      if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-dasharray="5 4"/>';
+      if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="' + (B0 ? B0.w : 2.5) + '" stroke-dasharray="5 4"/>';
       else d += (d ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
-      var tip = '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
+      var tip = B0 ? '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + BK.map(function (b) { var q = b.pts.filter(function (o) { return o.p === p.p; })[0]; var o = (b.was || []).filter(function (o) { return o.p === p.p; })[0]; return q ? b.n + ' ' + eps(q.e) + (o && o.e !== q.e ? ', was ' + eps(o.e) : '') + '<br>' : ''; }).join('') + 'Adjusted EPS, by broker<br>' + (p.f ? 'Results due about ' + day(p.d).replace(/^\d+ /, '') : 'Results ' + day(p.d)) : '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
         (p.f ? 'Results due ' + (p.about ? 'about ' + day(p.d).replace(/^\d+ /, '') : day(p.d)) : 'Results ' + day(p.d));
       /* the whole step answers to hover and tap */
-      for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, tips.length, 8]); }
-      tips.push(tip); later.push([(x + end) / 2, yy, lab(p[key]), above || yy > B - 22, p.f]); prev = yy;
+      var ti = tips.indexOf(tip); if (ti < 0) { ti = tips.length; tips.push(tip); }
+      if (ghost) { prev = yy; return; }
+      if (!(B0 && B0 !== BK[0] && BK[0].pts.some(function (o) { return o.p === p.p && Math.abs(Y(o.e) - yy) < 17; })))
+      for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, ti, 8]); }
+      var side = above || yy > B - 22, show = true;
+      if (B0 && BK.length > 1) { /* several brokers: only the highest (above its line) and the lowest (below) are printed, the rest are in the text and on hover */
+        var same = []; BK.forEach(function (b) { b.pts.forEach(function (o) { if (o.p === p.p) same.push([o.e, b]); }); });
+        same.sort(function (a, b) { return b[0] - a[0]; });
+        var top = same[0], low = same[same.length - 1], flat = top[0] - low[0] < .15;
+        side = !flat && top[1] === B0; show = flat ? same.some(function (o) { return o[1] === B0; }) && BK.filter(function (b) { return same.some(function (o) { return o[1] === b; }); })[0] === B0 : top[1] === B0 || low[1] === B0;
+      } else if (B0 && B0.was) side = B0.was.some(function (w) { return w.p === p.p && w.e < p.e; });
+      if (show) later.push([(x + end) / 2, yy, lab(p[key]), side, p.f, B0 && BK.length > 1 ? col : '']); prev = yy;
     });
-    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-linejoin="round"/>';
+    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="' + (B0 ? B0.w : 2.5) + '" stroke-linejoin="round"/>';
+    if (ghost) s = s.slice(0, s0) + '<g opacity=".28">' + s.slice(s0) + '</g>';
   }
   /* each amount is printed on its step; if there is no clear room it is left to hover or tap */
   var later = [], txt = '';
-  series('r', '#3987e5', function (v) { return rev(v, 1); }, true, .2); series('e', '#c98500', eps, false, .48);
+  series('r', '#3987e5', function (v) { return rev(v, 1); }, true, .2);
+  ghosts.forEach(function (b) { series('e', b.col, eps, false, .48, Object.assign({}, b, { w: 1.8 }), true); });
+  if (BK) BK.forEach(function (b, i) { series('e', b.col, eps, false, .48, b); }); else series('e', '#c98500', eps, false, .48);
   later.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0); }).forEach(function (q) {
     var w = q[2].length * 3.4 + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - 9, dn = q[1] + 18, done = false;
     (q[3] ? [up, dn] : [dn, up]).forEach(function (y) {
@@ -1258,10 +1286,10 @@ function driftRevEps(id, P, kind) {
       var b = [x - w, y - 10, x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
       if (boxes.some(function (o) { return o[0] < b[2] && o[2] > b[0] && o[1] < b[3] && o[3] > b[1]; })) return;
       done = true; boxes.push(b);
-      txt += T(x, y, q[2]) + (q[4] ? T(x, y2, 'forecast') : '');
+      txt += T(x, y, q[2], q[5]) + (q[4] ? T(x, y2, 'forecast') : '');
     });
   });
-  function T(x, y, t) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f2f0ea" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
+  function T(x, y, t, c) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="' + (c || '#f2f0ea') + '" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
   svg.insertAdjacentHTML('beforeend', s + txt);
   el._dcHits = hits; el._dcTips = tips;
 }
@@ -1269,6 +1297,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
   driftRevEps('reveps', Q.points, 'half-year');
   driftRevEps('revepsy', Q.years, 'full-year');
+  if (Q.brokers) {
+    var only = Q.years.map(function (y) { var o = Object.assign({}, y); o.e = null; return o; }), names = document.querySelectorAll('.bks button');
+    var draw = function (pick) {
+      driftRevEps('revepsb', only, 'full-year', Q.brokers, pick);
+      names.forEach(function (b, i) { b.setAttribute('aria-pressed', i === (pick == null ? 0 : pick + 1)); });
+      document.querySelectorAll('[data-bk]').forEach(function (e) { e.hidden = pick != null && +e.dataset.bk !== pick; });
+      if (names.length) document.querySelectorAll('[data-was]').forEach(function (e) { e.hidden = +e.dataset.was !== pick; });
+    };
+    names.forEach(function (b, i) { b.addEventListener('click', function () { draw(i ? i - 1 : null); }); });
+    draw(null);
+  }
 });
 /* phones: some browsers send "mouse left" straight after a tap, which closed the details at once. Keep them open until the next tap or scroll. */
 document.addEventListener('DOMContentLoaded', function () {
@@ -1281,6 +1320,13 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!touch) return; touch = false;
       setTimeout(function () { on = el; ev.target.dispatchEvent(new MouseEvent('mousemove', { bubbles: true, clientX: ev.clientX, clientY: ev.clientY })); }, 30);
     });
+  });
+});
+/* the key names only the lines on show */
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('revepsb').closest('.rkc');
+  box.querySelectorAll('.rsw button').forEach(function (b) {
+    b.addEventListener('click', function () { box.querySelectorAll('[data-key]').forEach(function (k) { k.hidden = (k.dataset.key === 'b') !== (b.value === 'b'); }); });
   });
 });
 </script>
