@@ -1,42 +1,10 @@
 {
  "ticker": "UU.",
- "v": "2026-11-12.fdfb",
+ "v": "2027-01-01.d46c",
  "ccy": "GBX",
  "src": "Yahoo UU.L weekly + ShareScope snapshots",
  "adj": [],
  "px": [
-  [
-   "2021-11-05",
-   1065.0
-  ],
-  [
-   "2021-11-12",
-   1072.0
-  ],
-  [
-   "2021-11-19",
-   1056.5
-  ],
-  [
-   "2021-11-26",
-   1095.5
-  ],
-  [
-   "2021-12-03",
-   1085.5
-  ],
-  [
-   "2021-12-10",
-   1121.0
-  ],
-  [
-   "2021-12-17",
-   1102.0
-  ],
-  [
-   "2021-12-24",
-   1093.0
-  ],
   [
    "2021-12-31",
    1089.0
@@ -1056,18 +1024,37 @@
   [
    "2026-11-06",
    1563.0
+  ],
+  [
+   "2026-11-13",
+   1570.0
+  ],
+  [
+   "2026-11-20",
+   1509.0
+  ],
+  [
+   "2026-11-28",
+   1576.0
+  ],
+  [
+   "2026-12-04",
+   1620.0
+  ],
+  [
+   "2026-12-11",
+   1571.0
+  ],
+  [
+   "2026-12-18",
+   1525.0
+  ],
+  [
+   "2026-12-31",
+   1504.0
   ]
  ],
  "marks": [
-  {
-   "d": "2021-11-24",
-   "doc": "H1 R",
-   "fy": "FY22",
-   "g": "flat",
-   "s": 0,
-   "q": "We remain confident in our target of cumulative net outperformance of around £150 million against our customers ODIs for AMP7.",
-   "file": "20211124_UU_Half-year-Report.md"
-  },
   {
    "d": "2022-03-25",
    "doc": "YE-TU",
@@ -1256,38 +1243,41 @@
    "s": -1,
    "q": "Underlying net finance expense is expected to be higher year-on-year, due to inflation running higher for longer.",
    "file": "20261112_UU._Half-year-Financial-Report.md"
+  },
+  {
+   "d": "2026-12-15",
+   "doc": "OPS",
+   "fy": "FY27",
+   "g": "flat",
+   "s": 0,
+   "q": "We continue to perform in line with operational expectations, with our financial framework and guidance for 2026/27 unchanged. We are also on track to achieve a four-star rating",
+   "file": "20261215_UU_2026-Cost-Change-Final-Decision.md"
   }
  ],
  "lite": true,
  "disc": {
-  "rns": "2026-11-12",
-  "doc": "H1 R",
-  "file": "20261112_UU._Half-year-Financial-Report.md",
-  "vs": "H1 R Nov-25 · Prelims Apr-26 · TU Sep-26",
+  "rns": "2026-12-15",
+  "doc": "OPS",
+  "file": "20261215_UU_2026-Cost-Change-Final-Decision.md",
+  "vs": "Draft Decision Aug-26 · response Sep-26 · H1 R Nov-26",
   "lines": [
    {
-    "sev": "red",
-    "type": "New caution",
-    "text": "Finance cost guide reversed: Apr-26 “Underlying net finance expense is expected to be lower year-on-year.” → Nov-26 “Underlying net finance expense is expected to be higher year-on-year, due to inflation running higher for longer.”",
-    "span": "First reversal of this guide line within a year since FY23; Sep-26 TU said guidance “remain unchanged”"
+    "sev": "amber",
+    "type": "Wording vs number",
+    "text": "Sep-26: “seeking support for c.£1 billion” (table: £1,026m, 2022/23 prices) → Dec-26 “welcomes” the decision “approving approximately £750m” in outturn prices, £622m on the Sep basis",
+    "span": "25 Sep 2026 → 15 Dec 2026"
    },
    {
     "sev": "amber",
-    "type": "Went quiet",
-    "text": "EPS guide: H1 Nov-25 “we expect earnings per share in 2025/26 to be around 100 pence” (repeated Mar-26) → H1 Nov-26 gives no EPS figure for 2026/27",
-    "span": "Given Nov-25, Mar-26 → absent Apr-26, Nov-26"
+    "type": "Pushed out",
+    "text": "Sep-26: “supporting the Government's housing, digital infrastructure and climate policy ambitions” → now the digital infrastructure and clean energy scope “has been excluded from the 2026 cost change re-opener”, with no new date for it",
+    "span": "£341m excluded (2022/23 prices)"
    },
    {
     "sev": "grey",
-    "type": "Restated",
-    "text": "Revenue guide, same £2.7bn–£2.8bn range: Apr-26 “This figure includes pass-through items of c.£110m” → Nov-26 “This figure excludes pass-through items of c.£110m”",
-    "span": "Apr-26 → Nov-26"
-   },
-   {
-    "sev": "green",
-    "type": "Back / new",
-    "text": "Capex: Apr-26 “Capex in 2026/27 is expected to be around £2 billion.” → Nov-26 “Capex in 2026/27 is expected to be more than £2 billion.”; ODI penalty for 2025/26 now “a £13m penalty, an improvement of £22m on the position reported in April”",
-    "span": "Apr-26 → Nov-26"
+    "type": "Split withheld",
+    "text": "Sep-26: “If approved, this would represent c.£1.2bn towards our c.£2.5bn re-opener capex guidance” → Dec-26 keeps c.£2.5bn but does not say how much of it the £750m award covers",
+    "span": "25 Sep 2026 → 15 Dec 2026"
    }
   ]
  }
