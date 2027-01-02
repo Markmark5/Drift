@@ -51,9 +51,12 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .sortbtn.active{color:var(--text-primary);border-color:var(--border-bright);background:#ffffff08;}
 .sortbtn.beat{color:var(--green);border-color:var(--green-mid);background:var(--green-dim);}
 .sortbtn.miss{color:var(--red);border-color:var(--red-mid);background:var(--red-dim);}
-.odds{font-size:11.5px;font-weight:600;margin:6px 0 0;line-height:1.5;color:var(--text-secondary);}
-.odds span{margin-right:10px;white-space:nowrap;} .odds small{display:block;font-size:10.5px;font-weight:400;}
-.odds .b{color:var(--green);} .odds .i{color:var(--amber);} .odds .m{color:var(--red);}
+.odds{margin:10px 0 0;}
+.odds .st{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:11px;color:var(--text-secondary);}
+.odds b{font-size:13px;font-weight:700;color:var(--text-primary);margin-left:2px;} .odds .top{color:var(--text-primary);}
+.odds .st span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--c);}
+.odds .bar{display:flex;gap:2px;height:7px;margin:6px 0 1px;border-radius:4px;overflow:hidden;} .odds i{background:var(--c);}
+.odds .b{--c:var(--green);} .odds .i{--c:var(--amber);} .odds .m{--c:var(--red);}
 .dirbtn{margin-left:auto;}
 .srch{margin-left:8px;display:flex;align-items:center;gap:6px;}
 .srch input{background:var(--surface2);border:1px solid var(--border);border-radius:3px;color:var(--text-primary);
@@ -343,8 +346,11 @@ function chgHTML(x){
 /* Best guess at the next result: read from the card's own page by the same build step, so wall, app and card agree. */
 function odds(x){var c=rec(x);return x.kind==='ticker'&&c&&c.guess||null;}
 function oddsHTML(x){
-  var g=SORT==='odds'&&odds(x);if(!g)return '';
-  return '<div class="odds"><span class="b">Beat '+g.beat+'%</span><span class="i">In line '+g.inline+'%</span><span class="m">Miss '+g.miss+'%</span><small>Best guess, '+esc(g.when)+'</small></div>';
+  var g=odds(x);if(!g)return '';
+  var a=[['Beat','b',g.beat],['In line','i',g.inline],['Miss','m',g.miss]],top=Math.max(g.beat,g.inline,g.miss);
+  return '<div class="odds" title="Best guess, '+esc(g.when)+'"><div class="st">'+
+    a.map(function(p){return '<span class="'+p[1]+(p[2]===top?' top':'')+'">'+p[0]+' <b>'+p[2]+'%</b></span>';}).join('')+
+    '</div><div class="bar" aria-hidden="true">'+a.map(function(p){return '<i class="'+p[1]+'" style="flex:'+p[2]+'"></i>';}).join('')+'</div></div>';
 }
 var DIRLAB={up:'up',down:'down',watch:'watch'};
 var DIRRANK={down:0,watch:1,up:2};
@@ -462,7 +468,7 @@ function render(){
         '</span><span class="dir">'+DIRLBL[x.direction]+'</span></div>'+
       ((x.kind==='sector'&&!hasC)?'':'<div class="co" style="display:flex;align-items:center;justify-content:space-between">'+
         '<span>'+(x.kind==='sector'?'':x.company)+'</span></div>')+
-      chgHTML(x)+oddsHTML(x)+
+      chgHTML(x)+
       (hasC?'<div class="pxbox"><div class="pxc"><div class="pxmsg">loading price…</div></div>'+
         '<div class="pxleg">'+DriftChart.legend('dark')+'</div></div>':gridHTML(x))+
       pipHTML(x)+
@@ -470,7 +476,7 @@ function render(){
       '<div class="pills">'+
         '<span class="pill rns">'+x.rns_type+' · '+fmtDate(x.rns_date)+'</span>'+
         '<span class="pill">'+x.spec_version+'</span></div>'+
-      (x.next_test&&x.next_test!=='—'?'<div class="next"><b>Next test:</b> '+x.next_test+'</div>':'');
+      (x.next_test&&x.next_test!=='—'?'<div class="next"><b>Next test:</b> '+x.next_test+'</div>':'')+oddsHTML(x);
     w.appendChild(c);
     if(hasC)drawChart(x,c.querySelector('.pxc'));
   });
