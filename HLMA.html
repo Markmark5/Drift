@@ -371,6 +371,23 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 .rsw button{font:inherit;font-size:11px;padding:4px 10px;border:0;background:none;color:var(--mute);cursor:pointer}
 .rsw button[aria-pressed=true]{background:#3987e5;color:#fff;font-weight:600}
 /* ==== END RANK CHARTS DRAWER ==== */
+/* best guess at the next result (optional, unscored) */
+.odds{margin:16px 0 0;padding:14px 17px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.odds h3{font-size:16px;line-height:1.3;margin:0 0 10px}
+.odds h3 span{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px;white-space:nowrap}
+.ostat{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:var(--mute)}
+.ostat b{font-size:17px;color:var(--ink);margin-left:2px}
+.ostat .top{color:var(--ink)}
+.ostat div:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c)}
+.odds .g{--c:var(--green)}.odds .a{--c:var(--amber)}.odds .r{--c:var(--red)}
+.obar{display:flex;gap:2px;height:8px;margin:8px 0 10px;border-radius:4px;overflow:hidden}
+.obar i{background:var(--c)}
+.opast{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.obasis{font-size:13px;line-height:1.45;margin:0 0 10px;color:var(--mute)}
+.owhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 26px}
+.owhy h4{font-size:13.5px;margin:0 0 4px}
+.owhy ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}.owhy li{margin-bottom:5px}
+@media(max-width:760px){.owhy{grid-template-columns:minmax(0,1fr)}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -429,6 +446,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>Organic profit growth also shows a red, but it is up from 16.1% in the half before.</li>
 <li><b>What flips it:</b> up on a margin guide above 24% or a growth raise. Down if orders fall back to “in line with revenue”, or photonics adds less than 5 points.</li>
 </ul>
+<section class="odds"><h3>Best guess: March 2027 update <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>30%</b></div><div class="a top">In line <b>65%</b></div><div class="r">Miss <b>5%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:30"></i><i class="a" style="flex:65"></i><i class="r" style="flex:5"></i></div><p class="obasis">Against the 23.5% to 24% profit margin guide for the year. Beat means the company now points above 24%. In line means the range is kept.</p><div class="owhy"><div><h4>Why it could hold</h4><ul><li>The first half made 24.1%, already above the top of the range, and all three divisions widened margins.</li><li>Orders are still ahead of both sales and last year.</li><li>Every guide since FY25 was met or beaten. The March 2025 update raised the margin after similar November wording.</li></ul></div><div><h4>Why it could miss</h4><ul><li>The margin guide was only raised in September, and November kept it, despite the strong half.</li><li>Growth is slowing as the photonics boost fades, and one customer is 22% of sales.</li></ul></div></div></section>
 </div>
 </div>
 

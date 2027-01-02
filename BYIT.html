@@ -371,6 +371,23 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 .rsw button{font:inherit;font-size:11px;padding:4px 10px;border:0;background:none;color:var(--mute);cursor:pointer}
 .rsw button[aria-pressed=true]{background:#3987e5;color:#fff;font-weight:600}
 /* ==== END RANK CHARTS DRAWER ==== */
+/* best guess at the next result (optional, unscored) */
+.odds{margin:16px 0 0;padding:14px 17px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.odds h3{font-size:16px;line-height:1.3;margin:0 0 10px}
+.odds h3 span{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px;white-space:nowrap}
+.ostat{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:var(--mute)}
+.ostat b{font-size:17px;color:var(--ink);margin-left:2px}
+.ostat .top{color:var(--ink)}
+.ostat div:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c)}
+.odds .g{--c:var(--green)}.odds .a{--c:var(--amber)}.odds .r{--c:var(--red)}
+.obar{display:flex;gap:2px;height:8px;margin:8px 0 10px;border-radius:4px;overflow:hidden}
+.obar i{background:var(--c)}
+.opast{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.obasis{font-size:13px;line-height:1.45;margin:0 0 10px;color:var(--mute)}
+.owhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 26px}
+.owhy h4{font-size:13.5px;margin:0 0 4px}
+.owhy ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}.owhy li{margin-bottom:5px}
+@media(max-width:760px){.owhy{grid-template-columns:minmax(0,1fr)}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -428,6 +445,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>What confirms it: second-half gross profit growth above 10%, and an FY28 guide with profit growing as fast as gross profit, as promised.</li>
 <li>What breaks it: private sector growth back in low single digits, or Microsoft’s October changes named as a cost.</li>
 </ul>
+<section class="odds"><h3>Best guess: March 2027 update <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>25%</b></div><div class="a top">In line <b>65%</b></div><div class="r">Miss <b>10%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:25"></i><i class="a" style="flex:65"></i><i class="r" style="flex:10"></i></div><p class="obasis">Against the guide of low to mid single-digit operating profit growth, which we read as £63m to £67m. In line means inside that range.</p><div class="owhy"><div><h4>Why it could hold</h4><ul><li>The second half needs £28m to £31m. Last year’s made £29.6m.</li><li>First-half profit grew 6.7%, just above our reading of the guide, with about half of the year’s £4.5m of extra costs taken.</li><li>September’s raise came because trading was ahead. Microsoft’s October changes are in the guide and expected to help.</li></ul></div><div><h4>Why it could miss</h4><ul><li>The second half is up against a better half last year, and carries slightly more of the year’s costs.</li><li>Staff costs rose 22% in the first half, faster than gross profit, and more sales staff were due in November.</li></ul></div></div></section>
 </div>
 </div>
 
