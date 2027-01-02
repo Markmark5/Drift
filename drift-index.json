@@ -5610,6 +5610,53 @@
     "note": "R1 costs before bonuses · R2 profit before tax margin · R3 net investing revenue · R4 net trading revenue · R5 net operating income; rightmost = Buy/Sell half-year results, 26 Nov 2026"
    },
    "chart": "charts/CMCX.json?v=2027-01-02.a1a7"
+  },
+  {
+   "ticker": "BMY",
+   "company": "Bloomsbury Publishing plc",
+   "kind": "ticker",
+   "direction": "watch",
+   "headline": "First-half profit fell 30% to £16.8m, yet the record £49.9m year still stands. Two new Sarah J. Maas novels have to deliver it.",
+   "trigger": "All 3 fired, all worse. Margin fell to 11.1% from 15.0% and academic growth slowed. Language has dropped three times, +3 to −1. Digital library sales withheld in two results running, after nine in print",
+   "alert": true,
+   "fired": 3,
+   "fired_of": 3,
+   "lights": "rrr",
+   "rns_type": "Half-Year Results",
+   "rns_date": "2026-10-22",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (last year: 5 March): year-end trading update. Whether the £49.9m profit forecast for FY27 is met or beaten, now both Sarah J. Maas novels are out.",
+   "url": "BMY.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "rraggrrrg",
+     "grrrgrrxx",
+     "grrrggggr",
+     "aaaggragr",
+     "rgrggrrgr"
+    ],
+    "note": "R1 Consumer sales · R2 digital library sales · R3 Academic sales · R4 adjusted profit margin · R5 adjusted profit before tax; rightmost = first half FY27, results of 22 Oct 2026"
+   },
+   "chart": "charts/BMY.json?v=2027-01-02.8b77"
   }
  ]
 }
