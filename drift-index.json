@@ -5657,6 +5657,53 @@
     "note": "R1 signed order book · R2 forward work · R3 Natural Resources margin · R4 revenue · R5 adjusted operating profit; rightmost = Buy/Sell investor day update, 19 Nov 2026"
    },
    "chart": "charts/COST.json?v=2027-01-02.7899"
+  },
+  {
+   "ticker": "CBOX",
+   "company": "Cake Box Holdings plc",
+   "kind": "ticker",
+   "direction": "down",
+   "headline": "Sales in older Cake Box shops fell 3.5%, after growing 6.3% a year ago. Full-year expectations are unchanged, but need a much stronger second half.",
+   "trigger": "3 of 3 fired, all down. Like-for-like sales turned negative, the wording has softened three times running, and the usual figure for trading since the half ended is missing",
+   "alert": true,
+   "fired": 3,
+   "fired_of": 3,
+   "lights": "rrr",
+   "rns_type": "Half-year Results",
+   "rns_date": "2026-11-25",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "April 2027 (last year: 28 April): year-end trading update. Like-for-like sales for the year, profit against “market” expectations, and whether net debt is printed.",
+   "url": "CBOX.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "r-garagar",
+     "--aarggar",
+     "rrgarggrr",
+     "rrgaagrgg",
+     "rgagrrrgr"
+    ],
+    "note": "R1 like-for-like sales · R2 Cake Box shop sales · R3 Cake Box revenue · R4 profit before tax and one-offs · R5 net cash; rightmost = first half of FY27, the Buy/Sell results of 25 Nov 2026"
+   },
+   "chart": "charts/CBOX.json?v=2027-01-02.2140"
   }
  ]
 }
