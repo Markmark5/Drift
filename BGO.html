@@ -599,7 +599,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div data-view="y" hidden><div id="rkcy4"></div><div class="ocap">Full-year figures, each held from results day until the next. <b>Latest change, H1 FY26:</b> Costs cut last year, with subscriptions growing over a leaner cost base.</div></div></div>
 <div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue $m</span><span><i class="k" style="background:#c98500"></i>Adjusted EPS, cents</span></span></div>
 <div class="rsw" role="group" aria-label="Period"><button type="button" value="y" aria-pressed="true">Full year</button><button type="button" value="h" aria-pressed="false">Half year</button></div>
-<div data-view="y"><div id="revepsy"></div><div class="ocap"><b>EPS shown: adjusted, basic.</b> <b>Forecasts (dashed):</b> FY26 $53.8m, EPS 2.3¢, due about Apr 2027; FY27 $56.2m, EPS 4.5¢, due about Apr 2028 (brokers’ adjusted EPS, 31 Dec 2026).</div></div>
+<div data-view="y"><div id="revepsy"></div><div class="ocap"><b>EPS shown: adjusted, basic.</b> <b>Forecasts (dashed):</b> FY26 $53.8m, EPS 2.3¢, due about Apr 2027; FY27 $56.2m, EPS 4.5¢, due about Apr 2028 (brokers’ adjusted EPS, 31 Dec 2026). <b>Earlier forecast (faint line), 3 Jul 2026:</b> FY26 EPS 2.5¢; FY27 EPS 4.6¢.</div></div>
 <div data-view="h" hidden><div id="reveps"></div><div class="ocap"><b>EPS shown: adjusted, basic.</b> Second halves are the full year less the first half, so their EPS is approximate. <b>Forecast (dashed), due about Apr 2027:</b> second-half revenue $27.9m, EPS 3.2¢. Full year: $53.8m, EPS 2.3¢ (brokers’ adjusted EPS, 31 Dec 2026).</div></div></div>
 </div></details>
 </section>
@@ -1282,18 +1282,18 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
-<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"$","points":[{"p":"H2 FY21","d":"2022-03-08","r":10.8,"e":2.75,"h":2},{"p":"H1 FY22","d":"2022-09-29","r":10.8,"e":0.4,"h":1},{"p":"H2 FY22","d":"2023-03-28","r":17.7,"e":-0.39,"h":2},{"p":"H1 FY23","d":"2023-09-18","r":20.3,"e":-5.52,"h":1},{"p":"H2 FY23","d":"2024-04-08","r":25.8,"e":0.06,"h":2},{"p":"H1 FY24","d":"2024-09-30","r":24.1,"e":-5.07,"h":1},{"p":"H2 FY24","d":"2025-06-06","r":29.3,"e":5.81,"h":2},{"p":"H1 FY25","d":"2025-09-15","r":25.2,"e":-1.85,"h":1},{"p":"H2 FY25","d":"2026-04-27","r":27.0,"e":0.35,"h":2},{"p":"H1 FY26","d":"2026-09-25","r":25.9,"e":-0.87,"h":1},{"d":"2027-04-26","about":1,"r":27.9,"e":3.17,"p":"H2 FY26","f":1,"h":2}],"years":[{"p":"FY21","d":"2022-03-08","r":20.7,"e":3.34},{"p":"FY22","d":"2023-03-28","r":28.5,"e":0.01},{"p":"FY23","d":"2024-04-08","r":46.1,"e":-5.46},{"p":"FY24","d":"2025-06-06","r":53.4,"e":0.74},{"p":"FY25","d":"2026-04-27","r":52.2,"e":-1.5},{"p":"FY26","d":"2027-04-26","about":1,"r":53.8,"e":2.3,"f":1},{"p":"FY27","d":"2028-04-24","about":1,"r":56.2,"e":4.5,"f":1}],"fe":"EPS, brokers’ adjusted"}</script>
+<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"$","points":[{"p":"H2 FY21","d":"2022-03-08","r":10.8,"e":2.75,"h":2},{"p":"H1 FY22","d":"2022-09-29","r":10.8,"e":0.4,"h":1},{"p":"H2 FY22","d":"2023-03-28","r":17.7,"e":-0.39,"h":2},{"p":"H1 FY23","d":"2023-09-18","r":20.3,"e":-5.52,"h":1},{"p":"H2 FY23","d":"2024-04-08","r":25.8,"e":0.06,"h":2},{"p":"H1 FY24","d":"2024-09-30","r":24.1,"e":-5.07,"h":1},{"p":"H2 FY24","d":"2025-06-06","r":29.3,"e":5.81,"h":2},{"p":"H1 FY25","d":"2025-09-15","r":25.2,"e":-1.85,"h":1},{"p":"H2 FY25","d":"2026-04-27","r":27.0,"e":0.35,"h":2},{"p":"H1 FY26","d":"2026-09-25","r":25.9,"e":-0.87,"h":1},{"d":"2027-04-26","about":1,"r":27.9,"e":3.17,"p":"H2 FY26","f":1,"h":2}],"years":[{"p":"FY21","d":"2022-03-08","r":20.7,"e":3.34},{"p":"FY22","d":"2023-03-28","r":28.5,"e":0.01},{"p":"FY23","d":"2024-04-08","r":46.1,"e":-5.46},{"p":"FY24","d":"2025-06-06","r":53.4,"e":0.74},{"p":"FY25","d":"2026-04-27","r":52.2,"e":-1.5},{"p":"FY26","d":"2027-04-26","about":1,"r":53.8,"e":2.3,"w":{"e":2.5},"f":1},{"p":"FY27","d":"2028-04-24","about":1,"r":56.2,"e":4.5,"w":{"e":4.6},"f":1}],"fe":"EPS, brokers’ adjusted"}</script>
 <script>
 /* Revenue and EPS over the share price: full-year or half-year figures as steps, each held from results day until the next, dashed to the forecast. Scores nothing. */
-function driftRevEps(id, P, kind) {
+function driftRevEps(id, P, kind, BK, pick) { /* BK: brokers' EPS, one line each on a shared scale: [{n, col, w, pts, was}]. pick: the one singled out, the rest drawn faint */
   var D = JSON.parse(document.getElementById('drift-chart').textContent), Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
-  var el = document.getElementById(id), n = P.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
-  var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(P[n - 1].d)) + (P[n - 1].f ? 120 : 0) * DAY;
+  var el = document.getElementById(id), N = (BK || []).reduce(function (a, b) { return a.concat(b.pts, (b.was || []).map(function (w) { return { p: w.p, d: w.d, e: w.e, f: 1 }; })); }, P).sort(function (a, b) { return a.d < b.d ? -1 : 1; }), n = N.length, L = 46, R = 1084, B = 360, H = 336, A = D.px[D.px.length - 1][0], DAY = 864e5;
+  var t0 = Date.parse(D.px[0][0]), t1 = Math.max(Date.parse(A), Date.parse(N[n - 1].d)) + (N[n - 1].f ? 120 : 0) * DAY;
   function X(d) { return L + (Date.parse(d) - t0) / (t1 - t0) * (R - L); }
   function f1(v) { return v.toFixed(1); }
   function num(v, k) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(k).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function rev(v, s) { return v >= 1000 && s ? Q.ccy + (v / 1000).toFixed(2) + 'bn' : Q.ccy + num(v, 1) + 'm'; }
-  var big = Math.max.apply(null, P.map(function (p) { return Math.abs(p.e || 0); })), dp = big < 5 ? 2 : 1;
+  var big = Math.max.apply(null, N.map(function (p) { return Math.abs(p.e || 0); })), dp = big < 5 ? 2 : 1;
   function eps(v) { return num(v, dp) + (Q.ccy === '$' ? '¢' : 'p'); }
   function day(d) { return +d.slice(8) + ' ' + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
   /* the price line, grid and hover/tap come from the same renderer as the other charts; the time axis is redrawn to fit the forecast */
@@ -1309,39 +1309,79 @@ function driftRevEps(id, P, kind) {
     if (X(y + '-01-01') >= L) s += '<line x1="' + f1(a) + '" x2="' + f1(a) + '" y1="360" y2="365" stroke="#8d8981"/>';
     if (b - a > 34) s += '<text x="' + f1((a + b) / 2) + '" y="382" text-anchor="middle" font-size="11" fill="#b5b1a6">' + y + '</text>';
   }
-  function series(key, col, lab, above, head) {
-    var V = P.filter(function (p) { return p[key] != null; }); if (!V.length) return;
-    var all = V.map(function (p) { return p[key]; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
+  var ghosts = [], tops = P.filter(function (p) { return p.e != null; }), most = Math.max.apply(null, tops.map(function (p) { return Math.max(p.e, p.w && p.w.e || p.e); })), least = Math.min(0, Math.min.apply(null, tops.map(function (p) { return p.e; })));
+  /* is the EPS step close under the revenue step? then revenue keeps its amount above the line, and its earlier forecast is left to the text and to hover */
+  function tight(p, yy) { if (BK || p.e == null) return false; var g = (most - p.e) / (most - least || 1), y = B - H * (1 - g) / 1.48; return y > yy - 4 && y - yy < 60; }
+  if (pick != null) { ghosts = BK.filter(function (b, i) { return i !== pick; }); BK = [Object.assign({}, BK[pick], { w: 3 })]; }
+  function series(key, col, lab, above, head, B0, ghost) {
+    var s0 = s.length;
+    var V = (B0 ? B0.pts : P).filter(function (p) { return p[key] != null; }); if (!V.length) return;
+    var all = (B0 ? N : V).map(function (p) { return p[key]; }).concat(V.map(function (p) { return p.w ? p.w[key] : null; })).filter(function (v) { return v != null; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
     var hi = mx + sp * head, lo = mn < 0 ? mn - sp * .1 : 0;
     function Y(v) { return B - (v - lo) / (hi - lo) * H; }
-    if (lo < 0) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
+    if (lo < 0 && !(B0 && B0 !== BK[0])) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
     var d = '', now = X(A), prev = null;
+    /* full-year view: the oldest saved forecast for the same year, faint and dotted, behind the current one */
+    if (!B0) {
+      var g0 = '', last = V.filter(function (p) { return !p.f; }).pop();
+      V.forEach(function (p, i) {
+        if (!p.w || p.w[key] == null) return;
+        var x = X(p.d), yy = Y(p.w[key]), end = V[i + 1] ? X(V[i + 1].d) : R;
+        g0 += (g0 ? ' V' : last ? 'M' + f1(x) + ',' + f1(Y(last[key])) + ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
+        if (key === 'r' && p.w.r > p.r && Y(p.r) - yy < 36 && tight(p, Y(p.r))) return;
+        if (Math.abs(p[key] - p.w[key]) >= .0299 * Math.abs(p.w[key])) later.push([(x + end) / 2, yy, 'was ' + lab(p.w[key]), p.w[key] > p[key], 0, '#c2b3b9', 1]);
+      });
+      if (g0) s += '<path d="' + g0 + '" fill="none" stroke="' + col + '" stroke-opacity=".7" stroke-width="2" stroke-dasharray="2 4"/>';
+    }
+    /* the broker's previous forecast, faint, behind the current one */
+    if (B0 && B0.was && BK.length < 2 && !ghost) {
+      var W = B0.was, a0 = V.filter(function (p) { return !p.f; }).pop(), g = a0 ? 'M' + f1(X(W[0].d)) + ',' + f1(Y(a0.e)) : '';
+      W.forEach(function (w, i) {
+        var x = X(w.d), yy = Y(w.e), end = W[i + 1] ? X(W[i + 1].d) : R, c = V.filter(function (p) { return p.p === w.p; })[0];
+        g += (g ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
+        if (c && Math.abs(c.e / w.e - 1) >= .01) later.push([(x + end) / 2, yy, 'was ' + eps(w.e), w.e > c.e, 0, '#c2b3b9', 1]);
+      });
+      s += '<path d="' + g + '" fill="none" stroke="' + col + '" stroke-opacity=".65" stroke-width="2" stroke-dasharray="2 4"/>';
+    }
     V.forEach(function (p, i) {
-      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : R, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
-      if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-dasharray="5 4"/>';
+      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : p.f ? R : now, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
+      if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="' + (B0 ? B0.w : 2.5) + '" stroke-dasharray="5 4"/>';
       else d += (d ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
-      var tip = '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
+      var tip = B0 ? '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + BK.map(function (b) { var q = b.pts.filter(function (o) { return o.p === p.p; })[0]; var o = (b.was || []).filter(function (o) { return o.p === p.p; })[0]; return q ? b.n + ' ' + eps(q.e) + (o && o.e !== q.e ? ', was ' + eps(o.e) : '') + '<br>' : ''; }).join('') + 'Adjusted EPS, by broker<br>' + (p.f ? 'Results due about ' + day(p.d).replace(/^\d+ /, '') : 'Results ' + day(p.d)) : '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + (p.w && p.w.r != null ? ', was ' + rev(p.w.r) : '') + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + (p.w && p.w.e != null ? ', was ' + eps(p.w.e) : '') + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
         (p.f ? 'Results due ' + (p.about ? 'about ' + day(p.d).replace(/^\d+ /, '') : day(p.d)) : 'Results ' + day(p.d));
       /* the whole step answers to hover and tap */
-      for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, tips.length, 8]); }
-      tips.push(tip); later.push([(x + end) / 2, yy, lab(p[key]), above || yy > B - 22, p.f]); prev = yy;
+      var ti = tips.indexOf(tip); if (ti < 0) { ti = tips.length; tips.push(tip); }
+      if (ghost) { prev = yy; return; }
+      if (!(B0 && B0 !== BK[0] && BK[0].pts.some(function (o) { return o.p === p.p && Math.abs(Y(o.e) - yy) < 17; })))
+      for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, ti, 8]); }
+      var side = !B0 && p.w && p.w[key] != null ? p.w[key] < p[key] || key === 'r' && tight(p, yy) : above || yy > B - 22, show = true;
+      if (B0 && BK.length > 1) { /* several brokers: only the highest (above its line) and the lowest (below) are printed, the rest are in the text and on hover */
+        var same = []; BK.forEach(function (b) { b.pts.forEach(function (o) { if (o.p === p.p) same.push([o.e, b]); }); });
+        same.sort(function (a, b) { return b[0] - a[0]; });
+        var top = same[0], low = same[same.length - 1], flat = top[0] - low[0] < .15;
+        side = !flat && top[1] === B0; show = flat ? same.some(function (o) { return o[1] === B0; }) && BK.filter(function (b) { return same.some(function (o) { return o[1] === b; }); })[0] === B0 : top[1] === B0 || low[1] === B0;
+      } else if (B0 && B0.was) side = B0.was.some(function (w) { return w.p === p.p && w.e < p.e; });
+      if (show) later.push([(x + end) / 2, yy, lab(p[key]), side, p.f, B0 && BK.length > 1 ? col : '']); prev = yy;
     });
-    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.5" stroke-linejoin="round"/>';
+    s += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="' + (B0 ? B0.w : 2.5) + '" stroke-linejoin="round"/>';
+    if (ghost) s = s.slice(0, s0) + '<g opacity=".28">' + s.slice(s0) + '</g>';
   }
   /* each amount is printed on its step; if there is no clear room it is left to hover or tap */
   var later = [], txt = '';
-  series('r', '#3987e5', function (v) { return rev(v, 1); }, true, .2); series('e', '#c98500', eps, false, .48);
+  series('r', '#3987e5', function (v) { return rev(v, 1); }, true, .2);
+  ghosts.forEach(function (b) { series('e', b.col, eps, false, .48, Object.assign({}, b, { w: 1.8 }), true); });
+  if (BK) BK.forEach(function (b, i) { series('e', b.col, eps, false, .48, b); }); else series('e', '#c98500', eps, false, .48);
   later.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0); }).forEach(function (q) {
-    var w = q[2].length * 3.4 + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - 9, dn = q[1] + 18, done = false;
+    var sm = q[6], w = q[2].length * (sm ? 2.5 : 3.4) + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - (sm ? 6 : 9), dn = q[1] + (sm ? 13 : 18), done = false;
     (q[3] ? [up, dn] : [dn, up]).forEach(function (y) {
       if (done || y < 12 || y > B - 3) return;
-      var b = [x - w, y - 10, x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
+      var b = [x - w, y - (sm ? 7 : 10), x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
       if (boxes.some(function (o) { return o[0] < b[2] && o[2] > b[0] && o[1] < b[3] && o[3] > b[1]; })) return;
       done = true; boxes.push(b);
-      txt += T(x, y, q[2]) + (q[4] ? T(x, y2, 'forecast') : '');
+      txt += T(x, y, q[2], q[5], sm) + (q[4] ? T(x, y2, 'forecast') : '');
     });
   });
-  function T(x, y, t) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f2f0ea" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
+  function T(x, y, t, c, sm) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="' + (sm ? 8.5 : 11.5) + '" font-weight="600" fill="' + (c || '#f2f0ea') + '" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
   svg.insertAdjacentHTML('beforeend', s + txt);
   el._dcHits = hits; el._dcTips = tips;
 }
@@ -1349,6 +1389,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
   driftRevEps('reveps', Q.points, 'half-year');
   driftRevEps('revepsy', Q.years, 'full-year');
+  if (Q.brokers) {
+    var only = Q.years.map(function (y) { var o = Object.assign({}, y); o.e = null; delete o.w; return o; }), names = document.querySelectorAll('.bks button');
+    var draw = function (pick) {
+      driftRevEps('revepsb', only, 'full-year', Q.brokers, pick);
+      names.forEach(function (b, i) { b.setAttribute('aria-pressed', i === (pick == null ? 0 : pick + 1)); });
+      document.querySelectorAll('[data-bk]').forEach(function (e) { e.hidden = pick != null && +e.dataset.bk !== pick; });
+      if (names.length) document.querySelectorAll('[data-was]').forEach(function (e) { e.hidden = +e.dataset.was !== pick; });
+    };
+    names.forEach(function (b, i) { b.addEventListener('click', function () { draw(i ? i - 1 : null); }); });
+    draw(null);
+  }
 });
 /* phones: some browsers send "mouse left" straight after a tap, which closed the details at once. Keep them open until the next tap or scroll. */
 document.addEventListener('DOMContentLoaded', function () {
@@ -1361,6 +1412,13 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!touch) return; touch = false;
       setTimeout(function () { on = el; ev.target.dispatchEvent(new MouseEvent('mousemove', { bubbles: true, clientX: ev.clientX, clientY: ev.clientY })); }, 30);
     });
+  });
+});
+/* the key names only the lines on show */
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('revepsb'); if (!box) return; box = box.closest('.rkc');
+  box.querySelectorAll('.rsw button').forEach(function (b) {
+    b.addEventListener('click', function () { box.querySelectorAll('[data-key]').forEach(function (k) { k.hidden = (k.dataset.key === 'b') !== (b.value === 'b'); }); });
   });
 });
 </script>

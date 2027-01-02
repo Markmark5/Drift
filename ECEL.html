@@ -514,7 +514,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <div data-view="y" hidden><div id="rkcy4"></div><div class="ocap">Full-year figures, each held from results day until the next. FY25 is worked out from the company’s figures; the rest are as printed. <b>Latest change, H1 FY26:</b> Volumes edged up, but competition kept selling prices down.</div></div></div>
 <div class="rkc" id="rev-eps"><div class="oh"><span>Revenue and EPS over share price</span><span class="oleg"><span><i class="k" style="background:#cfcbc0"></i>Share price</span><span><i class="k" style="background:#3987e5"></i>Revenue £m</span><span data-key="c"><i class="k" style="background:#c98500"></i>Adjusted EPS, pence</span><span data-key="b" hidden><i class="k" style="background:#e06fa0"></i>Cavendish adj. EPS</span></span></div>
 <div class="rsw" role="group" aria-label="Period"><button type="button" value="y" aria-pressed="true">Full year</button><button type="button" value="h" aria-pressed="false">Half year</button><button type="button" value="b" aria-pressed="false">Broker</button></div>
-<div data-view="y"><div id="revepsy"></div><div class="ocap"><b>EPS shown: adjusted, diluted.</b> <b>Forecasts (dashed):</b> FY26 £424.5m, EPS 16.6p, due about Mar 2027; FY27 £446.5m, EPS 20.8p, due about Mar 2028 (brokers’ adjusted EPS, 31 Dec 2026).</div></div>
+<div data-view="y"><div id="revepsy"></div><div class="ocap"><b>EPS shown: adjusted, diluted.</b> <b>Forecasts (dashed):</b> FY26 £424.5m, EPS 16.6p, due about Mar 2027; FY27 £446.5m, EPS 20.8p, due about Mar 2028 (brokers’ adjusted EPS, 31 Dec 2026). <b>Earlier forecast (faint line), 3 Jul 2026:</b> FY26 EPS 17.3p; FY27 EPS 20.9p.</div></div>
 <div data-view="h" hidden><div id="reveps"></div><div class="ocap"><b>EPS shown: adjusted, diluted.</b> Second halves are the full year less the first half, so their EPS is approximate. The first half of 2022 is as later restated. <b>Forecast (dashed), due about Mar 2027:</b> second-half revenue £219.3m, EPS 10.5p. Full year: £424.5m, EPS 16.6p (brokers’ adjusted EPS, 31 Dec 2026).</div></div>
 <div data-view="b" hidden><div id="revepsb"></div><div class="ocap"><b>EPS shown: brokers’ adjusted, diluted.</b> Past years are the brokers’ own figures, not the company’s. <span data-bk="0"><b>Cavendish, 24 Nov 2026:</b> FY24 15.9p, FY25 15.7p; forecasts (dashed) FY26 16.6p, FY27 20.7p, FY28 23.5p.<span data-was="0"> Before that (faint line), 7 Oct 2026: FY26 16.6p, FY27 20.3p, FY28 22.6p.</span></span> Company’s own adjusted EPS: FY24 14.3p, FY25 14.5p. Revenue is as in the Full year view.</div></div></div>
 </div></details>
@@ -1197,9 +1197,8 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
-<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"£","points":[{"p":"H1 FY21","d":"2021-09-03","r":168.1,"e":9.8,"h":1},{"p":"H2 FY21","d":"2022-03-18","r":175.0,"e":9.0,"h":2},{"p":"H1 FY22","d":"2022-09-01","r":188.8,"e":11.5,"h":1},{"p":"H2 FY22","d":"2023-03-16","r":192.4,"e":9.8,"h":2},{"p":"H1 FY23","d":"2023-09-05","r":184.4,"e":4.3,"h":1},{"p":"H2 FY23","d":"2024-03-20","r":180.1,"e":6.7,"h":2},{"p":"H1 FY24","d":"2024-09-04","r":175.7,"e":5.6,"h":1},{"p":"H2 FY24","d":"2025-03-20","r":182.2,"e":8.7,"h":2},{"p":"H1 FY25","d":"2025-09-04","r":193.2,"e":5.9,"h":1},{"p":"H2 FY25","d":"2026-03-19","r":210.3,"e":8.6,"h":2},{"p":"H1 FY26","d":"2026-09-03","r":205.2,"e":6.1,"h":1},{"d":"2027-03-18","about":1,"r":219.3,"e":10.5,"p":"H2 FY26","f":1,"h":2}],"years":[{"p":"FY21","d":"2022-03-18","r":343.1,"e":18.8},{"p":"FY22","d":"2023-03-16","r":381.2,"e":21.3},{"p":"FY23","d":"2024-03-20","r":364.5,"e":11.0},{"p":"FY24","d":"2025-03-20","r":357.9,"e":14.3},{"p":"FY25","d":"2026-03-19","r":403.5,"e":14.5},{"p":"FY26","d":"2027-03-18","about":1,"r":424.5,"e":16.6,"f":1},{"p":"FY27","d":"2028-03-16","about":1,"r":446.5,"e":20.8,"f":1}],"fe":"EPS, brokers’ adjusted","brokers":[{"n":"Cavendish","col":"#e06fa0","w":2.5,"pts":[{"p":"FY24","d":"2025-03-20","e":15.9},{"p":"FY25","d":"2026-03-19","e":15.7},{"p":"FY26","d":"2027-03-18","e":16.6,"f":1},{"p":"FY27","d":"2028-03-16","e":20.7,"f":1},{"p":"FY28","d":"2029-03-15","e":23.5,"f":1}],"was":[{"p":"FY26","d":"2027-03-18","e":16.6},{"p":"FY27","d":"2028-03-16","e":20.3},{"p":"FY28","d":"2029-03-15","e":22.6}]}]}</script>
+<script type="application/json" id="rev-eps-data">{"rev":"Revenue","eps":"Adjusted EPS","ccy":"£","points":[{"p":"H1 FY21","d":"2021-09-03","r":168.1,"e":9.8,"h":1},{"p":"H2 FY21","d":"2022-03-18","r":175.0,"e":9.0,"h":2},{"p":"H1 FY22","d":"2022-09-01","r":188.8,"e":11.5,"h":1},{"p":"H2 FY22","d":"2023-03-16","r":192.4,"e":9.8,"h":2},{"p":"H1 FY23","d":"2023-09-05","r":184.4,"e":4.3,"h":1},{"p":"H2 FY23","d":"2024-03-20","r":180.1,"e":6.7,"h":2},{"p":"H1 FY24","d":"2024-09-04","r":175.7,"e":5.6,"h":1},{"p":"H2 FY24","d":"2025-03-20","r":182.2,"e":8.7,"h":2},{"p":"H1 FY25","d":"2025-09-04","r":193.2,"e":5.9,"h":1},{"p":"H2 FY25","d":"2026-03-19","r":210.3,"e":8.6,"h":2},{"p":"H1 FY26","d":"2026-09-03","r":205.2,"e":6.1,"h":1},{"d":"2027-03-18","about":1,"r":219.3,"e":10.5,"p":"H2 FY26","f":1,"h":2}],"years":[{"p":"FY21","d":"2022-03-18","r":343.1,"e":18.8},{"p":"FY22","d":"2023-03-16","r":381.2,"e":21.3},{"p":"FY23","d":"2024-03-20","r":364.5,"e":11.0},{"p":"FY24","d":"2025-03-20","r":357.9,"e":14.3},{"p":"FY25","d":"2026-03-19","r":403.5,"e":14.5},{"p":"FY26","d":"2027-03-18","about":1,"r":424.5,"e":16.6,"w":{"e":17.3},"f":1},{"p":"FY27","d":"2028-03-16","about":1,"r":446.5,"e":20.8,"w":{"e":20.9},"f":1}],"fe":"EPS, brokers’ adjusted","brokers":[{"n":"Cavendish","col":"#e06fa0","w":2.5,"pts":[{"p":"FY24","d":"2025-03-20","e":15.9},{"p":"FY25","d":"2026-03-19","e":15.7},{"p":"FY26","d":"2027-03-18","e":16.6,"f":1},{"p":"FY27","d":"2028-03-16","e":20.7,"f":1},{"p":"FY28","d":"2029-03-15","e":23.5,"f":1}],"was":[{"p":"FY26","d":"2027-03-18","e":16.6},{"p":"FY27","d":"2028-03-16","e":20.3},{"p":"FY28","d":"2029-03-15","e":22.6}]}]}</script>
 <script>
-/* Broker version of page-reveps.js: used only on cards with rev_eps.brokers. Keep any other change the same in both files. */
 /* Revenue and EPS over the share price: full-year or half-year figures as steps, each held from results day until the next, dashed to the forecast. Scores nothing. */
 function driftRevEps(id, P, kind, BK, pick) { /* BK: brokers' EPS, one line each on a shared scale: [{n, col, w, pts, was}]. pick: the one singled out, the rest drawn faint */
   var D = JSON.parse(document.getElementById('drift-chart').textContent), Q = JSON.parse(document.getElementById('rev-eps-data').textContent);
@@ -1225,38 +1224,52 @@ function driftRevEps(id, P, kind, BK, pick) { /* BK: brokers' EPS, one line each
     if (X(y + '-01-01') >= L) s += '<line x1="' + f1(a) + '" x2="' + f1(a) + '" y1="360" y2="365" stroke="#8d8981"/>';
     if (b - a > 34) s += '<text x="' + f1((a + b) / 2) + '" y="382" text-anchor="middle" font-size="11" fill="#b5b1a6">' + y + '</text>';
   }
-  var ghosts = [];
+  var ghosts = [], tops = P.filter(function (p) { return p.e != null; }), most = Math.max.apply(null, tops.map(function (p) { return Math.max(p.e, p.w && p.w.e || p.e); })), least = Math.min(0, Math.min.apply(null, tops.map(function (p) { return p.e; })));
+  /* is the EPS step close under the revenue step? then revenue keeps its amount above the line, and its earlier forecast is left to the text and to hover */
+  function tight(p, yy) { if (BK || p.e == null) return false; var g = (most - p.e) / (most - least || 1), y = B - H * (1 - g) / 1.48; return y > yy - 4 && y - yy < 60; }
   if (pick != null) { ghosts = BK.filter(function (b, i) { return i !== pick; }); BK = [Object.assign({}, BK[pick], { w: 3 })]; }
   function series(key, col, lab, above, head, B0, ghost) {
     var s0 = s.length;
     var V = (B0 ? B0.pts : P).filter(function (p) { return p[key] != null; }); if (!V.length) return;
-    var all = (B0 ? N : V).map(function (p) { return p[key]; }).filter(function (v) { return v != null; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
+    var all = (B0 ? N : V).map(function (p) { return p[key]; }).concat(V.map(function (p) { return p.w ? p.w[key] : null; })).filter(function (v) { return v != null; }), mx = Math.max(0, Math.max.apply(null, all)), mn = Math.min(0, Math.min.apply(null, all)), sp = (mx - mn) || 1;
     var hi = mx + sp * head, lo = mn < 0 ? mn - sp * .1 : 0;
     function Y(v) { return B - (v - lo) / (hi - lo) * H; }
     if (lo < 0 && !(B0 && B0 !== BK[0])) s += '<line x1="' + L + '" x2="' + R + '" y1="' + f1(Y(0)) + '" y2="' + f1(Y(0)) + '" stroke="' + col + '" stroke-opacity=".55" stroke-dasharray="2 5"/><text x="' + (L + 4) + '" y="' + f1(Y(0) - 4) + '" font-size="10.5" fill="' + col + '">EPS 0</text>';
     var d = '', now = X(A), prev = null;
+    /* full-year view: the oldest saved forecast for the same year, faint and dotted, behind the current one */
+    if (!B0) {
+      var g0 = '', last = V.filter(function (p) { return !p.f; }).pop();
+      V.forEach(function (p, i) {
+        if (!p.w || p.w[key] == null) return;
+        var x = X(p.d), yy = Y(p.w[key]), end = V[i + 1] ? X(V[i + 1].d) : R;
+        g0 += (g0 ? ' V' : last ? 'M' + f1(x) + ',' + f1(Y(last[key])) + ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
+        if (key === 'r' && p.w.r > p.r && Y(p.r) - yy < 36 && tight(p, Y(p.r))) return;
+        if (Math.abs(p[key] - p.w[key]) >= .0299 * Math.abs(p.w[key])) later.push([(x + end) / 2, yy, 'was ' + lab(p.w[key]), p.w[key] > p[key], 0, '#c2b3b9', 1]);
+      });
+      if (g0) s += '<path d="' + g0 + '" fill="none" stroke="' + col + '" stroke-opacity=".7" stroke-width="2" stroke-dasharray="2 4"/>';
+    }
     /* the broker's previous forecast, faint, behind the current one */
     if (B0 && B0.was && BK.length < 2 && !ghost) {
       var W = B0.was, a0 = V.filter(function (p) { return !p.f; }).pop(), g = a0 ? 'M' + f1(X(W[0].d)) + ',' + f1(Y(a0.e)) : '';
       W.forEach(function (w, i) {
         var x = X(w.d), yy = Y(w.e), end = W[i + 1] ? X(W[i + 1].d) : R, c = V.filter(function (p) { return p.p === w.p; })[0];
         g += (g ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
-        if (c && Math.abs(c.e / w.e - 1) >= .01) later.push([(x + end) / 2, yy, 'was ' + eps(w.e), w.e > c.e, 0, '#c2b3b9']);
+        if (c && Math.abs(c.e / w.e - 1) >= .01) later.push([(x + end) / 2, yy, 'was ' + eps(w.e), w.e > c.e, 0, '#c2b3b9', 1]);
       });
       s += '<path d="' + g + '" fill="none" stroke="' + col + '" stroke-opacity=".65" stroke-width="2" stroke-dasharray="2 4"/>';
     }
     V.forEach(function (p, i) {
-      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : R, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
+      var x = X(p.d), yy = Y(p[key]), q = V[i + 1], end = q ? (q.f && !p.f ? now : X(q.d)) : p.f ? R : now, from = i && V[i - 1].f ? X(V[i - 1].d) : now;
       if (p.f) s += '<path d="M' + f1(from) + ',' + f1(prev) + ' H' + f1(x) + ' V' + f1(yy) + ' H' + f1(end) + '" fill="none" stroke="' + col + '" stroke-width="' + (B0 ? B0.w : 2.5) + '" stroke-dasharray="5 4"/>';
       else d += (d ? ' V' : 'M' + f1(x) + ',') + f1(yy) + ' H' + f1(end);
-      var tip = B0 ? '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + BK.map(function (b) { var q = b.pts.filter(function (o) { return o.p === p.p; })[0]; var o = (b.was || []).filter(function (o) { return o.p === p.p; })[0]; return q ? b.n + ' ' + eps(q.e) + (o && o.e !== q.e ? ', was ' + eps(o.e) : '') + '<br>' : ''; }).join('') + 'Adjusted EPS, by broker<br>' + (p.f ? 'Results due about ' + day(p.d).replace(/^\d+ /, '') : 'Results ' + day(p.d)) : '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
+      var tip = B0 ? '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + BK.map(function (b) { var q = b.pts.filter(function (o) { return o.p === p.p; })[0]; var o = (b.was || []).filter(function (o) { return o.p === p.p; })[0]; return q ? b.n + ' ' + eps(q.e) + (o && o.e !== q.e ? ', was ' + eps(o.e) : '') + '<br>' : ''; }).join('') + 'Adjusted EPS, by broker<br>' + (p.f ? 'Results due about ' + day(p.d).replace(/^\d+ /, '') : 'Results ' + day(p.d)) : '<b>' + p.p + (p.f ? ' forecast' : '') + '</b><br>' + (p.r != null ? Q.rev + ' ' + rev(p.r) + (p.w && p.w.r != null ? ', was ' + rev(p.w.r) : '') + '<br>' : '') + (p.e != null ? (p.f ? Q.fe : kind === 'full-year' && Q.yeps || Q.eps) + ' ' + eps(p.e) + (p.w && p.w.e != null ? ', was ' + eps(p.w.e) : '') + '<br>' : '') + (p.h === 2 ? 'Full year less first half<br>' : '') +
         (p.f ? 'Results due ' + (p.about ? 'about ' + day(p.d).replace(/^\d+ /, '') : day(p.d)) : 'Results ' + day(p.d));
       /* the whole step answers to hover and tap */
       var ti = tips.indexOf(tip); if (ti < 0) { ti = tips.length; tips.push(tip); }
       if (ghost) { prev = yy; return; }
       if (!(B0 && B0 !== BK[0] && BK[0].pts.some(function (o) { return o.p === p.p && Math.abs(Y(o.e) - yy) < 17; })))
       for (var h = x + 6; h < end; h += 14) { hits.push([h, yy, ti, 8]); }
-      var side = above || yy > B - 22, show = true;
+      var side = !B0 && p.w && p.w[key] != null ? p.w[key] < p[key] || key === 'r' && tight(p, yy) : above || yy > B - 22, show = true;
       if (B0 && BK.length > 1) { /* several brokers: only the highest (above its line) and the lowest (below) are printed, the rest are in the text and on hover */
         var same = []; BK.forEach(function (b) { b.pts.forEach(function (o) { if (o.p === p.p) same.push([o.e, b]); }); });
         same.sort(function (a, b) { return b[0] - a[0]; });
@@ -1274,16 +1287,16 @@ function driftRevEps(id, P, kind, BK, pick) { /* BK: brokers' EPS, one line each
   ghosts.forEach(function (b) { series('e', b.col, eps, false, .48, Object.assign({}, b, { w: 1.8 }), true); });
   if (BK) BK.forEach(function (b, i) { series('e', b.col, eps, false, .48, b); }); else series('e', '#c98500', eps, false, .48);
   later.sort(function (a, b) { return (b[4] || 0) - (a[4] || 0); }).forEach(function (q) {
-    var w = q[2].length * 3.4 + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - 9, dn = q[1] + 18, done = false;
+    var sm = q[6], w = q[2].length * (sm ? 2.5 : 3.4) + 2, x = Math.max(L + w, Math.min(R - w + 12, q[0])), up = q[1] - (sm ? 6 : 9), dn = q[1] + (sm ? 13 : 18), done = false;
     (q[3] ? [up, dn] : [dn, up]).forEach(function (y) {
       if (done || y < 12 || y > B - 3) return;
-      var b = [x - w, y - 10, x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
+      var b = [x - w, y - (sm ? 7 : 10), x + w, y + 2], y2 = y + (y < q[1] ? -14 : 14); if (q[4]) { b[0] = Math.min(b[0], x - 23); b[2] = Math.max(b[2], x + 23); b[1] = Math.min(b[1], y2 - 10); b[3] = Math.max(b[3], y2 + 2); }
       if (boxes.some(function (o) { return o[0] < b[2] && o[2] > b[0] && o[1] < b[3] && o[3] > b[1]; })) return;
       done = true; boxes.push(b);
-      txt += T(x, y, q[2], q[5]) + (q[4] ? T(x, y2, 'forecast') : '');
+      txt += T(x, y, q[2], q[5], sm) + (q[4] ? T(x, y2, 'forecast') : '');
     });
   });
-  function T(x, y, t, c) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="11.5" font-weight="600" fill="' + (c || '#f2f0ea') + '" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
+  function T(x, y, t, c, sm) { return '<text x="' + f1(x) + '" y="' + f1(y) + '" text-anchor="middle" font-size="' + (sm ? 8.5 : 11.5) + '" font-weight="600" fill="' + (c || '#f2f0ea') + '" stroke="#1a1916" stroke-width="4" stroke-linejoin="round" paint-order="stroke">' + t + '</text>'; }
   svg.insertAdjacentHTML('beforeend', s + txt);
   el._dcHits = hits; el._dcTips = tips;
 }
@@ -1292,7 +1305,7 @@ document.addEventListener('DOMContentLoaded', function () {
   driftRevEps('reveps', Q.points, 'half-year');
   driftRevEps('revepsy', Q.years, 'full-year');
   if (Q.brokers) {
-    var only = Q.years.map(function (y) { var o = Object.assign({}, y); o.e = null; return o; }), names = document.querySelectorAll('.bks button');
+    var only = Q.years.map(function (y) { var o = Object.assign({}, y); o.e = null; delete o.w; return o; }), names = document.querySelectorAll('.bks button');
     var draw = function (pick) {
       driftRevEps('revepsb', only, 'full-year', Q.brokers, pick);
       names.forEach(function (b, i) { b.setAttribute('aria-pressed', i === (pick == null ? 0 : pick + 1)); });
@@ -1318,7 +1331,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 /* the key names only the lines on show */
 document.addEventListener('DOMContentLoaded', function () {
-  var box = document.getElementById('revepsb').closest('.rkc');
+  var box = document.getElementById('revepsb'); if (!box) return; box = box.closest('.rkc');
   box.querySelectorAll('.rsw button').forEach(function (b) {
     b.addEventListener('click', function () { box.querySelectorAll('[data-key]').forEach(function (k) { k.hidden = (k.dataset.key === 'b') !== (b.value === 'b'); }); });
   });
