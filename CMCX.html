@@ -371,6 +371,23 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 .rsw button{font:inherit;font-size:11px;padding:4px 10px;border:0;background:none;color:var(--mute);cursor:pointer}
 .rsw button[aria-pressed=true]{background:#3987e5;color:#fff;font-weight:600}
 /* ==== END RANK CHARTS DRAWER ==== */
+/* best guess at the next result (optional, unscored) */
+.odds{margin:16px 0 0;padding:14px 17px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.odds h3{font-size:16px;line-height:1.3;margin:0 0 10px}
+.odds h3 span{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px;white-space:nowrap}
+.ostat{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:var(--mute)}
+.ostat b{font-size:17px;color:var(--ink);margin-left:2px}
+.ostat .top{color:var(--ink)}
+.ostat div:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c)}
+.odds .g{--c:var(--green)}.odds .a{--c:var(--amber)}.odds .r{--c:var(--red)}
+.obar{display:flex;gap:2px;height:8px;margin:8px 0 10px;border-radius:4px;overflow:hidden}
+.obar i{background:var(--c)}
+.opast{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.obasis{font-size:13px;line-height:1.45;margin:0 0 10px;color:var(--mute)}
+.owhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 26px}
+.owhy h4{font-size:13.5px;margin:0 0 4px}
+.owhy ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}.owhy li{margin-bottom:5px}
+@media(max-width:760px){.owhy{grid-template-columns:minmax(0,1fr)}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -428,6 +445,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <li>What confirms it: income heading past £550m, costs near £280m, and ASB and Westpac going live on the new dates.</li>
 <li>What breaks it: costs well over £280m without extra income, or the big partners trading less.</li>
 </ul>
+<section class="odds"><h3>Best guess: June 2027 results <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>20%</b></div><div class="a top">In line <b>50%</b></div><div class="r">Miss <b>30%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:20"></i><i class="a" style="flex:50"></i><i class="r" style="flex:30"></i></div><p class="obasis">Against CMC’s own guide of £250m EBITDA for the year to March 2027. In line means within 5%: £237.5m to £262.5m.</p><div class="owhy"><div><h4>Why it could hold</h4><ul><li>The guide was repeated in November, two months into the second half, with “strong momentum”.</li><li>Income has met or beaten every guide since 2024. Last year’s £392.6m beat the £389m pointed to in November.</li><li>If income matches the first half’s £286.6m, the year lands near £573m, above the £550m floor.</li></ul></div><div><h4>Why it could miss</h4><ul><li>The second half needs £133.5m. The first made £116.5m, on record income.</li><li>Costs before bonuses were £152.5m in the first half. The £280m guide for them wasn’t repeated, and costs overshot last year and the year before.</li></ul></div></div></section>
 </div>
 </div>
 
@@ -460,7 +478,7 @@ details.sub>summary .stamp{color:var(--mute);margin-left:12px;font-weight:400}
 <b>Condition 2 — Language · not fired</b><p>The last five scores are +1, +2, +2, +3, +1. Two rises running from zero or below would light it green. Two falls would light it red.</p>
 <b>Condition 3 — Disclosure · 🟠 not counted</b><p>The cost guide went missing in November, just as first-half costs ran above half of it. Regular quarterly updates stopped after January 2025. The costs themselves are still printed, so this is a caution.</p>
 <b>How the direction was judged</b><p>Judged on all the evidence, not on the count of lights.</p><ul><li><strong>For up.</strong> Income up 54%, profit up 115%. The guide went from £460m to £480m to at least £550m. More than half of it is already in. Most of the growth came from banks and brokers, not from a wild market.</li><li><strong>For down.</strong> The guide means less income in the second half. Costs are running above the £280m guide. Investing growth slowed from 29% to 8%. Westpac has slipped. Capital needs doubled.</li><li><strong>Why Turning Up.</strong> The warnings are about how fast it grows from here. None says profit is about to fall, and the guide needs a better second half for profit.</li><li><strong>Stable/Watch</strong> was the next closest. It would be right if costs top £280m without income beating £550m.</li></ul>
-<b>Movement</b><p>First build, no earlier state.</p><b>Audit</b><p>Checked 2 January 2027 against the company announcements on file, before publishing.</p><ul><li>All 27 quotes and 8 longer passages match word for word.</li><li>211 figures from the accounts and results text were looked up: income, profit, costs, earnings per share, capital, cash flow and places. All found.</li><li>142 numbers in the drift table were looked up in their own document. All found.</li><li>Every score and colour was recalculated by script from the same figures.</li><li>Fixed: two drift cells that showed figures the document didn’t print (first-half FY26 costs, and Australian income for the first half of FY25), a quote that was too short, the description of two other documents, a “New CFO” marker where no finance chief was named, and a line on where growth came from.</li><li>Not checked against an original: the Hatch purchase, the finance chief’s departure, the newest director and recent trading client numbers. These come from web summaries.</li></ul></div></details>
+<b>Movement</b><p>First build, no earlier state.</p><b>Audit</b><p>Checked 2 January 2027 against the company announcements on file, before publishing.</p><ul><li>All 27 quotes and 8 longer passages match word for word.</li><li>211 figures from the accounts and results text were looked up: income, profit, costs, earnings per share, capital, cash flow and places. All found.</li><li>142 numbers in the drift table were looked up in their own document. All found.</li><li>Every score and colour was recalculated by script from the same figures.</li><li>Fixed: two drift cells that showed figures the document didn’t print (first-half FY26 costs, and Australian income for the first half of FY25), a quote that was too short, the description of two other documents, a “New CFO” marker where no finance chief was named, and a line on where growth came from.</li><li>Not checked against an original: the Hatch purchase, the finance chief’s departure, the newest director and recent trading client numbers. These come from web summaries.</li><li>The best-guess box: every figure in it was checked against the November 2026, June 2026 and November 2025 results. The percentages are a judgement.</li></ul></div></details>
 </div></details>
 </section>
 
