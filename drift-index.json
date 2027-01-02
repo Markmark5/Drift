@@ -5518,53 +5518,6 @@
    "chart": "charts/HLMA.json?v=2027-01-02.6665"
   },
   {
-   "ticker": "COST",
-   "company": "Costain Group PLC",
-   "kind": "ticker",
-   "direction": "watch",
-   "headline": "Revenue is growing again and there are targets for more. But the proof is still to come, and the margin aim has quietly slipped.",
-   "trigger": "0 of 3 counted: guide held on 19 November 2026 with revenue up but Natural Resources margin down; language steady; margin aim lowered without comment while new growth targets arrived",
-   "alert": false,
-   "fired": 0,
-   "fired_of": 3,
-   "lights": "a-a",
-   "rns_type": "Trading Update",
-   "rns_date": "2026-11-19",
-   "build_date": "2027-01-02",
-   "spec_version": "v5.9",
-   "next_test": "March 2027 (last year: 10 March), full-year results: operating profit against £50.5m, order book above £3.5bn, and whether 2027 is still a step change.",
-   "url": "COST.html",
-   "grid": {
-    "labels": [
-     "R1",
-     "R2",
-     "R3",
-     "R4",
-     "R5"
-    ],
-    "periods": [
-     "H2 22",
-     "H1 23",
-     "H2 23",
-     "H1 24",
-     "H2 24",
-     "H1 25",
-     "H2 25",
-     "H1 26",
-     "H2 26"
-    ],
-    "rows": [
-     "arrrggga-",
-     "araggggaa",
-     "gggagggr-",
-     "grrrgrrga",
-     "rrrarrgaa"
-    ],
-    "note": "R1 signed order book · R2 forward work · R3 Natural Resources margin · R4 revenue · R5 adjusted operating profit; rightmost = Buy/Sell investor day update, 19 Nov 2026"
-   },
-   "chart": "charts/COST.json?v=2027-01-02.7899"
-  },
-  {
    "ticker": "CMCX",
    "company": "CMC Markets plc",
    "kind": "ticker",
@@ -5657,6 +5610,53 @@
     "note": "R1 Consumer sales · R2 digital library sales · R3 Academic sales · R4 adjusted profit margin · R5 adjusted profit before tax; rightmost = first half FY27, results of 22 Oct 2026"
    },
    "chart": "charts/BMY.json?v=2027-01-02.8b77"
+  },
+  {
+   "ticker": "COST",
+   "company": "Costain Group PLC",
+   "kind": "ticker",
+   "direction": "watch",
+   "headline": "Revenue is growing again and there are targets for more. But the proof is still to come, and the margin aim has quietly slipped.",
+   "trigger": "0 of 3 counted: guide held on 19 November 2026 with revenue up but Natural Resources margin down; language steady; margin aim lowered without comment while new growth targets arrived",
+   "alert": false,
+   "fired": 0,
+   "fired_of": 3,
+   "lights": "a-a",
+   "rns_type": "Trading Update",
+   "rns_date": "2026-11-19",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (last year: 10 March), full-year results: operating profit against £50.5m, order book above £3.5bn, and whether 2027 is still a step change.",
+   "url": "COST.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H2 22",
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26"
+    ],
+    "rows": [
+     "arrrggga-",
+     "araggggaa",
+     "gggagggr-",
+     "grrrgrrga",
+     "rrrarrgaa"
+    ],
+    "note": "R1 signed order book · R2 forward work · R3 Natural Resources margin · R4 revenue · R5 adjusted operating profit; rightmost = Buy/Sell investor day update, 19 Nov 2026"
+   },
+   "chart": "charts/COST.json?v=2027-01-02.7899"
   }
  ]
 }

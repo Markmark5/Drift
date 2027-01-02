@@ -365,6 +365,23 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 .rsw button{font:inherit;font-size:11px;padding:4px 10px;border:0;background:none;color:var(--mute);cursor:pointer}
 .rsw button[aria-pressed=true]{background:#3987e5;color:#fff;font-weight:600}
 /* ==== END RANK CHARTS DRAWER ==== */
+/* best guess at the next result (optional, unscored) */
+.odds{margin:16px 0 0;padding:14px 17px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.odds h3{font-size:16px;line-height:1.3;margin:0 0 10px}
+.odds h3 span{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px;white-space:nowrap}
+.ostat{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:var(--mute)}
+.ostat b{font-size:17px;color:var(--ink);margin-left:2px}
+.ostat .top{color:var(--ink)}
+.ostat div:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c)}
+.odds .g{--c:var(--green)}.odds .a{--c:var(--amber)}.odds .r{--c:var(--red)}
+.obar{display:flex;gap:2px;height:8px;margin:8px 0 10px;border-radius:4px;overflow:hidden}
+.obar i{background:var(--c)}
+.opast{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.obasis{font-size:13px;line-height:1.45;margin:0 0 10px;color:var(--mute)}
+.owhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 26px}
+.owhy h4{font-size:13.5px;margin:0 0 4px}
+.owhy ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}.owhy li{margin-bottom:5px}
+@media(max-width:760px){.owhy{grid-template-columns:minmax(0,1fr)}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -421,6 +438,7 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 <li>What flips it up: the second half delivers, and the signed order book grows past £3.6bn with 2027 guided higher.</li>
 <li>What flips it down: revenue falls short again, or Natural Resources’ margin drops for a second half.</li>
 </ul>
+<section class="odds"><h3>Best guess: March 2027 results <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>10%</b></div><div class="a top">In line <b>75%</b></div><div class="r">Miss <b>15%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:10"></i><i class="a" style="flex:75"></i><i class="r" style="flex:15"></i></div><p class="obasis">Against the £50.5m adjusted operating profit forecast the company quotes. In line means within 5%: £48.0m to £53.0m.</p><div class="owhy"><div><h4>Why it could hold</h4><ul><li>The company confirmed “in line with market expectations” on 19 November, with six weeks of the year left.</li><li>2025 profit was £47.1m against a £46.4m forecast. 2024’s £43.1m was inside the £41.9–43.3m range quoted.</li><li>In August, 91% of the year’s forecast revenue was already secured.</li></ul></div><div><h4>Why it could miss</h4><ul><li>The second half needs £33.2m. Last year’s made £30.3m, helped by finished contracts that aren’t expected to repeat.</li><li>Revenue has to rise by about a third on last year’s second half. In 2025 revenue missed its forecast.</li><li>Natural Resources, the bigger earner, kept less of each £100 in the first half.</li></ul></div></div></section>
 </div>
 </div>
 
@@ -452,7 +470,7 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 <b>Condition 2 — Language · not fired</b><p>The last five scores are +1, 0, 0, +1, 0. Steady.</p>
 <b>Condition 3 — Disclosure · 🟡 noted, not counted</b><p>No ranked figure was withheld. But the margin aim moved from “in excess of 5.0%” to 4.5–5.0% with no comment, after three and a half years. Against that, there are proper growth targets for the first time.</p>
 <b>How the direction was judged</b><p>Judged on all the evidence, not on the count of lights.</p><ul><li><strong>For up.</strong> Revenue has turned. The signed order book is nearly double its 2024 low, and forward work is almost seven times 2025’s revenue. Cash is strong, and targets and buybacks are bigger.</li><li><strong>For down.</strong> The signed order book and forward work both stood still in the first half. The margin aim is lower. Natural Resources, which earns two thirds of divisional profit, kept less of each £100.</li><li><strong>Why Stable/Watch.</strong> The growth is promised for the second half of 2026 and for 2027. The first half’s profit rose just 3%. Revenue fell short of forecasts in 2025.</li><li><strong>Turning Up</strong> was the next closest. March’s results will show whether the second half arrived.</li></ul>
-<b>Movement</b><p>First build, no earlier state.</p><b>Audit</b><p>Checked against the source announcements on 2 January 2027. 64 files: 24 used, 40 left out. 24 quotes and 7 passages match word for word. 173 reported figures and 94 numbers in the disclosure table were found in their documents. Worked-out margins agree with the printed ones. The 12-month cash movement ties to the change in net cash, £144.9m to £164.4m. Growth rates and colours come from one script.</p><p><b>Found and fixed.</b> A backtest cell for the order book said “falling” where the last reading was flat. Revenue fell for three years, not two and a half. Natural Resources’ margin drop was called the first on file; it also fell in 2021. Two claims the announcements don’t support, about HS2’s share of rail work and how contracts are paid, were taken out. The Natural Resources against Transportation comparison now says it is for the first half only. Two quotes were cut to length and one lengthened.</p></div></details>
+<b>Movement</b><p>First build, no earlier state.</p><b>Audit</b><p>Checked against the source announcements on 2 January 2027. 64 files: 24 used, 40 left out. 24 quotes and 7 passages match word for word. 173 reported figures and 94 numbers in the disclosure table were found in their documents. Worked-out margins agree with the printed ones. The 12-month cash movement ties to the change in net cash, £144.9m to £164.4m. Growth rates and colours come from one script. The figures in the best-guess box were checked the same way.</p><p><b>Found and fixed.</b> A backtest cell for the order book said “falling” where the last reading was flat. Revenue fell for three years, not two and a half. Natural Resources’ margin drop was called the first on file; it also fell in 2021. Two claims the announcements don’t support, about HS2’s share of rail work and how contracts are paid, were taken out. The Natural Resources against Transportation comparison now says it is for the first half only. Two quotes were cut to length and one lengthened.</p></div></details>
 </div></details>
 </section>
 
