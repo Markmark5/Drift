@@ -49,6 +49,11 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 .sortbtn{font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;
   border-radius:3px;cursor:pointer;color:var(--text-secondary);background:transparent;border:1px solid var(--border);}
 .sortbtn.active{color:var(--text-primary);border-color:var(--border-bright);background:#ffffff08;}
+.sortbtn.beat{color:var(--green);border-color:var(--green-mid);background:var(--green-dim);}
+.sortbtn.miss{color:var(--red);border-color:var(--red-mid);background:var(--red-dim);}
+.odds{font-size:11.5px;font-weight:600;margin:6px 0 0;line-height:1.5;color:var(--text-secondary);}
+.odds span{margin-right:10px;white-space:nowrap;} .odds small{display:block;font-size:10.5px;font-weight:400;}
+.odds .b{color:var(--green);} .odds .i{color:var(--amber);} .odds .m{color:var(--red);}
 .dirbtn{margin-left:auto;}
 .srch{margin-left:8px;display:flex;align-items:center;gap:6px;}
 .srch input{background:var(--surface2);border:1px solid var(--border);border-radius:3px;color:var(--text-primary);
@@ -184,6 +189,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
       <button class="sortbtn" data-sort="ticker">A–Z</button>
       <button class="sortbtn" data-sort="next" title="Earliest next test first">Next test</button>
       <button class="sortbtn" data-sort="changed" title="Cards whose direction has changed, newest change first">Changed</button>
+      <button class="sortbtn" data-sort="odds" title="Best guess at the next result: likeliest to beat first; click again for likeliest to miss. Only cards with a guess">Meet/Beat</button>
       <button class="sortbtn dirbtn" data-sort="direction">Direction</button>
       <span class="srch">
         <input id="q" type="text" placeholder="Search ticker…" autocomplete="off">
@@ -233,7 +239,7 @@ body{background:var(--bg);font-family:var(--mono);color:var(--text-primary);font
 <script src="chart.js?v=1.10"></script>
 <script>
 var OWNER='Markmark5',REPO='Drift',BRANCH='main';
-var DATA=null,CHG={},SORT='build',UPFILE=null,DIRWORST=false;
+var DATA=null,CHG={},SORT='build',UPFILE=null,DIRWORST=false,MISSFIRST=false;
 var DIRLBL={up:'Turning Up',down:'Turning Down',watch:'Stable — Watch'};
 var DIRORD={up:0,watch:1,down:2};
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -334,6 +340,12 @@ function chgHTML(x){
   return '<div class="chg"><span class="c-'+c.from+'">'+CHLBL[c.from]+'</span> → <span class="c-'+x.direction+'">'+CHLBL[x.direction]+'</span> <small>'+
     chgDay(c)+(c.why==='review'?', card re-read, no new RNS':'')+'</small></div>';
 }
+/* Best guess at the next result: read from the card's own page by the same build step, so wall, app and card agree. */
+function odds(x){var c=rec(x);return x.kind==='ticker'&&c&&c.guess||null;}
+function oddsHTML(x){
+  var g=SORT==='odds'&&odds(x);if(!g)return '';
+  return '<div class="odds"><span class="b">Beat '+g.beat+'%</span><span class="i">In line '+g.inline+'%</span><span class="m">Miss '+g.miss+'%</span><small>Best guess, '+esc(g.when)+'</small></div>';
+}
 var DIRLAB={up:'up',down:'down',watch:'watch'};
 var DIRRANK={down:0,watch:1,up:2};
 function mvHTML(x,f){
@@ -403,6 +415,12 @@ function render(){
     if(!Q)t=t.filter(chg);
     t.sort(function(a,b){var p=chg(a),q=chg(b);return (q?q.at:0)-(p?p.at:0)||a.ticker.localeCompare(b.ticker);});
   }
+  if(SORT==='odds'){
+    if(!Q)t=t.filter(odds);
+    var k1=MISSFIRST?'miss':'beat',k2=MISSFIRST?'beat':'miss';
+    t.sort(function(a,b){var p=odds(a),q=odds(b);
+      return (q?1:0)-(p?1:0) || (p?q[k1]-p[k1]||p[k2]-q[k2]:0) || a.ticker.localeCompare(b.ticker);});
+  }
   if(SORT==='direction')t.sort(function(a,b){
     var f=function(x){return (typeof x.fired==='number')?x.fired:-1;};
     var o=DIRWORST?{down:0,watch:1,up:2}:DIRORD;
@@ -420,13 +438,14 @@ function render(){
   if(SORT==='build')t.forEach(function(x){var g='Updated '+chgDay({at:pushedAt(x)});NT[x.ticker]={g:g};NG[g]=(NG[g]||0)+1;});
   var n={up:0,down:0,watch:0},lastG='';
   t.forEach(function(x){n[x.direction]++;});
-  document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+(SORT==='changed'&&!Q?' changed':'')+' tickers · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
+  document.getElementById('summary').textContent=t.length+(Q?' of '+DATA.tickers.length:'')+(SORT==='changed'&&!Q?' changed':'')+' tickers'+(SORT==='odds'&&!Q?' with a best guess':'')+' · '+n.down+' down · '+n.watch+' watch · '+n.up+' up';
   if(Q&&!t.length){document.getElementById('wall').innerHTML='<div class="empty">No ticker matching "'+Q+'"</div>';return;}
   if(!t.length&&SORT==='changed'){document.getElementById('wall').innerHTML='<div class="empty">No direction changes to show. If that looks wrong, reload the page.</div>';return;}
+  if(!t.length&&SORT==='odds'){document.getElementById('wall').innerHTML='<div class="empty">No best guesses to show. If that looks wrong, reload the page.</div>';return;}
   document.getElementById('meta').textContent='index updated '+DATA.updated;
   var w=document.getElementById('wall');w.innerHTML='';
   t.forEach(function(x){
-    if(SORT!=='ticker'&&SORT!=='direction'&&NT[x.ticker].g!==lastG){
+    if(SORT!=='ticker'&&SORT!=='direction'&&SORT!=='odds'&&NT[x.ticker].g!==lastG){
       lastG=NT[x.ticker].g;
       var h=document.createElement('div');h.className='mhdr';
       h.innerHTML=lastG+'<span>'+NG[lastG]+(NG[lastG]===1?' ticker':' tickers')+'</span>';w.appendChild(h);
@@ -443,7 +462,7 @@ function render(){
         '</span><span class="dir">'+DIRLBL[x.direction]+'</span></div>'+
       ((x.kind==='sector'&&!hasC)?'':'<div class="co" style="display:flex;align-items:center;justify-content:space-between">'+
         '<span>'+(x.kind==='sector'?'':x.company)+'</span></div>')+
-      chgHTML(x)+
+      chgHTML(x)+oddsHTML(x)+
       (hasC?'<div class="pxbox"><div class="pxc"><div class="pxmsg">loading price…</div></div>'+
         '<div class="pxleg">'+DriftChart.legend('dark')+'</div></div>':gridHTML(x))+
       pipHTML(x)+
@@ -501,13 +520,19 @@ function dirLabel(){
     ? 'Direction · <span style="color:'+(DIRWORST?'var(--red)':'var(--green)')+'">'+(DIRWORST?'Worst first':'Best first')+'</span>'
     : 'Direction';
 }
+function oddsLabel(){
+  var b=document.querySelector('.sortbtn[data-sort="odds"]'),on=SORT==='odds';
+  b.textContent=on?(MISSFIRST?'Miss first':'Beat first'):'Meet/Beat';
+  b.classList.toggle('beat',on&&!MISSFIRST);b.classList.toggle('miss',on&&MISSFIRST);
+}
 document.querySelectorAll('.sortbtn').forEach(function(b){
   b.onclick=function(){
     var s=b.dataset.sort;
     if(s==='direction'&&SORT==='direction')DIRWORST=!DIRWORST;
     else if(s==='direction')DIRWORST=false;
+    if(s==='odds')MISSFIRST=SORT==='odds'&&!MISSFIRST;
     document.querySelectorAll('.sortbtn').forEach(function(x){x.classList.remove('active');});
-    b.classList.add('active');SORT=s;dirLabel();if(DATA)render();
+    b.classList.add('active');SORT=s;dirLabel();oddsLabel();if(DATA)render();
   };
 });
 
