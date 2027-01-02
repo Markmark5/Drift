@@ -6080,6 +6080,53 @@
     "note": "R1 billings · R2 gross profit per employee · R3 customer growth · R4 gross profit · R5 operating profit; rightmost = Buy/Sell first-quarter update, 12 Nov 2026, words only"
    },
    "chart": "charts/SCT.json?v=2027-01-02.7add"
+  },
+  {
+   "ticker": "ROSE",
+   "company": "Rosebank Industries plc",
+   "kind": "ticker",
+   "direction": "up",
+   "headline": "Third raise since July. The newest business is growing 14% and margins are rising, but orders and the debt figure go unmentioned.",
+   "trigger": "2 of 3 fired, both up. Numbers green: third raise, ECI margin 16.8% from 15.7%, MW Components sales up 14%. Language green: +2 then +3 twice. Disclosure amber: orders and net debt not covered",
+   "alert": true,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "gga",
+   "rns_type": "Trading Update",
+   "rns_date": "2026-11-25",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "March 2027 (last year: 3 March): full-year results. Adjusted operating profit against $321m, net debt, CPM’s margin, and the first guide for 2027.",
+   "url": "ROSE.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26"
+    ],
+    "rows": [
+     "-----gggg",
+     "-------xg",
+     "-------gg",
+     "-------ra",
+     "-------rg"
+    ],
+    "note": "R1 ECI margin · R2 MW Components sales · R3 Electrification & Industrial sales · R4 CPM spare parts · R5 Appliance & HVAC sales; rightmost = Buy/Sell trading update, 25 Nov 2026"
+   },
+   "chart": "charts/ROSE.json?v=2027-01-02.8a85"
   }
  ]
 }
