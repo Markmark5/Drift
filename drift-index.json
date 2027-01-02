@@ -5751,6 +5751,53 @@
     "note": "R1 fund profit share · R2 fee-paying money · R3 margin on fees · R4 adjusted profit · R5 management fees; figures to June 2026, guide from the Buy/Sell trading update, 7 Oct 2026"
    },
    "chart": "charts/BPT.json?v=2027-01-02.16e8"
+  },
+  {
+   "ticker": "GTLY",
+   "company": "Gateley (Holdings) Plc",
+   "kind": "ticker",
+   "direction": "watch",
+   "headline": "First-half margin is clearly up for the first time in five years. But a class-action win of undisclosed size helped, and debt hasn’t fallen.",
+   "trigger": "2 of 3 fired, in opposite directions. Numbers green: first-half margin over 10% from 9.2%, sales up about 12%. Disclosure red: profit before tax left out, class-action win not sized. Language amber, recovered from −1",
+   "alert": false,
+   "fired": 2,
+   "fired_of": 3,
+   "lights": "gar",
+   "rns_type": "First-half Trading Update",
+   "rns_date": "2026-12-15",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (date given: 13 January): half-year results. Profit before tax against £9.5m, unbilled work against 73 days, and how big the class-action win was.",
+   "url": "GTLY.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "rrrrrgar-",
+     "rrrraarag",
+     "rrragrrrr",
+     "agrragrax",
+     "agrrraggg"
+    ],
+    "note": "R1 unbilled work · R2 operating margin · R3 net cash or debt · R4 profit before tax · R5 group sales; rightmost = Buy/Sell trading update, 15 Dec 2026"
+   },
+   "chart": "charts/GTLY.json?v=2027-01-02.ea44"
   }
  ]
 }
