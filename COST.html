@@ -378,10 +378,10 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 .obar i{background:var(--c)}
 .opast{font-size:12.5px;color:var(--mute);margin:8px 0 0}
 .obasis{font-size:13px;line-height:1.45;margin:0 0 10px;color:var(--mute)}
-.owhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 26px}
-.owhy h4{font-size:13.5px;margin:0 0 4px}
+.owhy{display:flex;gap:12px 28px}.owhy>div{flex-basis:200px;min-width:0}
+.owhy h4{font-size:14px;margin:0 0 4px}.owhy h4:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--c)}.owhy h4 span{font-weight:400;color:var(--mute);margin-left:3px}
 .owhy ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5}.owhy li{margin-bottom:5px}
-@media(max-width:760px){.owhy{grid-template-columns:minmax(0,1fr)}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
+@media(max-width:760px){.owhy{display:block}.owhy>div+div{margin-top:13px}.odds h3 span{display:block;margin:2px 0 0}.ostat{gap:4px 12px;font-size:13px}.ostat b{font-size:16px}.ostat div:before{margin-right:4px}}
 </style></head><body><div class="wrap">
 
 <!-- ================= VERDICT CARD ================= -->
@@ -438,7 +438,7 @@ tr.secbar.unsc + .vrow .val{font-weight:600}
 <li>What flips it up: the second half delivers, and the signed order book grows past £3.6bn with 2027 guided higher.</li>
 <li>What flips it down: revenue falls short again, or Natural Resources’ margin drops for a second half.</li>
 </ul>
-<section class="odds"><h3>Best guess: March 2027 results <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>10%</b></div><div class="a top">In line <b>75%</b></div><div class="r">Miss <b>15%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:10"></i><i class="a" style="flex:75"></i><i class="r" style="flex:15"></i></div><p class="obasis">Against the £50.5m adjusted operating profit forecast the company quotes. In line means within 5%: £48.0m to £53.0m.</p><div class="owhy"><div><h4>Why it could hold</h4><ul><li>The company confirmed “in line with market expectations” on 19 November, with six weeks of the year left.</li><li>2025 profit was £47.1m against a £46.4m forecast. 2024’s £43.1m was inside the £41.9–43.3m range quoted.</li><li>In August, 91% of the year’s forecast revenue was already secured.</li></ul></div><div><h4>Why it could miss</h4><ul><li>The second half needs £33.2m. Last year’s made £30.3m, helped by finished contracts that aren’t expected to repeat.</li><li>Revenue has to rise by about a third on last year’s second half. In 2025 revenue missed its forecast.</li><li>Natural Resources, the bigger earner, kept less of each £100 in the first half.</li></ul></div></div></section>
+<section class="odds"><h3>Best guess: March 2027 results <span>A judgement, not scored</span></h3><div class="ostat"><div class="g">Beat <b>10%</b></div><div class="a top">In line <b>75%</b></div><div class="r">Miss <b>15%</b></div></div><div class="obar" aria-hidden="true"><i class="g" style="flex:10"></i><i class="a" style="flex:75"></i><i class="r" style="flex:15"></i></div><p class="obasis">Against the £50.5m adjusted operating profit forecast the company quotes. In line means within 5%: £48.0m to £53.0m.</p><div class="owhy"><div style="flex-grow:75"><h4 class="a">Why in line <span>75%</span></h4><ul><li>The company confirmed “in line with market expectations” on 19 November, with six weeks of the year left.</li><li>2025 profit was £47.1m against a £46.4m forecast. 2024’s £43.1m was inside the £41.9–43.3m range quoted.</li><li>In August, 91% of the year’s forecast revenue was already secured.</li></ul></div><div style="flex-grow:15"><h4 class="r">Why it could miss <span>15%</span></h4><ul><li>The second half needs £33.2m, against £30.3m last year, on revenue up by about a third.</li></ul></div></div></section>
 </div>
 </div>
 
