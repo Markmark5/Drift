@@ -5563,6 +5563,53 @@
     "note": "R1 signed order book · R2 forward work · R3 Natural Resources margin · R4 revenue · R5 adjusted operating profit; rightmost = Buy/Sell investor day update, 19 Nov 2026"
    },
    "chart": "charts/COST.json?v=2027-01-02.7899"
+  },
+  {
+   "ticker": "CMCX",
+   "company": "CMC Markets plc",
+   "kind": "ticker",
+   "direction": "up",
+   "headline": "Half-year profit more than doubled to £106m, and July’s £550m income guide was held. But costs are running ahead of plan.",
+   "trigger": "1 of 3 fired green: the guide was raised in July and held, and the profit margin widened for a second half. Costs and investing revenue are red. Disclosure is amber, because the cost guide wasn’t repeated",
+   "alert": false,
+   "fired": 1,
+   "fired_of": 3,
+   "lights": "g-a",
+   "rns_type": "Half-year Results",
+   "rns_date": "2026-11-26",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "June 2027 (last year: 4 June): full-year results. Income of at least £550m and EBITDA of £250m, costs against £280m, and the first FY28 guide. An earlier update is possible.",
+   "url": "CMCX.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26",
+     "H1 27"
+    ],
+    "rows": [
+     "rrggggrrr",
+     "rrrggragg",
+     "rrrggggrr",
+     "grrggrrgg",
+     "garggrrgg"
+    ],
+    "note": "R1 costs before bonuses · R2 profit before tax margin · R3 net investing revenue · R4 net trading revenue · R5 net operating income; rightmost = Buy/Sell half-year results, 26 Nov 2026"
+   },
+   "chart": "charts/CMCX.json?v=2027-01-02.a1a7"
   }
  ]
 }
