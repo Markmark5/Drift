@@ -6127,6 +6127,53 @@
     "note": "R1 ECI margin · R2 MW Components sales · R3 Electrification & Industrial sales · R4 CPM spare parts · R5 Appliance & HVAC sales; rightmost = Buy/Sell trading update, 25 Nov 2026"
    },
    "chart": "charts/ROSE.json?v=2027-01-02.8a85"
+  },
+  {
+   "ticker": "GNC",
+   "company": "Greencore Group plc",
+   "kind": "ticker",
+   "direction": "up",
+   "headline": "Two profit raises in three months, and the margin on every £100 of sales rose to £7.40 from £6.20. Next year’s forecast already expects more.",
+   "trigger": "1 of 3 fired, up. Guide raised in July and October, margin up to 7.4%; language not lit; volume growth without new contracts no longer given, not counted",
+   "alert": false,
+   "fired": 1,
+   "fired_of": 3,
+   "lights": "g-a",
+   "rns_type": "Full-year Results",
+   "rns_date": "2026-12-01",
+   "build_date": "2027-01-02",
+   "spec_version": "v5.9",
+   "next_test": "January 2027 (28 January): first-quarter update. Whether the £316m profit guide holds, and whether volumes still beat the market after 2.1% growth last quarter.",
+   "url": "GNC.html",
+   "grid": {
+    "labels": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5"
+    ],
+    "periods": [
+     "H2 22",
+     "H1 23",
+     "H2 23",
+     "H1 24",
+     "H2 24",
+     "H1 25",
+     "H2 25",
+     "H1 26",
+     "H2 26"
+    ],
+    "rows": [
+     "rrgggarag",
+     "grggggggg",
+     "ggaggggra",
+     "grggggggg",
+     "-rrrrggrr"
+    ],
+    "note": "R1 gross margin · R2 profit margin · R3 return on capital · R4 adjusted operating profit · R5 sales; rightmost = Buy/Sell full-year results, 1 Dec 2026"
+   },
+   "chart": "charts/GNC.json?v=2027-01-02.dfba"
   }
  ]
 }
